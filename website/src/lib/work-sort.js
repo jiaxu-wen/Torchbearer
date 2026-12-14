@@ -1,4 +1,4 @@
-export const normalizeWorkSort = value => value === 'score-desc' ? value : '';
+export const normalizeWorkSort = value => value === 'id-asc' ? 'id-asc' : '';
 
 function internalScore(card) {
   const score = Number.parseFloat(card.dataset.internalScore);
@@ -6,13 +6,16 @@ function internalScore(card) {
 }
 
 export function sortWorkCards(cards, mode, relevance = new Map()) {
-  // Sorting a fresh copy retains the original order of equal scores.
-  if (mode === 'score-desc') {
-    return [...cards].sort((left, right) => internalScore(right) - internalScore(left));
+  if (mode === 'id-asc') {
+    return [...cards].sort((left, right) => left.dataset.workId.localeCompare(right.dataset.workId));
   }
-  return [...cards].sort((left, right) =>
-    (relevance.get(right.dataset.workId) || 0) - (relevance.get(left.dataset.workId) || 0)
-  );
+  return [...cards].sort((left, right) => {
+    const relDiff = (relevance.get(right.dataset.workId) || 0) - (relevance.get(left.dataset.workId) || 0);
+    if (relDiff !== 0) return relDiff;
+    const scoreDiff = internalScore(right) - internalScore(left);
+    if (scoreDiff !== 0) return scoreDiff;
+    return left.dataset.workId.localeCompare(right.dataset.workId);
+  });
 }
 
 export function mountArchiveSort() {

@@ -1,45 +1,99 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
-<title id="title">Quantized thermal Hall jumps in gapless superconductors</title>
-<desc id="desc">Local band inversion changes κ̄ across the transition while pockets persist</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="t d">
+<title id="t">Quantized thermal Hall jumps in gapless superconductors</title>
+<desc id="d">Local band inversion produces quantized Δκ̄_D despite persistent pockets</desc>
 <defs>
-  <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M 0 1 L 10 5 L 0 9 z" fill="#15263b"/>
+  <linearGradient id="g-teal" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#2b7a78" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#2b7a78" stop-opacity="0.02"/>
+  </linearGradient>
+  <linearGradient id="g-orange" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#c25934" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#c25934" stop-opacity="0.02"/>
+  </linearGradient>
+  <linearGradient id="g-slate" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#64748b" stop-opacity="0.20"/>
+    <stop offset="100%" stop-color="#64748b" stop-opacity="0.02"/>
+  </linearGradient>
+  <radialGradient id="g-glow-o" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#c25934" stop-opacity="0.32"/>
+    <stop offset="100%" stop-color="#c25934" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="g-glow-t" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#2b7a78" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#2b7a78" stop-opacity="0"/>
+  </radialGradient>
+  <marker id="a-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0 1.5 L9 5 L0 8.5 z" fill="#15263b"/>
   </marker>
-  <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M 0 1 L 10 5 L 0 9 z" fill="#3d7a74"/>
+  <marker id="a-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0 1.5 L9 5 L0 8.5 z" fill="#2b7a78"/>
   </marker>
-  <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M 0 1 L 10 5 L 0 9 z" fill="#a85730"/>
+  <marker id="a-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0 1.5 L9 5 L0 8.5 z" fill="#c25934"/>
   </marker>
-  <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M 0 1 L 10 5 L 0 9 z" fill="#7f95a5"/>
+  <marker id="a-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0 1.5 L9 5 L0 8.5 z" fill="#64748b"/>
   </marker>
 </defs>
-<rect width="1200" height="800" fill="#f4f6f7"/>
-<text x="60" y="68" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="33" font-weight="650" fill="#15263b">Quantized thermal Hall jumps in gapless superconductors</text>
-<text x="60" y="108" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="24" font-weight="400" fill="#4f6072">Local band inversion changes κ̄ across the transition while pockets persist</text>
-<rect x="60" y="145" width="530" height="520" rx="14" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
-<rect x="620" y="145" width="520" height="520" rx="14" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
-<line x1="120" y1="400" x2="530" y2="400" stroke="#7f95a5" stroke-width="2" stroke-dasharray="6 5"/>
-<text x="535" y="407" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="18" font-weight="400" fill="#4f6072" text-anchor="start" >E=0</text>
-<path d="M 140 240 Q 250 400 140 540" fill="none" stroke="#a85730" stroke-width="4"/>
-<path d="M 360 240 Q 250 400 360 540" fill="none" stroke="#3d7a74" stroke-width="4"/>
-<circle cx="250" cy="400" r="8" fill="#204e99"/>
-<text x="250" y="210" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="23" font-weight="600" fill="#15263b" text-anchor="middle" >Local band inversion</text>
-<ellipse cx="465" cy="400" rx="45" ry="26" fill="#eef6f5" stroke="#3d7a74" stroke-width="3"/>
-<text x="465" y="460" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="19" font-weight="600" fill="#3d7a74" text-anchor="middle" >Persistent</text>
-<text x="465" y="485" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="19" font-weight="600" fill="#3d7a74" text-anchor="middle" >pockets</text>
-<text x="325" y="610" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="21" font-weight="400" fill="#4f6072" text-anchor="middle" >Band character exchanges locally</text>
-<line x1="690" y1="540" x2="1080" y2="540" stroke="#15263b" stroke-width="2.5"/>
-<line x1="690" y1="540" x2="690" y2="230" stroke="#15263b" stroke-width="2.5"/>
-<line x1="885" y1="540" x2="885" y2="230" stroke="#7f95a5" stroke-width="2" stroke-dasharray="6 5"/>
-<polyline points="710,455 885,455" fill="none" stroke="#a85730" stroke-width="5"/>
-<polyline points="885,305 1060,305" fill="none" stroke="#3d7a74" stroke-width="5"/>
-<line x1="885" y1="455" x2="885" y2="305" stroke="#204e99" stroke-width="3" marker-end="url(#arr-ink)"/>
-<text x="955" y="385" font-family='"STIX Two Text Variable", Georgia, serif' font-size="28" font-weight="700" fill="#204e99" text-anchor="start" >Δκ̄_D</text>
-<text x="885" y="580" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="22" font-weight="400" fill="#15263b" text-anchor="middle" >Tuning parameter m</text>
-<text x="668" y="385" font-family='"STIX Two Text Variable", Georgia, serif' font-size="24" font-weight="600" fill="#15263b" text-anchor="end" >κ̄</text>
-<text x="880" y="195" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="23" font-weight="650" fill="#15263b" text-anchor="middle" >Quantized jump despite noninteger tails</text>
-<rect x="60" y="690" width="1080" height="72" rx="12" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
-<text x="600" y="734" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="23" font-weight="400" fill="#15263b" text-anchor="middle" >Δκ̄_D = Q_D / max{1, √(β_t² + η²)} remains exact even in gapless regimes.</text>
+<rect width="1200" height="800" fill="#ffffff"/>
+<line x1="600" y1="44" x2="600" y2="756" stroke="#e2e8f0" stroke-width="1.5"/>
+<circle cx="55" cy="58" r="16" fill="#15263b"/><text x="55" y="64" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">a</text><text x="83" y="65" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="22" font-weight="650" fill="#15263b" text-anchor="start">Local band inversion + persistent pockets</text>
+<rect x="95" y="130" width="440" height="500" fill="#fcfdfe" stroke="#334155" stroke-width="1.6"/>
+<line x1="205.0" y1="130" x2="205.0" y2="630" stroke="#e8eef4" stroke-width="1"/>
+<line x1="205.0" y1="630" x2="205.0" y2="624" stroke="#334155" stroke-width="1.4"/>
+<line x1="205.0" y1="130" x2="205.0" y2="136" stroke="#334155" stroke-width="1.4"/>
+<text x="205.0" y="654" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="middle" >k_inv</text>
+<line x1="425.0" y1="130" x2="425.0" y2="630" stroke="#e8eef4" stroke-width="1"/>
+<line x1="425.0" y1="630" x2="425.0" y2="624" stroke="#334155" stroke-width="1.4"/>
+<line x1="425.0" y1="130" x2="425.0" y2="136" stroke="#334155" stroke-width="1.4"/>
+<text x="425.0" y="654" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="middle" >k_F</text>
+<line x1="95" y1="630.0" x2="535" y2="630.0" stroke="#e8eef4" stroke-width="1"/>
+<line x1="95" y1="630.0" x2="101" y2="630.0" stroke="#334155" stroke-width="1.4"/>
+<line x1="535" y1="630.0" x2="529" y2="630.0" stroke="#334155" stroke-width="1.4"/>
+<text x="83" y="636.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="end" >−Δ</text>
+<line x1="95" y1="380.0" x2="535" y2="380.0" stroke="#e8eef4" stroke-width="1"/>
+<line x1="95" y1="380.0" x2="101" y2="380.0" stroke="#334155" stroke-width="1.4"/>
+<line x1="535" y1="380.0" x2="529" y2="380.0" stroke="#334155" stroke-width="1.4"/>
+<text x="83" y="386.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="end" >0</text>
+<line x1="95" y1="130.0" x2="535" y2="130.0" stroke="#e8eef4" stroke-width="1"/>
+<line x1="95" y1="130.0" x2="101" y2="130.0" stroke="#334155" stroke-width="1.4"/>
+<line x1="535" y1="130.0" x2="529" y2="130.0" stroke="#334155" stroke-width="1.4"/>
+<text x="83" y="136.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="end" >+Δ</text>
+<text x="315.0" y="684" font-family='"STIX Two Text Variable", Georgia, serif' font-size="20" font-weight="600" fill="#15263b" text-anchor="middle" >Momentum k</text>
+<text x="43" y="380.0" font-family='"STIX Two Text Variable", Georgia, serif' font-size="20" font-weight="600" fill="#15263b" text-anchor="middle" transform="rotate(-90 43 380.0)">Quasiparticle energy E(k)</text>
+<line x1="95" y1="380" x2="535" y2="380" stroke="#64748b" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M 120 185 Q 205 380 120 575" fill="none" stroke="#c25934" stroke-width="3.5"/>
+<path d="M 290 185 Q 205 380 290 575" fill="none" stroke="#2b7a78" stroke-width="3.5"/>
+<circle cx="205" cy="380" r="7" fill="#15263b"/>
+<ellipse cx="435" cy="380" rx="52" ry="30" fill="url(#g-teal)" stroke="#2b7a78" stroke-width="2.5"/>
+<text x="435" y="332" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="16" font-weight="650" fill="#2b7a78" text-anchor="middle" >Persistent</text>
+<text x="435" y="435" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="16" font-weight="650" fill="#2b7a78" text-anchor="middle" >pockets</text>
+<circle cx="650" cy="58" r="16" fill="#15263b"/><text x="650" y="64" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">b</text><text x="678" y="65" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="22" font-weight="650" fill="#15263b" text-anchor="start">Quantized jump Δκ̄_D across inversion</text>
+<rect x="700" y="130" width="440" height="500" fill="#fcfdfe" stroke="#334155" stroke-width="1.6"/>
+<line x1="700.0" y1="130" x2="700.0" y2="630" stroke="#e8eef4" stroke-width="1"/>
+<line x1="700.0" y1="630" x2="700.0" y2="624" stroke="#334155" stroke-width="1.4"/>
+<line x1="700.0" y1="130" x2="700.0" y2="136" stroke="#334155" stroke-width="1.4"/>
+<text x="700.0" y="654" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="middle" >−m₀</text>
+<line x1="920.0" y1="130" x2="920.0" y2="630" stroke="#e8eef4" stroke-width="1"/>
+<line x1="920.0" y1="630" x2="920.0" y2="624" stroke="#334155" stroke-width="1.4"/>
+<line x1="920.0" y1="130" x2="920.0" y2="136" stroke="#334155" stroke-width="1.4"/>
+<text x="920.0" y="654" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="middle" >0</text>
+<line x1="1140.0" y1="130" x2="1140.0" y2="630" stroke="#e8eef4" stroke-width="1"/>
+<line x1="1140.0" y1="630" x2="1140.0" y2="624" stroke="#334155" stroke-width="1.4"/>
+<line x1="1140.0" y1="130" x2="1140.0" y2="136" stroke="#334155" stroke-width="1.4"/>
+<text x="1140.0" y="654" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="middle" >+m₀</text>
+<line x1="700" y1="530.0" x2="1140" y2="530.0" stroke="#e8eef4" stroke-width="1"/>
+<line x1="700" y1="530.0" x2="706" y2="530.0" stroke="#334155" stroke-width="1.4"/>
+<line x1="1140" y1="530.0" x2="1134" y2="530.0" stroke="#334155" stroke-width="1.4"/>
+<text x="688" y="536.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="end" >κ̄₋</text>
+<line x1="700" y1="230.0" x2="1140" y2="230.0" stroke="#e8eef4" stroke-width="1"/>
+<line x1="700" y1="230.0" x2="706" y2="230.0" stroke="#334155" stroke-width="1.4"/>
+<line x1="1140" y1="230.0" x2="1134" y2="230.0" stroke="#334155" stroke-width="1.4"/>
+<text x="688" y="236.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="end" >κ̄₊</text>
+<text x="920.0" y="684" font-family='"STIX Two Text Variable", Georgia, serif' font-size="20" font-weight="600" fill="#15263b" text-anchor="middle" >Inversion parameter m</text>
+<text x="648" y="380.0" font-family='"STIX Two Text Variable", Georgia, serif' font-size="20" font-weight="600" fill="#15263b" text-anchor="middle" transform="rotate(-90 648 380.0)">Thermal Hall κ̄_D</text>
+<polyline points="710,530 920,530" fill="none" stroke="#c25934" stroke-width="4.5"/>
+<polyline points="920,230 1130,230" fill="none" stroke="#2b7a78" stroke-width="4.5"/>
+<line x1="920" y1="530" x2="920" y2="230" stroke="#15263b" stroke-width="2.5" stroke-dasharray="5 4" marker-end="url(#a-ink)"/>
+<text x="938" y="380" font-family='"STIX Two Text Variable", Georgia, serif' font-size="20" font-weight="650" fill="#1d4ed8" text-anchor="start" >Δκ̄_D = Q_D / max{1, √(β_t² + η²)}</text>
 </svg>

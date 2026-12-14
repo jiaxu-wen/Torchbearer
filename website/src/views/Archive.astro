@@ -6,6 +6,7 @@ import WorkSort from '../components/WorkSort.astro';
 import {categoryLabel, tr, url, taxonomyPath, uniqueNodes} from '../lib/catalogue.js';
 
 const {lang, path, records, trail} = Astro.props;
+const sortedRecords = [...records].sort((a,b)=>((b.internalEvaluation?.total??-1)-(a.internalEvaluation?.total??-1))||a.id.localeCompare(b.id));
 const t = (en, zh) => tr(lang, en, zh);
 const isField = trail.length === 1;
 const title = categoryLabel(trail.at(-1),lang);
@@ -29,7 +30,7 @@ const directions = isField ? uniqueNodes(records,1,trail) : [];
        <h2 class="archive-heading">{t('Works','研究工作')}</h2>
        <WorkSort {lang}/>
       </div>
-      <div id="work-list">{records.map(record => <WorkRow {record} {lang}/>)}</div>
+      <div id="work-list">{sortedRecords.map(record => <WorkRow {record} {lang}/>)}</div>
     </div>
   </div>
 </Page>

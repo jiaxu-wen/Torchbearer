@@ -1,38 +1,76 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
-<title id="title">Thermodynamic limits on cavity control of polar order</title>
-<desc id="desc">Rank-1 cavity coupling gives vanishing free-energy bias per volume as V → ∞</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="t d">
+<title id="t">Thermodynamic limits on cavity polar control</title>
+<desc id="d">Rank-1 cavity coupling gives ΔF_cav(V)/V → 0 as V → ∞</desc>
 <defs>
-  <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M 0 1 L 10 5 L 0 9 z" fill="#15263b"/>
+  <linearGradient id="g-teal" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#2b7a78" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#2b7a78" stop-opacity="0.02"/>
+  </linearGradient>
+  <linearGradient id="g-orange" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#c25934" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#c25934" stop-opacity="0.02"/>
+  </linearGradient>
+  <linearGradient id="g-slate" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#64748b" stop-opacity="0.20"/>
+    <stop offset="100%" stop-color="#64748b" stop-opacity="0.02"/>
+  </linearGradient>
+  <radialGradient id="g-glow-o" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#c25934" stop-opacity="0.32"/>
+    <stop offset="100%" stop-color="#c25934" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="g-glow-t" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#2b7a78" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#2b7a78" stop-opacity="0"/>
+  </radialGradient>
+  <marker id="a-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0 1.5 L9 5 L0 8.5 z" fill="#15263b"/>
   </marker>
-  <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M 0 1 L 10 5 L 0 9 z" fill="#3d7a74"/>
+  <marker id="a-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0 1.5 L9 5 L0 8.5 z" fill="#2b7a78"/>
   </marker>
-  <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M 0 1 L 10 5 L 0 9 z" fill="#a85730"/>
+  <marker id="a-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0 1.5 L9 5 L0 8.5 z" fill="#c25934"/>
   </marker>
-  <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M 0 1 L 10 5 L 0 9 z" fill="#7f95a5"/>
+  <marker id="a-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0 1.5 L9 5 L0 8.5 z" fill="#64748b"/>
   </marker>
 </defs>
-<rect width="1200" height="800" fill="#f4f6f7"/>
-<text x="60" y="68" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="33" font-weight="650" fill="#15263b">Thermodynamic limits on cavity control of polar order</text>
-<text x="60" y="108" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="24" font-weight="400" fill="#4f6072">Rank-1 cavity coupling gives vanishing free-energy bias per volume as V → ∞</text>
-<rect x="60" y="145" width="520" height="520" rx="14" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
-<rect x="620" y="145" width="520" height="520" rx="14" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
-<text x="320" y="195" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="23" font-weight="650" fill="#15263b" text-anchor="middle" >Extended polar pattern + single cavity mode</text>
-<rect x="120" y="250" width="400" height="190" rx="12" fill="#fdf6f2" stroke="#a85730" stroke-width="2.5"/>
-<path d="M 145.0,345.0 L 149.4,355.5 L 153.8,365.0 L 158.1,372.5 L 162.5,377.3 L 166.9,379.0 L 171.2,377.3 L 175.6,372.5 L 180.0,365.0 L 184.4,355.5 L 188.8,345.0 L 193.1,334.5 L 197.5,325.0 L 201.9,317.5 L 206.2,312.7 L 210.6,311.0 L 215.0,312.7 L 219.4,317.5 L 223.8,325.0 L 228.1,334.5 L 232.5,345.0 L 236.9,355.5 L 241.2,365.0 L 245.6,372.5 L 250.0,377.3 L 254.4,379.0 L 258.8,377.3 L 263.1,372.5 L 267.5,365.0 L 271.9,355.5 L 276.2,345.0 L 280.6,334.5 L 285.0,325.0 L 289.4,317.5 L 293.8,312.7 L 298.1,311.0 L 302.5,312.7 L 306.9,317.5 L 311.2,325.0 L 315.6,334.5 L 320.0,345.0 L 324.4,355.5 L 328.8,365.0 L 333.1,372.5 L 337.5,377.3 L 341.9,379.0 L 346.2,377.3 L 350.6,372.5 L 355.0,365.0 L 359.4,355.5 L 363.8,345.0 L 368.1,334.5 L 372.5,325.0 L 376.9,317.5 L 381.2,312.7 L 385.6,311.0 L 390.0,312.7 L 394.4,317.5 L 398.8,325.0 L 403.1,334.5 L 407.5,345.0 L 411.9,355.5 L 416.2,365.0 L 420.6,372.5 L 425.0,377.3 L 429.4,379.0 L 433.8,377.3 L 438.1,372.5 L 442.5,365.0 L 446.9,355.5 L 451.2,345.0 L 455.6,334.5 L 460.0,325.0 L 464.4,317.5 L 468.8,312.7 L 473.1,311.0 L 477.5,312.7 L 481.9,317.5 L 486.2,325.0 L 490.6,334.5 L 495.0,345.0" fill="none" stroke="#a85730" stroke-width="4"/>
-<rect x="200" y="485" width="240" height="75" rx="10" fill="#eef6f5" stroke="#3d7a74" stroke-width="2.5"/>
-<text x="320" y="530" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="21" font-weight="650" fill="#3d7a74" text-anchor="middle" >Single cavity channel</text>
-<line x1="320" y1="485" x2="320" y2="440" stroke="#15263b" stroke-width="2.5" marker-start="url(#arr-ink)" marker-end="url(#arr-ink)"/>
-<text x="880" y="195" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="24" font-weight="650" fill="#15263b" text-anchor="middle" >Thermodynamic limit V → ∞</text>
-<line x1="680" y1="510" x2="1080" y2="510" stroke="#15263b" stroke-width="2.5"/>
-<line x1="680" y1="510" x2="680" y2="255" stroke="#15263b" stroke-width="2.5"/>
-<polyline points="695.0,322.0 698.7,333.8 702.4,344.1 706.1,353.3 709.8,361.6 713.5,369.0 717.2,375.7 720.9,381.8 724.6,387.4 728.3,392.5 732.0,397.2 735.7,401.5 739.4,405.6 743.1,409.3 746.8,412.8 750.5,416.0 754.2,419.0 757.9,421.9 761.6,424.5 765.3,427.1 769.0,429.4 772.7,431.7 776.4,433.8 780.1,435.8 783.8,437.7 787.5,439.5 791.2,441.2 794.9,442.9 798.6,444.4 802.3,445.9 806.0,447.3 809.7,448.7 813.4,450.0 817.1,451.2 820.8,452.4 824.5,453.6 828.2,454.7 831.9,455.8 835.6,456.8 839.3,457.8 843.0,458.7 846.7,459.6 850.4,460.5 854.1,461.4 857.8,462.2 861.5,463.0 865.2,463.8 868.9,464.5 872.6,465.2 876.3,465.9 880.0,466.6 883.7,467.3 887.4,467.9 891.1,468.5 894.8,469.1 898.5,469.7 902.2,470.3 905.9,470.8 909.6,471.4 913.3,471.9 917.0,472.4 920.7,472.9 924.4,473.4 928.1,473.8 931.8,474.3 935.5,474.8 939.2,475.2 942.9,475.6 946.6,476.0 950.3,476.4 954.0,476.8 957.7,477.2 961.4,477.6 965.1,478.0 968.8,478.3 972.5,478.7 976.2,479.0 979.9,479.3 983.6,479.7 987.3,480.0 991.0,480.3 994.7,480.6 998.4,480.9 1002.1,481.2 1005.8,481.5 1009.5,481.8 1013.2,482.1 1016.9,482.4 1020.6,482.6 1024.3,482.9 1028.0,483.1 1031.7,483.4 1035.4,483.6 1039.1,483.9 1042.8,484.1 1046.5,484.4 1050.2,484.6 1053.9,484.8 1057.6,485.0 1061.3,485.3 1065.0,485.5" fill="none" stroke="#3d7a74" stroke-width="4.5"/>
-<text x="880" y="320" font-family='"STIX Two Text Variable", Georgia, serif' font-size="26" font-weight="650" fill="#204e99" text-anchor="middle" >ΔF_cav^rank 1(V) / V → 0</text>
-<text x="880" y="565" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="21" font-weight="400" fill="#4f6072" text-anchor="middle" >Sample volume V</text>
-<text x="880" y="610" font-family='"STIX Two Text Variable", Georgia, serif' font-size="22" font-weight="400" fill="#4f6072" text-anchor="middle" >q_*(u) = q_*(0) + O(u²)</text>
-<rect x="60" y="690" width="1080" height="72" rx="12" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
-<text x="600" y="734" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="23" font-weight="400" fill="#15263b" text-anchor="middle" >A single bounded cavity mode cannot shift bulk finite-q phase boundaries in large samples.</text>
+<rect width="1200" height="800" fill="#ffffff"/>
+<line x1="600" y1="44" x2="600" y2="756" stroke="#e2e8f0" stroke-width="1.5"/>
+<circle cx="55" cy="58" r="16" fill="#15263b"/><text x="55" y="64" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">a</text><text x="83" y="65" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="22" font-weight="650" fill="#15263b" text-anchor="start">Extended polar wave + single cavity mode</text>
+<rect x="115" y="220" width="390" height="160" rx="6" fill="url(#g-orange)" stroke="#c25934" stroke-width="2"/>
+<path d="135.0,300.0 137.9,305.8 140.8,311.4 143.8,316.5 146.7,320.8 149.6,324.2 152.5,326.6 155.4,327.8 158.3,327.8 161.2,326.6 164.2,324.2 167.1,320.8 170.0,316.5 172.9,311.4 175.8,305.8 178.8,300.0 181.7,294.2 184.6,288.6 187.5,283.5 190.4,279.2 193.3,275.8 196.2,273.4 199.2,272.2 202.1,272.2 205.0,273.4 207.9,275.8 210.8,279.2 213.8,283.5 216.7,288.6 219.6,294.2 222.5,300.0 225.4,305.8 228.3,311.4 231.2,316.5 234.2,320.8 237.1,324.2 240.0,326.6 242.9,327.8 245.8,327.8 248.8,326.6 251.7,324.2 254.6,320.8 257.5,316.5 260.4,311.4 263.3,305.8 266.2,300.0 269.2,294.2 272.1,288.6 275.0,283.5 277.9,279.2 280.8,275.8 283.8,273.4 286.7,272.2 289.6,272.2 292.5,273.4 295.4,275.8 298.3,279.2 301.2,283.5 304.2,288.6 307.1,294.2 310.0,300.0 312.9,305.8 315.8,311.4 318.8,316.5 321.7,320.8 324.6,324.2 327.5,326.6 330.4,327.8 333.3,327.8 336.2,326.6 339.2,324.2 342.1,320.8 345.0,316.5 347.9,311.4 350.8,305.8 353.8,300.0 356.7,294.2 359.6,288.6 362.5,283.5 365.4,279.2 368.3,275.8 371.2,273.4 374.2,272.2 377.1,272.2 380.0,273.4 382.9,275.8 385.8,279.2 388.8,283.5 391.7,288.6 394.6,294.2 397.5,300.0 400.4,305.8 403.3,311.4 406.2,316.5 409.2,320.8 412.1,324.2 415.0,326.6 417.9,327.8 420.8,327.8 423.8,326.6 426.7,324.2 429.6,320.8 432.5,316.5 435.4,311.4 438.3,305.8 441.2,300.0 444.2,294.2 447.1,288.6 450.0,283.5 452.9,279.2 455.8,275.8 458.8,273.4 461.7,272.2 464.6,272.2 467.5,273.4 470.4,275.8 473.3,279.2 476.2,283.5 479.2,288.6 482.1,294.2 485.0,300.0" fill="none" stroke="#c25934" stroke-width="3.5"/>
+<rect x="200" y="435" width="220" height="65" rx="6" fill="url(#g-teal)" stroke="#2b7a78" stroke-width="2"/>
+<text x="310" y="474" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="18" font-weight="650" fill="#2b7a78" text-anchor="middle" >Single cavity mode</text>
+<line x1="310" y1="435" x2="310" y2="380" stroke="#15263b" stroke-width="2.5" marker-start="url(#a-ink)" marker-end="url(#a-ink)"/>
+<circle cx="650" cy="58" r="16" fill="#15263b"/><text x="650" y="64" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">b</text><text x="678" y="65" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="22" font-weight="650" fill="#15263b" text-anchor="start">Vanishing bulk bias ΔF / V</text>
+<rect x="700" y="130" width="440" height="500" fill="#fcfdfe" stroke="#334155" stroke-width="1.6"/>
+<line x1="700.0" y1="130" x2="700.0" y2="630" stroke="#e8eef4" stroke-width="1"/>
+<line x1="700.0" y1="630" x2="700.0" y2="624" stroke="#334155" stroke-width="1.4"/>
+<line x1="700.0" y1="130" x2="700.0" y2="136" stroke="#334155" stroke-width="1.4"/>
+<text x="700.0" y="654" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="middle" >V₀</text>
+<line x1="920.0" y1="130" x2="920.0" y2="630" stroke="#e8eef4" stroke-width="1"/>
+<line x1="920.0" y1="630" x2="920.0" y2="624" stroke="#334155" stroke-width="1.4"/>
+<line x1="920.0" y1="130" x2="920.0" y2="136" stroke="#334155" stroke-width="1.4"/>
+<line x1="1140.0" y1="130" x2="1140.0" y2="630" stroke="#e8eef4" stroke-width="1"/>
+<line x1="1140.0" y1="630" x2="1140.0" y2="624" stroke="#334155" stroke-width="1.4"/>
+<line x1="1140.0" y1="130" x2="1140.0" y2="136" stroke="#334155" stroke-width="1.4"/>
+<text x="1140.0" y="654" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="middle" >∞</text>
+<line x1="700" y1="630.0" x2="1140" y2="630.0" stroke="#e8eef4" stroke-width="1"/>
+<line x1="700" y1="630.0" x2="706" y2="630.0" stroke="#334155" stroke-width="1.4"/>
+<line x1="1140" y1="630.0" x2="1134" y2="630.0" stroke="#334155" stroke-width="1.4"/>
+<text x="688" y="636.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="end" >0</text>
+<line x1="700" y1="380.0" x2="1140" y2="380.0" stroke="#e8eef4" stroke-width="1"/>
+<line x1="700" y1="380.0" x2="706" y2="380.0" stroke="#334155" stroke-width="1.4"/>
+<line x1="1140" y1="380.0" x2="1134" y2="380.0" stroke="#334155" stroke-width="1.4"/>
+<text x="688" y="386.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="end" >0.5</text>
+<line x1="700" y1="130.0" x2="1140" y2="130.0" stroke="#e8eef4" stroke-width="1"/>
+<line x1="700" y1="130.0" x2="706" y2="130.0" stroke="#334155" stroke-width="1.4"/>
+<line x1="1140" y1="130.0" x2="1134" y2="130.0" stroke="#334155" stroke-width="1.4"/>
+<text x="688" y="136.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="end" >1.0</text>
+<text x="920.0" y="684" font-family='"STIX Two Text Variable", Georgia, serif' font-size="20" font-weight="600" fill="#15263b" text-anchor="middle" >Sample volume V</text>
+<text x="648" y="380.0" font-family='"STIX Two Text Variable", Georgia, serif' font-size="20" font-weight="600" fill="#15263b" text-anchor="middle" transform="rotate(-90 648 380.0)">Normalized response</text>
+<polygon points="700.0,630.0 700.0,163.3 703.1,184.5 706.3,203.9 709.4,221.7 712.6,238.0 715.7,253.1 718.9,267.0 722.0,280.0 725.1,292.1 728.3,303.3 731.4,313.9 734.6,323.8 737.7,333.0 740.9,341.8 744.0,350.0 747.1,357.8 750.3,365.1 753.4,372.1 756.6,378.7 759.7,385.0 762.9,391.0 766.0,396.7 769.1,402.1 772.3,407.3 775.4,412.2 778.6,417.0 781.7,421.5 784.9,425.8 788.0,430.0 791.1,434.0 794.3,437.8 797.4,441.5 800.6,445.1 803.7,448.5 806.9,451.8 810.0,455.0 813.1,458.1 816.3,461.0 819.4,463.9 822.6,466.7 825.7,469.3 828.9,471.9 832.0,474.4 835.1,476.9 838.3,479.2 841.4,481.5 844.6,483.7 847.7,485.9 850.9,488.0 854.0,490.0 857.1,492.0 860.3,493.9 863.4,495.8 866.6,497.6 869.7,499.3 872.9,501.1 876.0,502.7 879.1,504.4 882.3,505.9 885.4,507.5 888.6,509.0 891.7,510.5 894.9,511.9 898.0,513.3 901.1,514.7 904.3,516.0 907.4,517.4 910.6,518.6 913.7,519.9 916.9,521.1 920.0,522.3 923.1,523.5 926.3,524.6 929.4,525.7 932.6,526.8 935.7,527.9 938.9,529.0 942.0,530.0 945.1,531.0 948.3,532.0 951.4,533.0 954.6,533.9 957.7,534.9 960.9,535.8 964.0,536.7 967.1,537.5 970.3,538.4 973.4,539.3 976.6,540.1 979.7,540.9 982.9,541.7 986.0,542.5 989.1,543.3 992.3,544.0 995.4,544.8 998.6,545.5 1001.7,546.2 1004.9,546.9 1008.0,547.6 1011.1,548.3 1014.3,549.0 1017.4,549.7 1020.6,550.3 1023.7,551.0 1026.9,551.6 1030.0,552.2 1033.1,552.8 1036.3,553.4 1039.4,554.0 1042.6,554.6 1045.7,555.2 1048.9,555.8 1052.0,556.3 1055.1,556.9 1058.3,557.4 1061.4,557.9 1064.6,558.5 1067.7,559.0 1070.9,559.5 1074.0,560.0 1077.1,560.5 1080.3,561.0 1083.4,561.5 1086.6,561.9 1089.7,562.4 1092.9,562.9 1096.0,563.3 1099.1,563.8 1102.3,564.2 1105.4,564.7 1108.6,565.1 1111.7,565.5 1114.9,565.9 1118.0,566.4 1121.1,566.8 1124.3,567.2 1127.4,567.6 1130.6,568.0 1133.7,568.4 1136.9,568.8 1140.0,569.1 1140.0,630.0" fill="url(#g-teal)"/>
+<polyline points="700.0,163.3 703.1,184.5 706.3,203.9 709.4,221.7 712.6,238.0 715.7,253.1 718.9,267.0 722.0,280.0 725.1,292.1 728.3,303.3 731.4,313.9 734.6,323.8 737.7,333.0 740.9,341.8 744.0,350.0 747.1,357.8 750.3,365.1 753.4,372.1 756.6,378.7 759.7,385.0 762.9,391.0 766.0,396.7 769.1,402.1 772.3,407.3 775.4,412.2 778.6,417.0 781.7,421.5 784.9,425.8 788.0,430.0 791.1,434.0 794.3,437.8 797.4,441.5 800.6,445.1 803.7,448.5 806.9,451.8 810.0,455.0 813.1,458.1 816.3,461.0 819.4,463.9 822.6,466.7 825.7,469.3 828.9,471.9 832.0,474.4 835.1,476.9 838.3,479.2 841.4,481.5 844.6,483.7 847.7,485.9 850.9,488.0 854.0,490.0 857.1,492.0 860.3,493.9 863.4,495.8 866.6,497.6 869.7,499.3 872.9,501.1 876.0,502.7 879.1,504.4 882.3,505.9 885.4,507.5 888.6,509.0 891.7,510.5 894.9,511.9 898.0,513.3 901.1,514.7 904.3,516.0 907.4,517.4 910.6,518.6 913.7,519.9 916.9,521.1 920.0,522.3 923.1,523.5 926.3,524.6 929.4,525.7 932.6,526.8 935.7,527.9 938.9,529.0 942.0,530.0 945.1,531.0 948.3,532.0 951.4,533.0 954.6,533.9 957.7,534.9 960.9,535.8 964.0,536.7 967.1,537.5 970.3,538.4 973.4,539.3 976.6,540.1 979.7,540.9 982.9,541.7 986.0,542.5 989.1,543.3 992.3,544.0 995.4,544.8 998.6,545.5 1001.7,546.2 1004.9,546.9 1008.0,547.6 1011.1,548.3 1014.3,549.0 1017.4,549.7 1020.6,550.3 1023.7,551.0 1026.9,551.6 1030.0,552.2 1033.1,552.8 1036.3,553.4 1039.4,554.0 1042.6,554.6 1045.7,555.2 1048.9,555.8 1052.0,556.3 1055.1,556.9 1058.3,557.4 1061.4,557.9 1064.6,558.5 1067.7,559.0 1070.9,559.5 1074.0,560.0 1077.1,560.5 1080.3,561.0 1083.4,561.5 1086.6,561.9 1089.7,562.4 1092.9,562.9 1096.0,563.3 1099.1,563.8 1102.3,564.2 1105.4,564.7 1108.6,565.1 1111.7,565.5 1114.9,565.9 1118.0,566.4 1121.1,566.8 1124.3,567.2 1127.4,567.6 1130.6,568.0 1133.7,568.4 1136.9,568.8 1140.0,569.1" fill="none" stroke="#2b7a78" stroke-width="4"/>
+<text x="920" y="175" font-family='"STIX Two Text Variable", Georgia, serif' font-size="19" font-weight="650" fill="#1d4ed8" text-anchor="middle" >ΔF_cav^rank 1(V) / V → 0</text>
 </svg>

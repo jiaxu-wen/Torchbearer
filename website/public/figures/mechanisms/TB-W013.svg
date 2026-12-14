@@ -1,39 +1,77 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
-<title id="title">Cavity-induced selection of ferroic axes</title>
-<desc id="desc">Dynamical cavity coupling creates four-well angular structure at zero bias</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="t d">
+<title id="t">Cavity-induced selection of ferroic axes</title>
+<desc id="d">Four-well angular free energy F(θ) at vanishing static bias</desc>
 <defs>
-  <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M 0 1 L 10 5 L 0 9 z" fill="#15263b"/>
+  <linearGradient id="g-teal" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#2b7a78" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#2b7a78" stop-opacity="0.02"/>
+  </linearGradient>
+  <linearGradient id="g-orange" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#c25934" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#c25934" stop-opacity="0.02"/>
+  </linearGradient>
+  <linearGradient id="g-slate" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#64748b" stop-opacity="0.20"/>
+    <stop offset="100%" stop-color="#64748b" stop-opacity="0.02"/>
+  </linearGradient>
+  <radialGradient id="g-glow-o" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#c25934" stop-opacity="0.32"/>
+    <stop offset="100%" stop-color="#c25934" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="g-glow-t" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#2b7a78" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#2b7a78" stop-opacity="0"/>
+  </radialGradient>
+  <marker id="a-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0 1.5 L9 5 L0 8.5 z" fill="#15263b"/>
   </marker>
-  <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M 0 1 L 10 5 L 0 9 z" fill="#3d7a74"/>
+  <marker id="a-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0 1.5 L9 5 L0 8.5 z" fill="#2b7a78"/>
   </marker>
-  <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M 0 1 L 10 5 L 0 9 z" fill="#a85730"/>
+  <marker id="a-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0 1.5 L9 5 L0 8.5 z" fill="#c25934"/>
   </marker>
-  <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M 0 1 L 10 5 L 0 9 z" fill="#7f95a5"/>
+  <marker id="a-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0 1.5 L9 5 L0 8.5 z" fill="#64748b"/>
   </marker>
 </defs>
-<rect width="1200" height="800" fill="#f4f6f7"/>
-<text x="60" y="68" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="33" font-weight="650" fill="#15263b">Cavity-induced selection of ferroic axes</text>
-<text x="60" y="108" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="24" font-weight="400" fill="#4f6072">Dynamical cavity coupling creates four-well angular structure at zero bias</text>
-<rect x="60" y="145" width="480" height="520" rx="14" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
-<rect x="570" y="145" width="570" height="520" rx="14" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
-<text x="300" y="195" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="24" font-weight="650" fill="#15263b" text-anchor="middle" >Four discrete ferroic axes</text>
-<circle cx="300" cy="405" r="130" fill="#edf2f5" stroke="#7f95a5" stroke-width="2.5"/>
-<line x1="300" y1="255" x2="300" y2="555" stroke="#a85730" stroke-width="4" marker-start="url(#arr-orange)" marker-end="url(#arr-orange)"/>
-<line x1="150" y1="405" x2="450" y2="405" stroke="#3d7a74" stroke-width="4" marker-start="url(#arr-teal)" marker-end="url(#arr-teal)"/>
-<text x="300" y="238" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="20" font-weight="650" fill="#a85730" text-anchor="middle" >θ = 0</text>
-<text x="472" y="412" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="20" font-weight="650" fill="#3d7a74" text-anchor="start" >π/2</text>
-<text x="300" y="595" font-family='"STIX Two Text Variable", Georgia, serif' font-size="23" font-weight="650" fill="#204e99" text-anchor="middle" >F(0) = F(π/2),   ΔF_barrier &gt; 0</text>
-<text x="855" y="195" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="24" font-weight="650" fill="#15263b" text-anchor="middle" >Angular free energy F(θ)</text>
-<line x1="630" y1="530" x2="1090" y2="530" stroke="#15263b" stroke-width="2.5"/>
-<line x1="630" y1="530" x2="630" y2="250" stroke="#15263b" stroke-width="2.5"/>
-<polyline points="645.0,467.0 647.7,466.0 650.4,462.9 653.1,457.8 655.8,451.0 658.4,442.4 661.1,432.4 663.8,421.1 666.5,409.0 669.2,396.1 671.9,383.0 674.6,369.9 677.2,357.0 679.9,344.9 682.6,333.6 685.3,323.6 688.0,315.0 690.7,308.2 693.4,303.1 696.1,300.0 698.8,299.0 701.4,300.0 704.1,303.1 706.8,308.2 709.5,315.0 712.2,323.6 714.9,333.6 717.6,344.9 720.2,357.0 722.9,369.9 725.6,383.0 728.3,396.1 731.0,409.0 733.7,421.1 736.4,432.4 739.1,442.4 741.8,451.0 744.4,457.8 747.1,462.9 749.8,466.0 752.5,467.0 755.2,466.0 757.9,462.9 760.6,457.8 763.2,451.0 765.9,442.4 768.6,432.4 771.3,421.1 774.0,409.0 776.7,396.1 779.4,383.0 782.1,369.9 784.8,357.0 787.4,344.9 790.1,333.6 792.8,323.6 795.5,315.0 798.2,308.2 800.9,303.1 803.6,300.0 806.2,299.0 808.9,300.0 811.6,303.1 814.3,308.2 817.0,315.0 819.7,323.6 822.4,333.6 825.1,344.9 827.8,357.0 830.4,369.9 833.1,383.0 835.8,396.1 838.5,409.0 841.2,421.1 843.9,432.4 846.6,442.4 849.2,451.0 851.9,457.8 854.6,462.9 857.3,466.0 860.0,467.0 862.7,466.0 865.4,462.9 868.1,457.8 870.8,451.0 873.4,442.4 876.1,432.4 878.8,421.1 881.5,409.0 884.2,396.1 886.9,383.0 889.6,369.9 892.2,357.0 894.9,344.9 897.6,333.6 900.3,323.6 903.0,315.0 905.7,308.2 908.4,303.1 911.1,300.0 913.8,299.0 916.4,300.0 919.1,303.1 921.8,308.2 924.5,315.0 927.2,323.6 929.9,333.6 932.6,344.9 935.2,357.0 937.9,369.9 940.6,383.0 943.3,396.1 946.0,409.0 948.7,421.1 951.4,432.4 954.1,442.4 956.8,451.0 959.4,457.8 962.1,462.9 964.8,466.0 967.5,467.0 970.2,466.0 972.9,462.9 975.6,457.8 978.2,451.0 980.9,442.4 983.6,432.4 986.3,421.1 989.0,409.0 991.7,396.1 994.4,383.0 997.1,369.9 999.8,357.0 1002.4,344.9 1005.1,333.6 1007.8,323.6 1010.5,315.0 1013.2,308.2 1015.9,303.1 1018.6,300.0 1021.2,299.0 1023.9,300.0 1026.6,303.1 1029.3,308.2 1032.0,315.0 1034.7,323.6 1037.4,333.6 1040.1,344.9 1042.8,357.0 1045.4,369.9 1048.1,383.0 1050.8,396.1 1053.5,409.0 1056.2,421.1 1058.9,432.4 1061.6,442.4 1064.2,451.0 1066.9,457.8 1069.6,462.9 1072.3,466.0 1075.0,467.0" fill="none" stroke="#3d7a74" stroke-width="4.5"/>
-<line x1="645" y1="470" x2="645" y2="305" stroke="#a85730" stroke-width="2.5" marker-start="url(#arr-orange)" marker-end="url(#arr-orange)"/>
-<text x="660" y="390" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="21" font-weight="650" fill="#a85730" text-anchor="start" >ΔF_barrier</text>
-<text x="860" y="575" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="22" font-weight="400" fill="#15263b" text-anchor="middle" >Angle θ ∈ [0, 2π)</text>
-<rect x="60" y="690" width="1080" height="72" rx="12" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
-<text x="600" y="734" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="23" font-weight="400" fill="#15263b" text-anchor="middle" >A dynamical cavity field stabilizes four discrete orientations separated by finite barriers.</text>
+<rect width="1200" height="800" fill="#ffffff"/>
+<line x1="600" y1="44" x2="600" y2="756" stroke="#e2e8f0" stroke-width="1.5"/>
+<circle cx="55" cy="58" r="16" fill="#15263b"/><text x="55" y="64" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">a</text><text x="83" y="65" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="22" font-weight="650" fill="#15263b" text-anchor="start">Degenerate orthogonal axes</text>
+<circle cx="310" cy="375" r="130" fill="url(#g-slate)" stroke="#64748b" stroke-width="2"/>
+<line x1="310" y1="220" x2="310" y2="530" stroke="#c25934" stroke-width="3.5" marker-start="url(#a-orange)" marker-end="url(#a-orange)"/>
+<line x1="155" y1="375" x2="465" y2="375" stroke="#2b7a78" stroke-width="3.5" marker-start="url(#a-teal)" marker-end="url(#a-teal)"/>
+<text x="310" y="200" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="18" font-weight="650" fill="#c25934" text-anchor="middle" >θ = 0</text>
+<text x="485" y="382" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="18" font-weight="650" fill="#2b7a78" text-anchor="start" >π/2</text>
+<text x="310" y="585" font-family='"STIX Two Text Variable", Georgia, serif' font-size="20" font-weight="650" fill="#1d4ed8" text-anchor="middle" >F(0) = F(π/2),  ΔF_barrier &gt; 0</text>
+<circle cx="650" cy="58" r="16" fill="#15263b"/><text x="650" y="64" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">b</text><text x="678" y="65" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="22" font-weight="650" fill="#15263b" text-anchor="start">Angular free energy F(θ)</text>
+<rect x="700" y="130" width="440" height="500" fill="#fcfdfe" stroke="#334155" stroke-width="1.6"/>
+<line x1="700.0" y1="130" x2="700.0" y2="630" stroke="#e8eef4" stroke-width="1"/>
+<line x1="700.0" y1="630" x2="700.0" y2="624" stroke="#334155" stroke-width="1.4"/>
+<line x1="700.0" y1="130" x2="700.0" y2="136" stroke="#334155" stroke-width="1.4"/>
+<text x="700.0" y="654" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="middle" >0</text>
+<line x1="920.0" y1="130" x2="920.0" y2="630" stroke="#e8eef4" stroke-width="1"/>
+<line x1="920.0" y1="630" x2="920.0" y2="624" stroke="#334155" stroke-width="1.4"/>
+<line x1="920.0" y1="130" x2="920.0" y2="136" stroke="#334155" stroke-width="1.4"/>
+<line x1="1140.0" y1="130" x2="1140.0" y2="630" stroke="#e8eef4" stroke-width="1"/>
+<line x1="1140.0" y1="630" x2="1140.0" y2="624" stroke="#334155" stroke-width="1.4"/>
+<line x1="1140.0" y1="130" x2="1140.0" y2="136" stroke="#334155" stroke-width="1.4"/>
+<text x="1140.0" y="654" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="middle" >2π</text>
+<line x1="700" y1="630.0" x2="1140" y2="630.0" stroke="#e8eef4" stroke-width="1"/>
+<line x1="700" y1="630.0" x2="706" y2="630.0" stroke="#334155" stroke-width="1.4"/>
+<line x1="1140" y1="630.0" x2="1134" y2="630.0" stroke="#334155" stroke-width="1.4"/>
+<text x="688" y="636.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="end" >0</text>
+<line x1="700" y1="380.0" x2="1140" y2="380.0" stroke="#e8eef4" stroke-width="1"/>
+<line x1="700" y1="380.0" x2="706" y2="380.0" stroke="#334155" stroke-width="1.4"/>
+<line x1="1140" y1="380.0" x2="1134" y2="380.0" stroke="#334155" stroke-width="1.4"/>
+<text x="688" y="386.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="end" >0.5</text>
+<line x1="700" y1="130.0" x2="1140" y2="130.0" stroke="#e8eef4" stroke-width="1"/>
+<line x1="700" y1="130.0" x2="706" y2="130.0" stroke="#334155" stroke-width="1.4"/>
+<line x1="1140" y1="130.0" x2="1134" y2="130.0" stroke="#334155" stroke-width="1.4"/>
+<text x="688" y="136.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="end" >1.0</text>
+<text x="920.0" y="684" font-family='"STIX Two Text Variable", Georgia, serif' font-size="20" font-weight="600" fill="#15263b" text-anchor="middle" >Polar angle θ</text>
+<text x="648" y="380.0" font-family='"STIX Two Text Variable", Georgia, serif' font-size="20" font-weight="600" fill="#15263b" text-anchor="middle" transform="rotate(-90 648 380.0)">Normalized response</text>
+<polygon points="700.0,630.0 700.0,530.0 703.1,527.2 706.3,518.8 709.4,505.2 712.6,486.8 715.7,464.1 718.9,437.9 722.0,409.1 725.1,378.5 728.3,347.1 731.4,316.1 734.6,286.2 737.7,258.6 740.9,234.1 744.0,213.4 747.1,197.3 750.3,186.3 753.4,180.7 756.6,180.7 759.7,186.3 762.9,197.3 766.0,213.4 769.1,234.1 772.3,258.6 775.4,286.2 778.6,316.1 781.7,347.1 784.9,378.5 788.0,409.1 791.1,437.9 794.3,464.1 797.4,486.8 800.6,505.2 803.7,518.8 806.9,527.2 810.0,530.0 813.1,527.2 816.3,518.8 819.4,505.2 822.6,486.8 825.7,464.1 828.9,437.9 832.0,409.1 835.1,378.5 838.3,347.1 841.4,316.1 844.6,286.2 847.7,258.6 850.9,234.1 854.0,213.4 857.1,197.3 860.3,186.3 863.4,180.7 866.6,180.7 869.7,186.3 872.9,197.3 876.0,213.4 879.1,234.1 882.3,258.6 885.4,286.2 888.6,316.1 891.7,347.1 894.9,378.5 898.0,409.1 901.1,437.9 904.3,464.1 907.4,486.8 910.6,505.2 913.7,518.8 916.9,527.2 920.0,530.0 923.1,527.2 926.3,518.8 929.4,505.2 932.6,486.8 935.7,464.1 938.9,437.9 942.0,409.1 945.1,378.5 948.3,347.1 951.4,316.1 954.6,286.2 957.7,258.6 960.9,234.1 964.0,213.4 967.1,197.3 970.3,186.3 973.4,180.7 976.6,180.7 979.7,186.3 982.9,197.3 986.0,213.4 989.1,234.1 992.3,258.6 995.4,286.2 998.6,316.1 1001.7,347.1 1004.9,378.5 1008.0,409.1 1011.1,437.9 1014.3,464.1 1017.4,486.8 1020.6,505.2 1023.7,518.8 1026.9,527.2 1030.0,530.0 1033.1,527.2 1036.3,518.8 1039.4,505.2 1042.6,486.8 1045.7,464.1 1048.9,437.9 1052.0,409.1 1055.1,378.5 1058.3,347.1 1061.4,316.1 1064.6,286.2 1067.7,258.6 1070.9,234.1 1074.0,213.4 1077.1,197.3 1080.3,186.3 1083.4,180.7 1086.6,180.7 1089.7,186.3 1092.9,197.3 1096.0,213.4 1099.1,234.1 1102.3,258.6 1105.4,286.2 1108.6,316.1 1111.7,347.1 1114.9,378.5 1118.0,409.1 1121.1,437.9 1124.3,464.1 1127.4,486.8 1130.6,505.2 1133.7,518.8 1136.9,527.2 1140.0,530.0 1140.0,630.0" fill="url(#g-teal)"/>
+<polyline points="700.0,530.0 703.1,527.2 706.3,518.8 709.4,505.2 712.6,486.8 715.7,464.1 718.9,437.9 722.0,409.1 725.1,378.5 728.3,347.1 731.4,316.1 734.6,286.2 737.7,258.6 740.9,234.1 744.0,213.4 747.1,197.3 750.3,186.3 753.4,180.7 756.6,180.7 759.7,186.3 762.9,197.3 766.0,213.4 769.1,234.1 772.3,258.6 775.4,286.2 778.6,316.1 781.7,347.1 784.9,378.5 788.0,409.1 791.1,437.9 794.3,464.1 797.4,486.8 800.6,505.2 803.7,518.8 806.9,527.2 810.0,530.0 813.1,527.2 816.3,518.8 819.4,505.2 822.6,486.8 825.7,464.1 828.9,437.9 832.0,409.1 835.1,378.5 838.3,347.1 841.4,316.1 844.6,286.2 847.7,258.6 850.9,234.1 854.0,213.4 857.1,197.3 860.3,186.3 863.4,180.7 866.6,180.7 869.7,186.3 872.9,197.3 876.0,213.4 879.1,234.1 882.3,258.6 885.4,286.2 888.6,316.1 891.7,347.1 894.9,378.5 898.0,409.1 901.1,437.9 904.3,464.1 907.4,486.8 910.6,505.2 913.7,518.8 916.9,527.2 920.0,530.0 923.1,527.2 926.3,518.8 929.4,505.2 932.6,486.8 935.7,464.1 938.9,437.9 942.0,409.1 945.1,378.5 948.3,347.1 951.4,316.1 954.6,286.2 957.7,258.6 960.9,234.1 964.0,213.4 967.1,197.3 970.3,186.3 973.4,180.7 976.6,180.7 979.7,186.3 982.9,197.3 986.0,213.4 989.1,234.1 992.3,258.6 995.4,286.2 998.6,316.1 1001.7,347.1 1004.9,378.5 1008.0,409.1 1011.1,437.9 1014.3,464.1 1017.4,486.8 1020.6,505.2 1023.7,518.8 1026.9,527.2 1030.0,530.0 1033.1,527.2 1036.3,518.8 1039.4,505.2 1042.6,486.8 1045.7,464.1 1048.9,437.9 1052.0,409.1 1055.1,378.5 1058.3,347.1 1061.4,316.1 1064.6,286.2 1067.7,258.6 1070.9,234.1 1074.0,213.4 1077.1,197.3 1080.3,186.3 1083.4,180.7 1086.6,180.7 1089.7,186.3 1092.9,197.3 1096.0,213.4 1099.1,234.1 1102.3,258.6 1105.4,286.2 1108.6,316.1 1111.7,347.1 1114.9,378.5 1118.0,409.1 1121.1,437.9 1124.3,464.1 1127.4,486.8 1130.6,505.2 1133.7,518.8 1136.9,527.2 1140.0,530.0" fill="none" stroke="#2b7a78" stroke-width="4"/>
+<text x="920" y="175" font-family='"STIX Two Text Variable", Georgia, serif' font-size="19" font-weight="650" fill="#1d4ed8" text-anchor="middle" >4 discrete wells separated by barriers</text>
 </svg>

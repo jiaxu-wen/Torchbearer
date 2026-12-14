@@ -1,39 +1,75 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
-<title id="title">Optical readout of persistent oscillations</title>
-<desc id="desc">Matching collection window T to oscillation lifetime preserves contrast</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="t d">
+<title id="t">Optical readout of persistent oscillations</title>
+<desc id="d">Lifetime-matched window T ~ γ⁻¹ preserves oscillation contrast</desc>
 <defs>
-  <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M 0 1 L 10 5 L 0 9 z" fill="#15263b"/>
+  <linearGradient id="g-teal" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#2b7a78" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#2b7a78" stop-opacity="0.02"/>
+  </linearGradient>
+  <linearGradient id="g-orange" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#c25934" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#c25934" stop-opacity="0.02"/>
+  </linearGradient>
+  <linearGradient id="g-slate" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#64748b" stop-opacity="0.20"/>
+    <stop offset="100%" stop-color="#64748b" stop-opacity="0.02"/>
+  </linearGradient>
+  <radialGradient id="g-glow-o" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#c25934" stop-opacity="0.32"/>
+    <stop offset="100%" stop-color="#c25934" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="g-glow-t" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#2b7a78" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#2b7a78" stop-opacity="0"/>
+  </radialGradient>
+  <marker id="a-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0 1.5 L9 5 L0 8.5 z" fill="#15263b"/>
   </marker>
-  <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M 0 1 L 10 5 L 0 9 z" fill="#3d7a74"/>
+  <marker id="a-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0 1.5 L9 5 L0 8.5 z" fill="#2b7a78"/>
   </marker>
-  <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M 0 1 L 10 5 L 0 9 z" fill="#a85730"/>
+  <marker id="a-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0 1.5 L9 5 L0 8.5 z" fill="#c25934"/>
   </marker>
-  <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M 0 1 L 10 5 L 0 9 z" fill="#7f95a5"/>
+  <marker id="a-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0 1.5 L9 5 L0 8.5 z" fill="#64748b"/>
   </marker>
 </defs>
-<rect width="1200" height="800" fill="#f4f6f7"/>
-<text x="60" y="68" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="33" font-weight="650" fill="#15263b">Optical readout of persistent oscillations</text>
-<text x="60" y="108" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="24" font-weight="400" fill="#4f6072">Matching collection window T to oscillation lifetime preserves contrast</text>
-<rect x="60" y="145" width="520" height="520" rx="14" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
-<rect x="620" y="145" width="520" height="520" rx="14" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
-<text x="320" y="195" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="23" font-weight="650" fill="#15263b" text-anchor="middle" >Short fixed window (T fixed, γ → 0⁺)</text>
-<line x1="115" y1="450" x2="525" y2="450" stroke="#15263b" stroke-width="2"/>
-<rect x="210" y="275" width="90" height="175" fill="#f7f8fa" stroke="#7f95a5" stroke-width="2" stroke-dasharray="6 4"/>
-<path d="M 125.0,365.0 L 129.9,375.0 L 134.8,382.8 L 139.6,386.7 L 144.5,385.9 L 149.4,380.6 L 154.2,371.8 L 159.1,361.6 L 164.0,352.1 L 168.9,345.4 L 173.8,343.0 L 178.6,345.4 L 183.5,352.1 L 188.4,361.6 L 193.2,371.8 L 198.1,380.6 L 203.0,385.9 L 207.9,386.7 L 212.8,382.8 L 217.6,375.0 L 222.5,365.0 L 227.4,355.0 L 232.2,347.2 L 237.1,343.3 L 242.0,344.1 L 246.9,349.4 L 251.8,358.2 L 256.6,368.4 L 261.5,377.9 L 266.4,384.6 L 271.2,387.0 L 276.1,384.6 L 281.0,377.9 L 285.9,368.4 L 290.8,358.2 L 295.6,349.4 L 300.5,344.1 L 305.4,343.3 L 310.2,347.2 L 315.1,355.0 L 320.0,365.0 L 324.9,375.0 L 329.8,382.8 L 334.6,386.7 L 339.5,385.9 L 344.4,380.6 L 349.2,371.8 L 354.1,361.6 L 359.0,352.1 L 363.9,345.4 L 368.8,343.0 L 373.6,345.4 L 378.5,352.1 L 383.4,361.6 L 388.2,371.8 L 393.1,380.6 L 398.0,385.9 L 402.9,386.7 L 407.8,382.8 L 412.6,375.0 L 417.5,365.0 L 422.4,355.0 L 427.2,347.2 L 432.1,343.3 L 437.0,344.1 L 441.9,349.4 L 446.8,358.2 L 451.6,368.4 L 456.5,377.9 L 461.4,384.6 L 466.2,387.0 L 471.1,384.6 L 476.0,377.9 L 480.9,368.4 L 485.8,358.2 L 490.6,349.4 L 495.5,344.1 L 500.4,343.3 L 505.2,347.2 L 510.1,355.0 L 515.0,365.0" fill="none" stroke="#7f95a5" stroke-width="3"/>
-<text x="255" y="260" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="20" font-weight="600" fill="#4f6072" text-anchor="middle" >Short T</text>
-<text x="320" y="535" font-family='"STIX Two Text Variable", Georgia, serif' font-size="26" font-weight="650" fill="#a85730" text-anchor="middle" >sup C_osc(t_w, T) → 0</text>
-<text x="320" y="578" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="21" font-weight="400" fill="#4f6072" text-anchor="middle" >Oscillation contrast washes out</text>
-<text x="880" y="195" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="23" font-weight="650" fill="#15263b" text-anchor="middle" >Lifetime-matched window (T ~ γ⁻¹)</text>
-<line x1="675" y1="450" x2="1085" y2="450" stroke="#15263b" stroke-width="2"/>
-<rect x="705" y="275" width="340" height="175" fill="#eef6f5" stroke="#3d7a74" stroke-width="2"/>
-<path d="M 685.0,365.0 L 689.9,378.0 L 694.8,389.7 L 699.6,399.0 L 704.5,404.9 L 709.4,407.0 L 714.2,404.9 L 719.1,399.0 L 724.0,389.7 L 728.9,378.0 L 733.8,365.0 L 738.6,352.0 L 743.5,340.3 L 748.4,331.0 L 753.2,325.1 L 758.1,323.0 L 763.0,325.1 L 767.9,331.0 L 772.8,340.3 L 777.6,352.0 L 782.5,365.0 L 787.4,378.0 L 792.2,389.7 L 797.1,399.0 L 802.0,404.9 L 806.9,407.0 L 811.8,404.9 L 816.6,399.0 L 821.5,389.7 L 826.4,378.0 L 831.2,365.0 L 836.1,352.0 L 841.0,340.3 L 845.9,331.0 L 850.8,325.1 L 855.6,323.0 L 860.5,325.1 L 865.4,331.0 L 870.2,340.3 L 875.1,352.0 L 880.0,365.0 L 884.9,378.0 L 889.8,389.7 L 894.6,399.0 L 899.5,404.9 L 904.4,407.0 L 909.2,404.9 L 914.1,399.0 L 919.0,389.7 L 923.9,378.0 L 928.8,365.0 L 933.6,352.0 L 938.5,340.3 L 943.4,331.0 L 948.2,325.1 L 953.1,323.0 L 958.0,325.1 L 962.9,331.0 L 967.8,340.3 L 972.6,352.0 L 977.5,365.0 L 982.4,378.0 L 987.2,389.7 L 992.1,399.0 L 997.0,404.9 L 1001.9,407.0 L 1006.8,404.9 L 1011.6,399.0 L 1016.5,389.7 L 1021.4,378.0 L 1026.2,365.0 L 1031.1,352.0 L 1036.0,340.3 L 1040.9,331.0 L 1045.8,325.1 L 1050.6,323.0 L 1055.5,325.1 L 1060.4,331.0 L 1065.2,340.3 L 1070.1,352.0 L 1075.0,365.0" fill="none" stroke="#3d7a74" stroke-width="3.5"/>
-<text x="875" y="260" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="20" font-weight="600" fill="#3d7a74" text-anchor="middle" >Extended T</text>
-<text x="880" y="535" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="25" font-weight="650" fill="#3d7a74" text-anchor="middle" >Persistent contrast retained</text>
-<text x="880" y="578" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="21" font-weight="400" fill="#4f6072" text-anchor="middle" >Same photon flux, resolved phase</text>
-<rect x="60" y="690" width="1080" height="72" rx="12" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
-<text x="600" y="734" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="23" font-weight="400" fill="#15263b" text-anchor="middle" >Collecting photons over the oscillation lifetime recovers coherence lost in short windows.</text>
+<rect width="1200" height="800" fill="#ffffff"/>
+<line x1="600" y1="44" x2="600" y2="756" stroke="#e2e8f0" stroke-width="1.5"/>
+<circle cx="55" cy="58" r="16" fill="#15263b"/><text x="55" y="64" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">a</text><text x="83" y="65" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="22" font-weight="650" fill="#15263b" text-anchor="start">Short window T vs. lifetime-matched T</text>
+<rect x="160" y="210" width="80" height="140" fill="url(#g-orange)" stroke="#c25934" stroke-width="2" stroke-dasharray="5 4"/>
+<path d="100.0,280.0 103.5,286.2 107.0,292.0 110.5,297.0 114.0,300.8 117.5,303.2 121.0,304.0 124.5,303.2 128.0,300.8 131.5,297.0 135.0,292.0 138.5,286.2 142.0,280.0 145.5,273.8 149.0,268.0 152.5,263.0 156.0,259.2 159.5,256.8 163.0,256.0 166.5,256.8 170.0,259.2 173.5,263.0 177.0,268.0 180.5,273.8 184.0,280.0 187.5,286.2 191.0,292.0 194.5,297.0 198.0,300.8 201.5,303.2 205.0,304.0 208.5,303.2 212.0,300.8 215.5,297.0 219.0,292.0 222.5,286.2 226.0,280.0 229.5,273.8 233.0,268.0 236.5,263.0 240.0,259.2 243.5,256.8 247.0,256.0 250.5,256.8 254.0,259.2 257.5,263.0 261.0,268.0 264.5,273.8 268.0,280.0 271.5,286.2 275.0,292.0 278.5,297.0 282.0,300.8 285.5,303.2 289.0,304.0 292.5,303.2 296.0,300.8 299.5,297.0 303.0,292.0 306.5,286.2 310.0,280.0 313.5,273.8 317.0,268.0 320.5,263.0 324.0,259.2 327.5,256.8 331.0,256.0 334.5,256.8 338.0,259.2 341.5,263.0 345.0,268.0 348.5,273.8 352.0,280.0 355.5,286.2 359.0,292.0 362.5,297.0 366.0,300.8 369.5,303.2 373.0,304.0 376.5,303.2 380.0,300.8 383.5,297.0 387.0,292.0 390.5,286.2 394.0,280.0 397.5,273.8 401.0,268.0 404.5,263.0 408.0,259.2 411.5,256.8 415.0,256.0 418.5,256.8 422.0,259.2 425.5,263.0 429.0,268.0 432.5,273.8 436.0,280.0 439.5,286.2 443.0,292.0 446.5,297.0 450.0,300.8 453.5,303.2 457.0,304.0 460.5,303.2 464.0,300.8 467.5,297.0 471.0,292.0 474.5,286.2 478.0,280.0 481.5,273.8 485.0,268.0 488.5,263.0 492.0,259.2 495.5,256.8 499.0,256.0 502.5,256.8 506.0,259.2 509.5,263.0 513.0,268.0 516.5,273.8 520.0,280.0" fill="none" stroke="#64748b" stroke-width="2.5"/>
+<rect x="130" y="405" width="350" height="140" fill="url(#g-teal)" stroke="#2b7a78" stroke-width="2"/>
+<path d="100.0,475.0 103.5,480.6 107.0,486.1 110.5,491.3 114.0,496.2 117.5,500.5 121.0,504.1 124.5,507.1 128.0,509.2 131.5,510.6 135.0,511.0 138.5,510.6 142.0,509.2 145.5,507.1 149.0,504.1 152.5,500.5 156.0,496.2 159.5,491.3 163.0,486.1 166.5,480.6 170.0,475.0 173.5,469.4 177.0,463.9 180.5,458.7 184.0,453.8 187.5,449.5 191.0,445.9 194.5,442.9 198.0,440.8 201.5,439.4 205.0,439.0 208.5,439.4 212.0,440.8 215.5,442.9 219.0,445.9 222.5,449.5 226.0,453.8 229.5,458.7 233.0,463.9 236.5,469.4 240.0,475.0 243.5,480.6 247.0,486.1 250.5,491.3 254.0,496.2 257.5,500.5 261.0,504.1 264.5,507.1 268.0,509.2 271.5,510.6 275.0,511.0 278.5,510.6 282.0,509.2 285.5,507.1 289.0,504.1 292.5,500.5 296.0,496.2 299.5,491.3 303.0,486.1 306.5,480.6 310.0,475.0 313.5,469.4 317.0,463.9 320.5,458.7 324.0,453.8 327.5,449.5 331.0,445.9 334.5,442.9 338.0,440.8 341.5,439.4 345.0,439.0 348.5,439.4 352.0,440.8 355.5,442.9 359.0,445.9 362.5,449.5 366.0,453.8 369.5,458.7 373.0,463.9 376.5,469.4 380.0,475.0 383.5,480.6 387.0,486.1 390.5,491.3 394.0,496.2 397.5,500.5 401.0,504.1 404.5,507.1 408.0,509.2 411.5,510.6 415.0,511.0 418.5,510.6 422.0,509.2 425.5,507.1 429.0,504.1 432.5,500.5 436.0,496.2 439.5,491.3 443.0,486.1 446.5,480.6 450.0,475.0 453.5,469.4 457.0,463.9 460.5,458.7 464.0,453.8 467.5,449.5 471.0,445.9 474.5,442.9 478.0,440.8 481.5,439.4 485.0,439.0 488.5,439.4 492.0,440.8 495.5,442.9 499.0,445.9 502.5,449.5 506.0,453.8 509.5,458.7 513.0,463.9 516.5,469.4 520.0,475.0" fill="none" stroke="#2b7a78" stroke-width="3"/>
+<circle cx="650" cy="58" r="16" fill="#15263b"/><text x="650" y="64" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">b</text><text x="678" y="65" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="22" font-weight="650" fill="#15263b" text-anchor="start">Contrast C_osc(t_w, T)</text>
+<rect x="700" y="130" width="440" height="500" fill="#fcfdfe" stroke="#334155" stroke-width="1.6"/>
+<line x1="700.0" y1="130" x2="700.0" y2="630" stroke="#e8eef4" stroke-width="1"/>
+<line x1="700.0" y1="630" x2="700.0" y2="624" stroke="#334155" stroke-width="1.4"/>
+<line x1="700.0" y1="130" x2="700.0" y2="136" stroke="#334155" stroke-width="1.4"/>
+<text x="700.0" y="654" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="middle" >0</text>
+<line x1="920.0" y1="130" x2="920.0" y2="630" stroke="#e8eef4" stroke-width="1"/>
+<line x1="920.0" y1="630" x2="920.0" y2="624" stroke="#334155" stroke-width="1.4"/>
+<line x1="920.0" y1="130" x2="920.0" y2="136" stroke="#334155" stroke-width="1.4"/>
+<line x1="1140.0" y1="130" x2="1140.0" y2="630" stroke="#e8eef4" stroke-width="1"/>
+<line x1="1140.0" y1="630" x2="1140.0" y2="624" stroke="#334155" stroke-width="1.4"/>
+<line x1="1140.0" y1="130" x2="1140.0" y2="136" stroke="#334155" stroke-width="1.4"/>
+<text x="1140.0" y="654" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="middle" >γ⁻¹</text>
+<line x1="700" y1="630.0" x2="1140" y2="630.0" stroke="#e8eef4" stroke-width="1"/>
+<line x1="700" y1="630.0" x2="706" y2="630.0" stroke="#334155" stroke-width="1.4"/>
+<line x1="1140" y1="630.0" x2="1134" y2="630.0" stroke="#334155" stroke-width="1.4"/>
+<text x="688" y="636.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="end" >0</text>
+<line x1="700" y1="380.0" x2="1140" y2="380.0" stroke="#e8eef4" stroke-width="1"/>
+<line x1="700" y1="380.0" x2="706" y2="380.0" stroke="#334155" stroke-width="1.4"/>
+<line x1="1140" y1="380.0" x2="1134" y2="380.0" stroke="#334155" stroke-width="1.4"/>
+<text x="688" y="386.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="end" >0.5</text>
+<line x1="700" y1="130.0" x2="1140" y2="130.0" stroke="#e8eef4" stroke-width="1"/>
+<line x1="700" y1="130.0" x2="706" y2="130.0" stroke="#334155" stroke-width="1.4"/>
+<line x1="1140" y1="130.0" x2="1134" y2="130.0" stroke="#334155" stroke-width="1.4"/>
+<text x="688" y="136.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="end" >1.0</text>
+<text x="920.0" y="684" font-family='"STIX Two Text Variable", Georgia, serif' font-size="20" font-weight="600" fill="#15263b" text-anchor="middle" >Collection window T</text>
+<text x="648" y="380.0" font-family='"STIX Two Text Variable", Georgia, serif' font-size="20" font-weight="600" fill="#15263b" text-anchor="middle" transform="rotate(-90 648 380.0)">Normalized response</text>
+<polygon points="700.0,630.0 700.0,580.0 703.1,570.4 706.3,561.0 709.4,551.8 712.6,542.9 715.7,534.2 718.9,525.7 722.0,517.4 725.1,509.3 728.3,501.4 731.4,493.7 734.6,486.2 737.7,478.9 740.9,471.8 744.0,464.8 747.1,458.0 750.3,451.4 753.4,445.0 756.6,438.7 759.7,432.5 762.9,426.5 766.0,420.7 769.1,415.0 772.3,409.5 775.4,404.0 778.6,398.8 781.7,393.6 784.9,388.6 788.0,383.7 791.1,378.9 794.3,374.2 797.4,369.7 800.6,365.2 803.7,360.9 806.9,356.7 810.0,352.6 813.1,348.6 816.3,344.6 819.4,340.8 822.6,337.1 825.7,333.5 828.9,329.9 832.0,326.5 835.1,323.1 838.3,319.8 841.4,316.6 844.6,313.5 847.7,310.4 850.9,307.5 854.0,304.6 857.1,301.7 860.3,299.0 863.4,296.3 866.6,293.7 869.7,291.1 872.9,288.6 876.0,286.2 879.1,283.8 882.3,281.5 885.4,279.2 888.6,277.0 891.7,274.9 894.9,272.8 898.0,270.7 901.1,268.7 904.3,266.8 907.4,264.9 910.6,263.1 913.7,261.2 916.9,259.5 920.0,257.8 923.1,256.1 926.3,254.5 929.4,252.9 932.6,251.3 935.7,249.8 938.9,248.3 942.0,246.9 945.1,245.5 948.3,244.1 951.4,242.8 954.6,241.5 957.7,240.2 960.9,239.0 964.0,237.8 967.1,236.6 970.3,235.4 973.4,234.3 976.6,233.2 979.7,232.1 982.9,231.1 986.0,230.1 989.1,229.1 992.3,228.1 995.4,227.2 998.6,226.3 1001.7,225.4 1004.9,224.5 1008.0,223.7 1011.1,222.8 1014.3,222.0 1017.4,221.2 1020.6,220.5 1023.7,219.7 1026.9,219.0 1030.0,218.3 1033.1,217.6 1036.3,216.9 1039.4,216.2 1042.6,215.6 1045.7,214.9 1048.9,214.3 1052.0,213.7 1055.1,213.1 1058.3,212.6 1061.4,212.0 1064.6,211.5 1067.7,210.9 1070.9,210.4 1074.0,209.9 1077.1,209.4 1080.3,208.9 1083.4,208.5 1086.6,208.0 1089.7,207.6 1092.9,207.1 1096.0,206.7 1099.1,206.3 1102.3,205.9 1105.4,205.5 1108.6,205.1 1111.7,204.7 1114.9,204.4 1118.0,204.0 1121.1,203.7 1124.3,203.3 1127.4,203.0 1130.6,202.7 1133.7,202.4 1136.9,202.1 1140.0,201.8 1140.0,630.0" fill="url(#g-teal)"/>
+<polyline points="700.0,580.0 703.1,570.4 706.3,561.0 709.4,551.8 712.6,542.9 715.7,534.2 718.9,525.7 722.0,517.4 725.1,509.3 728.3,501.4 731.4,493.7 734.6,486.2 737.7,478.9 740.9,471.8 744.0,464.8 747.1,458.0 750.3,451.4 753.4,445.0 756.6,438.7 759.7,432.5 762.9,426.5 766.0,420.7 769.1,415.0 772.3,409.5 775.4,404.0 778.6,398.8 781.7,393.6 784.9,388.6 788.0,383.7 791.1,378.9 794.3,374.2 797.4,369.7 800.6,365.2 803.7,360.9 806.9,356.7 810.0,352.6 813.1,348.6 816.3,344.6 819.4,340.8 822.6,337.1 825.7,333.5 828.9,329.9 832.0,326.5 835.1,323.1 838.3,319.8 841.4,316.6 844.6,313.5 847.7,310.4 850.9,307.5 854.0,304.6 857.1,301.7 860.3,299.0 863.4,296.3 866.6,293.7 869.7,291.1 872.9,288.6 876.0,286.2 879.1,283.8 882.3,281.5 885.4,279.2 888.6,277.0 891.7,274.9 894.9,272.8 898.0,270.7 901.1,268.7 904.3,266.8 907.4,264.9 910.6,263.1 913.7,261.2 916.9,259.5 920.0,257.8 923.1,256.1 926.3,254.5 929.4,252.9 932.6,251.3 935.7,249.8 938.9,248.3 942.0,246.9 945.1,245.5 948.3,244.1 951.4,242.8 954.6,241.5 957.7,240.2 960.9,239.0 964.0,237.8 967.1,236.6 970.3,235.4 973.4,234.3 976.6,233.2 979.7,232.1 982.9,231.1 986.0,230.1 989.1,229.1 992.3,228.1 995.4,227.2 998.6,226.3 1001.7,225.4 1004.9,224.5 1008.0,223.7 1011.1,222.8 1014.3,222.0 1017.4,221.2 1020.6,220.5 1023.7,219.7 1026.9,219.0 1030.0,218.3 1033.1,217.6 1036.3,216.9 1039.4,216.2 1042.6,215.6 1045.7,214.9 1048.9,214.3 1052.0,213.7 1055.1,213.1 1058.3,212.6 1061.4,212.0 1064.6,211.5 1067.7,210.9 1070.9,210.4 1074.0,209.9 1077.1,209.4 1080.3,208.9 1083.4,208.5 1086.6,208.0 1089.7,207.6 1092.9,207.1 1096.0,206.7 1099.1,206.3 1102.3,205.9 1105.4,205.5 1108.6,205.1 1111.7,204.7 1114.9,204.4 1118.0,204.0 1121.1,203.7 1124.3,203.3 1127.4,203.0 1130.6,202.7 1133.7,202.4 1136.9,202.1 1140.0,201.8" fill="none" stroke="#2b7a78" stroke-width="4"/>
+<text x="920" y="175" font-family='"STIX Two Text Variable", Georgia, serif' font-size="19" font-weight="650" fill="#1d4ed8" text-anchor="middle" >sup C_osc → 0 for fixed T as γ → 0⁺</text>
 </svg>

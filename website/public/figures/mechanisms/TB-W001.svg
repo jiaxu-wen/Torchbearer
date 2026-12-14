@@ -1,53 +1,94 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
-<title id="title">Symmetry-preserving hybridization via two coherent contacts</title>
-<desc id="desc">Complementary tunnelling matrices V₊ and V₋ restore Δ(z) = Δₛ(z) 1₄</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="t d">
+<title id="t">Symmetry-preserving hybridization via two coherent contacts</title>
+<desc id="d">Complementary tunnelling matrices V₊ and V₋ cancel anisotropy in Δ(z)</desc>
 <defs>
-  <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M 0 1 L 10 5 L 0 9 z" fill="#15263b"/>
+  <linearGradient id="g-teal" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#2b7a78" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#2b7a78" stop-opacity="0.02"/>
+  </linearGradient>
+  <linearGradient id="g-orange" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#c25934" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#c25934" stop-opacity="0.02"/>
+  </linearGradient>
+  <linearGradient id="g-slate" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#64748b" stop-opacity="0.20"/>
+    <stop offset="100%" stop-color="#64748b" stop-opacity="0.02"/>
+  </linearGradient>
+  <radialGradient id="g-glow-o" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#c25934" stop-opacity="0.32"/>
+    <stop offset="100%" stop-color="#c25934" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="g-glow-t" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#2b7a78" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#2b7a78" stop-opacity="0"/>
+  </radialGradient>
+  <marker id="a-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0 1.5 L9 5 L0 8.5 z" fill="#15263b"/>
   </marker>
-  <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M 0 1 L 10 5 L 0 9 z" fill="#3d7a74"/>
+  <marker id="a-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0 1.5 L9 5 L0 8.5 z" fill="#2b7a78"/>
   </marker>
-  <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M 0 1 L 10 5 L 0 9 z" fill="#a85730"/>
+  <marker id="a-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0 1.5 L9 5 L0 8.5 z" fill="#c25934"/>
   </marker>
-  <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M 0 1 L 10 5 L 0 9 z" fill="#7f95a5"/>
+  <marker id="a-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0 1.5 L9 5 L0 8.5 z" fill="#64748b"/>
   </marker>
 </defs>
-<rect width="1200" height="800" fill="#f4f6f7"/>
-<text x="60" y="68" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="33" font-weight="650" fill="#15263b">Symmetry-preserving hybridization via two coherent contacts</text>
-<text x="60" y="108" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="24" font-weight="400" fill="#4f6072">Complementary tunnelling matrices V₊ and V₋ restore Δ(z) = Δₛ(z) 1₄</text>
-<rect x="60" y="145" width="650" height="520" rx="14" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
-<rect x="740" y="145" width="400" height="245" rx="14" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
-<rect x="740" y="420" width="400" height="245" rx="14" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
-<rect x="115" y="475" width="540" height="130" rx="14" fill="#edf2f5" stroke="#7f95a5" stroke-width="2.5"/>
-<text x="385" y="535" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="26" font-weight="600" fill="#15263b" text-anchor="middle" >Common Noninteracting Reservoir</text>
-<text x="385" y="570" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="21" font-weight="400" fill="#4f6072" text-anchor="middle" >Degenerate internal modes (I₄)</text>
-<circle cx="385" cy="285" r="88" fill="#fdf6f2" stroke="#a85730" stroke-width="3"/>
-<circle cx="353" cy="253" r="22" fill="#c77c55"/>
-<circle cx="417" cy="253" r="22" fill="#c77c55"/>
-<circle cx="353" cy="317" r="22" fill="#c77c55"/>
-<circle cx="417" cy="317" r="22" fill="#c77c55"/>
-<text x="353" y="260" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="19" font-weight="700" fill="#fff" text-anchor="middle" >1</text>
-<text x="417" y="260" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="19" font-weight="700" fill="#fff" text-anchor="middle" >2</text>
-<text x="353" y="324" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="19" font-weight="700" fill="#fff" text-anchor="middle" >3</text>
-<text x="417" y="324" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="19" font-weight="700" fill="#fff" text-anchor="middle" >4</text>
-<text x="385" y="180" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="23" font-weight="600" fill="#15263b" text-anchor="middle" >Four-component Anderson impurity</text>
-<path d="M 315 352 Q 230 410 230 475" fill="none" stroke="#3d7a74" stroke-width="4"/>
-<path d="M 455 352 Q 540 410 540 475" fill="none" stroke="#a85730" stroke-width="4"/>
-<rect x="145" y="395" width="150" height="44" rx="8" fill="#eef6f5" stroke="#3d7a74" stroke-width="2"/>
-<text x="220" y="424" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="21" font-weight="600" fill="#15263b" text-anchor="middle" >V₊ = v(I₄ + A)</text>
-<rect x="475" y="395" width="150" height="44" rx="8" fill="#fdf6f2" stroke="#a85730" stroke-width="2"/>
-<text x="550" y="424" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="21" font-weight="600" fill="#15263b" text-anchor="middle" >V₋ = v(I₄ − A)</text>
-<text x="775" y="195" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="24" font-weight="650" fill="#15263b" text-anchor="start" >Complementary condition</text>
-<text x="940" y="265" font-family='"STIX Two Text Variable", Georgia, serif' font-size="28" font-weight="600" fill="#204e99" text-anchor="middle" >A† = A,   A² = a² I₄</text>
-<text x="775" y="330" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="21" font-weight="400" fill="#4f6072" text-anchor="start" >Cross terms V₊†V₋ + V₋†V₊ cancel</text>
-<text x="775" y="360" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="21" font-weight="400" fill="#4f6072" text-anchor="start" >anisotropy at all tunnelling strengths.</text>
-<text x="775" y="470" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="24" font-weight="650" fill="#15263b" text-anchor="start" >Resulting hybridization</text>
-<text x="940" y="540" font-family='"STIX Two Text Variable", Georgia, serif' font-size="30" font-weight="650" fill="#3d7a74" text-anchor="middle" >Δ(z) = Δₛ(z) · I₄</text>
-<text x="775" y="605" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="21" font-weight="400" fill="#4f6072" text-anchor="start" >Identical scalar hybridization for all</text>
-<text x="775" y="635" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="21" font-weight="400" fill="#4f6072" text-anchor="start" >4 states; local interaction intact.</text>
-<rect x="60" y="690" width="1080" height="72" rx="12" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
-<text x="600" y="734" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="23" font-weight="400" fill="#15263b" text-anchor="middle" >Two individually symmetry-breaking contacts interfere coherently into an isotropic coupling.</text>
+<rect width="1200" height="800" fill="#ffffff"/>
+<line x1="600" y1="44" x2="600" y2="756" stroke="#e2e8f0" stroke-width="1.5"/>
+<circle cx="55" cy="58" r="16" fill="#15263b"/><text x="55" y="64" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">a</text><text x="83" y="65" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="22" font-weight="650" fill="#15263b" text-anchor="start">Two coherent contacts to a common reservoir</text>
+<rect x="95" y="475" width="430" height="150" rx="8" fill="url(#g-slate)" stroke="#64748b" stroke-width="2"/>
+<line x1="115" y1="505" x2="505" y2="505" stroke="#cbd5e1" stroke-width="1.5"/>
+<line x1="115" y1="527" x2="505" y2="527" stroke="#cbd5e1" stroke-width="1.5"/>
+<line x1="115" y1="549" x2="505" y2="549" stroke="#cbd5e1" stroke-width="1.5"/>
+<line x1="115" y1="571" x2="505" y2="571" stroke="#cbd5e1" stroke-width="1.5"/>
+<line x1="115" y1="593" x2="505" y2="593" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="310" y="560" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="21" font-weight="650" fill="#15263b" text-anchor="middle" >Common Noninteracting Reservoir</text>
+<text x="310" y="590" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="middle" >Degenerate internal modes (I₄)</text>
+<circle cx="310" cy="245" r="76" fill="url(#g-glow-o)" stroke="#c25934" stroke-width="2.5"/>
+<circle cx="331.32740614036834" cy="266.0983825760123" r="16" fill="#c25934"/>
+<circle cx="288.9186076967934" cy="266.34420058372535" r="16" fill="#c25934"/>
+<circle cx="288.6390185080507" cy="223.93561133807583" r="16" fill="#c25934"/>
+<circle cx="331.2600932287378" cy="223.83379023288825" r="16" fill="#c25934"/>
+<text x="310" y="148" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="19" font-weight="650" fill="#15263b" text-anchor="middle" >4-component Anderson impurity</text>
+<path d="M 248 298 C 175 350, 175 420, 195 475" fill="none" stroke="#2b7a78" stroke-width="3.5" marker-end="url(#a-teal)"/>
+<path d="M 372 298 C 445 350, 445 420, 425 475" fill="none" stroke="#c25934" stroke-width="3.5" marker-end="url(#a-orange)"/>
+<text x="150" y="385" font-family='"STIX Two Text Variable", Georgia, serif' font-size="18" font-weight="650" fill="#2b7a78" text-anchor="end" >V₊ = v(I₄+A)</text>
+<text x="470" y="385" font-family='"STIX Two Text Variable", Georgia, serif' font-size="18" font-weight="650" fill="#c25934" text-anchor="start" >V₋ = v(I₄−A)</text>
+<circle cx="650" cy="58" r="16" fill="#15263b"/><text x="650" y="64" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">b</text><text x="678" y="65" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="22" font-weight="650" fill="#15263b" text-anchor="start">Scalar restoration of hybridization −Im Δ(ω)</text>
+<rect x="700" y="130" width="440" height="500" fill="#fcfdfe" stroke="#334155" stroke-width="1.6"/>
+<line x1="700.0" y1="130" x2="700.0" y2="630" stroke="#e8eef4" stroke-width="1"/>
+<line x1="700.0" y1="630" x2="700.0" y2="624" stroke="#334155" stroke-width="1.4"/>
+<line x1="700.0" y1="130" x2="700.0" y2="136" stroke="#334155" stroke-width="1.4"/>
+<text x="700.0" y="654" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="middle" >-2D</text>
+<line x1="920.0" y1="130" x2="920.0" y2="630" stroke="#e8eef4" stroke-width="1"/>
+<line x1="920.0" y1="630" x2="920.0" y2="624" stroke="#334155" stroke-width="1.4"/>
+<line x1="920.0" y1="130" x2="920.0" y2="136" stroke="#334155" stroke-width="1.4"/>
+<text x="920.0" y="654" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="middle" >0</text>
+<line x1="1140.0" y1="130" x2="1140.0" y2="630" stroke="#e8eef4" stroke-width="1"/>
+<line x1="1140.0" y1="630" x2="1140.0" y2="624" stroke="#334155" stroke-width="1.4"/>
+<line x1="1140.0" y1="130" x2="1140.0" y2="136" stroke="#334155" stroke-width="1.4"/>
+<text x="1140.0" y="654" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="middle" >+2D</text>
+<line x1="700" y1="630.0" x2="1140" y2="630.0" stroke="#e8eef4" stroke-width="1"/>
+<line x1="700" y1="630.0" x2="706" y2="630.0" stroke="#334155" stroke-width="1.4"/>
+<line x1="1140" y1="630.0" x2="1134" y2="630.0" stroke="#334155" stroke-width="1.4"/>
+<text x="688" y="636.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="end" >0</text>
+<line x1="700" y1="380.0" x2="1140" y2="380.0" stroke="#e8eef4" stroke-width="1"/>
+<line x1="700" y1="380.0" x2="706" y2="380.0" stroke="#334155" stroke-width="1.4"/>
+<line x1="1140" y1="380.0" x2="1134" y2="380.0" stroke="#334155" stroke-width="1.4"/>
+<text x="688" y="386.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="end" >0.5</text>
+<line x1="700" y1="130.0" x2="1140" y2="130.0" stroke="#e8eef4" stroke-width="1"/>
+<line x1="700" y1="130.0" x2="706" y2="130.0" stroke="#334155" stroke-width="1.4"/>
+<line x1="1140" y1="130.0" x2="1134" y2="130.0" stroke="#334155" stroke-width="1.4"/>
+<text x="688" y="136.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="end" >1.0</text>
+<text x="920.0" y="684" font-family='"STIX Two Text Variable", Georgia, serif' font-size="20" font-weight="600" fill="#15263b" text-anchor="middle" >Frequency ω / D</text>
+<text x="648" y="380.0" font-family='"STIX Two Text Variable", Georgia, serif' font-size="20" font-weight="600" fill="#15263b" text-anchor="middle" transform="rotate(-90 648 380.0)">−Im Δ(ω) / Δ₀</text>
+<polyline points="700.0,604.1 703.1,601.4 706.3,598.3 709.4,595.1 712.6,591.6 715.7,587.8 718.9,583.7 722.0,579.4 725.1,574.8 728.3,569.8 731.4,564.6 734.6,559.1 737.7,553.2 740.9,547.1 744.0,540.7 747.1,533.9 750.3,526.9 753.4,519.6 756.6,512.0 759.7,504.1 762.9,496.1 766.0,487.8 769.1,479.3 772.3,470.6 775.4,461.8 778.6,452.9 781.7,443.9 784.9,434.9 788.0,425.8 791.1,416.8 794.3,407.9 797.4,399.0 800.6,390.4 803.7,381.9 806.9,373.6 810.0,365.7 813.1,358.0 816.3,350.8 819.4,343.9 822.6,337.5 825.7,331.6 828.9,326.2 832.0,321.4 835.1,317.1 838.3,313.5 841.4,310.4 844.6,308.1 847.7,306.4 850.9,305.3 854.0,305.0 857.1,305.3 860.3,306.4 863.4,308.1 866.6,310.4 869.7,313.5 872.9,317.1 876.0,321.4 879.1,326.2 882.3,331.6 885.4,337.5 888.6,343.9 891.7,350.8 894.9,358.0 898.0,365.7 901.1,373.6 904.3,381.9 907.4,390.4 910.6,399.0 913.7,407.9 916.9,416.8 920.0,425.8 923.1,434.9 926.3,443.9 929.4,452.9 932.6,461.8 935.7,470.6 938.9,479.3 942.0,487.8 945.1,496.1 948.3,504.1 951.4,512.0 954.6,519.6 957.7,526.9 960.9,533.9 964.0,540.7 967.1,547.1 970.3,553.2 973.4,559.1 976.6,564.6 979.7,569.8 982.9,574.8 986.0,579.4 989.1,583.7 992.3,587.8 995.4,591.6 998.6,595.1 1001.7,598.3 1004.9,601.4 1008.0,604.1 1011.1,606.7 1014.3,609.1 1017.4,611.2 1020.6,613.2 1023.7,615.0 1026.9,616.6 1030.0,618.1 1033.1,619.4 1036.3,620.6 1039.4,621.7 1042.6,622.7 1045.7,623.6 1048.9,624.3 1052.0,625.0 1055.1,625.7 1058.3,626.2 1061.4,626.7 1064.6,627.1 1067.7,627.5 1070.9,627.9 1074.0,628.1 1077.1,628.4 1080.3,628.6 1083.4,628.8 1086.6,629.0 1089.7,629.1 1092.9,629.3 1096.0,629.4 1099.1,629.5 1102.3,629.5 1105.4,629.6 1108.6,629.7 1111.7,629.7 1114.9,629.8 1118.0,629.8 1121.1,629.8 1124.3,629.9 1127.4,629.9 1130.6,629.9 1133.7,629.9 1136.9,629.9 1140.0,629.9" fill="none" stroke="#c25934" stroke-width="2.5" stroke-dasharray="6 4"/>
+<polyline points="700.0,629.9 703.1,629.9 706.3,629.9 709.4,629.9 712.6,629.9 715.7,629.9 718.9,629.8 722.0,629.8 725.1,629.8 728.3,629.7 731.4,629.7 734.6,629.6 737.7,629.5 740.9,629.5 744.0,629.4 747.1,629.3 750.3,629.1 753.4,629.0 756.6,628.8 759.7,628.6 762.9,628.4 766.0,628.1 769.1,627.9 772.3,627.5 775.4,627.1 778.6,626.7 781.7,626.2 784.9,625.7 788.0,625.0 791.1,624.3 794.3,623.6 797.4,622.7 800.6,621.7 803.7,620.6 806.9,619.4 810.0,618.1 813.1,616.6 816.3,615.0 819.4,613.2 822.6,611.2 825.7,609.1 828.9,606.7 832.0,604.1 835.1,601.4 838.3,598.3 841.4,595.1 844.6,591.6 847.7,587.8 850.9,583.7 854.0,579.4 857.1,574.8 860.3,569.8 863.4,564.6 866.6,559.1 869.7,553.2 872.9,547.1 876.0,540.7 879.1,533.9 882.3,526.9 885.4,519.6 888.6,512.0 891.7,504.1 894.9,496.1 898.0,487.8 901.1,479.3 904.3,470.6 907.4,461.8 910.6,452.9 913.7,443.9 916.9,434.9 920.0,425.8 923.1,416.8 926.3,407.9 929.4,399.0 932.6,390.4 935.7,381.9 938.9,373.6 942.0,365.7 945.1,358.0 948.3,350.8 951.4,343.9 954.6,337.5 957.7,331.6 960.9,326.2 964.0,321.4 967.1,317.1 970.3,313.5 973.4,310.4 976.6,308.1 979.7,306.4 982.9,305.3 986.0,305.0 989.1,305.3 992.3,306.4 995.4,308.1 998.6,310.4 1001.7,313.5 1004.9,317.1 1008.0,321.4 1011.1,326.2 1014.3,331.6 1017.4,337.5 1020.6,343.9 1023.7,350.8 1026.9,358.0 1030.0,365.7 1033.1,373.6 1036.3,381.9 1039.4,390.4 1042.6,399.0 1045.7,407.9 1048.9,416.8 1052.0,425.8 1055.1,434.9 1058.3,443.9 1061.4,452.9 1064.6,461.8 1067.7,470.6 1070.9,479.3 1074.0,487.8 1077.1,496.1 1080.3,504.1 1083.4,512.0 1086.6,519.6 1089.7,526.9 1092.9,533.9 1096.0,540.7 1099.1,547.1 1102.3,553.2 1105.4,559.1 1108.6,564.6 1111.7,569.8 1114.9,574.8 1118.0,579.4 1121.1,583.7 1124.3,587.8 1127.4,591.6 1130.6,595.1 1133.7,598.3 1136.9,601.4 1140.0,604.1" fill="none" stroke="#64748b" stroke-width="2.5" stroke-dasharray="6 4"/>
+<polygon points="700.0,630.0 700.0,630.0 703.1,630.0 706.3,630.0 709.4,630.0 712.6,630.0 715.7,630.0 718.9,630.0 722.0,630.0 725.1,557.2 728.3,527.5 731.4,505.0 734.6,486.2 737.7,469.9 740.9,455.4 744.0,442.2 747.1,430.0 750.3,418.8 753.4,408.3 756.6,398.5 759.7,389.3 762.9,380.6 766.0,372.3 769.1,364.4 772.3,357.0 775.4,349.9 778.6,343.1 781.7,336.6 784.9,330.4 788.0,324.4 791.1,318.7 794.3,313.2 797.4,308.0 800.6,303.0 803.7,298.2 806.9,293.5 810.0,289.1 813.1,284.8 816.3,280.7 819.4,276.8 822.6,273.1 825.7,269.5 828.9,266.0 832.0,262.7 835.1,259.6 838.3,256.5 841.4,253.7 844.6,250.9 847.7,248.3 850.9,245.8 854.0,243.4 857.1,241.2 860.3,239.1 863.4,237.1 866.6,235.2 869.7,233.4 872.9,231.8 876.0,230.3 879.1,228.8 882.3,227.5 885.4,226.3 888.6,225.2 891.7,224.2 894.9,223.3 898.0,222.5 901.1,221.9 904.3,221.3 907.4,220.8 910.6,220.5 913.7,220.2 916.9,220.1 920.0,220.0 923.1,220.1 926.3,220.2 929.4,220.5 932.6,220.8 935.7,221.3 938.9,221.9 942.0,222.5 945.1,223.3 948.3,224.2 951.4,225.2 954.6,226.3 957.7,227.5 960.9,228.8 964.0,230.3 967.1,231.8 970.3,233.4 973.4,235.2 976.6,237.1 979.7,239.1 982.9,241.2 986.0,243.4 989.1,245.8 992.3,248.3 995.4,250.9 998.6,253.7 1001.7,256.5 1004.9,259.6 1008.0,262.7 1011.1,266.0 1014.3,269.5 1017.4,273.1 1020.6,276.8 1023.7,280.7 1026.9,284.8 1030.0,289.1 1033.1,293.5 1036.3,298.2 1039.4,303.0 1042.6,308.0 1045.7,313.2 1048.9,318.7 1052.0,324.4 1055.1,330.4 1058.3,336.6 1061.4,343.1 1064.6,349.9 1067.7,357.0 1070.9,364.4 1074.0,372.3 1077.1,380.6 1080.3,389.3 1083.4,398.5 1086.6,408.3 1089.7,418.8 1092.9,430.0 1096.0,442.2 1099.1,455.4 1102.3,469.9 1105.4,486.2 1108.6,505.0 1111.7,527.5 1114.9,557.2 1118.0,630.0 1121.1,630.0 1124.3,630.0 1127.4,630.0 1130.6,630.0 1133.7,630.0 1136.9,630.0 1140.0,630.0 1140.0,630.0" fill="url(#g-teal)"/>
+<polyline points="700.0,630.0 703.1,630.0 706.3,630.0 709.4,630.0 712.6,630.0 715.7,630.0 718.9,630.0 722.0,630.0 725.1,557.2 728.3,527.5 731.4,505.0 734.6,486.2 737.7,469.9 740.9,455.4 744.0,442.2 747.1,430.0 750.3,418.8 753.4,408.3 756.6,398.5 759.7,389.3 762.9,380.6 766.0,372.3 769.1,364.4 772.3,357.0 775.4,349.9 778.6,343.1 781.7,336.6 784.9,330.4 788.0,324.4 791.1,318.7 794.3,313.2 797.4,308.0 800.6,303.0 803.7,298.2 806.9,293.5 810.0,289.1 813.1,284.8 816.3,280.7 819.4,276.8 822.6,273.1 825.7,269.5 828.9,266.0 832.0,262.7 835.1,259.6 838.3,256.5 841.4,253.7 844.6,250.9 847.7,248.3 850.9,245.8 854.0,243.4 857.1,241.2 860.3,239.1 863.4,237.1 866.6,235.2 869.7,233.4 872.9,231.8 876.0,230.3 879.1,228.8 882.3,227.5 885.4,226.3 888.6,225.2 891.7,224.2 894.9,223.3 898.0,222.5 901.1,221.9 904.3,221.3 907.4,220.8 910.6,220.5 913.7,220.2 916.9,220.1 920.0,220.0 923.1,220.1 926.3,220.2 929.4,220.5 932.6,220.8 935.7,221.3 938.9,221.9 942.0,222.5 945.1,223.3 948.3,224.2 951.4,225.2 954.6,226.3 957.7,227.5 960.9,228.8 964.0,230.3 967.1,231.8 970.3,233.4 973.4,235.2 976.6,237.1 979.7,239.1 982.9,241.2 986.0,243.4 989.1,245.8 992.3,248.3 995.4,250.9 998.6,253.7 1001.7,256.5 1004.9,259.6 1008.0,262.7 1011.1,266.0 1014.3,269.5 1017.4,273.1 1020.6,276.8 1023.7,280.7 1026.9,284.8 1030.0,289.1 1033.1,293.5 1036.3,298.2 1039.4,303.0 1042.6,308.0 1045.7,313.2 1048.9,318.7 1052.0,324.4 1055.1,330.4 1058.3,336.6 1061.4,343.1 1064.6,349.9 1067.7,357.0 1070.9,364.4 1074.0,372.3 1077.1,380.6 1080.3,389.3 1083.4,398.5 1086.6,408.3 1089.7,418.8 1092.9,430.0 1096.0,442.2 1099.1,455.4 1102.3,469.9 1105.4,486.2 1108.6,505.0 1111.7,527.5 1114.9,557.2 1118.0,630.0 1121.1,630.0 1124.3,630.0 1127.4,630.0 1130.6,630.0 1133.7,630.0 1136.9,630.0 1140.0,630.0" fill="none" stroke="#2b7a78" stroke-width="4"/>
+<text x="920" y="175" font-family='"STIX Two Text Variable", Georgia, serif' font-size="19" font-weight="650" fill="#2b7a78" text-anchor="middle" >Δ(z) = Δₛ(z) · 1₄  (all 4 states identical)</text>
+<text x="785" y="340" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="16" font-weight="600" fill="#c25934" text-anchor="middle" >V₊ alone</text>
+<text x="1055" y="340" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="16" font-weight="600" fill="#64748b" text-anchor="middle" >V₋ alone</text>
 </svg>

@@ -15,7 +15,7 @@ const memoryWork=works.find(work=>work.id==='TB-W214');
 const featured=memoryWork && localWork(memoryWork,lang);
 const browse=trail=>url(lang,taxonomyPath(trail));
 const groups=topics.map(topic=>({topic,directions:uniqueNodes(filterTrail(works,[topic]),1,[topic])}));
-const listed=[...works].sort((a,b)=>a.id.localeCompare(b.id));
+const listed=[...works].sort((a,b)=>((b.internalEvaluation?.total??-1)-(a.internalEvaluation?.total??-1))||a.id.localeCompare(b.id));
 const indexJSON=JSON.stringify(listed.map(searchDocument)).replace(/</g,'\\u003c');
 ---
 <Page {lang} {path} title={t('Research catalogue','研究成果目录')}>

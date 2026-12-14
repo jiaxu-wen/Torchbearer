@@ -1,41 +1,78 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
-<title id="title">Phonon cross correlations at fixed local spectra</title>
-<desc id="desc">Exchanging auxiliary masses preserves J₁₁, J₂₂ while flipping collective gain sign</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="t d">
+<title id="t">Phonon cross correlations &amp; acoustic gain</title>
+<desc id="d">Mass exchange preserves J₁₁, J₂₂ while flipping collective gain sign</desc>
 <defs>
-  <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M 0 1 L 10 5 L 0 9 z" fill="#15263b"/>
+  <linearGradient id="g-teal" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#2b7a78" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#2b7a78" stop-opacity="0.02"/>
+  </linearGradient>
+  <linearGradient id="g-orange" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#c25934" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#c25934" stop-opacity="0.02"/>
+  </linearGradient>
+  <linearGradient id="g-slate" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#64748b" stop-opacity="0.20"/>
+    <stop offset="100%" stop-color="#64748b" stop-opacity="0.02"/>
+  </linearGradient>
+  <radialGradient id="g-glow-o" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#c25934" stop-opacity="0.32"/>
+    <stop offset="100%" stop-color="#c25934" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="g-glow-t" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#2b7a78" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#2b7a78" stop-opacity="0"/>
+  </radialGradient>
+  <marker id="a-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0 1.5 L9 5 L0 8.5 z" fill="#15263b"/>
   </marker>
-  <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M 0 1 L 10 5 L 0 9 z" fill="#3d7a74"/>
+  <marker id="a-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0 1.5 L9 5 L0 8.5 z" fill="#2b7a78"/>
   </marker>
-  <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M 0 1 L 10 5 L 0 9 z" fill="#a85730"/>
+  <marker id="a-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0 1.5 L9 5 L0 8.5 z" fill="#c25934"/>
   </marker>
-  <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M 0 1 L 10 5 L 0 9 z" fill="#7f95a5"/>
+  <marker id="a-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0 1.5 L9 5 L0 8.5 z" fill="#64748b"/>
   </marker>
 </defs>
-<rect width="1200" height="800" fill="#f4f6f7"/>
-<text x="60" y="68" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="33" font-weight="650" fill="#15263b">Phonon cross correlations at fixed local spectra</text>
-<text x="60" y="108" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="24" font-weight="400" fill="#4f6072">Exchanging auxiliary masses preserves J₁₁, J₂₂ while flipping collective gain sign</text>
-<rect x="60" y="145" width="520" height="520" rx="14" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
-<rect x="620" y="145" width="520" height="520" rx="14" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
-<text x="320" y="195" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="23" font-weight="650" fill="#15263b" text-anchor="middle" >Harmonic pair with exchanged masses</text>
-<circle cx="215" cy="335" r="24" fill="#c77c55" stroke="#a85730" stroke-width="2.5"/>
-<circle cx="425" cy="335" r="24" fill="#c77c55" stroke="#a85730" stroke-width="2.5"/>
-<rect x="180" y="445" width="70" height="55" rx="8" fill="#edf2f5" stroke="#7f95a5" stroke-width="2.5"/>
-<rect x="390" y="445" width="70" height="55" rx="8" fill="#eef6f5" stroke="#3d7a74" stroke-width="2.5"/>
-<line x1="215" y1="359" x2="215" y2="445" stroke="#15263b" stroke-width="3"/>
-<line x1="425" y1="359" x2="425" y2="445" stroke="#15263b" stroke-width="3"/>
-<path d="M 265 472 L 375 472" stroke="#204e99" stroke-width="3" marker-start="url(#arr-ink)" marker-end="url(#arr-ink)"/>
-<text x="320" y="575" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="21" font-weight="400" fill="#4f6072" text-anchor="middle" >Local spectra J₁₁, J₂₂ unchanged</text>
-<text x="880" y="195" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="24" font-weight="650" fill="#15263b" text-anchor="middle" >Redistributed cross correlation J₁₂</text>
-<rect x="665" y="255" width="430" height="125" rx="12" fill="#eef6f5" stroke="#3d7a74" stroke-width="2"/>
-<text x="880" y="315" font-family='"STIX Two Text Variable", Georgia, serif' font-size="26" font-weight="650" fill="#204e99" text-anchor="middle" >J₋ = J₁₁ + J₂₂ − 2 Re J₁₂</text>
-<text x="880" y="352" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="20" font-weight="400" fill="#4f6072" text-anchor="middle" >Controls collective transfer &amp; gain</text>
-<rect x="665" y="420" width="430" height="125" rx="12" fill="#fdf6f2" stroke="#a85730" stroke-width="2"/>
-<text x="880" y="475" font-family='"STIX Two Text Variable", Georgia, serif' font-size="26" font-weight="700" fill="#a85730" text-anchor="middle" >(∂_Δ k_A)(∂_Δ k_B) &lt; 0</text>
-<text x="880" y="515" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="20" font-weight="400" fill="#4f6072" text-anchor="middle" >Opposite acoustic gain slopes</text>
-<rect x="60" y="690" width="1080" height="72" rx="12" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
-<text x="600" y="734" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="23" font-weight="400" fill="#15263b" text-anchor="middle" >Frequency-dependent cross correlations govern collective acoustic gain even at identical local spectra.</text>
+<rect width="1200" height="800" fill="#ffffff"/>
+<line x1="600" y1="44" x2="600" y2="756" stroke="#e2e8f0" stroke-width="1.5"/>
+<circle cx="55" cy="58" r="16" fill="#15263b"/><text x="55" y="64" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">a</text><text x="83" y="65" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="22" font-weight="650" fill="#15263b" text-anchor="start">Harmonic pair with exchanged masses</text>
+<circle cx="215" cy="295" r="22" fill="#c25934" stroke="#fff" stroke-width="2"/>
+<circle cx="405" cy="295" r="22" fill="#c25934" stroke="#fff" stroke-width="2"/>
+<rect x="180" y="425" width="70" height="55" rx="6" fill="url(#g-slate)" stroke="#64748b" stroke-width="2"/>
+<rect x="370" y="425" width="70" height="55" rx="6" fill="url(#g-teal)" stroke="#2b7a78" stroke-width="2"/>
+<line x1="215" y1="317" x2="215" y2="425" stroke="#15263b" stroke-width="2.5"/>
+<line x1="405" y1="317" x2="405" y2="425" stroke="#15263b" stroke-width="2.5"/>
+<line x1="260" y1="452" x2="360" y2="452" stroke="#1d4ed8" stroke-width="2.5" marker-start="url(#a-ink)" marker-end="url(#a-ink)"/>
+<circle cx="650" cy="58" r="16" fill="#15263b"/><text x="650" y="64" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">b</text><text x="678" y="65" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="22" font-weight="650" fill="#15263b" text-anchor="start">Cross-correlation spectrum J₋</text>
+<rect x="700" y="130" width="440" height="500" fill="#fcfdfe" stroke="#334155" stroke-width="1.6"/>
+<line x1="700.0" y1="130" x2="700.0" y2="630" stroke="#e8eef4" stroke-width="1"/>
+<line x1="700.0" y1="630" x2="700.0" y2="624" stroke="#334155" stroke-width="1.4"/>
+<line x1="700.0" y1="130" x2="700.0" y2="136" stroke="#334155" stroke-width="1.4"/>
+<text x="700.0" y="654" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="middle" >−Δ₀</text>
+<line x1="920.0" y1="130" x2="920.0" y2="630" stroke="#e8eef4" stroke-width="1"/>
+<line x1="920.0" y1="630" x2="920.0" y2="624" stroke="#334155" stroke-width="1.4"/>
+<line x1="920.0" y1="130" x2="920.0" y2="136" stroke="#334155" stroke-width="1.4"/>
+<line x1="1140.0" y1="130" x2="1140.0" y2="630" stroke="#e8eef4" stroke-width="1"/>
+<line x1="1140.0" y1="630" x2="1140.0" y2="624" stroke="#334155" stroke-width="1.4"/>
+<line x1="1140.0" y1="130" x2="1140.0" y2="136" stroke="#334155" stroke-width="1.4"/>
+<text x="1140.0" y="654" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="middle" >+Δ₀</text>
+<line x1="700" y1="630.0" x2="1140" y2="630.0" stroke="#e8eef4" stroke-width="1"/>
+<line x1="700" y1="630.0" x2="706" y2="630.0" stroke="#334155" stroke-width="1.4"/>
+<line x1="1140" y1="630.0" x2="1134" y2="630.0" stroke="#334155" stroke-width="1.4"/>
+<text x="688" y="636.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="end" >0</text>
+<line x1="700" y1="380.0" x2="1140" y2="380.0" stroke="#e8eef4" stroke-width="1"/>
+<line x1="700" y1="380.0" x2="706" y2="380.0" stroke="#334155" stroke-width="1.4"/>
+<line x1="1140" y1="380.0" x2="1134" y2="380.0" stroke="#334155" stroke-width="1.4"/>
+<text x="688" y="386.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="end" >0.5</text>
+<line x1="700" y1="130.0" x2="1140" y2="130.0" stroke="#e8eef4" stroke-width="1"/>
+<line x1="700" y1="130.0" x2="706" y2="130.0" stroke="#334155" stroke-width="1.4"/>
+<line x1="1140" y1="130.0" x2="1134" y2="130.0" stroke="#334155" stroke-width="1.4"/>
+<text x="688" y="136.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="end" >1.0</text>
+<text x="920.0" y="684" font-family='"STIX Two Text Variable", Georgia, serif' font-size="20" font-weight="600" fill="#15263b" text-anchor="middle" >Detuning Δ</text>
+<text x="648" y="380.0" font-family='"STIX Two Text Variable", Georgia, serif' font-size="20" font-weight="600" fill="#15263b" text-anchor="middle" transform="rotate(-90 648 380.0)">Normalized response</text>
+<polygon points="700.0,630.0 700.0,380.0 703.1,372.1 706.3,364.3 709.4,356.5 712.6,348.8 715.7,341.1 718.9,333.4 722.0,325.9 725.1,318.5 728.3,311.2 731.4,304.1 734.6,297.1 737.7,290.2 740.9,283.6 744.0,277.1 747.1,270.9 750.3,264.9 753.4,259.1 756.6,253.5 759.7,248.2 762.9,243.2 766.0,238.4 769.1,233.9 772.3,229.8 775.4,225.9 778.6,222.3 781.7,219.1 784.9,216.2 788.0,213.6 791.1,211.3 794.3,209.4 797.4,207.8 800.6,206.6 803.7,205.7 806.9,205.2 810.0,205.0 813.1,205.2 816.3,205.7 819.4,206.6 822.6,207.8 825.7,209.4 828.9,211.3 832.0,213.6 835.1,216.2 838.3,219.1 841.4,222.3 844.6,225.9 847.7,229.8 850.9,233.9 854.0,238.4 857.1,243.2 860.3,248.2 863.4,253.5 866.6,259.1 869.7,264.9 872.9,270.9 876.0,277.1 879.1,283.6 882.3,290.2 885.4,297.1 888.6,304.1 891.7,311.2 894.9,318.5 898.0,325.9 901.1,333.4 904.3,341.1 907.4,348.8 910.6,356.5 913.7,364.3 916.9,372.1 920.0,380.0 923.1,387.9 926.3,395.7 929.4,403.5 932.6,411.2 935.7,418.9 938.9,426.6 942.0,434.1 945.1,441.5 948.3,448.8 951.4,455.9 954.6,462.9 957.7,469.8 960.9,476.4 964.0,482.9 967.1,489.1 970.3,495.1 973.4,500.9 976.6,506.5 979.7,511.8 982.9,516.8 986.0,521.6 989.1,526.1 992.3,530.2 995.4,534.1 998.6,537.7 1001.7,540.9 1004.9,543.8 1008.0,546.4 1011.1,548.7 1014.3,550.6 1017.4,552.2 1020.6,553.4 1023.7,554.3 1026.9,554.8 1030.0,555.0 1033.1,554.8 1036.3,554.3 1039.4,553.4 1042.6,552.2 1045.7,550.6 1048.9,548.7 1052.0,546.4 1055.1,543.8 1058.3,540.9 1061.4,537.7 1064.6,534.1 1067.7,530.2 1070.9,526.1 1074.0,521.6 1077.1,516.8 1080.3,511.8 1083.4,506.5 1086.6,500.9 1089.7,495.1 1092.9,489.1 1096.0,482.9 1099.1,476.4 1102.3,469.8 1105.4,462.9 1108.6,455.9 1111.7,448.8 1114.9,441.5 1118.0,434.1 1121.1,426.6 1124.3,418.9 1127.4,411.2 1130.6,403.5 1133.7,395.7 1136.9,387.9 1140.0,380.0 1140.0,630.0" fill="url(#g-teal)"/>
+<polyline points="700.0,380.0 703.1,372.1 706.3,364.3 709.4,356.5 712.6,348.8 715.7,341.1 718.9,333.4 722.0,325.9 725.1,318.5 728.3,311.2 731.4,304.1 734.6,297.1 737.7,290.2 740.9,283.6 744.0,277.1 747.1,270.9 750.3,264.9 753.4,259.1 756.6,253.5 759.7,248.2 762.9,243.2 766.0,238.4 769.1,233.9 772.3,229.8 775.4,225.9 778.6,222.3 781.7,219.1 784.9,216.2 788.0,213.6 791.1,211.3 794.3,209.4 797.4,207.8 800.6,206.6 803.7,205.7 806.9,205.2 810.0,205.0 813.1,205.2 816.3,205.7 819.4,206.6 822.6,207.8 825.7,209.4 828.9,211.3 832.0,213.6 835.1,216.2 838.3,219.1 841.4,222.3 844.6,225.9 847.7,229.8 850.9,233.9 854.0,238.4 857.1,243.2 860.3,248.2 863.4,253.5 866.6,259.1 869.7,264.9 872.9,270.9 876.0,277.1 879.1,283.6 882.3,290.2 885.4,297.1 888.6,304.1 891.7,311.2 894.9,318.5 898.0,325.9 901.1,333.4 904.3,341.1 907.4,348.8 910.6,356.5 913.7,364.3 916.9,372.1 920.0,380.0 923.1,387.9 926.3,395.7 929.4,403.5 932.6,411.2 935.7,418.9 938.9,426.6 942.0,434.1 945.1,441.5 948.3,448.8 951.4,455.9 954.6,462.9 957.7,469.8 960.9,476.4 964.0,482.9 967.1,489.1 970.3,495.1 973.4,500.9 976.6,506.5 979.7,511.8 982.9,516.8 986.0,521.6 989.1,526.1 992.3,530.2 995.4,534.1 998.6,537.7 1001.7,540.9 1004.9,543.8 1008.0,546.4 1011.1,548.7 1014.3,550.6 1017.4,552.2 1020.6,553.4 1023.7,554.3 1026.9,554.8 1030.0,555.0 1033.1,554.8 1036.3,554.3 1039.4,553.4 1042.6,552.2 1045.7,550.6 1048.9,548.7 1052.0,546.4 1055.1,543.8 1058.3,540.9 1061.4,537.7 1064.6,534.1 1067.7,530.2 1070.9,526.1 1074.0,521.6 1077.1,516.8 1080.3,511.8 1083.4,506.5 1086.6,500.9 1089.7,495.1 1092.9,489.1 1096.0,482.9 1099.1,476.4 1102.3,469.8 1105.4,462.9 1108.6,455.9 1111.7,448.8 1114.9,441.5 1118.0,434.1 1121.1,426.6 1124.3,418.9 1127.4,411.2 1130.6,403.5 1133.7,395.7 1136.9,387.9 1140.0,380.0" fill="none" stroke="#2b7a78" stroke-width="4"/>
+<text x="920" y="175" font-family='"STIX Two Text Variable", Georgia, serif' font-size="19" font-weight="650" fill="#1d4ed8" text-anchor="middle" >J₋ = J₁₁ + J₂₂ − 2 Re J₁₂,  (∂_Δk_A)(∂_Δk_B) &lt; 0</text>
 </svg>

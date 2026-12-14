@@ -1,39 +1,76 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
-<title id="title">Static strain constrains acoustic Raman dephasing</title>
-<desc id="desc">Elastic-dipole shift sets lower bound Γ_R ~ A₇ T⁷ and positive two-center correlation</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="t d">
+<title id="t">Static strain constrains acoustic Raman dephasing</title>
+<desc id="d">Elastic-dipole shift forces Γ_R ~ A₇T⁷ and positive correlation</desc>
 <defs>
-  <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M 0 1 L 10 5 L 0 9 z" fill="#15263b"/>
+  <linearGradient id="g-teal" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#2b7a78" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#2b7a78" stop-opacity="0.02"/>
+  </linearGradient>
+  <linearGradient id="g-orange" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#c25934" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#c25934" stop-opacity="0.02"/>
+  </linearGradient>
+  <linearGradient id="g-slate" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#64748b" stop-opacity="0.20"/>
+    <stop offset="100%" stop-color="#64748b" stop-opacity="0.02"/>
+  </linearGradient>
+  <radialGradient id="g-glow-o" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#c25934" stop-opacity="0.32"/>
+    <stop offset="100%" stop-color="#c25934" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="g-glow-t" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#2b7a78" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#2b7a78" stop-opacity="0"/>
+  </radialGradient>
+  <marker id="a-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0 1.5 L9 5 L0 8.5 z" fill="#15263b"/>
   </marker>
-  <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M 0 1 L 10 5 L 0 9 z" fill="#3d7a74"/>
+  <marker id="a-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0 1.5 L9 5 L0 8.5 z" fill="#2b7a78"/>
   </marker>
-  <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M 0 1 L 10 5 L 0 9 z" fill="#a85730"/>
+  <marker id="a-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0 1.5 L9 5 L0 8.5 z" fill="#c25934"/>
   </marker>
-  <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M 0 1 L 10 5 L 0 9 z" fill="#7f95a5"/>
+  <marker id="a-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0 1.5 L9 5 L0 8.5 z" fill="#64748b"/>
   </marker>
 </defs>
-<rect width="1200" height="800" fill="#f4f6f7"/>
-<text x="60" y="68" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="33" font-weight="650" fill="#15263b">Static strain constrains acoustic Raman dephasing</text>
-<text x="60" y="108" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="24" font-weight="400" fill="#4f6072">Elastic-dipole shift sets lower bound Γ_R ~ A₇ T⁷ and positive two-center correlation</text>
-<rect x="60" y="145" width="520" height="520" rx="14" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
-<rect x="620" y="145" width="520" height="520" rx="14" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
-<text x="320" y="195" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="24" font-weight="650" fill="#15263b" text-anchor="middle" >Two centers in common crystal host</text>
-<rect x="115" y="250" width="410" height="295" rx="14" fill="#edf2f5" stroke="#7f95a5" stroke-width="2.5"/>
-<circle cx="235" cy="400" r="34" fill="#c77c55" stroke="#a85730" stroke-width="3"/>
-<circle cx="405" cy="400" r="34" fill="#c77c55" stroke="#a85730" stroke-width="3"/>
-<line x1="269" y1="400" x2="371" y2="400" stroke="#3d7a74" stroke-width="3" stroke-dasharray="6 4"/>
-<text x="320" y="375" font-family='"STIX Two Text Variable", Georgia, serif' font-size="22" font-weight="700" fill="#3d7a74" text-anchor="middle" >R</text>
-<text x="320" y="595" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="21" font-weight="400" fill="#4f6072" text-anchor="middle" >Identical elastic-dipole change → correlated δν</text>
-<text x="880" y="195" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="24" font-weight="650" fill="#15263b" text-anchor="middle" >Low-temperature dephasing bounds</text>
-<rect x="665" y="255" width="430" height="125" rx="12" fill="#eef6f5" stroke="#3d7a74" stroke-width="2"/>
-<text x="880" y="308" font-family='"STIX Two Text Variable", Georgia, serif' font-size="26" font-weight="650" fill="#204e99" text-anchor="middle" >Γ_R ~ A₇ T⁷,     A₇ ≥ A_min &gt; 0</text>
-<text x="880" y="348" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="20" font-weight="400" fill="#4f6072" text-anchor="middle" >Local Raman dephasing lower bound</text>
-<rect x="665" y="420" width="430" height="125" rx="12" fill="#fdf6f2" stroke="#a85730" stroke-width="2"/>
-<text x="880" y="473" font-family='"STIX Two Text Variable", Georgia, serif' font-size="28" font-weight="650" fill="#a85730" text-anchor="middle" >Γ_rel ∝ R² T⁹</text>
-<text x="880" y="513" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="20" font-weight="400" fill="#4f6072" text-anchor="middle" >Relative dephasing suppressed at small R</text>
-<rect x="60" y="690" width="1080" height="72" rx="12" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
-<text x="600" y="734" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="23" font-weight="400" fill="#15263b" text-anchor="middle" >Static strain shifts fix minimum T⁷ Raman dephasing and force positive correlations near the bound.</text>
+<rect width="1200" height="800" fill="#ffffff"/>
+<line x1="600" y1="44" x2="600" y2="756" stroke="#e2e8f0" stroke-width="1.5"/>
+<circle cx="55" cy="58" r="16" fill="#15263b"/><text x="55" y="64" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">a</text><text x="83" y="65" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="22" font-weight="650" fill="#15263b" text-anchor="start">Two centers in shared crystal host</text>
+<rect x="115" y="230" width="390" height="260" rx="8" fill="url(#g-slate)" stroke="#64748b" stroke-width="2"/>
+<circle cx="230" cy="360" r="28" fill="#c25934" stroke="#fff" stroke-width="2"/>
+<circle cx="390" cy="360" r="28" fill="#c25934" stroke="#fff" stroke-width="2"/>
+<line x1="258" y1="360" x2="362" y2="360" stroke="#2b7a78" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="310" y="338" font-family='"STIX Two Text Variable", Georgia, serif' font-size="21" font-weight="700" fill="#2b7a78" text-anchor="middle" >R</text>
+<circle cx="650" cy="58" r="16" fill="#15263b"/><text x="650" y="64" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">b</text><text x="678" y="65" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="22" font-weight="650" fill="#15263b" text-anchor="start">Temperature scaling T⁷ vs. T⁹</text>
+<rect x="700" y="130" width="440" height="500" fill="#fcfdfe" stroke="#334155" stroke-width="1.6"/>
+<line x1="700.0" y1="130" x2="700.0" y2="630" stroke="#e8eef4" stroke-width="1"/>
+<line x1="700.0" y1="630" x2="700.0" y2="624" stroke="#334155" stroke-width="1.4"/>
+<line x1="700.0" y1="130" x2="700.0" y2="136" stroke="#334155" stroke-width="1.4"/>
+<text x="700.0" y="654" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="middle" >0</text>
+<line x1="920.0" y1="130" x2="920.0" y2="630" stroke="#e8eef4" stroke-width="1"/>
+<line x1="920.0" y1="630" x2="920.0" y2="624" stroke="#334155" stroke-width="1.4"/>
+<line x1="920.0" y1="130" x2="920.0" y2="136" stroke="#334155" stroke-width="1.4"/>
+<line x1="1140.0" y1="130" x2="1140.0" y2="630" stroke="#e8eef4" stroke-width="1"/>
+<line x1="1140.0" y1="630" x2="1140.0" y2="624" stroke="#334155" stroke-width="1.4"/>
+<line x1="1140.0" y1="130" x2="1140.0" y2="136" stroke="#334155" stroke-width="1.4"/>
+<text x="1140.0" y="654" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="middle" >T_max</text>
+<line x1="700" y1="630.0" x2="1140" y2="630.0" stroke="#e8eef4" stroke-width="1"/>
+<line x1="700" y1="630.0" x2="706" y2="630.0" stroke="#334155" stroke-width="1.4"/>
+<line x1="1140" y1="630.0" x2="1134" y2="630.0" stroke="#334155" stroke-width="1.4"/>
+<text x="688" y="636.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="end" >0</text>
+<line x1="700" y1="380.0" x2="1140" y2="380.0" stroke="#e8eef4" stroke-width="1"/>
+<line x1="700" y1="380.0" x2="706" y2="380.0" stroke="#334155" stroke-width="1.4"/>
+<line x1="1140" y1="380.0" x2="1134" y2="380.0" stroke="#334155" stroke-width="1.4"/>
+<text x="688" y="386.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="end" >0.5</text>
+<line x1="700" y1="130.0" x2="1140" y2="130.0" stroke="#e8eef4" stroke-width="1"/>
+<line x1="700" y1="130.0" x2="706" y2="130.0" stroke="#334155" stroke-width="1.4"/>
+<line x1="1140" y1="130.0" x2="1134" y2="130.0" stroke="#334155" stroke-width="1.4"/>
+<text x="688" y="136.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="end" >1.0</text>
+<text x="920.0" y="684" font-family='"STIX Two Text Variable", Georgia, serif' font-size="20" font-weight="600" fill="#15263b" text-anchor="middle" >Temperature T</text>
+<text x="648" y="380.0" font-family='"STIX Two Text Variable", Georgia, serif' font-size="20" font-weight="600" fill="#15263b" text-anchor="middle" transform="rotate(-90 648 380.0)">Normalized response</text>
+<polygon points="700.0,630.0 700.0,580.0 703.1,580.0 706.3,580.0 709.4,579.9 712.6,579.8 715.7,579.7 718.9,579.6 722.0,579.5 725.1,579.3 728.3,579.0 731.4,578.8 734.6,578.5 737.7,578.2 740.9,577.9 744.0,577.5 747.1,577.1 750.3,576.6 753.4,576.1 756.6,575.6 759.7,575.1 762.9,574.5 766.0,573.8 769.1,573.2 772.3,572.5 775.4,571.7 778.6,571.0 781.7,570.1 784.9,569.3 788.0,568.4 791.1,567.5 794.3,566.5 797.4,565.5 800.6,564.4 803.7,563.4 806.9,562.2 810.0,561.1 813.1,559.8 816.3,558.6 819.4,557.3 822.6,556.0 825.7,554.6 828.9,553.2 832.0,551.7 835.1,550.2 838.3,548.7 841.4,547.1 844.6,545.4 847.7,543.8 850.9,542.0 854.0,540.3 857.1,538.5 860.3,536.6 863.4,534.7 866.6,532.8 869.7,530.8 872.9,528.8 876.0,526.7 879.1,524.6 882.3,522.4 885.4,520.2 888.6,518.0 891.7,515.7 894.9,513.3 898.0,511.0 901.1,508.5 904.3,506.0 907.4,503.5 910.6,500.9 913.7,498.3 916.9,495.7 920.0,492.9 923.1,490.2 926.3,487.4 929.4,484.5 932.6,481.6 935.7,478.7 938.9,475.7 942.0,472.6 945.1,469.5 948.3,466.4 951.4,463.2 954.6,460.0 957.7,456.7 960.9,453.4 964.0,450.0 967.1,446.6 970.3,443.1 973.4,439.6 976.6,436.0 979.7,432.3 982.9,428.7 986.0,425.0 989.1,421.2 992.3,417.4 995.4,413.5 998.6,409.6 1001.7,405.6 1004.9,401.6 1008.0,397.5 1011.1,393.4 1014.3,389.2 1017.4,385.0 1020.6,380.7 1023.7,376.4 1026.9,372.0 1030.0,367.6 1033.1,363.1 1036.3,358.6 1039.4,354.0 1042.6,349.4 1045.7,344.7 1048.9,340.0 1052.0,335.2 1055.1,330.3 1058.3,325.5 1061.4,320.5 1064.6,315.5 1067.7,310.5 1070.9,305.4 1074.0,300.2 1077.1,295.0 1080.3,289.8 1083.4,284.5 1086.6,279.1 1089.7,273.7 1092.9,268.3 1096.0,262.8 1099.1,257.2 1102.3,251.6 1105.4,245.9 1108.6,240.2 1111.7,234.4 1114.9,228.6 1118.0,222.7 1121.1,216.7 1124.3,210.8 1127.4,204.7 1130.6,198.6 1133.7,192.5 1136.9,186.3 1140.0,180.0 1140.0,630.0" fill="url(#g-teal)"/>
+<polyline points="700.0,580.0 703.1,580.0 706.3,580.0 709.4,579.9 712.6,579.8 715.7,579.7 718.9,579.6 722.0,579.5 725.1,579.3 728.3,579.0 731.4,578.8 734.6,578.5 737.7,578.2 740.9,577.9 744.0,577.5 747.1,577.1 750.3,576.6 753.4,576.1 756.6,575.6 759.7,575.1 762.9,574.5 766.0,573.8 769.1,573.2 772.3,572.5 775.4,571.7 778.6,571.0 781.7,570.1 784.9,569.3 788.0,568.4 791.1,567.5 794.3,566.5 797.4,565.5 800.6,564.4 803.7,563.4 806.9,562.2 810.0,561.1 813.1,559.8 816.3,558.6 819.4,557.3 822.6,556.0 825.7,554.6 828.9,553.2 832.0,551.7 835.1,550.2 838.3,548.7 841.4,547.1 844.6,545.4 847.7,543.8 850.9,542.0 854.0,540.3 857.1,538.5 860.3,536.6 863.4,534.7 866.6,532.8 869.7,530.8 872.9,528.8 876.0,526.7 879.1,524.6 882.3,522.4 885.4,520.2 888.6,518.0 891.7,515.7 894.9,513.3 898.0,511.0 901.1,508.5 904.3,506.0 907.4,503.5 910.6,500.9 913.7,498.3 916.9,495.7 920.0,492.9 923.1,490.2 926.3,487.4 929.4,484.5 932.6,481.6 935.7,478.7 938.9,475.7 942.0,472.6 945.1,469.5 948.3,466.4 951.4,463.2 954.6,460.0 957.7,456.7 960.9,453.4 964.0,450.0 967.1,446.6 970.3,443.1 973.4,439.6 976.6,436.0 979.7,432.3 982.9,428.7 986.0,425.0 989.1,421.2 992.3,417.4 995.4,413.5 998.6,409.6 1001.7,405.6 1004.9,401.6 1008.0,397.5 1011.1,393.4 1014.3,389.2 1017.4,385.0 1020.6,380.7 1023.7,376.4 1026.9,372.0 1030.0,367.6 1033.1,363.1 1036.3,358.6 1039.4,354.0 1042.6,349.4 1045.7,344.7 1048.9,340.0 1052.0,335.2 1055.1,330.3 1058.3,325.5 1061.4,320.5 1064.6,315.5 1067.7,310.5 1070.9,305.4 1074.0,300.2 1077.1,295.0 1080.3,289.8 1083.4,284.5 1086.6,279.1 1089.7,273.7 1092.9,268.3 1096.0,262.8 1099.1,257.2 1102.3,251.6 1105.4,245.9 1108.6,240.2 1111.7,234.4 1114.9,228.6 1118.0,222.7 1121.1,216.7 1124.3,210.8 1127.4,204.7 1130.6,198.6 1133.7,192.5 1136.9,186.3 1140.0,180.0" fill="none" stroke="#2b7a78" stroke-width="4"/>
+<text x="920" y="175" font-family='"STIX Two Text Variable", Georgia, serif' font-size="19" font-weight="650" fill="#1d4ed8" text-anchor="middle" >Γ_R ~ A₇ T⁷ (A₇ ≥ A_min &gt; 0),  Γ_rel ∝ R²T⁹</text>
 </svg>

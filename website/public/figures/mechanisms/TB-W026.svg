@@ -1,42 +1,79 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
-<title id="title">Reading a fusion qubit via bond cross spectra</title>
-<desc id="desc">Four pinned vortices form a fusion space; rank(M) = 3 recovers the full qubit</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="t d">
+<title id="t">Reading a Kitaev fusion qubit</title>
+<desc id="d">Four pinned vortices &amp; bond cross spectra achieve rank(M) = 3 tomography</desc>
 <defs>
-  <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M 0 1 L 10 5 L 0 9 z" fill="#15263b"/>
+  <linearGradient id="g-teal" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#2b7a78" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#2b7a78" stop-opacity="0.02"/>
+  </linearGradient>
+  <linearGradient id="g-orange" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#c25934" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#c25934" stop-opacity="0.02"/>
+  </linearGradient>
+  <linearGradient id="g-slate" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#64748b" stop-opacity="0.20"/>
+    <stop offset="100%" stop-color="#64748b" stop-opacity="0.02"/>
+  </linearGradient>
+  <radialGradient id="g-glow-o" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#c25934" stop-opacity="0.32"/>
+    <stop offset="100%" stop-color="#c25934" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="g-glow-t" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#2b7a78" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#2b7a78" stop-opacity="0"/>
+  </radialGradient>
+  <marker id="a-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0 1.5 L9 5 L0 8.5 z" fill="#15263b"/>
   </marker>
-  <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M 0 1 L 10 5 L 0 9 z" fill="#3d7a74"/>
+  <marker id="a-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0 1.5 L9 5 L0 8.5 z" fill="#2b7a78"/>
   </marker>
-  <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M 0 1 L 10 5 L 0 9 z" fill="#a85730"/>
+  <marker id="a-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0 1.5 L9 5 L0 8.5 z" fill="#c25934"/>
   </marker>
-  <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M 0 1 L 10 5 L 0 9 z" fill="#7f95a5"/>
+  <marker id="a-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0 1.5 L9 5 L0 8.5 z" fill="#64748b"/>
   </marker>
 </defs>
-<rect width="1200" height="800" fill="#f4f6f7"/>
-<text x="60" y="68" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="33" font-weight="650" fill="#15263b">Reading a fusion qubit via bond cross spectra</text>
-<text x="60" y="108" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="24" font-weight="400" fill="#4f6072">Four pinned vortices form a fusion space; rank(M) = 3 recovers the full qubit</text>
-<rect x="60" y="145" width="540" height="520" rx="14" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
-<rect x="630" y="145" width="510" height="520" rx="14" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
-<text x="330" y="195" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="24" font-weight="650" fill="#15263b" text-anchor="middle" >Four pinned vortices &amp; bond probes</text>
-<line x1="220" y1="305" x2="440" y2="305" stroke="#3d7a74" stroke-width="5"/>
-<line x1="220" y1="495" x2="440" y2="495" stroke="#3d7a74" stroke-width="5"/>
-<line x1="220" y1="305" x2="440" y2="495" stroke="#719f99" stroke-width="3.5" stroke-dasharray="8 6"/>
-<circle cx="220" cy="305" r="22" fill="#c77c55" stroke="#a85730" stroke-width="2.5"/>
-<circle cx="440" cy="305" r="22" fill="#c77c55" stroke="#a85730" stroke-width="2.5"/>
-<circle cx="220" cy="495" r="22" fill="#c77c55" stroke="#a85730" stroke-width="2.5"/>
-<circle cx="440" cy="495" r="22" fill="#c77c55" stroke="#a85730" stroke-width="2.5"/>
-<text x="330" y="285" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="20" font-weight="650" fill="#3d7a74" text-anchor="middle" >Bond cross spectrum</text>
-<text x="330" y="585" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="21" font-weight="400" fill="#4f6072" text-anchor="middle" >Non-local phase stored in fusion channels</text>
-<text x="885" y="195" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="24" font-weight="650" fill="#15263b" text-anchor="middle" >Full Bloch-vector reconstruction</text>
-<rect x="675" y="255" width="420" height="120" rx="12" fill="#eef6f5" stroke="#3d7a74" stroke-width="2"/>
-<text x="885" y="308" font-family='"STIX Two Text Variable", Georgia, serif' font-size="28" font-weight="650" fill="#204e99" text-anchor="middle" >δS = M r,     rank M = 3</text>
-<text x="885" y="348" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="20" font-weight="400" fill="#4f6072" text-anchor="middle" >r = (x, y, z)ᵀ on the Bloch sphere</text>
-<circle cx="885" cy="500" r="82" fill="none" stroke="#7f95a5" stroke-width="2.5"/>
-<ellipse cx="885" cy="500" rx="82" ry="26" fill="none" stroke="#7f95a5" stroke-width="1.5" stroke-dasharray="5 5"/>
-<line x1="885" y1="500" x2="940" y2="445" stroke="#a85730" stroke-width="4" marker-end="url(#arr-orange)"/>
-<rect x="60" y="690" width="1080" height="72" rx="12" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
-<text x="600" y="734" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="23" font-weight="400" fill="#15263b" text-anchor="middle" >Calibrated bond cross spectra access all three Bloch components of the Kitaev fusion qubit.</text>
+<rect width="1200" height="800" fill="#ffffff"/>
+<line x1="600" y1="44" x2="600" y2="756" stroke="#e2e8f0" stroke-width="1.5"/>
+<circle cx="55" cy="58" r="16" fill="#15263b"/><text x="55" y="64" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">a</text><text x="83" y="65" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="22" font-weight="650" fill="#15263b" text-anchor="start">Pinned vortices &amp; bond cross probe</text>
+<line x1="190" y1="270" x2="430" y2="270" stroke="#2b7a78" stroke-width="4"/>
+<line x1="190" y1="470" x2="430" y2="470" stroke="#2b7a78" stroke-width="4"/>
+<line x1="190" y1="270" x2="430" y2="470" stroke="#2b7a78" stroke-width="2.5" stroke-dasharray="6 4"/>
+<circle cx="190" cy="270" r="18" fill="#c25934" stroke="#fff" stroke-width="2"/>
+<circle cx="430" cy="270" r="18" fill="#c25934" stroke="#fff" stroke-width="2"/>
+<circle cx="190" cy="470" r="18" fill="#c25934" stroke="#fff" stroke-width="2"/>
+<circle cx="430" cy="470" r="18" fill="#c25934" stroke="#fff" stroke-width="2"/>
+<text x="310" y="550" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="18" font-weight="400" fill="#4f6072" text-anchor="middle" >4 pinned Majorana vortices</text>
+<circle cx="650" cy="58" r="16" fill="#15263b"/><text x="650" y="64" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">b</text><text x="678" y="65" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="22" font-weight="650" fill="#15263b" text-anchor="start">Bloch-sphere reconstruction δS = M r</text>
+<rect x="700" y="130" width="440" height="500" fill="#fcfdfe" stroke="#334155" stroke-width="1.6"/>
+<line x1="700.0" y1="130" x2="700.0" y2="630" stroke="#e8eef4" stroke-width="1"/>
+<line x1="700.0" y1="630" x2="700.0" y2="624" stroke="#334155" stroke-width="1.4"/>
+<line x1="700.0" y1="130" x2="700.0" y2="136" stroke="#334155" stroke-width="1.4"/>
+<text x="700.0" y="654" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="middle" >1</text>
+<line x1="920.0" y1="130" x2="920.0" y2="630" stroke="#e8eef4" stroke-width="1"/>
+<line x1="920.0" y1="630" x2="920.0" y2="624" stroke="#334155" stroke-width="1.4"/>
+<line x1="920.0" y1="130" x2="920.0" y2="136" stroke="#334155" stroke-width="1.4"/>
+<line x1="1140.0" y1="130" x2="1140.0" y2="630" stroke="#e8eef4" stroke-width="1"/>
+<line x1="1140.0" y1="630" x2="1140.0" y2="624" stroke="#334155" stroke-width="1.4"/>
+<line x1="1140.0" y1="130" x2="1140.0" y2="136" stroke="#334155" stroke-width="1.4"/>
+<text x="1140.0" y="654" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="middle" >3</text>
+<line x1="700" y1="630.0" x2="1140" y2="630.0" stroke="#e8eef4" stroke-width="1"/>
+<line x1="700" y1="630.0" x2="706" y2="630.0" stroke="#334155" stroke-width="1.4"/>
+<line x1="1140" y1="630.0" x2="1134" y2="630.0" stroke="#334155" stroke-width="1.4"/>
+<text x="688" y="636.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="end" >0</text>
+<line x1="700" y1="380.0" x2="1140" y2="380.0" stroke="#e8eef4" stroke-width="1"/>
+<line x1="700" y1="380.0" x2="706" y2="380.0" stroke="#334155" stroke-width="1.4"/>
+<line x1="1140" y1="380.0" x2="1134" y2="380.0" stroke="#334155" stroke-width="1.4"/>
+<text x="688" y="386.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="end" >0.5</text>
+<line x1="700" y1="130.0" x2="1140" y2="130.0" stroke="#e8eef4" stroke-width="1"/>
+<line x1="700" y1="130.0" x2="706" y2="130.0" stroke="#334155" stroke-width="1.4"/>
+<line x1="1140" y1="130.0" x2="1134" y2="130.0" stroke="#334155" stroke-width="1.4"/>
+<text x="688" y="136.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="end" >1.0</text>
+<text x="920.0" y="684" font-family='"STIX Two Text Variable", Georgia, serif' font-size="20" font-weight="600" fill="#15263b" text-anchor="middle" >Calibrated probe index</text>
+<text x="648" y="380.0" font-family='"STIX Two Text Variable", Georgia, serif' font-size="20" font-weight="600" fill="#15263b" text-anchor="middle" transform="rotate(-90 648 380.0)">Normalized response</text>
+<polygon points="700.0,630.0 700.0,480.0 703.1,474.4 706.3,468.8 709.4,463.2 712.6,457.6 715.7,452.0 718.9,446.4 722.0,440.9 725.1,435.4 728.3,429.9 731.4,424.4 734.6,418.9 737.7,413.5 740.9,408.1 744.0,402.7 747.1,397.4 750.3,392.2 753.4,386.9 756.6,381.7 759.7,376.6 762.9,371.5 766.0,366.5 769.1,361.5 772.3,356.6 775.4,351.8 778.6,347.0 781.7,342.3 784.9,337.6 788.0,333.1 791.1,328.6 794.3,324.1 797.4,319.8 800.6,315.5 803.7,311.3 806.9,307.2 810.0,303.2 813.1,299.3 816.3,295.5 819.4,291.7 822.6,288.1 825.7,284.5 828.9,281.1 832.0,277.7 835.1,274.5 838.3,271.4 841.4,268.3 844.6,265.4 847.7,262.6 850.9,259.9 854.0,257.2 857.1,254.8 860.3,252.4 863.4,250.1 866.6,248.0 869.7,245.9 872.9,244.0 876.0,242.2 879.1,240.6 882.3,239.0 885.4,237.6 888.6,236.3 891.7,235.1 894.9,234.0 898.0,233.1 901.1,232.3 904.3,231.6 907.4,231.0 910.6,230.6 913.7,230.3 916.9,230.1 920.0,230.0 923.1,230.1 926.3,230.3 929.4,230.6 932.6,231.0 935.7,231.6 938.9,232.3 942.0,233.1 945.1,234.0 948.3,235.1 951.4,236.3 954.6,237.6 957.7,239.0 960.9,240.6 964.0,242.2 967.1,244.0 970.3,245.9 973.4,248.0 976.6,250.1 979.7,252.4 982.9,254.8 986.0,257.2 989.1,259.9 992.3,262.6 995.4,265.4 998.6,268.3 1001.7,271.4 1004.9,274.5 1008.0,277.7 1011.1,281.1 1014.3,284.5 1017.4,288.1 1020.6,291.7 1023.7,295.5 1026.9,299.3 1030.0,303.2 1033.1,307.2 1036.3,311.3 1039.4,315.5 1042.6,319.8 1045.7,324.1 1048.9,328.6 1052.0,333.1 1055.1,337.6 1058.3,342.3 1061.4,347.0 1064.6,351.8 1067.7,356.6 1070.9,361.5 1074.0,366.5 1077.1,371.5 1080.3,376.6 1083.4,381.7 1086.6,386.9 1089.7,392.2 1092.9,397.4 1096.0,402.7 1099.1,408.1 1102.3,413.5 1105.4,418.9 1108.6,424.4 1111.7,429.9 1114.9,435.4 1118.0,440.9 1121.1,446.4 1124.3,452.0 1127.4,457.6 1130.6,463.2 1133.7,468.8 1136.9,474.4 1140.0,480.0 1140.0,630.0" fill="url(#g-teal)"/>
+<polyline points="700.0,480.0 703.1,474.4 706.3,468.8 709.4,463.2 712.6,457.6 715.7,452.0 718.9,446.4 722.0,440.9 725.1,435.4 728.3,429.9 731.4,424.4 734.6,418.9 737.7,413.5 740.9,408.1 744.0,402.7 747.1,397.4 750.3,392.2 753.4,386.9 756.6,381.7 759.7,376.6 762.9,371.5 766.0,366.5 769.1,361.5 772.3,356.6 775.4,351.8 778.6,347.0 781.7,342.3 784.9,337.6 788.0,333.1 791.1,328.6 794.3,324.1 797.4,319.8 800.6,315.5 803.7,311.3 806.9,307.2 810.0,303.2 813.1,299.3 816.3,295.5 819.4,291.7 822.6,288.1 825.7,284.5 828.9,281.1 832.0,277.7 835.1,274.5 838.3,271.4 841.4,268.3 844.6,265.4 847.7,262.6 850.9,259.9 854.0,257.2 857.1,254.8 860.3,252.4 863.4,250.1 866.6,248.0 869.7,245.9 872.9,244.0 876.0,242.2 879.1,240.6 882.3,239.0 885.4,237.6 888.6,236.3 891.7,235.1 894.9,234.0 898.0,233.1 901.1,232.3 904.3,231.6 907.4,231.0 910.6,230.6 913.7,230.3 916.9,230.1 920.0,230.0 923.1,230.1 926.3,230.3 929.4,230.6 932.6,231.0 935.7,231.6 938.9,232.3 942.0,233.1 945.1,234.0 948.3,235.1 951.4,236.3 954.6,237.6 957.7,239.0 960.9,240.6 964.0,242.2 967.1,244.0 970.3,245.9 973.4,248.0 976.6,250.1 979.7,252.4 982.9,254.8 986.0,257.2 989.1,259.9 992.3,262.6 995.4,265.4 998.6,268.3 1001.7,271.4 1004.9,274.5 1008.0,277.7 1011.1,281.1 1014.3,284.5 1017.4,288.1 1020.6,291.7 1023.7,295.5 1026.9,299.3 1030.0,303.2 1033.1,307.2 1036.3,311.3 1039.4,315.5 1042.6,319.8 1045.7,324.1 1048.9,328.6 1052.0,333.1 1055.1,337.6 1058.3,342.3 1061.4,347.0 1064.6,351.8 1067.7,356.6 1070.9,361.5 1074.0,366.5 1077.1,371.5 1080.3,376.6 1083.4,381.7 1086.6,386.9 1089.7,392.2 1092.9,397.4 1096.0,402.7 1099.1,408.1 1102.3,413.5 1105.4,418.9 1108.6,424.4 1111.7,429.9 1114.9,435.4 1118.0,440.9 1121.1,446.4 1124.3,452.0 1127.4,457.6 1130.6,463.2 1133.7,468.8 1136.9,474.4 1140.0,480.0" fill="none" stroke="#2b7a78" stroke-width="4"/>
+<text x="920" y="175" font-family='"STIX Two Text Variable", Georgia, serif' font-size="19" font-weight="650" fill="#1d4ed8" text-anchor="middle" >δS = M r,   rank M = 3</text>
 </svg>
