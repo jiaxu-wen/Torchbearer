@@ -211,8 +211,8 @@
 <circle cx="461.0" cy="77.0" r="6" fill="#7f95a5" />
 <circle cx="537.0" cy="77.0" r="6" fill="#7f95a5" />
 <circle cx="613.0" cy="77.0" r="6" fill="#7f95a5" />
-<text x="440" y="535" font-family="Source Sans 3,Arial,sans-serif" font-size="31" fill="#15263b" text-anchor="middle">Periodic 3D CSS interactions</text>
-<text x="440" y="580" font-family="Source Sans 3,Arial,sans-serif" font-size="29" fill="#4f6072" text-anchor="middle">Fixed positive temperature</text>
+<text x="440" y="535" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="31" fill="#15263b" text-anchor="middle">Periodic 3D CSS interactions</text>
+<text x="440" y="580" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="29" fill="#4f6072" text-anchor="middle">Fixed positive temperature</text>
 <line x1="765.0" y1="250.0" x2="1100.0" y2="250.0" stroke="#7f95a5" stroke-width="2" />
 <rect x="795" y="234" width="42" height="30" rx="4" fill="#c77c55" fill-opacity=".65"/>
 <rect x="867" y="238" width="42" height="30" rx="4" fill="#719f99" fill-opacity=".65"/>
@@ -238,10 +238,10 @@
 <rect x="867" y="458" width="42" height="30" rx="4" fill="#719f99" fill-opacity=".65"/>
 <rect x="939" y="454" width="42" height="30" rx="4" fill="#c77c55" fill-opacity=".65"/>
 <rect x="1011" y="458" width="42" height="30" rx="4" fill="#719f99" fill-opacity=".65"/>
-<text x="932" y="185" font-family="Source Sans 3,Arial,sans-serif" font-size="31" fill="#15263b" text-anchor="middle">Local circuit layers</text>
-<text x="932" y="580" font-family="Source Sans 3,Arial,sans-serif" font-size="29" fill="#4f6072" text-anchor="middle">Shared classical mixture</text>
+<text x="932" y="185" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="31" fill="#15263b" text-anchor="middle">Local circuit layers</text>
+<text x="932" y="580" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="29" fill="#4f6072" text-anchor="middle">Shared classical mixture</text>
 <line x1="690.0" y1="340.0" x2="735.0" y2="340.0" stroke="#15263b" stroke-width="3" />
 <path d="M725 332 L737 340 L725 348" fill="none" stroke="#15263b" stroke-width="3"/>
-<text x="600" y="665" font-family="Source Sans 3,Arial,sans-serif" font-size="38" fill="#15263b" text-anchor="middle">Depth O(log¹⁴ L)</text>
-<text x="600" y="720" font-family="Source Sans 3,Arial,sans-serif" font-size="31" fill="#4f6072" text-anchor="middle">Trace-distance error ≤ exp[−c(log L)²]</text>
+<text x="600" y="665" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="38" fill="#15263b" text-anchor="middle">Depth O(log¹⁴ L)</text>
+<text x="600" y="720" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="31" fill="#4f6072" text-anchor="middle">Trace-distance error ≤ exp[−c(log L)²]</text>
 </svg>

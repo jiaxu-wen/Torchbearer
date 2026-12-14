@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img"><title>Identical driven flow and dissipation with different backward histories</title><rect width="1200" height="800" fill="#f4f6f7"/>
-<text x="600" y="82" font-family="Source Sans 3,Arial,sans-serif" font-size="36" fill="#15263b" text-anchor="middle">Same force · same initial flow · different histories</text>
+<text x="600" y="82" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="36" fill="#15263b" text-anchor="middle">Same force · same initial flow · different histories</text>
 <rect x="65" y="180" width="495" height="385" rx="5" fill="#edf2f4" stroke="#d5dfe4" stroke-width="2"/>
-<text x="312" y="145" font-family="Source Sans 3,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="middle">Coinciding backward paths</text>
+<text x="312" y="145" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="29" fill="#15263b" text-anchor="middle">Coinciding backward paths</text>
 <line x1="150" y1="220" x2="205.0" y2="220" stroke="#d5dfe4" stroke-width="2"/>
 <path d="M193.59142669542516 226.23253200185465 L205.0 220 L193.59142669542516 213.76746799814535" fill="none" stroke="#d5dfe4" stroke-width="2" opacity="1"/>
 <line x1="245" y1="220" x2="300.0" y2="220" stroke="#d5dfe4" stroke-width="2"/>
@@ -47,9 +47,9 @@
 <path d="M495 355 C395 250 290 500 135 350" fill="none" stroke="#c77c55" stroke-width="3" opacity="1" stroke-dasharray="12 10"/>
 <line x1="157" y1="357" x2="135" y2="350" stroke="#719f99" stroke-width="5"/>
 <path d="M147.7612501121584 347.51998073093426 L135 350 L143.98179711804252 359.3982615695842" fill="none" stroke="#719f99" stroke-width="5" opacity="1"/>
-<text x="312" y="624" font-family="Source Sans 3,Arial,sans-serif" font-size="28" fill="#4f6072" text-anchor="middle">One common terminal point</text>
+<text x="312" y="624" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#4f6072" text-anchor="middle">One common terminal point</text>
 <rect x="640" y="180" width="495" height="385" rx="5" fill="#edf2f4" stroke="#d5dfe4" stroke-width="2"/>
-<text x="887" y="145" font-family="Source Sans 3,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="middle">Separating backward paths</text>
+<text x="887" y="145" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="29" fill="#15263b" text-anchor="middle">Separating backward paths</text>
 <line x1="725" y1="220" x2="780.0" y2="220" stroke="#d5dfe4" stroke-width="2"/>
 <path d="M768.5914266954252 226.23253200185465 L780.0 220 L768.5914266954252 213.76746799814535" fill="none" stroke="#d5dfe4" stroke-width="2" opacity="1"/>
 <line x1="820" y1="220" x2="875.0" y2="220" stroke="#d5dfe4" stroke-width="2"/>
@@ -97,7 +97,7 @@
 <path d="M721.4085733045748 233.76746799814535 L710 240 L721.4085733045748 246.23253200185465" fill="none" stroke="#719f99" stroke-width="4" opacity="1"/>
 <line x1="735" y1="479" x2="710" y2="480" stroke="#c77c55" stroke-width="4"/>
 <path d="M721.1503553055184 473.3164697531395 L710 480 L721.6485594616397 485.7715736561742" fill="none" stroke="#c77c55" stroke-width="4" opacity="1"/>
-<text x="887" y="624" font-family="Source Sans 3,Arial,sans-serif" font-size="28" fill="#4f6072" text-anchor="middle">One common terminal point</text>
-<text x="600" y="694" font-family="Source Sans 3,Arial,sans-serif" font-size="37" fill="#15263b" text-anchor="middle">Same limiting kinetic-energy loss: 1/4</text>
-<text x="600" y="744" font-family="Source Sans 3,Arial,sans-serif" font-size="31" fill="#4f6072" text-anchor="middle">Two vanishing-viscosity subsequences</text>
+<text x="887" y="624" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#4f6072" text-anchor="middle">One common terminal point</text>
+<text x="600" y="694" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="37" fill="#15263b" text-anchor="middle">Same limiting kinetic-energy loss: 1/4</text>
+<text x="600" y="744" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="31" fill="#4f6072" text-anchor="middle">Two vanishing-viscosity subsequences</text>
 </svg>

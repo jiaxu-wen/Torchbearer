@@ -1,25 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img"><title>Two optical response samples estimate charged heat transport</title><rect width="1200" height="800" fill="#f4f6f7"/>
-<text x="600" y="85" font-family="Source Sans 3,Arial,sans-serif" font-size="38" fill="#15263b" text-anchor="middle">Optical response and charged heat transport</text>
+<text x="600" y="85" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="38" fill="#15263b" text-anchor="middle">Optical response and charged heat transport</text>
 <line x1="140" y1="245" x2="1060" y2="245" stroke="#7f95a5" stroke-width="5"/>
 <path d="M1048.591426695425 251.23253200185465 L1060 245 L1048.591426695425 238.76746799814535" fill="none" stroke="#7f95a5" stroke-width="5" opacity="1"/>
-<text x="600" y="195" font-family="Source Sans 3,Arial,sans-serif" font-size="31" fill="#7f95a5" text-anchor="middle">Charged fermion current</text>
+<text x="600" y="195" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="31" fill="#7f95a5" text-anchor="middle">Charged fermion current</text>
 <circle cx="475" cy="245" r="17" fill="#c77c55" stroke="#c77c55" stroke-width="3"/>
 <circle cx="625" cy="245" r="17" fill="#c77c55" stroke="#c77c55" stroke-width="3"/>
 <line x1="140" y1="452" x2="1060" y2="452" stroke="#719f99" stroke-width="5"/>
 <path d="M1048.591426695425 458.2325320018546 L1060 452 L1048.591426695425 445.7674679981454" fill="none" stroke="#719f99" stroke-width="5" opacity="1"/>
-<text x="600" y="507" font-family="Source Sans 3,Arial,sans-serif" font-size="31" fill="#719f99" text-anchor="middle">Mobile neutral channel</text>
+<text x="600" y="507" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="31" fill="#719f99" text-anchor="middle">Mobile neutral channel</text>
 <circle cx="550" cy="350" r="27" fill="#efddcf" stroke="#c77c55" stroke-width="4"/>
-<text x="550" y="360" font-family="Source Sans 3,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="middle">d</text>
+<text x="550" y="360" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="29" fill="#15263b" text-anchor="middle">d</text>
 <line x1="535" y1="323" x2="492" y2="268" stroke="#c77c55" stroke-width="3"/>
 <path d="M503.93682427893924 273.14900244064097 L492 268 L494.1167575281492 280.82650917307683" fill="none" stroke="#c77c55" stroke-width="3" opacity="1"/>
 <line x1="565" y1="377" x2="620" y2="432" stroke="#c77c55" stroke-width="3"/>
 <path d="M607.5258548101978 428.33998609514487 L620 432 L616.3399860951449 419.5258548101977" fill="none" stroke="#c77c55" stroke-width="3" opacity="1"/>
-<text x="350" y="362" font-family="Source Sans 3,Arial,sans-serif" font-size="28" fill="#c77c55" text-anchor="middle">Local conversion</text>
-<text x="855" y="362" font-family="Source Sans 3,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle">c + d ↔ c + f</text>
+<text x="350" y="362" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#c77c55" text-anchor="middle">Local conversion</text>
+<text x="855" y="362" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" fill="#15263b" text-anchor="middle">c + d ↔ c + f</text>
 <circle cx="330" cy="575" r="10" fill="#719f99" stroke="#719f99" stroke-width="3"/>
-<text x="330" y="625" font-family="Source Sans 3,Arial,sans-serif" font-size="32" fill="#15263b" text-anchor="middle">F(s1)</text>
+<text x="330" y="625" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="32" fill="#15263b" text-anchor="middle">F(s1)</text>
 <circle cx="870" cy="575" r="10" fill="#719f99" stroke="#719f99" stroke-width="3"/>
-<text x="870" y="625" font-family="Source Sans 3,Arial,sans-serif" font-size="32" fill="#15263b" text-anchor="middle">F(s2)</text>
-<text x="600" y="690" font-family="Source Sans 3,Arial,sans-serif" font-size="37" fill="#15263b" text-anchor="middle">Ŷ = A1 F(s1) + A2 F(s2)</text>
-<text x="600" y="742" font-family="Source Sans 3,Arial,sans-serif" font-size="31" fill="#4f6072" text-anchor="middle">0 ≤ (Y − Ŷ)/Y ≤ 0.000196034</text>
+<text x="870" y="625" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="32" fill="#15263b" text-anchor="middle">F(s2)</text>
+<text x="600" y="690" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="37" fill="#15263b" text-anchor="middle">Ŷ = A1 F(s1) + A2 F(s2)</text>
+<text x="600" y="742" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="31" fill="#4f6072" text-anchor="middle">0 ≤ (Y − Ŷ)/Y ≤ 0.000196034</text>
 </svg>

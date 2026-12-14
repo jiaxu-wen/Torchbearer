@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img"><title>Identical twist spectra, different orbital response</title><rect width="1200" height="800" fill="#f4f6f7"/>
-<text x="600" y="88" font-family="Source Sans 3,Arial,sans-serif" font-size="38" fill="#15263b" text-anchor="middle">Same twist spectrum · different orbital area</text>
+<text x="600" y="88" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="38" fill="#15263b" text-anchor="middle">Same twist spectrum · different orbital area</text>
 <circle cx="310" cy="330" r="95" fill="none" stroke="#c77c55" stroke-width="7"/>
 <circle cx="405.0" cy="330.0" r="7" fill="#c77c55" stroke="#c77c55" stroke-width="3"/>
 <circle cx="377.175144212722" cy="397.175144212722" r="7" fill="#c77c55" stroke="#c77c55" stroke-width="3"/>
@@ -19,8 +19,8 @@
 <circle cx="310.0" cy="195.64971157455597" r="7" fill="#d5dfe4" stroke="#d5dfe4" stroke-width="3"/>
 <circle cx="405.0" cy="234.99999999999997" r="7" fill="#d5dfe4" stroke="#d5dfe4" stroke-width="3"/>
 <circle cx="310" cy="330" r="18" fill="#7f95a5" stroke="#7f95a5" stroke-width="3"/>
-<text x="310" y="540" font-family="Source Sans 3,Arial,sans-serif" font-size="33" fill="#15263b" text-anchor="middle">m/J = 1/2</text>
-<text x="310" y="593" font-family="Source Sans 3,Arial,sans-serif" font-size="36" fill="#c77c55" text-anchor="middle">Kh → 3J/4</text>
+<text x="310" y="540" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="33" fill="#15263b" text-anchor="middle">m/J = 1/2</text>
+<text x="310" y="593" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="36" fill="#c77c55" text-anchor="middle">Kh → 3J/4</text>
 <circle cx="890" cy="330" r="95" fill="none" stroke="#d5dfe4" stroke-width="3"/>
 <circle cx="985.0" cy="330.0" r="7" fill="#d5dfe4" stroke="#d5dfe4" stroke-width="3"/>
 <circle cx="957.175144212722" cy="397.175144212722" r="7" fill="#d5dfe4" stroke="#d5dfe4" stroke-width="3"/>
@@ -40,9 +40,9 @@
 <circle cx="890.0" cy="195.64971157455597" r="7" fill="#719f99" stroke="#719f99" stroke-width="3"/>
 <circle cx="985.0" cy="234.99999999999997" r="7" fill="#719f99" stroke="#719f99" stroke-width="3"/>
 <circle cx="890" cy="330" r="18" fill="#7f95a5" stroke="#7f95a5" stroke-width="3"/>
-<text x="890" y="540" font-family="Source Sans 3,Arial,sans-serif" font-size="33" fill="#15263b" text-anchor="middle">m/J = 1</text>
-<text x="890" y="593" font-family="Source Sans 3,Arial,sans-serif" font-size="36" fill="#719f99" text-anchor="middle">Kh → 0</text>
+<text x="890" y="540" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="33" fill="#15263b" text-anchor="middle">m/J = 1</text>
+<text x="890" y="593" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="36" fill="#719f99" text-anchor="middle">Kh → 0</text>
 <line x1="600" y1="180" x2="600" y2="610" stroke="#d5dfe4" stroke-width="2"/>
-<text x="600" y="687" font-family="Source Sans 3,Arial,sans-serif" font-size="34" fill="#15263b" text-anchor="middle">Common twist stiffness: Dtw = J at half filling</text>
-<text x="600" y="738" font-family="Source Sans 3,Arial,sans-serif" font-size="28" fill="#4f6072" text-anchor="middle">The transverse magnetic probe resolves the orbital geometry.</text>
+<text x="600" y="687" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="34" fill="#15263b" text-anchor="middle">Common twist stiffness: Dtw = J at half filling</text>
+<text x="600" y="738" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#4f6072" text-anchor="middle">The transverse magnetic probe resolves the orbital geometry.</text>
 </svg>

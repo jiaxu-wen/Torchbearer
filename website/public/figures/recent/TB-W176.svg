@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc"><title id="title">The spatial cost of passive quantum storage</title><desc id="desc">Fixed temperature • bounded local terms • all X, Y, Z thermal jumps</desc>
 <rect width="1200" height="800" fill="#f4f6f7"/>
-<text x="60" y="68" font-family="DejaVu Sans,Arial,sans-serif" font-size="36" fill="#15263b" text-anchor="start" font-weight="600" opacity="1">The spatial cost of passive quantum storage</text>
-<text x="60" y="113" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#7f95a5" text-anchor="start" font-weight="400" opacity="1">Fixed temperature • bounded local terms • all X, Y, Z thermal jumps</text>
+<text x="60" y="68" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="36" fill="#15263b" text-anchor="start" font-weight="600" opacity="1">The spatial cost of passive quantum storage</text>
+<text x="60" y="113" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#7f95a5" text-anchor="start" font-weight="400" opacity="1">Fixed temperature • bounded local terms • all X, Y, Z thermal jumps</text>
 <rect x="60" y="164" width="510" height="460" rx="16" fill="#ffffff" stroke="none" stroke-width="2" opacity="1"/>
 <rect x="600" y="164" width="540" height="460" rx="16" fill="#ffffff" stroke="none" stroke-width="2" opacity="1"/>
 <line x1="150.0" y1="294" x2="150.0" y2="524" stroke="#7f95a5" stroke-width="2" stroke-linecap="round" opacity="1"/>
@@ -63,13 +63,13 @@
 <path d="M871.6666666666666 409.0 L891.6666666666666 389.0 L911.6666666666666 409.0 L891.6666666666666 429.0 Z" stroke="#719f99" stroke-width="4" fill="#e4efed" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
 <line x1="870.6666666666666" y1="485.66666666666663" x2="912.6666666666666" y2="485.66666666666663" stroke="#c77c55" stroke-width="3" stroke-linecap="round" opacity="1"/>
 <path d="M777 297 H928 V445 H777 Z" stroke="#719f99" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6" opacity="1"/>
-<text x="315" y="212" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="600" opacity="1">Fixed periodic check pattern</text>
-<text x="870" y="212" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="600" opacity="1">New checks across scales</text>
-<text x="315" y="566" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">Coupling strengths may vary.</text>
-<text x="870" y="566" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#719f99" text-anchor="middle" font-weight="400" opacity="1">Added-check energy W</text>
-<text x="315" y="608" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">Bounded k: T_mem = O(1)</text>
-<text x="870" y="608" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">Superpolynomial storage</text>
+<text x="315" y="212" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="middle" font-weight="600" opacity="1">Fixed periodic check pattern</text>
+<text x="870" y="212" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="middle" font-weight="600" opacity="1">New checks across scales</text>
+<text x="315" y="566" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">Coupling strengths may vary.</text>
+<text x="870" y="566" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="29" fill="#719f99" text-anchor="middle" font-weight="400" opacity="1">Added-check energy W</text>
+<text x="315" y="608" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="29" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">Bounded k: T_mem = O(1)</text>
+<text x="870" y="608" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="29" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">Superpolynomial storage</text>
 <rect x="60" y="660" width="1080" height="102" rx="18" fill="#ffffff" stroke="none" stroke-width="2" opacity="1"/>
-<text x="600" y="704" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">Thermal logical write → XYZ bath → optimal Bell recovery</text>
-<text x="600" y="743" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">Superpolynomial lifetime requires W / log L → ∞.</text>
+<text x="600" y="704" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">Thermal logical write → XYZ bath → optimal Bell recovery</text>
+<text x="600" y="743" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">Superpolynomial lifetime requires W / log L → ∞.</text>
 </svg>

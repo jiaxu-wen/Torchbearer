@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+<title id="title">Kinetic bounds on acoustic gain from optical pumping</title>
+<desc id="desc">Delayed strain response transfers work into the acoustic field: G_L(ω_L) ≥ G_* &gt; 0</desc>
+<defs>
+  <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#15263b"/>
+  </marker>
+  <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#3d7a74"/>
+  </marker>
+  <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#a85730"/>
+  </marker>
+  <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#7f95a5"/>
+  </marker>
+</defs>
+<rect width="1200" height="800" fill="#f4f6f7"/>
+<text x="60" y="68" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="33" font-weight="650" fill="#15263b">Kinetic bounds on acoustic gain from optical pumping</text>
+<text x="60" y="108" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="24" font-weight="400" fill="#4f6072">Delayed strain response transfers work into the acoustic field: G_L(ω_L) ≥ G_* &gt; 0</text>
+<rect x="60" y="145" width="1080" height="520" rx="14" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
+<rect x="115" y="210" width="320" height="390" rx="12" fill="#fdf6f2" stroke="#a85730" stroke-width="2.5"/>
+<text x="275" y="255" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="24" font-weight="650" fill="#15263b" text-anchor="middle" >Optically pumped center</text>
+<line x1="175" y1="510" x2="375" y2="510" stroke="#15263b" stroke-width="4"/>
+<line x1="175" y1="330" x2="375" y2="330" stroke="#15263b" stroke-width="4"/>
+<line x1="230" y1="505" x2="230" y2="340" stroke="#a85730" stroke-width="3.5" marker-end="url(#arr-orange)"/>
+<line x1="320" y1="335" x2="320" y2="500" stroke="#3d7a74" stroke-width="3.5" marker-end="url(#arr-teal)"/>
+<text x="200" y="425" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="19" font-weight="600" fill="#a85730" text-anchor="end" >Pump</text>
+<text x="345" y="425" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="19" font-weight="600" fill="#3d7a74" text-anchor="start" >Relax</text>
+<path d="M 490.0,390.0 L 492.5,393.5 L 495.0,396.9 L 497.5,400.0 L 500.0,402.7 L 502.5,405.0 L 505.0,406.6 L 507.5,407.7 L 510.0,408.0 L 512.5,407.7 L 515.0,406.6 L 517.5,405.0 L 520.0,402.7 L 522.5,400.0 L 525.0,396.9 L 527.5,393.5 L 530.0,390.0 L 532.5,386.5 L 535.0,383.1 L 537.5,380.0 L 540.0,377.3 L 542.5,375.0 L 545.0,373.4 L 547.5,372.3 L 550.0,372.0 L 552.5,372.3 L 555.0,373.4 L 557.5,375.0 L 560.0,377.3 L 562.5,380.0 L 565.0,383.1 L 567.5,386.5 L 570.0,390.0 L 572.5,393.5 L 575.0,396.9 L 577.5,400.0 L 580.0,402.7 L 582.5,405.0 L 585.0,406.6 L 587.5,407.7 L 590.0,408.0 L 592.5,407.7 L 595.0,406.6 L 597.5,405.0 L 600.0,402.7 L 602.5,400.0 L 605.0,396.9 L 607.5,393.5 L 610.0,390.0 L 612.5,386.5 L 615.0,383.1 L 617.5,380.0 L 620.0,377.3 L 622.5,375.0 L 625.0,373.4 L 627.5,372.3 L 630.0,372.0 L 632.5,372.3 L 635.0,373.4 L 637.5,375.0 L 640.0,377.3 L 642.5,380.0 L 645.0,383.1 L 647.5,386.5 L 650.0,390.0 L 652.5,393.5 L 655.0,396.9 L 657.5,400.0 L 660.0,402.7 L 662.5,405.0 L 665.0,406.6 L 667.5,407.7 L 670.0,408.0 L 672.5,407.7 L 675.0,406.6 L 677.5,405.0 L 680.0,402.7 L 682.5,400.0 L 685.0,396.9 L 687.5,393.5 L 690.0,390.0" fill="none" stroke="#7f95a5" stroke-width="3.5"/>
+<path d="M 690.0,390.0 L 694.6,407.3 L 699.2,422.9 L 703.9,435.3 L 708.5,443.3 L 713.1,446.0 L 717.8,443.3 L 722.4,435.3 L 727.0,422.9 L 731.6,407.3 L 736.2,390.0 L 740.9,372.7 L 745.5,357.1 L 750.1,344.7 L 754.8,336.7 L 759.4,334.0 L 764.0,336.7 L 768.6,344.7 L 773.2,357.1 L 777.9,372.7 L 782.5,390.0 L 787.1,407.3 L 791.8,422.9 L 796.4,435.3 L 801.0,443.3 L 805.6,446.0 L 810.2,443.3 L 814.9,435.3 L 819.5,422.9 L 824.1,407.3 L 828.8,390.0 L 833.4,372.7 L 838.0,357.1 L 842.6,344.7 L 847.2,336.7 L 851.9,334.0 L 856.5,336.7 L 861.1,344.7 L 865.8,357.1 L 870.4,372.7 L 875.0,390.0 L 879.6,407.3 L 884.2,422.9 L 888.9,435.3 L 893.5,443.3 L 898.1,446.0 L 902.8,443.3 L 907.4,435.3 L 912.0,422.9 L 916.6,407.3 L 921.2,390.0 L 925.9,372.7 L 930.5,357.1 L 935.1,344.7 L 939.8,336.7 L 944.4,334.0 L 949.0,336.7 L 953.6,344.7 L 958.2,357.1 L 962.9,372.7 L 967.5,390.0 L 972.1,407.3 L 976.8,422.9 L 981.4,435.3 L 986.0,443.3 L 990.6,446.0 L 995.2,443.3 L 999.9,435.3 L 1004.5,422.9 L 1009.1,407.3 L 1013.8,390.0 L 1018.4,372.7 L 1023.0,357.1 L 1027.6,344.7 L 1032.2,336.7 L 1036.9,334.0 L 1041.5,336.7 L 1046.1,344.7 L 1050.8,357.1 L 1055.4,372.7 L 1060.0,390.0" fill="none" stroke="#3d7a74" stroke-width="4.5" marker-end="url(#arr-teal)"/>
+<text x="780" y="260" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="25" font-weight="650" fill="#3d7a74" text-anchor="middle" >Acoustic field amplification</text>
+<text x="780" y="555" font-family='"STIX Two Text Variable", Georgia, serif' font-size="24" font-weight="650" fill="#204e99" text-anchor="middle" >G_L(ω_L) = −ω_L Im χ_L(iω_L) ≥ G_* &gt; 0</text>
+<rect x="60" y="690" width="1080" height="72" rx="12" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
+<text x="600" y="734" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="23" font-weight="400" fill="#15263b" text-anchor="middle" >Nonequilibrium occupations guarantee a positive lower bound on high-frequency acoustic gain.</text>
+</svg>

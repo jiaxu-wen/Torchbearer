@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800"><defs><marker id="ar" markerWidth="11" markerHeight="11" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 Z" fill="#15263b"/></marker></defs><rect width="1200" height="800" fill="#f7f9fa"/>
-<text x="58" y="65" font-family="DejaVu Sans,Arial,sans-serif" font-size="34" font-weight="600" text-anchor="start" fill="#15263b">Cross-mode correlations restore the heat-current scale</text>
-<text x="60" y="108" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="start" fill="#7f95a5">The leading dephasing logarithms cancel in the total current</text>
+<text x="58" y="65" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="34" font-weight="600" text-anchor="start" fill="#15263b">Cross-mode correlations restore the heat-current scale</text>
+<text x="60" y="108" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" font-weight="400" text-anchor="start" fill="#7f95a5">The leading dephasing logarithms cancel in the total current</text>
 <line x1="60" y1="132" x2="1140" y2="132" stroke="#e6ecef" stroke-width="2"/>
 <path d="M120.00,270.00 L122.12,277.07 L124.25,280.00 L126.38,277.07 L128.50,270.00 L130.62,262.93 L132.75,260.00 L134.88,262.93 L137.00,270.00 L139.12,277.07 L141.25,280.00 L143.38,277.07 L145.50,270.00 L147.62,262.93 L149.75,260.00 L151.88,262.93 L154.00,270.00 L156.12,277.07 L158.25,280.00 L160.38,277.07 L162.50,270.00 L164.62,262.93 L166.75,260.00 L168.88,262.93 L171.00,270.00 L173.12,277.07 L175.25,280.00 L177.38,277.07 L179.50,270.00 L181.62,262.93 L183.75,260.00 L185.88,262.93 L188.00,270.00 L190.12,277.07 L192.25,280.00 L194.38,277.07 L196.50,270.00 L198.62,262.93 L200.75,260.00 L202.88,262.93 L205.00,270.00" stroke="#7f95a5" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="100" cy="270" r="23" fill="#719f99" stroke="none" stroke-width="3"/>
@@ -19,15 +19,15 @@
 <path d="M995.00,270.00 L997.12,277.07 L999.25,280.00 L1001.38,277.07 L1003.50,270.00 L1005.62,262.93 L1007.75,260.00 L1009.88,262.93 L1012.00,270.00 L1014.12,277.07 L1016.25,280.00 L1018.38,277.07 L1020.50,270.00 L1022.62,262.93 L1024.75,260.00 L1026.88,262.93 L1029.00,270.00 L1031.12,277.07 L1033.25,280.00 L1035.38,277.07 L1037.50,270.00 L1039.62,262.93 L1041.75,260.00 L1043.88,262.93 L1046.00,270.00 L1048.12,277.07 L1050.25,280.00 L1052.38,277.07 L1054.50,270.00 L1056.62,262.93 L1058.75,260.00 L1060.88,262.93 L1063.00,270.00 L1065.12,277.07 L1067.25,280.00 L1069.38,277.07 L1071.50,270.00 L1073.62,262.93 L1075.75,260.00 L1077.88,262.93 L1080.00,270.00" stroke="#7f95a5" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="975" cy="270" r="23" fill="#c77c55" stroke="none" stroke-width="3"/>
 <circle cx="1100" cy="270" r="23" fill="#719f99" stroke="none" stroke-width="3"/>
-<text x="600" y="350" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" font-weight="400" text-anchor="middle" fill="#15263b">Anharmonic unpinned chain with a weak energy grating</text>
-<text x="150" y="445" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" font-weight="400" text-anchor="start" fill="#c77c55">Same-mode contribution</text>
-<text x="150" y="500" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" font-weight="400" text-anchor="start" fill="#c77c55">− A g²t log t</text>
-<text x="600" y="500" font-family="DejaVu Sans,Arial,sans-serif" font-size="42" font-weight="400" text-anchor="middle" fill="#15263b">+</text>
-<text x="740" y="445" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" font-weight="400" text-anchor="start" fill="#719f99">Distinct-mode contribution</text>
-<text x="740" y="500" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" font-weight="400" text-anchor="start" fill="#719f99">+ A g²t log t</text>
+<text x="600" y="350" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" font-weight="400" text-anchor="middle" fill="#15263b">Anharmonic unpinned chain with a weak energy grating</text>
+<text x="150" y="445" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" font-weight="400" text-anchor="start" fill="#c77c55">Same-mode contribution</text>
+<text x="150" y="500" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" font-weight="400" text-anchor="start" fill="#c77c55">− A g²t log t</text>
+<text x="600" y="500" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="42" font-weight="400" text-anchor="middle" fill="#15263b">+</text>
+<text x="740" y="445" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" font-weight="400" text-anchor="start" fill="#719f99">Distinct-mode contribution</text>
+<text x="740" y="500" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" font-weight="400" text-anchor="start" fill="#719f99">+ A g²t log t</text>
 <line x1="300" y1="555" x2="900" y2="555" stroke="#7f95a5" stroke-width="3"/>
-<text x="600" y="610" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="middle" fill="#15263b">leading logarithm cancels</text>
+<text x="600" y="610" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="32" font-weight="400" text-anchor="middle" fill="#15263b">leading logarithm cancels</text>
 <line x1="60" y1="662" x2="1140" y2="662" stroke="#e6ecef" stroke-width="2"/>
-<text x="600" y="712" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="middle" fill="#15263b">Total current covariance:  1/2 − 0.833452… g²t + o(g²t)</text>
-<text x="600" y="757" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="middle" fill="#15263b">A = 12 / π² in the controlled microscopic time window</text>
+<text x="600" y="712" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="32" font-weight="400" text-anchor="middle" fill="#15263b">Total current covariance:  1/2 − 0.833452… g²t + o(g²t)</text>
+<text x="600" y="757" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="32" font-weight="400" text-anchor="middle" fill="#15263b">A = 12 / π² in the controlled microscopic time window</text>
 </svg>

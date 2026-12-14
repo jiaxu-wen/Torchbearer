@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc"><title id="title">Count spins in blocks that satisfy both tests</title><desc id="desc">A joint participation witness combines block size with spatial diameter</desc>
 <defs><marker id="a0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#15263b"/></marker><marker id="a1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#7f95a5"/></marker><marker id="a2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#719f99"/></marker><marker id="a3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#c77c55"/></marker></defs>
 <rect x="0.00" y="0.00" width="1200.00" height="800.00" rx="0" fill="#f4f6f7" stroke="none" stroke-width="2" opacity="1"/>
-<text x="60.00" y="69.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="36" fill="#15263b" text-anchor="start" font-weight="600">Count spins in blocks that satisfy both tests</text>
-<text x="60.00" y="114.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#7f95a5" text-anchor="start" font-weight="400">A joint participation witness combines block size with spatial diameter</text>
+<text x="60.00" y="69.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="36" fill="#15263b" text-anchor="start" font-weight="600">Count spins in blocks that satisfy both tests</text>
+<text x="60.00" y="114.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#7f95a5" text-anchor="start" font-weight="400">A joint participation witness combines block size with spatial diameter</text>
 <rect x="60.00" y="170.00" width="350.00" height="420.00" rx="18" fill="#ffffff" stroke="none" stroke-width="2" opacity="1"/>
 <rect x="425.00" y="170.00" width="350.00" height="420.00" rx="18" fill="#ffffff" stroke="none" stroke-width="2" opacity="1"/>
 <rect x="790.00" y="170.00" width="350.00" height="420.00" rx="18" fill="#ffffff" stroke="none" stroke-width="2" opacity="1"/>
-<text x="235.00" y="225.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="middle" font-weight="400">Many, compact</text>
-<text x="600.00" y="225.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="middle" font-weight="400">Few, distant</text>
-<text x="965.00" y="225.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="middle" font-weight="400">Many, extended</text>
+<text x="235.00" y="225.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="29" fill="#15263b" text-anchor="middle" font-weight="400">Many, compact</text>
+<text x="600.00" y="225.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="29" fill="#15263b" text-anchor="middle" font-weight="400">Few, distant</text>
+<text x="965.00" y="225.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="29" fill="#15263b" text-anchor="middle" font-weight="400">Many, extended</text>
 <circle cx="292.00" cy="370.00" r="15.00" fill="#7f95a5" stroke="none" stroke-width="2"/>
 <line x1="235.00" y1="370.00" x2="292.00" y2="370.00" stroke="#dce4e8" stroke-width="3" stroke-linecap="round"/>
 <circle cx="263.50" cy="419.36" r="15.00" fill="#7f95a5" stroke="none" stroke-width="2"/>
@@ -32,13 +32,13 @@
 <circle cx="1009.00" cy="370.00" r="16.00" fill="#719f99" stroke="#7f95a5" stroke-width="2"/>
 <circle cx="1096.00" cy="370.00" r="16.00" fill="#719f99" stroke="#7f95a5" stroke-width="2"/>
 <path d="M 820,420 L 820,455 L 1112,455 L 1112,420" fill="none" stroke="#719f99" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="235.00" y="510.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400">Large block</text>
-<text x="235.00" y="550.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400">Small diameter</text>
-<text x="600.00" y="510.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400">Wide separation</text>
-<text x="600.00" y="550.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400">Two-spin block</text>
-<text x="965.00" y="510.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#719f99" text-anchor="middle" font-weight="400">Four or more spins</text>
-<text x="965.00" y="550.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#719f99" text-anchor="middle" font-weight="400">Span ≥ 11.76 Å</text>
+<text x="235.00" y="510.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="middle" font-weight="400">Large block</text>
+<text x="235.00" y="550.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="middle" font-weight="400">Small diameter</text>
+<text x="600.00" y="510.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="middle" font-weight="400">Wide separation</text>
+<text x="600.00" y="550.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="middle" font-weight="400">Two-spin block</text>
+<text x="965.00" y="510.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#719f99" text-anchor="middle" font-weight="400">Four or more spins</text>
+<text x="965.00" y="550.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#719f99" text-anchor="middle" font-weight="400">Span ≥ 11.76 Å</text>
 <line x1="60.00" y1="648.00" x2="1140.00" y2="648.00" stroke="#dce4e8" stroke-width="2" stroke-linecap="round"/>
-<text x="600.00" y="701.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="34" fill="#15263b" text-anchor="middle" font-weight="500">At least 7.93% participation under the stated calibration</text>
-<text x="600.00" y="747.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#7f95a5" text-anchor="middle" font-weight="400">The witness counts participating spins in qualifying blocks</text>
+<text x="600.00" y="701.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="34" fill="#15263b" text-anchor="middle" font-weight="500">At least 7.93% participation under the stated calibration</text>
+<text x="600.00" y="747.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#7f95a5" text-anchor="middle" font-weight="400">The witness counts participating spins in qualifying blocks</text>
 </svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+<title id="title">Reading a fusion qubit via bond cross spectra</title>
+<desc id="desc">Four pinned vortices form a fusion space; rank(M) = 3 recovers the full qubit</desc>
+<defs>
+  <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#15263b"/>
+  </marker>
+  <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#3d7a74"/>
+  </marker>
+  <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#a85730"/>
+  </marker>
+  <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#7f95a5"/>
+  </marker>
+</defs>
+<rect width="1200" height="800" fill="#f4f6f7"/>
+<text x="60" y="68" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="33" font-weight="650" fill="#15263b">Reading a fusion qubit via bond cross spectra</text>
+<text x="60" y="108" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="24" font-weight="400" fill="#4f6072">Four pinned vortices form a fusion space; rank(M) = 3 recovers the full qubit</text>
+<rect x="60" y="145" width="540" height="520" rx="14" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
+<rect x="630" y="145" width="510" height="520" rx="14" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
+<text x="330" y="195" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="24" font-weight="650" fill="#15263b" text-anchor="middle" >Four pinned vortices &amp; bond probes</text>
+<line x1="220" y1="305" x2="440" y2="305" stroke="#3d7a74" stroke-width="5"/>
+<line x1="220" y1="495" x2="440" y2="495" stroke="#3d7a74" stroke-width="5"/>
+<line x1="220" y1="305" x2="440" y2="495" stroke="#719f99" stroke-width="3.5" stroke-dasharray="8 6"/>
+<circle cx="220" cy="305" r="22" fill="#c77c55" stroke="#a85730" stroke-width="2.5"/>
+<circle cx="440" cy="305" r="22" fill="#c77c55" stroke="#a85730" stroke-width="2.5"/>
+<circle cx="220" cy="495" r="22" fill="#c77c55" stroke="#a85730" stroke-width="2.5"/>
+<circle cx="440" cy="495" r="22" fill="#c77c55" stroke="#a85730" stroke-width="2.5"/>
+<text x="330" y="285" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="20" font-weight="650" fill="#3d7a74" text-anchor="middle" >Bond cross spectrum</text>
+<text x="330" y="585" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="21" font-weight="400" fill="#4f6072" text-anchor="middle" >Non-local phase stored in fusion channels</text>
+<text x="885" y="195" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="24" font-weight="650" fill="#15263b" text-anchor="middle" >Full Bloch-vector reconstruction</text>
+<rect x="675" y="255" width="420" height="120" rx="12" fill="#eef6f5" stroke="#3d7a74" stroke-width="2"/>
+<text x="885" y="308" font-family='"STIX Two Text Variable", Georgia, serif' font-size="28" font-weight="650" fill="#204e99" text-anchor="middle" >δS = M r,     rank M = 3</text>
+<text x="885" y="348" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="20" font-weight="400" fill="#4f6072" text-anchor="middle" >r = (x, y, z)ᵀ on the Bloch sphere</text>
+<circle cx="885" cy="500" r="82" fill="none" stroke="#7f95a5" stroke-width="2.5"/>
+<ellipse cx="885" cy="500" rx="82" ry="26" fill="none" stroke="#7f95a5" stroke-width="1.5" stroke-dasharray="5 5"/>
+<line x1="885" y1="500" x2="940" y2="445" stroke="#a85730" stroke-width="4" marker-end="url(#arr-orange)"/>
+<rect x="60" y="690" width="1080" height="72" rx="12" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
+<text x="600" y="734" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="23" font-weight="400" fill="#15263b" text-anchor="middle" >Calibrated bond cross spectra access all three Bloch components of the Kitaev fusion qubit.</text>
+</svg>

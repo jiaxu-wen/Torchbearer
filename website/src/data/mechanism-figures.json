@@ -1,7 +1,7 @@
 {
   "TB-W001": {
-    "highlightFigure": "figures/mechanisms/TB-W001.webp",
-    "thumbnailFigure": "figures/mechanisms/TB-W001-thumb.webp",
+    "highlightFigure": "figures/mechanisms/TB-W001.svg",
+    "thumbnailFigure": "figures/mechanisms/TB-W001.svg",
     "figureWidth": 1200,
     "figureHeight": 800,
     "figureKey": [
@@ -26,8 +26,8 @@
     }
   },
   "TB-W002": {
-    "highlightFigure": "figures/mechanisms/TB-W002.webp",
-    "thumbnailFigure": "figures/mechanisms/TB-W002-thumb.webp",
+    "highlightFigure": "figures/mechanisms/TB-W002.svg",
+    "thumbnailFigure": "figures/mechanisms/TB-W002.svg",
     "figureWidth": 1200,
     "figureHeight": 800,
     "figureKey": [
@@ -52,8 +52,8 @@
     }
   },
   "TB-W003": {
-    "highlightFigure": "figures/mechanisms/TB-W003.webp",
-    "thumbnailFigure": "figures/mechanisms/TB-W003-thumb.webp",
+    "highlightFigure": "figures/mechanisms/TB-W003.svg",
+    "thumbnailFigure": "figures/mechanisms/TB-W003.svg",
     "figureWidth": 1200,
     "figureHeight": 800,
     "figureKey": [
@@ -126,8 +126,8 @@
     }
   },
   "TB-W006": {
-    "highlightFigure": "figures/mechanisms/TB-W006.webp",
-    "thumbnailFigure": "figures/mechanisms/TB-W006-thumb.webp",
+    "highlightFigure": "figures/mechanisms/TB-W006.svg",
+    "thumbnailFigure": "figures/mechanisms/TB-W006.svg",
     "figureWidth": 1200,
     "figureHeight": 800,
     "figureKey": [
@@ -152,8 +152,8 @@
     }
   },
   "TB-W007": {
-    "highlightFigure": "figures/mechanisms/TB-W007.webp",
-    "thumbnailFigure": "figures/mechanisms/TB-W007-thumb.webp",
+    "highlightFigure": "figures/mechanisms/TB-W007.svg",
+    "thumbnailFigure": "figures/mechanisms/TB-W007.svg",
     "figureWidth": 1200,
     "figureHeight": 800,
     "figureKey": [
@@ -178,8 +178,8 @@
     }
   },
   "TB-W008": {
-    "highlightFigure": "figures/mechanisms/TB-W008.webp",
-    "thumbnailFigure": "figures/mechanisms/TB-W008-thumb.webp",
+    "highlightFigure": "figures/mechanisms/TB-W008.svg",
+    "thumbnailFigure": "figures/mechanisms/TB-W008.svg",
     "figureWidth": 1200,
     "figureHeight": 800,
     "figureKey": [
@@ -204,8 +204,8 @@
     }
   },
   "TB-W009": {
-    "highlightFigure": "figures/mechanisms/TB-W009.webp",
-    "thumbnailFigure": "figures/mechanisms/TB-W009-thumb.webp",
+    "highlightFigure": "figures/mechanisms/TB-W009.svg",
+    "thumbnailFigure": "figures/mechanisms/TB-W009.svg",
     "figureWidth": 1200,
     "figureHeight": 800,
     "figureKey": [
@@ -230,8 +230,8 @@
     }
   },
   "TB-W010": {
-    "highlightFigure": "figures/mechanisms/TB-W010.webp",
-    "thumbnailFigure": "figures/mechanisms/TB-W010-thumb.webp",
+    "highlightFigure": "figures/mechanisms/TB-W010.svg",
+    "thumbnailFigure": "figures/mechanisms/TB-W010.svg",
     "figureWidth": 1200,
     "figureHeight": 800,
     "figureKey": [
@@ -256,8 +256,8 @@
     }
   },
   "TB-W011": {
-    "highlightFigure": "figures/mechanisms/TB-W011.webp",
-    "thumbnailFigure": "figures/mechanisms/TB-W011-thumb.webp",
+    "highlightFigure": "figures/mechanisms/TB-W011.svg",
+    "thumbnailFigure": "figures/mechanisms/TB-W011.svg",
     "figureWidth": 1200,
     "figureHeight": 800,
     "figureKey": [
@@ -302,8 +302,8 @@
       "figureAlt": "整形的青色弱驱动进入无源腔，激发材料中橙色中心的微小位移。",
       "figureCaption": "整形弱驱动作用于无源腔中的材料。吸收功给出经过权重选择的实频吸收积分，从而确定选定虚频处的位移响应。"
     },
-    "highlightFigure": "figures/mechanisms/TB-W012.webp",
-    "thumbnailFigure": "figures/mechanisms/TB-W012-thumb.webp",
+    "highlightFigure": "figures/mechanisms/TB-W012.svg",
+    "thumbnailFigure": "figures/mechanisms/TB-W012.svg",
     "figureWidth": 1200,
     "figureHeight": 800
   },
@@ -328,8 +328,8 @@
       "figureAlt": "振荡腔场作用于晶体中的四个候选铁性取向，旁边的四谷造型示意离散角向能量极小值。",
       "figureCaption": "动态腔环境改变铁性序的角向自由能。两条正交易轴可以等能，四个离散取向之间却仍存在有限能垒；四谷造型示意这一角向结构。"
     },
-    "highlightFigure": "figures/mechanisms/TB-W013.webp",
-    "thumbnailFigure": "figures/mechanisms/TB-W013-thumb.webp",
+    "highlightFigure": "figures/mechanisms/TB-W013.svg",
+    "thumbnailFigure": "figures/mechanisms/TB-W013.svg",
     "figureWidth": 1200,
     "figureHeight": 800
   },
@@ -354,8 +354,8 @@
       "figureAlt": "同一光学自旋传感器依次经历有限写入脉冲、等待期间的环境自旋演化和有限读出脉冲。",
       "figureCaption": "同一传感器依次经历写入、等待和读出。有限感测窗口之间，环境仍继续演化；组合不同采集的信号，可以提取指定共同等待条件下的响应。"
     },
-    "highlightFigure": "figures/mechanisms/TB-W016.webp",
-    "thumbnailFigure": "figures/mechanisms/TB-W016-thumb.webp",
+    "highlightFigure": "figures/mechanisms/TB-W016.svg",
+    "thumbnailFigure": "figures/mechanisms/TB-W016.svg",
     "figureWidth": 1200,
     "figureHeight": 800
   },
@@ -380,8 +380,8 @@
       "figureAlt": "共同输入分成两路，进入两个示意参量谐振器，产生不同的输出波包响应。",
       "figureCaption": "两个参量传感器共享相位参考，却对共同失谐具有不同响应。联合读出利用这一区别区分失谐与共享相位，从而恢复模型中的灵敏度增益。"
     },
-    "highlightFigure": "figures/mechanisms/TB-W017.webp",
-    "thumbnailFigure": "figures/mechanisms/TB-W017-thumb.webp",
+    "highlightFigure": "figures/mechanisms/TB-W017.svg",
+    "thumbnailFigure": "figures/mechanisms/TB-W017.svg",
     "figureWidth": 1200,
     "figureHeight": 800
   },
@@ -458,8 +458,8 @@
       "figureAlt": "投影能带与参考平面相交形成橙色闭合轮廓；完整模型中的远能带耦合移除了该交线，两个绕转造型仍保持一致。",
       "figureCaption": "定性能带造型对比同一超导态的投影描述与完整描述。远能带耦合移动低能谱并可消除零能轮廓，相同的绕转造型表示配对总绕数保持不变。"
     },
-    "highlightFigure": "figures/mechanisms/TB-W020.webp",
-    "thumbnailFigure": "figures/mechanisms/TB-W020-thumb.webp",
+    "highlightFigure": "figures/mechanisms/TB-W020.svg",
+    "thumbnailFigure": "figures/mechanisms/TB-W020.svg",
     "figureWidth": 1200,
     "figureHeight": 800
   },
@@ -510,8 +510,8 @@
       "figureAlt": "波包沿每胞双轨道的链传播并展宽，两端橙色区域表示等宽的收发控制端口。",
       "figureCaption": "橙色端区表示发送者和接收者控制的晶胞。展宽的波包覆盖多个接收晶胞；原胞内部轨道与模式匹配决定所需端口宽度随传输距离增长的规律。"
     },
-    "highlightFigure": "figures/mechanisms/TB-W022.webp",
-    "thumbnailFigure": "figures/mechanisms/TB-W022-thumb.webp",
+    "highlightFigure": "figures/mechanisms/TB-W022.svg",
+    "thumbnailFigure": "figures/mechanisms/TB-W022.svg",
     "figureWidth": 1200,
     "figureHeight": 800
   },
@@ -562,8 +562,8 @@
       "figureAlt": "两个反向奈尔畴在直线畴壁相接，壁上的两条青色通道反向传播，并承载橙色规范荷波包。",
       "figureCaption": "反转奈尔磁畴不改变体拓扑分类，却改变规范荷的局部环境。对指定的畴壁取向，平移对称性使两个谷投影到不同沿壁动量，禁止反向通道通过双线性耦合混合。"
     },
-    "highlightFigure": "figures/mechanisms/TB-W024.webp",
-    "thumbnailFigure": "figures/mechanisms/TB-W024-thumb.webp",
+    "highlightFigure": "figures/mechanisms/TB-W024.svg",
+    "thumbnailFigure": "figures/mechanisms/TB-W024.svg",
     "figureWidth": 1200,
     "figureHeight": 800
   },
@@ -590,8 +590,8 @@
     }
   },
   "TB-W026": {
-    "highlightFigure": "figures/mechanisms/TB-W026.webp",
-    "thumbnailFigure": "figures/mechanisms/TB-W026-thumb.webp",
+    "highlightFigure": "figures/mechanisms/TB-W026.svg",
+    "thumbnailFigure": "figures/mechanisms/TB-W026.svg",
     "figureWidth": 1200,
     "figureHeight": 800,
     "figureKey": [
@@ -612,8 +612,8 @@
     }
   },
   "TB-W027": {
-    "highlightFigure": "figures/mechanisms/TB-W027.webp",
-    "thumbnailFigure": "figures/mechanisms/TB-W027-thumb.webp",
+    "highlightFigure": "figures/mechanisms/TB-W027.svg",
+    "thumbnailFigure": "figures/mechanisms/TB-W027.svg",
     "figureWidth": 1200,
     "figureHeight": 800,
     "figureKey": [
@@ -634,8 +634,8 @@
     }
   },
   "TB-W029": {
-    "highlightFigure": "figures/mechanisms/TB-W029.webp",
-    "thumbnailFigure": "figures/mechanisms/TB-W029-thumb.webp",
+    "highlightFigure": "figures/mechanisms/TB-W029.svg",
+    "thumbnailFigure": "figures/mechanisms/TB-W029.svg",
     "figureWidth": 1200,
     "figureHeight": 800,
     "figureKey": [
@@ -656,8 +656,8 @@
     }
   },
   "TB-W031": {
-    "highlightFigure": "figures/mechanisms/TB-W031.webp",
-    "thumbnailFigure": "figures/mechanisms/TB-W031-thumb.webp",
+    "highlightFigure": "figures/mechanisms/TB-W031.svg",
+    "thumbnailFigure": "figures/mechanisms/TB-W031.svg",
     "figureWidth": 1200,
     "figureHeight": 800,
     "figureKey": [
@@ -682,8 +682,8 @@
     }
   },
   "TB-W032": {
-    "highlightFigure": "figures/mechanisms/TB-W032.webp",
-    "thumbnailFigure": "figures/mechanisms/TB-W032-thumb.webp",
+    "highlightFigure": "figures/mechanisms/TB-W032.svg",
+    "thumbnailFigure": "figures/mechanisms/TB-W032.svg",
     "figureWidth": 1200,
     "figureHeight": 800,
     "figureKey": [
@@ -730,8 +730,8 @@
     }
   },
   "TB-W034": {
-    "highlightFigure": "figures/mechanisms/TB-W034.webp",
-    "thumbnailFigure": "figures/mechanisms/TB-W034-thumb.webp",
+    "highlightFigure": "figures/mechanisms/TB-W034.svg",
+    "thumbnailFigure": "figures/mechanisms/TB-W034.svg",
     "figureWidth": 1200,
     "figureHeight": 800,
     "figureKey": [
@@ -752,8 +752,8 @@
     }
   },
   "TB-W100": {
-    "highlightFigure": "figures/mechanisms/TB-W100.webp",
-    "thumbnailFigure": "figures/mechanisms/TB-W100-thumb.webp",
+    "highlightFigure": "figures/mechanisms/TB-W100.svg",
+    "thumbnailFigure": "figures/mechanisms/TB-W100.svg",
     "figureWidth": 1200,
     "figureHeight": 800,
     "figureKey": [
@@ -774,8 +774,8 @@
     }
   },
   "TB-W102": {
-    "highlightFigure": "figures/mechanisms/TB-W102.webp",
-    "thumbnailFigure": "figures/mechanisms/TB-W102-thumb.webp",
+    "highlightFigure": "figures/mechanisms/TB-W102.svg",
+    "thumbnailFigure": "figures/mechanisms/TB-W102.svg",
     "figureWidth": 1200,
     "figureHeight": 800,
     "figureKey": [
@@ -800,8 +800,8 @@
     }
   },
   "TB-W103": {
-    "highlightFigure": "figures/mechanisms/TB-W103.webp",
-    "thumbnailFigure": "figures/mechanisms/TB-W103-thumb.webp",
+    "highlightFigure": "figures/mechanisms/TB-W103.svg",
+    "thumbnailFigure": "figures/mechanisms/TB-W103.svg",
     "figureWidth": 1200,
     "figureHeight": 800,
     "figureKey": [
@@ -838,8 +838,8 @@
       "figureAlt": "晶体中的极性位移与声学波相互耦合，右侧两种读出通道中，一种通道的干涉贡献逐渐抵消。",
       "figureCaption": "晶体中的极性位移与声学坐标相互耦合。静态和动态挠曲电耦合的干涉可使一个模在交叉响应中消失，而在同一坐标的激发与读出中仍然可见；比较不同通道即可区分这两种情况。"
     },
-    "highlightFigure": "figures/mechanisms/TB-W104.webp",
-    "thumbnailFigure": "figures/mechanisms/TB-W104-thumb.webp",
+    "highlightFigure": "figures/mechanisms/TB-W104.svg",
+    "thumbnailFigure": "figures/mechanisms/TB-W104.svg",
     "figureWidth": 1200,
     "figureHeight": 800
   },
@@ -864,8 +864,8 @@
       "figureAlt": "两种动量踢动顺序沿闭合回路的不同两边传播，包围局域几何响应区域，并在同一光学通道汇合。",
       "figureCaption": "交换两次相干声子踢动的先后顺序，可在激子动量空间形成闭合回路。共同明亮发射通道中的干涉给出回路相位；局域隆起表示暗选择定则附近集中的几何响应。"
     },
-    "highlightFigure": "figures/mechanisms/TB-W105.webp",
-    "thumbnailFigure": "figures/mechanisms/TB-W105-thumb.webp",
+    "highlightFigure": "figures/mechanisms/TB-W105.svg",
+    "thumbnailFigure": "figures/mechanisms/TB-W105.svg",
     "figureWidth": 1200,
     "figureHeight": 800
   },
@@ -886,8 +886,8 @@
       "figureAlt": "相同手性的光驱动两个石英振动示意结构，其中橙色离子轨道的旋转方向相反。",
       "figureCaption": "两组结构表示同一晶体取向下的 E4 和 E6 声子模。入射光的螺旋度保持不变，离子转动的方向却相反；图中轨道用于表示旋转手性，具体形状为示意。"
     },
-    "highlightFigure": "figures/mechanisms/TB-W106.webp",
-    "thumbnailFigure": "figures/mechanisms/TB-W106-thumb.webp",
+    "highlightFigure": "figures/mechanisms/TB-W106.svg",
+    "thumbnailFigure": "figures/mechanisms/TB-W106.svg",
     "figureWidth": 1200,
     "figureHeight": 800
   },
@@ -908,8 +908,8 @@
       "figureAlt": "相反的铁电极化在青色畴壁处相遇，共同振动驱动使畴壁发生内部形变。",
       "figureCaption": "均匀振动驱动作用于两侧极化相反的畴及其中间的畴壁。当驱动后两侧体能量密度相等时，平移压力为零，畴壁仍可出现明显的内部形变。"
     },
-    "highlightFigure": "figures/mechanisms/TB-W107.webp",
-    "thumbnailFigure": "figures/mechanisms/TB-W107-thumb.webp",
+    "highlightFigure": "figures/mechanisms/TB-W107.svg",
+    "thumbnailFigure": "figures/mechanisms/TB-W107.svg",
     "figureWidth": 1200,
     "figureHeight": 800
   },
@@ -930,8 +930,8 @@
       "figureAlt": "光学发射体位于弛豫环境中，同一循环轨道上分离的控制与响应标记表示环境的时间滞后。",
       "figureCaption": "循环轨道上错开的标记表示环境响应相对于周期控制的滞后。这种延迟会贡献于整周期积累的光子计数，即使稳态发光一致，也可改变几何额外计数的符号。"
     },
-    "highlightFigure": "figures/mechanisms/TB-W109.webp",
-    "thumbnailFigure": "figures/mechanisms/TB-W109-thumb.webp",
+    "highlightFigure": "figures/mechanisms/TB-W109.svg",
+    "thumbnailFigure": "figures/mechanisms/TB-W109.svg",
     "figureWidth": 1200,
     "figureHeight": 800
   },
@@ -956,8 +956,8 @@
       "figureAlt": "激子源发出的光通过两路并行无源滤波腔，再进入两个偏振分辨光子计数器。",
       "figureCaption": "发射光经过两个无源滤波腔后进行偏振分辨计数。调节滤波频率与线宽，可在指定计数观测量中平衡源与接收器的延迟，压低有限驱动速度的领先阶修正，并保留几何信号。"
     },
-    "highlightFigure": "figures/mechanisms/TB-W110.webp",
-    "thumbnailFigure": "figures/mechanisms/TB-W110-thumb.webp",
+    "highlightFigure": "figures/mechanisms/TB-W110.svg",
+    "thumbnailFigure": "figures/mechanisms/TB-W110.svg",
     "figureWidth": 1200,
     "figureHeight": 800
   },
@@ -978,8 +978,8 @@
       "figureAlt": "两个橙色发射体受到固体中共同声波的作用，并在上方产生相互重叠的光学波面。",
       "figureCaption": "两个共振发射体共同耦合于声学环境和相互重叠的辐射场。它们的空间应变响应通过同一声学频谱的不同特征，约束声子引起的布居转移以及剩余的辐射干涉。"
     },
-    "highlightFigure": "figures/mechanisms/TB-W111.webp",
-    "thumbnailFigure": "figures/mechanisms/TB-W111-thumb.webp",
+    "highlightFigure": "figures/mechanisms/TB-W111.svg",
+    "thumbnailFigure": "figures/mechanisms/TB-W111.svg",
     "figureWidth": 1200,
     "figureHeight": 800
   },
@@ -1000,8 +1000,8 @@
       "figureAlt": "具有周期极性位移图案的延展晶体穿过两块腔镜，并与一个青色腔场重叠。",
       "figureCaption": "单个腔通道耦合于延展极性有序态的涨落。它对体自由能的影响取决于同竞争相涨落协方差之差的重叠；在耦合与响应有界时，随着样品增大，单通道引起的单位体积偏置趋于零。"
     },
-    "highlightFigure": "figures/mechanisms/TB-W112.webp",
-    "thumbnailFigure": "figures/mechanisms/TB-W112-thumb.webp",
+    "highlightFigure": "figures/mechanisms/TB-W112.svg",
+    "thumbnailFigure": "figures/mechanisms/TB-W112.svg",
     "figureWidth": 1200,
     "figureHeight": 800
   },
@@ -1026,8 +1026,8 @@
       "figureAlt": "两组弹性结构的橙色力作用点相同，但一大一小两个辅助质量的位置互换。",
       "figureCaption": "两种环境保持力作用点不变，交换辅助质量的位置。在构造的谐性系统对中，这种交换保持局域频谱和静态重组数据，却重新分配不同位置间随频率变化的关联，从而影响集体转移及声增益。"
     },
-    "highlightFigure": "figures/mechanisms/TB-W113.webp",
-    "thumbnailFigure": "figures/mechanisms/TB-W113-thumb.webp",
+    "highlightFigure": "figures/mechanisms/TB-W113.svg",
+    "thumbnailFigure": "figures/mechanisms/TB-W113.svg",
     "figureWidth": 1200,
     "figureHeight": 800
   },
@@ -1052,9 +1052,29 @@
       "figureAlt": "不同可能的空间加载位置向发射中心弛豫，输出光在形状不同的时间波包中保有共同的偏振取向。",
       "figureCaption": "输入端的多个位置表示激子可能的初始加载位置。环境俘获消除空间加载的不确定性，同时进行的发射将独立量子比特传递给光子偏振；不同的包络表示准确的偏振转移可以与多个时间模式的占据并存。"
     },
-    "highlightFigure": "figures/mechanisms/TB-W115.webp",
-    "thumbnailFigure": "figures/mechanisms/TB-W115-thumb.webp",
+    "highlightFigure": "figures/mechanisms/TB-W115.svg",
+    "thumbnailFigure": "figures/mechanisms/TB-W115.svg",
     "figureWidth": 1200,
     "figureHeight": 800
+  },
+  "TB-W101": {
+    "highlightFigure": "figures/mechanisms/TB-W101.svg",
+    "thumbnailFigure": "figures/mechanisms/TB-W101.svg",
+    "figureWidth": 1200,
+    "figureHeight": 800,
+    "figureKey": [
+      {
+        "mark": "orange",
+        "label": "Optical centers"
+      },
+      {
+        "mark": "teal",
+        "label": "Correlated strain"
+      },
+      {
+        "mark": "slate",
+        "label": "Crystal host"
+      }
+    ]
   }
 }

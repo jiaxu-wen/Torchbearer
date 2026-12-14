@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc"><title id="title">Entanglement fronts set the local equilibration scale</title><desc id="desc">A Haar-qubit circuit has a sharp leading entropy profile</desc>
 <defs><marker id="a0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#15263b"/></marker><marker id="a1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#7f95a5"/></marker><marker id="a2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#719f99"/></marker><marker id="a3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#c77c55"/></marker></defs>
 <rect x="0.00" y="0.00" width="1200.00" height="800.00" rx="0" fill="#f4f6f7" stroke="none" stroke-width="2" opacity="1"/>
-<text x="60.00" y="69.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="36" fill="#15263b" text-anchor="start" font-weight="600">Entanglement fronts set the local equilibration scale</text>
-<text x="60.00" y="114.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#7f95a5" text-anchor="start" font-weight="400">A Haar-qubit circuit has a sharp leading entropy profile</text>
+<text x="60.00" y="69.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="36" fill="#15263b" text-anchor="start" font-weight="600">Entanglement fronts set the local equilibration scale</text>
+<text x="60.00" y="114.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#7f95a5" text-anchor="start" font-weight="400">A Haar-qubit circuit has a sharp leading entropy profile</text>
 <line x1="100.00" y1="220.00" x2="100.00" y2="550.00" stroke="#7f95a5" stroke-width="3" stroke-linecap="round"/>
 <line x1="186.67" y1="220.00" x2="186.67" y2="550.00" stroke="#7f95a5" stroke-width="3" stroke-linecap="round"/>
 <line x1="273.33" y1="220.00" x2="273.33" y2="550.00" stroke="#7f95a5" stroke-width="3" stroke-linecap="round"/>
@@ -32,18 +32,18 @@
 <line x1="230.00" y1="580.00" x2="490.00" y2="580.00" stroke="#15263b" stroke-width="3" stroke-linecap="round"/>
 <line x1="230.00" y1="568.00" x2="230.00" y2="592.00" stroke="#15263b" stroke-width="3" stroke-linecap="round"/>
 <line x1="490.00" y1="568.00" x2="490.00" y2="592.00" stroke="#15263b" stroke-width="3" stroke-linecap="round"/>
-<text x="360.00" y="623.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="middle" font-weight="400">Interval length L</text>
-<text x="905.00" y="220.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="middle" font-weight="400">Leading entropy S / L</text>
+<text x="360.00" y="623.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="29" fill="#15263b" text-anchor="middle" font-weight="400">Interval length L</text>
+<text x="905.00" y="220.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="29" fill="#15263b" text-anchor="middle" font-weight="400">Leading entropy S / L</text>
 <line x1="755.00" y1="540.00" x2="1110.00" y2="540.00" stroke="#15263b" stroke-width="3" stroke-linecap="round"/>
 <polygon points="1110.00,540.00 1097.00,534.00 1097.00,546.00" fill="#15263b"/>
 <line x1="755.00" y1="540.00" x2="755.00" y2="275.00" stroke="#15263b" stroke-width="3" stroke-linecap="round"/>
 <polygon points="755.00,275.00 749.00,288.00 761.00,288.00" fill="#15263b"/>
 <path d="M 755.00,540.00 L 925.00,310.00 L 1090.00,310.00" fill="none" stroke="#719f99" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
 <line x1="925.00" y1="310.00" x2="925.00" y2="540.00" stroke="#dce4e8" stroke-width="2" stroke-linecap="round" stroke-dasharray="7 7"/>
-<text x="725.00" y="320.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400">1</text>
-<text x="925.00" y="580.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400">1</text>
-<text x="945.00" y="625.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="middle" font-weight="400">2vt / L</text>
+<text x="725.00" y="320.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="middle" font-weight="400">1</text>
+<text x="925.00" y="580.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="middle" font-weight="400">1</text>
+<text x="945.00" y="625.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="29" fill="#15263b" text-anchor="middle" font-weight="400">2vt / L</text>
 <line x1="60.00" y1="648.00" x2="1140.00" y2="648.00" stroke="#dce4e8" stroke-width="2" stroke-linecap="round"/>
-<text x="600.00" y="701.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="34" fill="#15263b" text-anchor="middle" font-weight="500">S = min{L, 2vt} + o(t)</text>
-<text x="600.00" y="747.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#7f95a5" text-anchor="middle" font-weight="400">The same front separates locally mixed and distinguishable intervals</text>
+<text x="600.00" y="701.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="34" fill="#15263b" text-anchor="middle" font-weight="500">S = min{L, 2vt} + o(t)</text>
+<text x="600.00" y="747.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#7f95a5" text-anchor="middle" font-weight="400">The same front separates locally mixed and distinguishable intervals</text>
 </svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+<title id="title">Passive filtering near an exceptional point</title>
+<desc id="desc">Two filter cavities cancel O(Ω²) nonadiabatic error (a₂ = 0, a₄ ≠ 0)</desc>
+<defs>
+  <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#15263b"/>
+  </marker>
+  <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#3d7a74"/>
+  </marker>
+  <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#a85730"/>
+  </marker>
+  <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#7f95a5"/>
+  </marker>
+</defs>
+<rect width="1200" height="800" fill="#f4f6f7"/>
+<text x="60" y="68" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="33" font-weight="650" fill="#15263b">Passive filtering near an exceptional point</text>
+<text x="60" y="108" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="24" font-weight="400" fill="#4f6072">Two filter cavities cancel O(Ω²) nonadiabatic error (a₂ = 0, a₄ ≠ 0)</text>
+<rect x="60" y="145" width="1080" height="520" rx="14" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
+<rect x="105" y="255" width="195" height="120" rx="12" fill="#fdf6f2" stroke="#a85730" stroke-width="2.5"/>
+<text x="202" y="310" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="22" font-weight="650" fill="#a85730" text-anchor="middle" >Exciton source</text>
+<text x="202" y="342" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="19" font-weight="400" fill="#4f6072" text-anchor="middle" >near EP</text>
+<line x1="300" y1="315" x2="365" y2="315" stroke="#15263b" stroke-width="3" marker-end="url(#arr-ink)"/>
+<rect x="370" y="255" width="175" height="120" rx="12" fill="#edf2f5" stroke="#7f95a5" stroke-width="2.5"/>
+<text x="457" y="310" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="21" font-weight="650" fill="#15263b" text-anchor="middle" >Filter cavity 1</text>
+<text x="457" y="342" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="19" font-weight="400" fill="#4f6072" text-anchor="middle" >(ω₁, κ₁)</text>
+<line x1="545" y1="315" x2="610" y2="315" stroke="#15263b" stroke-width="3" marker-end="url(#arr-ink)"/>
+<rect x="615" y="255" width="175" height="120" rx="12" fill="#edf2f5" stroke="#7f95a5" stroke-width="2.5"/>
+<text x="702" y="310" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="21" font-weight="650" fill="#15263b" text-anchor="middle" >Filter cavity 2</text>
+<text x="702" y="342" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="19" font-weight="400" fill="#4f6072" text-anchor="middle" >(ω₂, κ₂)</text>
+<line x1="790" y1="315" x2="855" y2="315" stroke="#15263b" stroke-width="3" marker-end="url(#arr-ink)"/>
+<rect x="860" y="255" width="225" height="120" rx="12" fill="#eef6f5" stroke="#3d7a74" stroke-width="2.5"/>
+<text x="972" y="310" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="21" font-weight="650" fill="#3d7a74" text-anchor="middle" >Polarization readout</text>
+<text x="972" y="342" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="19" font-weight="400" fill="#4f6072" text-anchor="middle" >Balanced delay</text>
+<rect x="150" y="435" width="900" height="150" rx="12" fill="#f7f9fb" stroke="#d3dde3" stroke-width="1.5"/>
+<text x="600" y="495" font-family='"STIX Two Text Variable", Georgia, serif' font-size="28" font-weight="650" fill="#204e99" text-anchor="middle" >ε_M(Ω) = a₂ Ω² + a₄ Ω⁴ + ⋯      with   a₂ = 0,   a₄ ≠ 0</text>
+<text x="600" y="545" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="22" font-weight="400" fill="#4f6072" text-anchor="middle" >Suppresses leading O(Ω²) finite-speed error while preserving the geometric signal.</text>
+<rect x="60" y="690" width="1080" height="72" rx="12" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
+<text x="600" y="734" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="23" font-weight="400" fill="#15263b" text-anchor="middle" >Tuned passive cavities cancel leading nonadiabatic readout errors without active feedback.</text>
+</svg>

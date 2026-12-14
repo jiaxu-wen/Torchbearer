@@ -148,3 +148,15 @@
 .contact-popover .collaboration-note { font-size: .95rem; line-height: 1.5; margin: .65rem 0 .8rem; }
 .hero-collaboration { margin-inline-start: 1rem; display: inline-block; }
 @media (max-width: 400px) { .hero-collaboration { margin: .6rem .5rem 0 0; } }
+
+/* Enhanced readability, smooth scroll & pending status badge */
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+.mast { backdrop-filter: blur(8px); }
+.status { border-radius: 3px; font-weight: 560; }
+.status.pending {
+  color: light-dark(#5f523a, #e2d1b1);
+  background: light-dark(#f9f5ec, #2c261c);
+  border-color: light-dark(#e4dac5, #5e513b);
+}
+.filters { border-radius: 6px; }

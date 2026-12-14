@@ -2,23 +2,19 @@
 
 # 🔥 Torchbearer
 
-<a name="research-catalogue"></a>
+**An autonomous theoretical research system with persistent scientific memory.**  
+*自主理论研究系统与持久化科学记忆图谱*
 
-## [Explore the research catalogue](https://liuxian201812.github.io/Torchbearer/) · [浏览研究成果](https://liuxian201812.github.io/Torchbearer/zh/)
+[![Explore the Research Catalogue](https://img.shields.io/badge/Research%20Catalogue-108%20Works%20(EN)-204e99?style=flat-square)](https://liuxian201812.github.io/Torchbearer/)
+[![浏览中文成果目录](https://img.shields.io/badge/成果目录-108%20项研究%20(中文)-3d7a74?style=flat-square)](https://liuxian201812.github.io/Torchbearer/zh/)
 
-**An autonomous theoretical research system with persistent scientific memory.**
-
-The research catalogue showcases 108 works spanning condensed matter, quantum many-body physics, quantum optics, quantum information, statistical physics, particle physics and gravitation.
-
-**Codex-ready Skills** &nbsp;·&nbsp; **Scoped MCP** &nbsp;·&nbsp; **Python 3.11+**
-
-[Research cycle](#research-cycle) · [Quick start](#quick-start) · [Documentation](#documentation)
+[Research Cycle](#research-cycle) · [Quick Start](#quick-start) · [Repository Layout](#repository-layout) · [Documentation](#documentation)
 
 </div>
 
-One coordinator supervises three peer agent roles in Torchbearer: researchers, verifiers and direction auditors. Researchers drive theoretical investigation within human-supplied direction constraints; verifiers and auditors support their work. All coordination passes through the coordinator, while the Scientific Memory Graph connects findings with evidence.
+**Torchbearer** coordinates AI researchers, independent verifiers, and direction auditors around a **Scientific Memory Graph** that tracks claims, assumptions, evidence, and revisions. The public [research catalogue](https://liuxian201812.github.io/Torchbearer/) ([中文版](https://liuxian201812.github.io/Torchbearer/zh/)) showcases **108 theoretical physics works** across condensed matter, quantum many-body physics, quantum optics, quantum information, statistical physics, particle physics, and gravitation.
 
-This repository provides research Skills, a scoped MCP knowledge service and an executable Python reference runtime. Model workers and scientific tools connect through an agent backend.
+---
 
 ## Research cycle
 
@@ -26,72 +22,86 @@ This repository provides research Skills, a scoped MCP knowledge service and an 
   <img src="assets/research-cycle.svg" alt="Continuous research driven by exchanges between the lead researcher and coordinator, with independent checks of selected claims feeding back into investigation and scientific memory" width="100%">
 </p>
 
-**Research continues throughout the cycle.** Researchers choose questions and methods, exchanging material requests, findings and next steps with the coordinator. It supplies sources, arranges supporting work and manages access. Verification reports and direction-audit recommendations return through the coordinator to guide further research; contribution cards support attribution and novelty assessment.
+1. **Coordinator (`torchbearer-coordinate`)** — Manages the shared goal, dependency-aware task queue, material grants, and access boundaries across all roles.
+2. **Researchers (`torchbearer-research`)** — Formulate questions, derive models, run computations, and request source material or supporting checks.
+3. **Independent Verifiers (`torchbearer-verify`)** — Derive an independent account in an isolated context using only the approved scientific brief, freeze it, and then compare it against the original argument.
+4. **Direction Auditors (`torchbearer-audit`)** — Review progress, exploration breadth, and continuation criteria, returning evidence-linked recommendations.
+5. **Scientific Memory Graph** — Connects claim revisions, assumptions, verification reports, and failed attempts so downstream conclusions are reassessed whenever a premise changes. Human scientists perform final review before public release.
 
-**Independent verification is triggered by important questions and mature claims selected for scientific memory.** The coordinator assigns a verifier with a different model parameter identity to derive an account in a separate context using the approved scientific brief. After that account is frozen, the same verifier receives the original argument and compares the two. Discrepancies, corrections and new questions feed back into the ongoing research.
-
-The Scientific Memory Graph connects claim revisions, assumptions, evidence, checks and failed approaches. Topic portals make earlier work available across research directions, while dependency tracking identifies conclusions to reassess when a premise changes. Human scientific assessment authorizes the release of exact claim revisions and their prerequisites.
+---
 
 ## Quick start
 
-Use Python 3.11 or newer. The included arithmetic demo runs locally with synthetic agents and **requires no API key**.
-
-From the repository root:
+Requires **Python 3.11+**. The built-in arithmetic demo runs locally with synthetic agents and **needs no API key**.
 
 ```bash
 python -m venv .venv
-source .venv/bin/activate
+source .venv/bin/activate          # Windows PowerShell: .venv\Scripts\Activate.ps1
 python -m pip install .
 
 torchbearer demo --state .torchbearer/demo.sqlite
 torchbearer status --state .torchbearer/demo.sqlite
 ```
 
-On Windows PowerShell, activate with `.venv\Scripts\Activate.ps1`.
+The demo runs two research tasks and a two-stage verification, retaining a supported claim and a failed attempt. Re-running reuses completed work. See [`examples/graph_demo.py`](examples/graph_demo.py) for evidence tracing and revision impact.
 
-The demo runs two research tasks and a two-stage verification, retaining a supported statement and a failed attempt. Running it again reuses completed work. See the [graph example](examples/graph_demo.py) for evidence tracing and revision impact.
+### Use with Codex or Claude Code
 
-### Codex and Claude Code
+- **Codex**: Open this repository in Codex; it automatically discovers all five Skills in `.agents/skills/` (`$torchbearer-coordinate`, `$torchbearer-research`, `$torchbearer-paper-research`, `$torchbearer-verify`, `$torchbearer-audit`).
+- **Claude Code**: Copy `.agents/skills/torchbearer-*` into `.claude/skills/` and invoke them via slash commands (e.g., `/torchbearer-research`).
 
-Open this repository in Codex and invoke a role such as `$torchbearer-research` or `$torchbearer-verify`. Codex discovers all five Skills in `.agents/skills/`. For Claude Code, copy the same folders into `.claude/skills/` and invoke them with slash commands.
-
-Install the MCP integration:
+### Install the scoped MCP knowledge service
 
 ```bash
 python -m pip install '.[mcp]'
 ```
 
-Follow [agent setup and MCP registration](mcp/README.md) to connect the scoped knowledge service. The host supplies separate agent contexts and matching access scopes.
+See [MCP & Agent Setup](mcp/README.md) to register the stdio server with per-role access scopes.
 
-### Connect model workers
+### Connect custom model workers
 
-The [command backend](docs/command-backend.md) accepts existing agent workers through JSON input/output. Python integrations can implement `AgentBackend.run`. A deployment supplies model identities, credentials, scientific data and tools; the runtime retains task state and supports restart and recovery.
+- **CLI / JSON workers**: Use the [command backend](docs/command-backend.md) to wrap external agent processes.
+- **Python workers**: Implement `AgentBackend.run(agent, task, materials)`. The runtime persists task state in SQLite for restart and recovery.
 
-## Scientific memory
+---
 
-The manuscript's 24 November 2026 snapshot contains **7,924 claim identifiers**, **473 topic views** and **12,530 claim–topic memberships**. These counts describe the organization of the research record. The graph preserves exact revisions and evidence links as findings are reused and revised.
+## Repository layout
 
-Explore the [memory graph](docs/scientific-memory.md), [contribution cards](docs/contribution-cards.md) and [human review workflow](docs/human-review.md).
+| Directory | Contents |
+| :--- | :--- |
+| `src/torchbearer/` | Core Python runtime, coordinator, memory graph, verification workflow, and CLI |
+| `website/` | Bilingual Astro static site powering the 108-work GitHub Pages catalogue |
+| `.agents/skills/` | Five portable Agent Skills (`coordinate`, `research`, `paper-research`, `verify`, `audit`) |
+| `mcp/` | Scoped read-only MCP knowledge server and client configuration examples |
+| `docs/` | Architecture, operations, verification, memory graph, and validation guides |
+| `schemas/` | JSON schemas for records, audit traces, and the memory graph |
+| `examples/` & `tests/` | Runnable demos, synthetic corpus fixtures, and end-to-end test suite |
 
-## Validation
+---
 
-[Isolated end-to-end validation](https://github.com/liuxian201812/Torchbearer/actions/workflows/isolated-e2e.yml) builds a wheel, installs it in a fresh environment and exercises the CLI, restart behavior, external workers and MCP stdio. These tests use synthetic protocol fixtures. The [validation report](docs/validation.md) documents the checks and reproduction steps.
+## Scientific memory & validation
+
+- **Memory scale (Nov 24, 2026 snapshot)**: **7,924 claim identifiers**, **473 topic views**, and **12,530 claim–topic memberships** linking revisions, assumptions, and evidence.
+- **Automated validation**: [Isolated end-to-end CI](https://github.com/liuxian201812/Torchbearer/actions/workflows/isolated-e2e.yml) builds a clean wheel and tests the CLI, restart recovery, external workers, and MCP stdio. Details are in the [validation report](docs/validation.md).
+
+---
 
 ## Documentation
 
-| Topic | Guide |
+| Topic | Guides |
 | :--- | :--- |
-| System and operation | [Architecture](docs/architecture.md) · [Running the framework](docs/operations.md) |
-| Research feedback | [Independent verification](docs/verification.md) · [Direction review](docs/direction-audit.md) |
-| Integration | [Skills and MCP](mcp/README.md) · [Command workers](docs/command-backend.md) |
+| System & runtime | [Architecture](docs/architecture.md) · [Operations & recovery](docs/operations.md) · [Command workers](docs/command-backend.md) |
+| Research & review | [Independent verification](docs/verification.md) · [Direction audit](docs/direction-audit.md) · [Human review](docs/human-review.md) |
+| Knowledge & attribution | [Scientific memory](docs/scientific-memory.md) · [Contribution cards](docs/contribution-cards.md) · [Manuscript rubric](docs/manuscript-review-rubric.md) |
+| Integration & website | [Skills & MCP setup](mcp/README.md) · [Pages catalogue guide](website/README.md) · [Validation report](docs/validation.md) |
+
+---
 
 ## Why Torchbearer?
 
 Civilization is sustained by a flame passed from one generation to the next: the knowledge we inherit, the questions we ask, and the understanding we leave behind.
 
-Perhaps artificial intelligence — a new kind of intelligence built on silicon rather than carbon — can be a gift to humanity. Like a torchbearer, it can help carry the flame of knowledge, preserve what has been learned, and illuminate paths that have yet to be explored.
-
-We chose the name **Torchbearer** to express this hope: that human and artificial intelligence may work together to keep the flame of civilization alive and carry it further.
+Perhaps artificial intelligence — a new kind of intelligence built on silicon rather than carbon — can help carry that flame, preserve what has been learned, and illuminate paths not yet explored. We chose the name **Torchbearer** to express the hope that human and artificial intelligence can work together to carry knowledge forward.
 
 <div align="center">
 

@@ -19,7 +19,10 @@ export const repository = 'https://github.com/liuxian201812/Torchbearer';
 export const paperTitle = 'An autonomous theoretical research system with persistent scientific memory';
 export const contactEmail = import.meta.env.PUBLIC_COLLABORATION_EMAIL?.trim() || 'wenjiaxu@mail.ustc.edu.cn';
 export const verified = work => work.verification === 'human_verified';
-export const status = (work, lang) => verified(work) ? tr(lang,'Human-reviewed','有人类审阅') : '';
+export const status = (work, lang) =>
+  verified(work)
+    ? tr(lang, 'Human-reviewed', '有人类审阅')
+    : tr(lang, 'AI-derived · Pending review', 'AI 推导 · 待独立核验');
 const mostWorksFirst = (left, right) => right.count - left.count;
 const fields = taxonomy.map(field => {
   const directions = field.directions.map(direction => ({

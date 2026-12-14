@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc"><title id="title">Noisy records retain an ensemble phase signature</title><desc id="desc">Physical measurements create trajectories; readout noise acts on their labels</desc>
 <defs><marker id="a0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#15263b"/></marker><marker id="a1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#7f95a5"/></marker><marker id="a2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#719f99"/></marker><marker id="a3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#c77c55"/></marker></defs>
 <rect x="0.00" y="0.00" width="1200.00" height="800.00" rx="0" fill="#f4f6f7" stroke="none" stroke-width="2" opacity="1"/>
-<text x="60.00" y="69.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="36" fill="#15263b" text-anchor="start" font-weight="600">Noisy records retain an ensemble phase signature</text>
-<text x="60.00" y="114.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#7f95a5" text-anchor="start" font-weight="400">Physical measurements create trajectories; readout noise acts on their labels</text>
+<text x="60.00" y="69.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="36" fill="#15263b" text-anchor="start" font-weight="600">Noisy records retain an ensemble phase signature</text>
+<text x="60.00" y="114.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#7f95a5" text-anchor="start" font-weight="400">Physical measurements create trajectories; readout noise acts on their labels</text>
 <line x1="105.00" y1="205.00" x2="105.00" y2="535.00" stroke="#7f95a5" stroke-width="3" stroke-linecap="round"/>
 <line x1="200.00" y1="205.00" x2="200.00" y2="535.00" stroke="#7f95a5" stroke-width="3" stroke-linecap="round"/>
 <line x1="295.00" y1="205.00" x2="295.00" y2="535.00" stroke="#7f95a5" stroke-width="3" stroke-linecap="round"/>
@@ -26,19 +26,19 @@
 <circle cx="485.00" cy="335.00" r="10.00" fill="#c77c55" stroke="none" stroke-width="2"/>
 <circle cx="295.00" cy="445.00" r="10.00" fill="#c77c55" stroke="none" stroke-width="2"/>
 <circle cx="580.00" cy="500.00" r="10.00" fill="#c77c55" stroke="none" stroke-width="2"/>
-<text x="340.00" y="590.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="middle" font-weight="400">Monitored quantum evolution</text>
+<text x="340.00" y="590.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="29" fill="#15263b" text-anchor="middle" font-weight="400">Monitored quantum evolution</text>
 <line x1="620.00" y1="350.00" x2="715.00" y2="350.00" stroke="#c77c55" stroke-width="4" stroke-linecap="round"/>
 <polygon points="715.00,350.00 699.00,342.00 699.00,358.00" fill="#c77c55"/>
-<text x="935.00" y="215.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400">True outcomes</text>
-<text x="935.00" y="255.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400">0   1   1   0   1</text>
+<text x="935.00" y="215.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" fill="#15263b" text-anchor="middle" font-weight="400">True outcomes</text>
+<text x="935.00" y="255.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" fill="#15263b" text-anchor="middle" font-weight="400">0   1   1   0   1</text>
 <line x1="935.00" y1="290.00" x2="935.00" y2="340.00" stroke="#c77c55" stroke-width="4" stroke-linecap="round"/>
 <polygon points="935.00,340.00 943.00,324.00 927.00,324.00" fill="#c77c55"/>
-<text x="935.00" y="385.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#c77c55" text-anchor="middle" font-weight="400">Independent bit flips</text>
-<text x="935.00" y="438.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400">0   0   1   1   1</text>
+<text x="935.00" y="385.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#c77c55" text-anchor="middle" font-weight="400">Independent bit flips</text>
+<text x="935.00" y="438.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" fill="#15263b" text-anchor="middle" font-weight="400">0   0   1   1   1</text>
 <line x1="750.00" y1="475.00" x2="1110.00" y2="475.00" stroke="#dce4e8" stroke-width="2" stroke-linecap="round"/>
-<text x="935.00" y="523.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="middle" font-weight="400">Calibrated phase statistic</text>
-<text x="935.00" y="563.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="middle" font-weight="400">Area law  ↔  Volume law</text>
+<text x="935.00" y="523.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="29" fill="#15263b" text-anchor="middle" font-weight="400">Calibrated phase statistic</text>
+<text x="935.00" y="563.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="29" fill="#15263b" text-anchor="middle" font-weight="400">Area law  ↔  Volume law</text>
 <line x1="60.00" y1="648.00" x2="1140.00" y2="648.00" stroke="#dce4e8" stroke-width="2" stroke-linecap="round"/>
-<text x="600.00" y="701.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="34" fill="#15263b" text-anchor="middle" font-weight="500">An ensemble phase can survive uncertain trajectory labels</text>
-<text x="600.00" y="747.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#7f95a5" text-anchor="middle" font-weight="400">Separate the quantum measurement from the classical record channel</text>
+<text x="600.00" y="701.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="34" fill="#15263b" text-anchor="middle" font-weight="500">An ensemble phase can survive uncertain trajectory labels</text>
+<text x="600.00" y="747.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#7f95a5" text-anchor="middle" font-weight="400">Separate the quantum measurement from the classical record channel</text>
 </svg>

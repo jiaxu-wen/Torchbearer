@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800"><defs><marker id="ar" markerWidth="11" markerHeight="11" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 Z" fill="#15263b"/></marker></defs><rect width="1200" height="800" fill="#f7f9fa"/>
-<text x="58" y="65" font-family="DejaVu Sans,Arial,sans-serif" font-size="38" font-weight="600" text-anchor="start" fill="#15263b">One neutral chiral multiplet, two linked responses</text>
-<text x="60" y="108" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="start" fill="#7f95a5">The same velocity matrix fixes thermodynamics and optical weight</text>
+<text x="58" y="65" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="38" font-weight="600" text-anchor="start" fill="#15263b">One neutral chiral multiplet, two linked responses</text>
+<text x="60" y="108" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" font-weight="400" text-anchor="start" fill="#7f95a5">The same velocity matrix fixes thermodynamics and optical weight</text>
 <line x1="60" y1="132" x2="1140" y2="132" stroke="#e6ecef" stroke-width="2"/>
 <line x1="330" y1="220" x2="330" y2="555" stroke="#7f95a5" stroke-width="3"/>
 <polygon points="330,555 324.12,541.0 335.88,541.0" fill="#7f95a5"/>
@@ -8,16 +8,16 @@
 <polygon points="545,495 531.0,500.88 531.0,489.12" fill="#7f95a5"/>
 <path d="M140,300 L330,495 L520,300" stroke="#719f99" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M210,610 L330,495 L450,610" stroke="#7f95a5" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="360" y="238" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="start" fill="#15263b">energy</text>
-<text x="540" y="535" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" font-weight="400" text-anchor="start" fill="#15263b">k</text>
+<text x="360" y="238" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" font-weight="400" text-anchor="start" fill="#15263b">energy</text>
+<text x="540" y="535" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" font-weight="400" text-anchor="start" fill="#15263b">k</text>
 <circle cx="330" cy="495" r="18" fill="#c77c55" stroke="none" stroke-width="3"/>
-<text x="130" y="190" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="start" fill="#15263b">Left-handed cone</text>
-<text x="730" y="245" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" font-weight="400" text-anchor="start" fill="#15263b">16 internal components</text>
-<text x="730" y="291" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" font-weight="400" text-anchor="start" fill="#15263b">one chiral multiplet</text>
+<text x="130" y="190" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="32" font-weight="400" text-anchor="start" fill="#15263b">Left-handed cone</text>
+<text x="730" y="245" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" font-weight="400" text-anchor="start" fill="#15263b">16 internal components</text>
+<text x="730" y="291" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" font-weight="400" text-anchor="start" fill="#15263b">one chiral multiplet</text>
 <line x1="680" y1="340" x2="1100" y2="340" stroke="#e6ecef" stroke-width="3"/>
-<text x="730" y="415" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="start" fill="#719f99">Thermal term ∝ T⁴</text>
-<text x="730" y="479" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="start" fill="#719f99">Positive optical weight</text>
+<text x="730" y="415" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="32" font-weight="400" text-anchor="start" fill="#719f99">Thermal term ∝ T⁴</text>
+<text x="730" y="479" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="32" font-weight="400" text-anchor="start" fill="#719f99">Positive optical weight</text>
 <line x1="60" y1="662" x2="1140" y2="662" stroke="#e6ecef" stroke-width="2"/>
-<text x="600" y="712" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="middle" fill="#15263b">One tilted velocity matrix V, w controls both responses</text>
-<text x="600" y="757" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="middle" fill="#15263b">External Spin(10) probes; type-I cone</text>
+<text x="600" y="712" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="32" font-weight="400" text-anchor="middle" fill="#15263b">One tilted velocity matrix V, w controls both responses</text>
+<text x="600" y="757" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="32" font-weight="400" text-anchor="middle" fill="#15263b">External Spin(10) probes; type-I cone</text>
 </svg>

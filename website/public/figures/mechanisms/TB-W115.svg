@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+<title id="title">Exciton–photon interface from unknown initial loading</title>
+<desc id="desc">Environmental capture erases spatial uncertainty: F_pol|succ &gt; 0.997, P_succ &gt; 0.892</desc>
+<defs>
+  <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#15263b"/>
+  </marker>
+  <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#3d7a74"/>
+  </marker>
+  <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#a85730"/>
+  </marker>
+  <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#7f95a5"/>
+  </marker>
+</defs>
+<rect width="1200" height="800" fill="#f4f6f7"/>
+<text x="60" y="68" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="33" font-weight="650" fill="#15263b">Exciton–photon interface from unknown initial loading</text>
+<text x="60" y="108" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="24" font-weight="400" fill="#4f6072">Environmental capture erases spatial uncertainty: F_pol|succ &gt; 0.997, P_succ &gt; 0.892</text>
+<rect x="60" y="145" width="520" height="520" rx="14" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
+<rect x="620" y="145" width="520" height="520" rx="14" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
+<text x="320" y="195" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="24" font-weight="650" fill="#15263b" text-anchor="middle" >Unknown initial exciton sites</text>
+<circle cx="170" cy="300" r="18" fill="#7f95a5"/>
+<circle cx="170" cy="395" r="18" fill="#7f95a5"/>
+<circle cx="170" cy="490" r="18" fill="#7f95a5"/>
+<path d="M 190 305 L 340 390" stroke="#3d7a74" stroke-width="3" marker-end="url(#arr-teal)"/>
+<path d="M 190 395 L 340 395" stroke="#3d7a74" stroke-width="3" marker-end="url(#arr-teal)"/>
+<path d="M 190 485 L 340 400" stroke="#3d7a74" stroke-width="3" marker-end="url(#arr-teal)"/>
+<rect x="345" y="340" width="160" height="110" rx="12" fill="#eef6f5" stroke="#3d7a74" stroke-width="2.5"/>
+<text x="425" y="402" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="22" font-weight="650" fill="#3d7a74" text-anchor="middle" >Capture</text>
+<text x="320" y="575" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="20" font-weight="400" fill="#4f6072" text-anchor="middle" >Dissipative capture removes loading uncertainty</text>
+<text x="880" y="195" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="24" font-weight="650" fill="#15263b" text-anchor="middle" >Polarization qubit output</text>
+<rect x="665" y="255" width="430" height="135" rx="12" fill="#fdf6f2" stroke="#a85730" stroke-width="2"/>
+<text x="880" y="308" font-family='"STIX Two Text Variable", Georgia, serif' font-size="28" font-weight="700" fill="#a85730" text-anchor="middle" >F_pol|succ &gt; 0.997</text>
+<text x="880" y="350" font-family='"STIX Two Text Variable", Georgia, serif' font-size="24" font-weight="650" fill="#15263b" text-anchor="middle" >P_succ &gt; 0.892</text>
+<rect x="665" y="425" width="430" height="120" rx="12" fill="#f7f9fb" stroke="#d3dde3" stroke-width="1.5"/>
+<text x="880" y="478" font-family='"STIX Two Text Variable", Georgia, serif' font-size="25" font-weight="650" fill="#204e99" text-anchor="middle" >Tr(ρ_t²) ≈ 0.047</text>
+<text x="880" y="515" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="19" font-weight="400" fill="#4f6072" text-anchor="middle" >Many temporal modes occupied, polarization pure</text>
+<rect x="60" y="690" width="1080" height="72" rx="12" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
+<text x="600" y="734" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="23" font-weight="400" fill="#15263b" text-anchor="middle" >Environmental relaxation prepares a high-fidelity polarization qubit without knowing initial loading.</text>
+</svg>

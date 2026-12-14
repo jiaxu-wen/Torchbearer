@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc"><title id="title">Pair scattering reveals a collective interaction</title><desc id="desc">Low-temperature spin chain · two unknown neighbouring repulsions</desc>
 <defs><marker id="a0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#15263b"/></marker><marker id="a1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#7f95a5"/></marker><marker id="a2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#719f99"/></marker><marker id="a3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#c77c55"/></marker></defs>
 <rect x="0.00" y="0.00" width="1200.00" height="800.00" rx="0" fill="#f4f6f7" stroke="none" stroke-width="2" opacity="1"/>
-<text x="60.00" y="69.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="36" fill="#15263b" text-anchor="start" font-weight="600">Pair scattering reveals a collective interaction</text>
-<text x="60.00" y="114.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#7f95a5" text-anchor="start" font-weight="400">Low-temperature spin chain · two unknown neighbouring repulsions</text>
+<text x="60.00" y="69.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="36" fill="#15263b" text-anchor="start" font-weight="600">Pair scattering reveals a collective interaction</text>
+<text x="60.00" y="114.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#7f95a5" text-anchor="start" font-weight="400">Low-temperature spin chain · two unknown neighbouring repulsions</text>
 <line x1="130.00" y1="315.00" x2="1054.00" y2="315.00" stroke="#dce4e8" stroke-width="5" stroke-linecap="round"/>
 <circle cx="130.00" cy="315.00" r="15.00" fill="#ffffff" stroke="#7f95a5" stroke-width="2"/>
 <circle cx="207.00" cy="315.00" r="15.00" fill="#ffffff" stroke="#7f95a5" stroke-width="2"/>
@@ -19,21 +19,21 @@
 <circle cx="1054.00" cy="315.00" r="15.00" fill="#ffffff" stroke="#7f95a5" stroke-width="2"/>
 <line x1="515.00" y1="315.00" x2="592.00" y2="315.00" stroke="#c77c55" stroke-width="10" stroke-linecap="round"/>
 <line x1="592.00" y1="315.00" x2="669.00" y2="315.00" stroke="#719f99" stroke-width="10" stroke-linecap="round"/>
-<text x="550.00" y="265.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" fill="#c77c55" text-anchor="middle" font-weight="400">u₁</text>
-<text x="628.00" y="265.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" fill="#719f99" text-anchor="middle" font-weight="400">u₂</text>
+<text x="550.00" y="265.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="32" fill="#c77c55" text-anchor="middle" font-weight="400">u₁</text>
+<text x="628.00" y="265.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="32" fill="#719f99" text-anchor="middle" font-weight="400">u₂</text>
 <rect x="190.00" y="374.00" width="260.00" height="90.00" rx="12" fill="none" stroke="#7f95a5" stroke-width="3" opacity="1"/>
 <rect x="730.00" y="374.00" width="260.00" height="90.00" rx="12" fill="none" stroke="#7f95a5" stroke-width="3" opacity="1"/>
-<text x="320.00" y="432.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400">Particle window A</text>
-<text x="860.00" y="432.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400">Particle window B</text>
+<text x="320.00" y="432.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="middle" font-weight="400">Particle window A</text>
+<text x="860.00" y="432.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="middle" font-weight="400">Particle window B</text>
 <path d="M 285,299 C 370,180 735,180 823,299" fill="none" stroke="#719f99" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="560.00" y="200.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="middle" font-weight="400">Collective scattering coordinate</text>
+<text x="560.00" y="200.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="29" fill="#15263b" text-anchor="middle" font-weight="400">Collective scattering coordinate</text>
 <line x1="520.00" y1="505.00" x2="670.00" y2="505.00" stroke="#c77c55" stroke-width="3" stroke-linecap="round"/>
 <polygon points="670.00,505.00 657.00,499.00 657.00,511.00" fill="#c77c55"/>
-<text x="145.00" y="515.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="start" font-weight="400">Resolve a joint phase</text>
-<text x="145.00" y="555.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="start" font-weight="400">across many length scales</text>
-<text x="735.00" y="515.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="start" font-weight="400">A nuisance bond can preserve</text>
-<text x="735.00" y="555.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="start" font-weight="400">the same scattering coordinate</text>
+<text x="145.00" y="515.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="start" font-weight="400">Resolve a joint phase</text>
+<text x="145.00" y="555.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="start" font-weight="400">across many length scales</text>
+<text x="735.00" y="515.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="start" font-weight="400">A nuisance bond can preserve</text>
+<text x="735.00" y="555.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="start" font-weight="400">the same scattering coordinate</text>
 <line x1="60.00" y1="648.00" x2="1140.00" y2="648.00" stroke="#dce4e8" stroke-width="2" stroke-linecap="round"/>
-<text x="600.00" y="701.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="34" fill="#15263b" text-anchor="middle" font-weight="500">Collective information gains a factor 1 + log b</text>
-<text x="600.00" y="747.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#7f95a5" text-anchor="middle" font-weight="400">b = βt · the individual bond can require more copies</text>
+<text x="600.00" y="701.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="34" fill="#15263b" text-anchor="middle" font-weight="500">Collective information gains a factor 1 + log b</text>
+<text x="600.00" y="747.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#7f95a5" text-anchor="middle" font-weight="400">b = βt · the individual bond can require more copies</text>
 </svg>

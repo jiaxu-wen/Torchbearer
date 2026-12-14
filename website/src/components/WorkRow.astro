@@ -2,17 +2,37 @@
 import Formula from './Formula.astro';
 import WorkTitle from './WorkTitle.astro';
 import InternalScore from './InternalScore.astro';
-import {workUrl,verified,status,figureSrc,href,localWork,trailsFor} from '../lib/catalogue.js';
-const {record,lang}=Astro.props; const work=localWork(record,lang); const trails=trailsFor(record);
+import {workUrl,verified,status,figureSrc,href,localWork,trailsFor,tr} from '../lib/catalogue.js';
+const {record,lang}=Astro.props;
+const work=localWork(record,lang);
+const trails=trailsFor(record);
+const primaryField=trails[0]?.[0];
 ---
 <article class="work-row" data-record data-work-id={record.id} data-paths={trails.map(trail=>trail.map(node=>node.id).join('/')).join(' ')} data-state={work.verification} data-internal-score={work.internalEvaluation?.total}>
- <div class="work-copy"><div class="meta"><span class="id">{work.id}</span>{verified(work) && <span class="status reviewed">{status(work,lang)}</span>}<InternalScore {work} {lang}/></div>
- <h4><a href={workUrl(work,lang)}><WorkTitle {work} {lang}/></a></h4><p>{work.summary}</p>
- <Formula expression={work.equation} compact/>
+ <div class="work-copy">
+  <div class="meta">
+   <span class="id">{work.id}</span>
+   <span class:list={['status', verified(work) ? 'reviewed' : 'pending']}>{status(work,lang)}</span>
+   <InternalScore {work} {lang}/>
+   {primaryField && <span class="field-pill">{tr(lang, primaryField.en, primaryField.zh)}</span>}
+  </div>
+  <h4><a href={workUrl(work,lang)}><WorkTitle {work} {lang}/></a></h4>
+  <p>{work.summary}</p>
+  <Formula expression={work.equation} compact/>
  </div>
  {(work.figurePanel||work.highlightFigure)&&<a class:list={['work-art',{thumbnail:work.thumbnailFigure}]} href={workUrl(work,lang)} aria-label={work.title}><img loading="lazy" src={work.thumbnailFigure ? href(work.thumbnailFigure) : figureSrc(work)} alt={work.figureAlt||work.title} /></a>}
 </article>
 <style>
- .work-art.thumbnail { padding: 0; }
- .work-art.thumbnail img { width: 100%; max-height: none; aspect-ratio: 3 / 2; object-fit: cover; }
+ .work-art { border-radius: 6px; overflow: hidden; transition: border-color .18s ease, transform .18s ease; }
+ .work-row:hover .work-art { border-color: var(--blue); }
+ .work-art img { width: 100%; max-height: none; aspect-ratio: 3 / 2; object-fit: contain; }
+ .field-pill {
+  font-size: .8rem;
+  line-height: 1.35;
+  color: var(--muted);
+  background: var(--soft);
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  padding: .08rem .45rem;
+ }
 </style>

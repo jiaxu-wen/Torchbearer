@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc"><title id="title">An internal reader certifies an erased record</title><desc id="desc">A closed-universe memory echo with a terminal phase-cycle score</desc>
 <rect width="1200" height="800" fill="#f4f6f7"/>
-<text x="60" y="68" font-family="DejaVu Sans,Arial,sans-serif" font-size="36" fill="#15263b" text-anchor="start" font-weight="600" opacity="1">An internal reader certifies an erased record</text>
-<text x="60" y="113" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#7f95a5" text-anchor="start" font-weight="400" opacity="1">A closed-universe memory echo with a terminal phase-cycle score</text>
+<text x="60" y="68" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="36" fill="#15263b" text-anchor="start" font-weight="600" opacity="1">An internal reader certifies an erased record</text>
+<text x="60" y="113" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#7f95a5" text-anchor="start" font-weight="400" opacity="1">A closed-universe memory echo with a terminal phase-cycle score</text>
 <rect x="60" y="164" width="510" height="460" rx="16" fill="#ffffff" stroke="none" stroke-width="2" opacity="1"/>
-<text x="315.0" y="212" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="middle" font-weight="600" opacity="1">All events are internal</text>
+<text x="315.0" y="212" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="29" fill="#15263b" text-anchor="middle" font-weight="600" opacity="1">All events are internal</text>
 <rect x="600" y="164" width="540" height="460" rx="16" fill="#ffffff" stroke="none" stroke-width="2" opacity="1"/>
-<text x="870.0" y="212" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="middle" font-weight="600" opacity="1">Terminal port probability</text>
+<text x="870.0" y="212" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="29" fill="#15263b" text-anchor="middle" font-weight="600" opacity="1">Terminal port probability</text>
 <circle cx="315" cy="422" r="140" fill="none" stroke="#7f95a5" stroke-width="5"/>
 <path d="M210 329 A140 140 0 0 1 418 328" stroke="#719f99" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
 <line x1="407" y1="320" x2="420" y2="336" stroke="#719f99" stroke-width="4" stroke-linecap="round" opacity="1"/>
@@ -15,40 +15,40 @@
 <path d="M220.2030564238789 515.4816753469688 L208 511 L210.8221397566577 523.6899774307874" stroke="#c77c55" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
 <circle cx="175" cy="422" r="22" fill="#719f99" stroke="#ffffff" stroke-width="3"/>
 <circle cx="455" cy="422" r="22" fill="#c77c55" stroke="#ffffff" stroke-width="3"/>
-<text x="175" y="468" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">recorder</text>
-<text x="455" y="468" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">reader</text>
+<text x="175" y="468" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">recorder</text>
+<text x="455" y="468" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">reader</text>
 <rect x="224" y="243" width="29" height="37" rx="4" fill="#719f99" stroke="none" stroke-width="2" opacity="1"/>
-<text x="238.5" y="271" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#ffffff" text-anchor="middle" font-weight="400" opacity="1">1</text>
+<text x="238.5" y="271" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#ffffff" text-anchor="middle" font-weight="400" opacity="1">1</text>
 <rect x="261" y="243" width="29" height="37" rx="4" fill="#719f99" stroke="none" stroke-width="2" opacity="1"/>
-<text x="275.5" y="271" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#ffffff" text-anchor="middle" font-weight="400" opacity="1">1</text>
+<text x="275.5" y="271" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#ffffff" text-anchor="middle" font-weight="400" opacity="1">1</text>
 <rect x="298" y="243" width="29" height="37" rx="4" fill="#719f99" stroke="none" stroke-width="2" opacity="1"/>
-<text x="312.5" y="271" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#ffffff" text-anchor="middle" font-weight="400" opacity="1">1</text>
+<text x="312.5" y="271" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#ffffff" text-anchor="middle" font-weight="400" opacity="1">1</text>
 <rect x="335" y="243" width="29" height="37" rx="4" fill="#719f99" stroke="none" stroke-width="2" opacity="1"/>
-<text x="349.5" y="271" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#ffffff" text-anchor="middle" font-weight="400" opacity="1">1</text>
+<text x="349.5" y="271" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#ffffff" text-anchor="middle" font-weight="400" opacity="1">1</text>
 <rect x="372" y="243" width="29" height="37" rx="4" fill="#719f99" stroke="none" stroke-width="2" opacity="1"/>
-<text x="386.5" y="271" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#ffffff" text-anchor="middle" font-weight="400" opacity="1">1</text>
-<text x="315" y="318" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">Readable cells</text>
-<text x="315" y="398" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">Flux 1 or 3</text>
-<text x="315" y="438" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">returns to 0</text>
-<text x="315" y="601" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">Write → undo → meet again</text>
+<text x="386.5" y="271" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#ffffff" text-anchor="middle" font-weight="400" opacity="1">1</text>
+<text x="315" y="318" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">Readable cells</text>
+<text x="315" y="398" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">Flux 1 or 3</text>
+<text x="315" y="438" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">returns to 0</text>
+<text x="315" y="601" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">Write → undo → meet again</text>
 <line x1="685" y1="485" x2="1090" y2="485" stroke="#15263b" stroke-width="2" stroke-linecap="round" opacity="1"/>
 <path d="M1078.591426695425 491.2325320018546 L1090 485 L1078.591426695425 478.7674679981454" stroke="#15263b" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
 <line x1="685" y1="485" x2="685" y2="282" stroke="#15263b" stroke-width="2" stroke-linecap="round" opacity="1"/>
 <path d="M691.2325320018547 293.4085733045749 L685 282 L678.7674679981453 293.4085733045748" stroke="#15263b" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
-<text x="661" y="307" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="end" font-weight="400" opacity="1">1</text>
-<text x="661" y="492" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="end" font-weight="400" opacity="1">0</text>
-<text x="666" y="258" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">p₊</text>
+<text x="661" y="307" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="end" font-weight="400" opacity="1">1</text>
+<text x="661" y="492" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="end" font-weight="400" opacity="1">0</text>
+<text x="666" y="258" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">p₊</text>
 <line x1="685" y1="485" x2="685" y2="492" stroke="#15263b" stroke-width="2" stroke-linecap="round" opacity="1"/>
-<text x="685" y="524" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">0</text>
+<text x="685" y="524" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">0</text>
 <line x1="880.0" y1="485" x2="880.0" y2="492" stroke="#15263b" stroke-width="2" stroke-linecap="round" opacity="1"/>
-<text x="880.0" y="524" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">π</text>
+<text x="880.0" y="524" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">π</text>
 <line x1="1075" y1="485" x2="1075" y2="492" stroke="#15263b" stroke-width="2" stroke-linecap="round" opacity="1"/>
-<text x="1075" y="524" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">2π</text>
+<text x="1075" y="524" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">2π</text>
 <path d="M685.000 300.000 L688.250 300.127 L691.500 300.507 L694.750 301.139 L698.000 302.021 L701.250 303.152 L704.500 304.527 L707.750 306.144 L711.000 307.997 L714.250 310.082 L717.500 312.393 L720.750 314.923 L724.000 317.666 L727.250 320.614 L730.500 323.759 L733.750 327.093 L737.000 330.605 L740.250 334.288 L743.500 338.130 L746.750 342.121 L750.000 346.250 L753.250 350.506 L756.500 354.877 L759.750 359.351 L763.000 363.916 L766.250 368.559 L769.500 373.268 L772.750 378.030 L776.000 382.831 L779.250 387.659 L782.500 392.500 L785.750 397.341 L789.000 402.169 L792.250 406.970 L795.500 411.732 L798.750 416.441 L802.000 421.084 L805.250 425.649 L808.500 430.123 L811.750 434.494 L815.000 438.750 L818.250 442.879 L821.500 446.870 L824.750 450.712 L828.000 454.395 L831.250 457.907 L834.500 461.241 L837.750 464.386 L841.000 467.334 L844.250 470.077 L847.500 472.607 L850.750 474.918 L854.000 477.003 L857.250 478.856 L860.500 480.473 L863.750 481.848 L867.000 482.979 L870.250 483.861 L873.500 484.493 L876.750 484.873 L880.000 485.000 L883.250 484.873 L886.500 484.493 L889.750 483.861 L893.000 482.979 L896.250 481.848 L899.500 480.473 L902.750 478.856 L906.000 477.003 L909.250 474.918 L912.500 472.607 L915.750 470.077 L919.000 467.334 L922.250 464.386 L925.500 461.241 L928.750 457.907 L932.000 454.395 L935.250 450.712 L938.500 446.870 L941.750 442.879 L945.000 438.750 L948.250 434.494 L951.500 430.123 L954.750 425.649 L958.000 421.084 L961.250 416.441 L964.500 411.732 L967.750 406.970 L971.000 402.169 L974.250 397.341 L977.500 392.500 L980.750 387.659 L984.000 382.831 L987.250 378.030 L990.500 373.268 L993.750 368.559 L997.000 363.916 L1000.250 359.351 L1003.500 354.877 L1006.750 350.506 L1010.000 346.250 L1013.250 342.121 L1016.500 338.130 L1019.750 334.288 L1023.000 330.605 L1026.250 327.093 L1029.500 323.759 L1032.750 320.614 L1036.000 317.666 L1039.250 314.923 L1042.500 312.393 L1045.750 310.082 L1049.000 307.997 L1052.250 306.144 L1055.500 304.527 L1058.750 303.152 L1062.000 302.021 L1065.250 301.139 L1068.500 300.507 L1071.750 300.127 L1075.000 300.000" stroke="#719f99" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
 <line x1="685" y1="392.5" x2="1075" y2="392.5" stroke="#7f95a5" stroke-width="4" stroke-linecap="round" stroke-dasharray="9 8" opacity="1"/>
-<text x="865" y="564" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#719f99" text-anchor="middle" font-weight="400" opacity="1">Complete echo: (1 + cos φ) / 2</text>
-<text x="865" y="607" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#7f95a5" text-anchor="middle" font-weight="400" opacity="1">Readable copy kept: 1/2</text>
+<text x="865" y="564" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#719f99" text-anchor="middle" font-weight="400" opacity="1">Complete echo: (1 + cos φ) / 2</text>
+<text x="865" y="607" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#7f95a5" text-anchor="middle" font-weight="400" opacity="1">Readable copy kept: 1/2</text>
 <rect x="60" y="660" width="1080" height="102" rx="18" fill="#ffffff" stroke="none" stroke-width="2" opacity="1"/>
-<text x="600" y="704" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">w = 0.99 ⇒ past record probability ≥ 0.99</text>
-<text x="600" y="743" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">Remaining path information ≤ 0.142 • contrast ≥ 0.97</text>
+<text x="600" y="704" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">w = 0.99 ⇒ past record probability ≥ 0.99</text>
+<text x="600" y="743" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">Remaining path information ≤ 0.142 • contrast ≥ 0.97</text>
 </svg>

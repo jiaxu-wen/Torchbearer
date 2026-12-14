@@ -1,37 +1,37 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc"><title id="title">Four exact damping boundaries</title><desc id="desc">Local filtering reveals hidden multipartite nonlocality</desc>
 <rect width="1200" height="800" fill="#f4f6f7"/>
-<text x="60" y="68" font-family="DejaVu Sans,Arial,sans-serif" font-size="36" fill="#15263b" text-anchor="start" font-weight="600" opacity="1">Four exact damping boundaries</text>
-<text x="60" y="113" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#7f95a5" text-anchor="start" font-weight="400" opacity="1">Local filtering reveals hidden multipartite nonlocality</text>
+<text x="60" y="68" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="36" fill="#15263b" text-anchor="start" font-weight="600" opacity="1">Four exact damping boundaries</text>
+<text x="60" y="113" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#7f95a5" text-anchor="start" font-weight="400" opacity="1">Local filtering reveals hidden multipartite nonlocality</text>
 <rect x="60" y="164" width="510" height="425" rx="16" fill="#ffffff" stroke="none" stroke-width="2" opacity="1"/>
 <rect x="600" y="164" width="540" height="425" rx="16" fill="#ffffff" stroke="none" stroke-width="2" opacity="1"/>
 <line x1="315" y1="383" x2="140" y2="246" stroke="#719f99" stroke-width="4" stroke-linecap="round" opacity="1"/>
 <rect x="193.5" y="287.5" width="68" height="54" rx="10" fill="#ffffff" stroke="#c77c55" stroke-width="3" opacity="1"/>
-<text x="227.5" y="324.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#c77c55" text-anchor="middle" font-weight="400" opacity="1">F</text>
+<text x="227.5" y="324.5" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#c77c55" text-anchor="middle" font-weight="400" opacity="1">F</text>
 <circle cx="140" cy="246" r="30" fill="#ffffff" stroke="#15263b" stroke-width="3"/>
-<text x="140" y="256" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">A</text>
+<text x="140" y="256" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">A</text>
 <line x1="315" y1="383" x2="490" y2="246" stroke="#719f99" stroke-width="4" stroke-linecap="round" opacity="1"/>
 <rect x="368.5" y="287.5" width="68" height="54" rx="10" fill="#ffffff" stroke="#c77c55" stroke-width="3" opacity="1"/>
-<text x="402.5" y="324.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#c77c55" text-anchor="middle" font-weight="400" opacity="1">F</text>
+<text x="402.5" y="324.5" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#c77c55" text-anchor="middle" font-weight="400" opacity="1">F</text>
 <circle cx="490" cy="246" r="30" fill="#ffffff" stroke="#15263b" stroke-width="3"/>
-<text x="490" y="256" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">B</text>
+<text x="490" y="256" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">B</text>
 <line x1="315" y1="383" x2="315" y2="526" stroke="#719f99" stroke-width="4" stroke-linecap="round" opacity="1"/>
 <rect x="281.0" y="427.5" width="68" height="54" rx="10" fill="#ffffff" stroke="#c77c55" stroke-width="3" opacity="1"/>
-<text x="315.0" y="464.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#c77c55" text-anchor="middle" font-weight="400" opacity="1">F</text>
+<text x="315.0" y="464.5" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#c77c55" text-anchor="middle" font-weight="400" opacity="1">F</text>
 <circle cx="315" cy="526" r="30" fill="#ffffff" stroke="#15263b" stroke-width="3"/>
-<text x="315" y="536" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">C</text>
+<text x="315" y="536" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">C</text>
 <circle cx="315" cy="383" r="45" fill="#719f99" stroke="#719f99" stroke-width="2"/>
-<text x="315" y="395" font-family="DejaVu Sans,Arial,sans-serif" font-size="38" fill="#ffffff" text-anchor="middle" font-weight="400" opacity="1">ρ</text>
-<text x="870" y="225" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">Announce filter success</text>
-<text x="870" y="268" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">before choosing the axes</text>
-<text x="870" y="350" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#c77c55" text-anchor="middle" font-weight="400" opacity="1">Success probability &gt; 0</text>
-<text x="870" y="439" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">Filtered visibility V</text>
-<text x="870" y="506" font-family="DejaVu Sans,Arial,sans-serif" font-size="34" fill="#15263b" text-anchor="middle" font-weight="600" opacity="1">r* = 1 − 1 / (2V²)</text>
+<text x="315" y="395" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="38" fill="#ffffff" text-anchor="middle" font-weight="400" opacity="1">ρ</text>
+<text x="870" y="225" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">Announce filter success</text>
+<text x="870" y="268" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">before choosing the axes</text>
+<text x="870" y="350" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" fill="#c77c55" text-anchor="middle" font-weight="400" opacity="1">Success probability &gt; 0</text>
+<text x="870" y="439" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="29" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">Filtered visibility V</text>
+<text x="870" y="506" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="34" fill="#15263b" text-anchor="middle" font-weight="600" opacity="1">r* = 1 − 1 / (2V²)</text>
 <line x1="100" y1="671" x2="1100" y2="671" stroke="#dce4e8" stroke-width="10" stroke-linecap="round" opacity="1"/>
 <line x1="100" y1="671" x2="660" y2="671" stroke="#c77c55" stroke-width="10" stroke-linecap="round" opacity="1"/>
 <line x1="660" y1="671" x2="1100" y2="671" stroke="#719f99" stroke-width="10" stroke-linecap="round" opacity="1"/>
 <circle cx="660" cy="671" r="11" fill="#ffffff" stroke="#15263b" stroke-width="3"/>
-<text x="100" y="630" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#7f95a5" text-anchor="start" font-weight="400" opacity="1">Increasing damping r</text>
-<text x="660" y="630" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">r*</text>
-<text x="342" y="725" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#c77c55" text-anchor="middle" font-weight="400" opacity="1">Bell violation</text>
-<text x="887" y="725" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#719f99" text-anchor="middle" font-weight="400" opacity="1">Hybrid classical model</text>
+<text x="100" y="630" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#7f95a5" text-anchor="start" font-weight="400" opacity="1">Increasing damping r</text>
+<text x="660" y="630" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">r*</text>
+<text x="342" y="725" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" fill="#c77c55" text-anchor="middle" font-weight="400" opacity="1">Bell violation</text>
+<text x="887" y="725" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="29" fill="#719f99" text-anchor="middle" font-weight="400" opacity="1">Hybrid classical model</text>
 </svg>

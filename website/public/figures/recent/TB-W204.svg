@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc"><title id="title">Two clocks in critical Ising dynamics</title><desc id="desc">Local motion and collective magnetic memory have different time scales</desc>
 <defs><marker id="a0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#15263b"/></marker><marker id="a1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#7f95a5"/></marker><marker id="a2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#719f99"/></marker><marker id="a3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#c77c55"/></marker></defs>
 <rect x="0.00" y="0.00" width="1200.00" height="800.00" rx="0" fill="#f4f6f7" stroke="none" stroke-width="2" opacity="1"/>
-<text x="60.00" y="69.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="36" fill="#15263b" text-anchor="start" font-weight="600">Two clocks in critical Ising dynamics</text>
-<text x="60.00" y="114.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#7f95a5" text-anchor="start" font-weight="400">Local motion and collective magnetic memory have different time scales</text>
+<text x="60.00" y="69.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="36" fill="#15263b" text-anchor="start" font-weight="600">Two clocks in critical Ising dynamics</text>
+<text x="60.00" y="114.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#7f95a5" text-anchor="start" font-weight="400">Local motion and collective magnetic memory have different time scales</text>
 <line x1="125.00" y1="250.00" x2="191.00" y2="250.00" stroke="#dce4e8" stroke-width="4" stroke-linecap="round"/>
 <line x1="125.00" y1="250.00" x2="125.00" y2="316.00" stroke="#dce4e8" stroke-width="4" stroke-linecap="round"/>
 <line x1="191.00" y1="250.00" x2="257.00" y2="250.00" stroke="#dce4e8" stroke-width="4" stroke-linecap="round"/>
@@ -119,18 +119,18 @@
 <line x1="389.00" y1="500.00" x2="389.00" y2="528.00" stroke="#c77c55" stroke-width="3" stroke-linecap="round"/>
 <polygon points="389.00,528.00 395.00,515.00 383.00,515.00" fill="#c77c55"/>
 <circle cx="257.00" cy="382.00" r="35.00" fill="none" stroke="#c77c55" stroke-width="4"/>
-<text x="260.00" y="582.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="middle" font-weight="400">Local spin changes</text>
+<text x="260.00" y="582.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="29" fill="#15263b" text-anchor="middle" font-weight="400">Local spin changes</text>
 <circle cx="785.00" cy="330.00" r="69.00" fill="#ffffff" stroke="#c77c55" stroke-width="5"/>
 <line x1="785.00" y1="330.00" x2="785.00" y2="290.00" stroke="#c77c55" stroke-width="5" stroke-linecap="round"/>
 <line x1="785.00" y1="330.00" x2="819.00" y2="348.00" stroke="#c77c55" stroke-width="5" stroke-linecap="round"/>
-<text x="785.00" y="232.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="middle" font-weight="400">Initial MSD slope</text>
-<text x="785.00" y="440.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400">Bends at bounded lag</text>
+<text x="785.00" y="232.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="29" fill="#15263b" text-anchor="middle" font-weight="400">Initial MSD slope</text>
+<text x="785.00" y="440.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="middle" font-weight="400">Bends at bounded lag</text>
 <circle cx="1020.00" cy="500.00" r="69.00" fill="#ffffff" stroke="#719f99" stroke-width="5"/>
 <line x1="1020.00" y1="500.00" x2="1020.00" y2="460.00" stroke="#719f99" stroke-width="5" stroke-linecap="round"/>
 <line x1="1020.00" y1="500.00" x2="1054.00" y2="518.00" stroke="#719f99" stroke-width="5" stroke-linecap="round"/>
-<text x="1020.00" y="402.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="middle" font-weight="400">Magnetic memory</text>
-<text x="1020.00" y="610.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400">Time at least ∝ L²</text>
+<text x="1020.00" y="402.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="29" fill="#15263b" text-anchor="middle" font-weight="400">Magnetic memory</text>
+<text x="1020.00" y="610.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="middle" font-weight="400">Time at least ∝ L²</text>
 <line x1="60.00" y1="648.00" x2="1140.00" y2="648.00" stroke="#dce4e8" stroke-width="2" stroke-linecap="round"/>
-<text x="600.00" y="701.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="34" fill="#15263b" text-anchor="middle" font-weight="500">Tₘ ≥ 1 + 4ξ₂²  ·  liminf Tₘ / L² ≥ 3.27645</text>
-<text x="600.00" y="747.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#7f95a5" text-anchor="middle" font-weight="400">Static spatial correlations bound the integrated magnetic memory</text>
+<text x="600.00" y="701.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="34" fill="#15263b" text-anchor="middle" font-weight="500">Tₘ ≥ 1 + 4ξ₂²  ·  liminf Tₘ / L² ≥ 3.27645</text>
+<text x="600.00" y="747.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#7f95a5" text-anchor="middle" font-weight="400">Static spatial correlations bound the integrated magnetic memory</text>
 </svg>

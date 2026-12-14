@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc"><title id="title">Disorder, spatial spreading and optical weight</title><desc id="desc">A filtered wavepacket connects transport to a common energy-shell scale</desc>
 <defs><marker id="a0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#15263b"/></marker><marker id="a1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#7f95a5"/></marker><marker id="a2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#719f99"/></marker><marker id="a3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#c77c55"/></marker></defs>
 <rect x="0.00" y="0.00" width="1200.00" height="800.00" rx="0" fill="#f4f6f7" stroke="none" stroke-width="2" opacity="1"/>
-<text x="60.00" y="69.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="36" fill="#15263b" text-anchor="start" font-weight="600">Disorder, spatial spreading and optical weight</text>
-<text x="60.00" y="114.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#7f95a5" text-anchor="start" font-weight="400">A filtered wavepacket connects transport to a common energy-shell scale</text>
+<text x="60.00" y="69.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="36" fill="#15263b" text-anchor="start" font-weight="600">Disorder, spatial spreading and optical weight</text>
+<text x="60.00" y="114.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#7f95a5" text-anchor="start" font-weight="400">A filtered wavepacket connects transport to a common energy-shell scale</text>
 <line x1="199.00" y1="177.00" x2="264.00" y2="177.00" stroke="#dce4e8" stroke-width="4" stroke-linecap="round"/>
 <line x1="199.00" y1="177.00" x2="199.00" y2="242.00" stroke="#dce4e8" stroke-width="4" stroke-linecap="round"/>
 <line x1="264.00" y1="177.00" x2="329.00" y2="177.00" stroke="#dce4e8" stroke-width="4" stroke-linecap="round"/>
@@ -204,19 +204,19 @@
 <circle cx="325.00" cy="360.00" r="12.00" fill="#c77c55" stroke="none" stroke-width="2"/>
 <line x1="325.00" y1="360.00" x2="440.00" y2="274.00" stroke="#719f99" stroke-width="4" stroke-linecap="round"/>
 <polygon points="440.00,274.00 422.40,277.18 431.98,289.99" fill="#719f99"/>
-<text x="325.00" y="593.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="middle" font-weight="400">Diffusive spatial scale</text>
-<text x="905.00" y="222.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400">Low-frequency spectral weight</text>
+<text x="325.00" y="593.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="29" fill="#15263b" text-anchor="middle" font-weight="400">Diffusive spatial scale</text>
+<text x="905.00" y="222.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="middle" font-weight="400">Low-frequency spectral weight</text>
 <line x1="705.00" y1="465.00" x2="1110.00" y2="465.00" stroke="#15263b" stroke-width="3" stroke-linecap="round"/>
 <polygon points="1110.00,465.00 1097.00,459.00 1097.00,471.00" fill="#15263b"/>
-<text x="1110.00" y="545.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="end" font-weight="400">frequency</text>
+<text x="1110.00" y="545.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="end" font-weight="400">frequency</text>
 <rect x="828.00" y="300.00" width="140.00" height="165.00" rx="0" fill="#719f99" stroke="none" stroke-width="2" opacity="0.22"/>
 <line x1="828.00" y1="300.00" x2="828.00" y2="465.00" stroke="#719f99" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 7"/>
 <line x1="968.00" y1="300.00" x2="968.00" y2="465.00" stroke="#719f99" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 7"/>
-<text x="828.00" y="509.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400">−h</text>
-<text x="898.00" y="509.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400">0</text>
-<text x="968.00" y="509.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400">h</text>
-<text x="900.00" y="574.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400">A positive low-frequency limsup</text>
+<text x="828.00" y="509.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="middle" font-weight="400">−h</text>
+<text x="898.00" y="509.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="middle" font-weight="400">0</text>
+<text x="968.00" y="509.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="middle" font-weight="400">h</text>
+<text x="900.00" y="574.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="middle" font-weight="400">A positive low-frequency limsup</text>
 <line x1="60.00" y1="648.00" x2="1140.00" y2="648.00" stroke="#dce4e8" stroke-width="2" stroke-linecap="round"/>
-<text x="600.00" y="701.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="34" fill="#15263b" text-anchor="middle" font-weight="500">Spatial and spectral bounds share one shell coefficient</text>
-<text x="600.00" y="747.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#7f95a5" text-anchor="middle" font-weight="400">Fixed-disorder bounds and the kinetic limit are separately controlled</text>
+<text x="600.00" y="701.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="34" fill="#15263b" text-anchor="middle" font-weight="500">Spatial and spectral bounds share one shell coefficient</text>
+<text x="600.00" y="747.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#7f95a5" text-anchor="middle" font-weight="400">Fixed-disorder bounds and the kinetic limit are separately controlled</text>
 </svg>

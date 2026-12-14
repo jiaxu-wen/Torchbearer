@@ -30,12 +30,12 @@ const chartDescription=t(
 ---
 <section class="evaluation-scale" id="internal-evaluation" aria-labelledby="evaluation-title">
  <header>
-  <h3 id="evaluation-title">{t('Internal evaluation','内部评价')}</h3>
+  <h3 id="evaluation-title">{t('Internal evaluation','内部评价标尺')}</h3>
   <span>{t('Out of 100','满分 100')}</span>
  </header>
  <p class="evaluation-intro">{t(
-  'We assess originality, physical value, transferability and external testability. The reference levels below calibrate this project’s internal assessment of theoretical results.',
-  '综合评价创新性、物理价值、可迁移性和可被外部检验性。以下参照用于本项目理论成果的内部评分定标。'
+  'We assess originality, physical value, transferability and external testability. The reference anchors below calibrate this project’s internal scoring.',
+  '综合评价创新性、物理价值、可迁移性与外部可检验性。以下参照系用于校准本项目的内部评分标准。'
  )}</p>
  <div class="evaluation-grid">
   <div class="evaluation-reference">
@@ -45,8 +45,8 @@ const chartDescription=t(
      <dd>{anchor.label}{anchor.note && <small>{anchor.note}</small>}</dd>
     </div>)}
    </dl>
-   <p class="calibration-note">{t('The internal scoring criteria have been calibrated by scoring representative theoretical papers from the respective journals.','内部评价评分细则已经过各期刊典型理论论文的评分校准。')}</p>
-   <p class="nonlinear">{t('Scores have a nonlinear relationship with academic contribution and impact.','分数与学术贡献或影响并非线性关系。')}</p>
+   <p class="calibration-note">{t('The internal scoring criteria have been calibrated by scoring representative theoretical papers from the respective journals.','内部评价细则已通过对各期刊代表性理论论文进行试评分完成校准。')}</p>
+   <p class="nonlinear">{t('Scores have a nonlinear relationship with academic contribution and impact.','分值与学术贡献或影响力呈非线性关系。')}</p>
    <p class="inclusion-note">{t('This website includes only works with an internal evaluation score of at least 50.','本网站仅收录内部评价 ≥ 50 分者。')} {pending>0 && t(`${pending} ${pending===1?'work remains':'works remain'} pending evaluation.`,`另有 ${pending} 项成果待评。`)}</p>
   </div>
   <figure class="score-distribution">
@@ -62,7 +62,7 @@ const chartDescription=t(
      <text x="39" y={y(n)+4} text-anchor="end" class="chart-tick">{n}</text>
     </g>)}
     {counts.map((n,i)=><g>
-     <rect x={x(i)+2.5} y={y(n)} width={binWidth-5} height={252-y(n)} fill={colors[i%colors.length]}>
+     <rect x={x(i)+2.5} y={y(n)} width={binWidth-5} height={252-y(n)} fill={colors[i%colors.length]} rx="2">
       <title>{edges[i]}–{edges[i+1]}: {n}</title>
      </rect>
      {n>0 && <text x={x(i)+binWidth/2} y={y(n)-9} text-anchor="middle" class="bar-count">{n}</text>}
@@ -72,15 +72,15 @@ const chartDescription=t(
      <line x1={x(i)} x2={x(i)} y1="252" y2="257" class="chart-axis"/>
      <text x={x(i)} y="274" text-anchor="middle" class="chart-tick">{edge}</text>
     </g>)}
-    <text x="291.5" y="302" text-anchor="middle" class="axis-label">Score</text>
-    <text transform="translate(15 142) rotate(-90)" text-anchor="middle" class="axis-label">Count</text>
+    <text x="291.5" y="302" text-anchor="middle" class="axis-label">{t('Score','评分')}</text>
+    <text transform="translate(15 142) rotate(-90)" text-anchor="middle" class="axis-label">{t('Count','成果数')}</text>
    </svg>
    {included!==scores.length && <p class="inclusion-note">{t((scores.length-included)+' scored works lie outside the plotted range.',(scores.length-included)+' 项已评分成果位于图示范围之外。')}</p>}
   </figure>
  </div>
 </section>
 <style>
- .evaluation-scale { margin-block: 0 2rem; padding: 1.2rem 1.4rem; background: var(--soft); border: 1px solid var(--line); border-top: 3px solid var(--blue); }
+ .evaluation-scale { margin-block: 0 2rem; padding: 1.2rem 1.4rem; background: var(--soft); border: 1px solid var(--line); border-top: 3px solid var(--blue); border-radius: 6px; }
  header { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: .5rem 1rem; }
  h3 { font-size: 1.6rem; letter-spacing: -.02em; }
  header > span { color: var(--blue); font-size: .94rem; font-weight: 650; }

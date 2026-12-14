@@ -2391,8 +2391,8 @@
         "环境耦合为控制量子存储提供了一个独立维度。文中构造的两种受约束热浴，具有相同的哈密顿量、吉布斯态和经典布居动力学，却呈现截然不同的量子存储寿命。自由能判据把热权重与具体热浴下的存储任务相联系，也为寻找强非对易体系中的长寿命量子信息提供了明确目标。"
       ],
       "symbols": "ρ=e^(−βH)/Z 为吉布斯态。A、B 为厄米压缩算符；g(A)=max_p‖[A,p]‖ρ 使用完整归一化单格点算符基和吉布斯均方范数。Qα=sup_c>0 liminf_L Q_L(exp(−cL^α))；ΔF 只计存储系统边缘态的额外自由能，不计控制装置的操作成本。",
-      "figureAlt": "蓝灰色自旋组成量子样品，青色表示热环境，橙色表示相位关联。相同的热平衡性质，可以对应不同的量子相位保持能力。",
-      "figureCaption": "蓝灰色自旋组成量子样品，青色表示热环境，橙色表示相位关联。相同的热平衡性质，可以对应不同的量子相位保持能力。",
+      "figureAlt": "双栏示意图与曲线图：热浴中的受保护量子记忆，以及精确下界 ΔFmin / kBT = −log Qα。",
+      "figureCaption": "左图：处于热浴中的受保护量子比特及其热量子权重 Qα。右图：实现任意高精度长期量子存储所需的最低边际自由能阈值 ΔFmin / kBT = −log Qα。",
       "additionalFigureAlt": "受保护热量子权重从零到一时，最小边缘态额外自由能满足 ΔFmin / kBT = −log Qα 的精确关系。",
       "additionalFigureCaption": "在指定的充分局部热浴下，最小边缘态额外自由能与受保护热量子权重满足精确的对数关系。图中曲线直接绘制解析公式。",
       "publicDetails": [
@@ -2402,8 +2402,8 @@
         }
       ]
     },
-    "highlightFigure": "figures/mechanisms/TB-W214.png",
-    "thumbnailFigure": "figures/mechanisms/TB-W214.png",
+    "highlightFigure": "figures/recent/TB-W214.svg",
+    "thumbnailFigure": "figures/recent/TB-W214.svg",
     "figureWidth": 1536,
     "figureHeight": 1024,
     "figureKey": [
@@ -2420,11 +2420,8 @@
         "label": "Quantum phase"
       }
     ],
-    "figureAlt": "Slate-blue spins form two quantum samples in a shared thermal equilibrium. Teal represents their thermal environments and orange their phase correlations; different couplings preserve quantum phase for different times.",
-    "figureCaption": "Slate-blue spins form two quantum samples in a shared thermal equilibrium. Teal represents their thermal environments and orange their phase correlations; different couplings preserve quantum phase for different times.",
-    "additionalFigureSrc": "figures/recent/TB-W214.svg",
-    "additionalFigureAlt": "Exact dimensionless relation ΔFmin / kBT = −log Qα for protected thermal quantum weight between zero and one.",
-    "additionalFigureCaption": "The exact logarithmic relation between the minimum marginal excess free energy and protected thermal quantum weight, for the specified complete local bath. The curve plots the analytic formula, not simulation data.",
+    "figureAlt": "Two-panel schematic and plot: protected quantum memory in a thermal bath and the exact bound ΔFmin / kBT = −log Qα.",
+    "figureCaption": "Left: A protected qubit in a thermal bath with thermal quantum weight Qα. Right: Exact minimum marginal free energy ΔFmin / kBT = −log Qα required for arbitrarily accurate long-time storage.",
     "publicDetails": [
       {
         "heading": "One equilibrium, two quantum lifetimes",

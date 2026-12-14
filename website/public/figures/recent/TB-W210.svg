@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc"><title id="title">A weak slow bond sets two queue scales</title><desc id="desc">Exclusion flow · the current deficit Δ controls the developing queue</desc>
 <defs><marker id="a0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#15263b"/></marker><marker id="a1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#7f95a5"/></marker><marker id="a2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#719f99"/></marker><marker id="a3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#c77c55"/></marker></defs>
 <rect x="0.00" y="0.00" width="1200.00" height="800.00" rx="0" fill="#f4f6f7" stroke="none" stroke-width="2" opacity="1"/>
-<text x="60.00" y="69.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="36" fill="#15263b" text-anchor="start" font-weight="600">A weak slow bond sets two queue scales</text>
-<text x="60.00" y="114.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#7f95a5" text-anchor="start" font-weight="400">Exclusion flow · the current deficit Δ controls the developing queue</text>
+<text x="60.00" y="69.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="36" fill="#15263b" text-anchor="start" font-weight="600">A weak slow bond sets two queue scales</text>
+<text x="60.00" y="114.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#7f95a5" text-anchor="start" font-weight="400">Exclusion flow · the current deficit Δ controls the developing queue</text>
 <line x1="145.00" y1="325.00" x2="1055.00" y2="325.00" stroke="#dce4e8" stroke-width="5" stroke-linecap="round"/>
 <circle cx="145.00" cy="325.00" r="17.00" fill="#719f99" stroke="#7f95a5" stroke-width="2"/>
 <circle cx="215.00" cy="325.00" r="17.00" fill="#719f99" stroke="#7f95a5" stroke-width="2"/>
@@ -21,17 +21,17 @@
 <line x1="565.00" y1="325.00" x2="635.00" y2="325.00" stroke="#c77c55" stroke-width="11" stroke-linecap="round"/>
 <line x1="145.00" y1="240.00" x2="1055.00" y2="240.00" stroke="#7f95a5" stroke-width="3" stroke-linecap="round"/>
 <polygon points="1055.00,240.00 1042.00,234.00 1042.00,246.00" fill="#7f95a5"/>
-<text x="600.00" y="203.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="middle" font-weight="400">Particle motion</text>
-<text x="600.00" y="394.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#c77c55" text-anchor="middle" font-weight="400">Slow bond</text>
+<text x="600.00" y="203.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="29" fill="#15263b" text-anchor="middle" font-weight="400">Particle motion</text>
+<text x="600.00" y="394.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="29" fill="#c77c55" text-anchor="middle" font-weight="400">Slow bond</text>
 <path d="M 165,430 L 165,460 L 565,460 L 565,430" fill="none" stroke="#719f99" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="365.00" y="514.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#719f99" text-anchor="middle" font-weight="400">Queue length ∼ Δ⁻¹</text>
+<text x="365.00" y="514.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" fill="#719f99" text-anchor="middle" font-weight="400">Queue length ∼ Δ⁻¹</text>
 <line x1="340.00" y1="290.00" x2="340.00" y2="360.00" stroke="#15263b" stroke-width="3" stroke-linecap="round"/>
-<text x="340.00" y="590.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400">Counter A</text>
+<text x="340.00" y="590.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="middle" font-weight="400">Counter A</text>
 <line x1="890.00" y1="290.00" x2="890.00" y2="360.00" stroke="#15263b" stroke-width="3" stroke-linecap="round"/>
-<text x="890.00" y="590.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400">Counter B</text>
+<text x="890.00" y="590.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="middle" font-weight="400">Counter B</text>
 <path d="M 340,550 C 500,510 740,510 890,550" fill="none" stroke="#7f95a5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="825.00" y="515.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400">Shared fluctuations</text>
+<text x="825.00" y="515.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="middle" font-weight="400">Shared fluctuations</text>
 <line x1="60.00" y1="648.00" x2="1140.00" y2="648.00" stroke="#dce4e8" stroke-width="2" stroke-linecap="round"/>
-<text x="600.00" y="701.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="34" fill="#15263b" text-anchor="middle" font-weight="500">Formation time ∼ Δ⁻³ᐟ²  ·  Var N(t) ∼ t²ᐟ³ + t√Δ</text>
-<text x="600.00" y="747.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#7f95a5" text-anchor="middle" font-weight="400">Developed queues and their edges have different fluctuation regimes</text>
+<text x="600.00" y="701.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="34" fill="#15263b" text-anchor="middle" font-weight="500">Formation time ∼ Δ⁻³ᐟ²  ·  Var N(t) ∼ t²ᐟ³ + t√Δ</text>
+<text x="600.00" y="747.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#7f95a5" text-anchor="middle" font-weight="400">Developed queues and their edges have different fluctuation regimes</text>
 </svg>

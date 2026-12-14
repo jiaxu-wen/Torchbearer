@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+<title id="title">Anyon transport along altermagnetic domain walls</title>
+<desc id="desc">Translation symmetry keeps projected valleys distinct and protects counterpropagating channels</desc>
+<defs>
+  <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#15263b"/>
+  </marker>
+  <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#3d7a74"/>
+  </marker>
+  <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#a85730"/>
+  </marker>
+  <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#7f95a5"/>
+  </marker>
+</defs>
+<rect width="1200" height="800" fill="#f4f6f7"/>
+<text x="60" y="68" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="33" font-weight="650" fill="#15263b">Anyon transport along altermagnetic domain walls</text>
+<text x="60" y="108" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="24" font-weight="400" fill="#4f6072">Translation symmetry keeps projected valleys distinct and protects counterpropagating channels</text>
+<rect x="60" y="145" width="1080" height="520" rx="14" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
+<rect x="110" y="205" width="465" height="390" rx="12" fill="#edf2f5" stroke="#7f95a5" stroke-width="2.5"/>
+<rect x="625" y="205" width="465" height="390" rx="12" fill="#f7f9fb" stroke="#7f95a5" stroke-width="2.5"/>
+<text x="342" y="255" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="25" font-weight="650" fill="#15263b" text-anchor="middle" >Néel Domain +</text>
+<text x="858" y="255" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="25" font-weight="650" fill="#15263b" text-anchor="middle" >Néel Domain −</text>
+<line x1="590" y1="560" x2="590" y2="235" stroke="#3d7a74" stroke-width="4.5" marker-end="url(#arr-teal)"/>
+<line x1="612" y1="235" x2="612" y2="560" stroke="#a85730" stroke-width="4.5" marker-end="url(#arr-orange)"/>
+<circle cx="601" cy="400" r="18" fill="#c77c55" stroke="#fff" stroke-width="2"/>
+<text x="601" y="407" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="20" font-weight="700" fill="#fff" text-anchor="middle" >e</text>
+<text x="342" y="395" font-family='"STIX Two Text Variable", Georgia, serif' font-size="24" font-weight="650" fill="#204e99" text-anchor="middle" >ΔS^z_kink = ½ (mod 1)</text>
+<text x="858" y="395" font-family='"STIX Two Text Variable", Georgia, serif' font-size="24" font-weight="650" fill="#204e99" text-anchor="middle" >Δγ_twist → π (mod 2π)</text>
+<text x="600" y="635" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="22" font-weight="400" fill="#4f6072" text-anchor="middle" >Distinct projected valleys forbid bilinear mixing along the domain wall</text>
+<rect x="60" y="690" width="1080" height="72" rx="12" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
+<text x="600" y="734" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="23" font-weight="400" fill="#15263b" text-anchor="middle" >Magnetic domain walls host protected counterpropagating anyon channels without bulk gap closure.</text>
+</svg>

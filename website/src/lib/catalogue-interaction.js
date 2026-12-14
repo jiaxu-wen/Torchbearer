@@ -61,6 +61,13 @@ export function mountCatalogue() {
   Object.values(selects).forEach(el=>el.addEventListener('change',()=>apply(true)));
   sort.addEventListener('change',()=>apply(true));
   clear.addEventListener('click',()=>{Object.values(filterFields).forEach(el=>el.value='');apply(true);input.focus();});
+  document.addEventListener('keydown',event=>{
+    if(event.key==='/' && !event.metaKey && !event.ctrlKey && !event.altKey && !['INPUT','TEXTAREA','SELECT'].includes(document.activeElement?.tagName)) {
+      event.preventDefault();
+      input.focus();
+      input.select();
+    }
+  });
   window.addEventListener('popstate',()=>{loadFilters();apply(false);});
   loadFilters();apply(false);
 }

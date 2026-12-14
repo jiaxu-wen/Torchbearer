@@ -1,34 +1,45 @@
-# Research catalogue
+# Torchbearer Research Catalogue (GitHub Pages)
 
-This directory builds the static catalogue at `/Torchbearer/`. The retained studies in `src/data/records.json` come from section 5 of the Torchbearer manuscript. Their vector illustrations in `public/figures/` are panels from its Figure 3. Additional work is recorded in the collections imported by `src/lib/catalogue.js`, including the acoustics and optics studies in `src/data/acoustic-works.json` and the December 15 release in `src/data/recent-works.json`.
+This directory builds the bilingual static website published at `/Torchbearer/` (English) and `/Torchbearer/zh/` (Chinese).
 
-The catalogue contains 108 works: 34 retained from the original 44, plus all 74 eligible recent results. The website threshold is 50; the recent batch uses the supplied V2.1 scores of at least 55, compared without rounding. `release-audit/2026-12-15-release.json` records exact scores, scored versions, scientific source paths and the eight five-point bins from 40 to 80. Retired score entries remain in the evaluation history.
+## Catalogue overview
 
-## Develop and preview
+- **108 public works**: 34 retained studies from section 5 of the Torchbearer manuscript plus 74 qualifying recent results from the December 15 release (`src/data/recent-works.json`).
+- **Inclusion threshold**: Only works scoring **≥ 50** on internal evaluation are published (the recent batch uses unrounded V2.1 scores **≥ 55**). Exact scores, versions, source paths, and the 8 five-point histogram bins (`40–80`) are recorded in `release-audit/2026-12-15-release.json`.
+- **Unified SVG figures**: All 108 works use clean, scalable 2D vector diagrams (`1200×800` SVG) under `public/figures/`.
 
-From this directory with Node 24 and npm, run:
+## Local development & validation
+
+Requires **Node.js 24+** and `npm`:
 
 ```sh
+cd website
 npm ci
 node scripts/validate-catalogue.mjs
 npm run build
 npm run preview
 ```
 
-Follow the local URL shown by Astro and open `/Torchbearer/`. Use `npm run dev` for live editing. The build emits a static site in `dist/`. KaTeX renders equations at build time. All figures, styles and fonts are served with the site.
+Open the local Astro URL at `/Torchbearer/`. Use `npm run dev` for live editing; `npm run build` outputs the static site to `dist/` with build-time KaTeX math rendering.
 
-## Update a record
+## Record structure & editing rules
 
-Each entry represents one independent work. English pages use `/work/TB-W001/` and Chinese pages use `/zh/work/TB-W001/` under the same base. Each work page includes an introduction with numbered references, model and methods, and results and significance. First visits open in English. Selecting a language keeps readers on the same study and preserves that preference for subsequent pages. Retired addresses in `src/data/legacy-work-links.json` redirect to the corresponding work.
+Each work is a self-contained bilingual record (`en` at top level, `zh` inside `work.zh`):
 
-Store English text in each record and the Chinese equivalents in its `zh` object. Use `context` for the introduction and `interpretation` for the physical implications. Each holds an ordered list of paragraphs. Number citations in the text as [1] or [1,2] to match the shared reference list. Optional publicDetails entries supply a heading and text for discussions of specific results. Bibliographies retain the original publication title. Use the same English-labelled figure file in both languages. Translate the figure caption and accessible description in the Chinese record.
+| Field | Purpose |
+| :--- | :--- |
+| `title`, `summary` | Study title and plain-language abstract |
+| `context`, `interpretation` | Ordered arrays of paragraphs for Introduction and Physical Significance (supports `[1]` or `[1,2]` citations) |
+| `methodsText`, `conditions` | Model/methods prose and explicit boundary assumptions (`Scope & Assumptions`) |
+| `equation`, `symbols` | LaTeX display equation (rendered via KaTeX) and notation guide |
+| `publicDetails` | Optional `{ heading, text }` blocks for specific result discussions |
+| `references` | Shared bibliography list (`https://` URLs, retaining original publication titles) |
+| `verification` | `human_verified` (displayed as *Human-reviewed* / *有人类审阅*) or `unverified` (*AI-derived · Pending review* / *AI 推导 · 待独立核验*) |
 
-`src/data/taxonomy.json` groups works by research field and by research area within each field. Each area lists the IDs of its works. A work may appear in two areas, and each field counts it once. English and Chinese category labels show these totals in parentheses. The catalogue lists fields and research areas in descending order of work count and builds an index page for each. Retired category addresses in `src/data/legacy-archives.json` point to their current destinations.
+- **Figures**: Keep English labels inside SVG files so one figure serves both languages; translate `figureAlt` and `figureCaption` inside `work.zh` (or `src/data/mechanism-figures.json`).
+- **Taxonomy**: `src/data/taxonomy.json` groups works by **Field** and **Research area** (sorted by descending count). Works in two areas resolve to the same canonical `/work/TB-Wxxx/` URL. Legacy routes are preserved in `src/data/legacy-work-links.json` and `src/data/legacy-archives.json`.
 
-`verification` is `unverified` or `human_verified`. The catalogue uses `human_verified` only for an explicitly assessed scientific revision and displays it as “Human-reviewed” / “有人类审阅”. Other works have no status badge. `conditions` states the model assumptions and `references` links to relevant literature. `equation` takes LaTeX and `symbols` explains the notation. Use public-facing text in every record collection; the website is built entirely from these records.
+## Collaboration & deployment
 
-## Collaboration and publication
-
-The header on each page provides the project email address, wenjiaxu@mail.ustc.edu.cn, with a copy button. On work pages, opening the email control also displays the work reference. The lightbulb toggles the colour theme. The site follows the reader’s system setting until the reader selects a theme. `PUBLIC_COLLABORATION_EMAIL` can override the address at build time.
-
-With GitHub Actions selected as the Pages publishing source, the **Publish research catalogue** workflow deploys from `main`. The workflow builds using the locked dependencies and uploads only `dist/` after a successful build. Changes under `website/` also trigger publication.
+- **Contact & theme**: Every page header includes the project email (`wenjiaxu@mail.ustc.edu.cn`, overridable via `PUBLIC_COLLABORATION_EMAIL`), a light/dark theme toggle, and a language switcher that preserves your current study and filter state.
+- **GitHub Pages CI**: Pushing changes under `website/` to `main` triggers `.github/workflows/torchbearer-pages.yml`, which builds `website/dist` and deploys automatically.

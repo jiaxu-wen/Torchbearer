@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img"><title>One chiral Spin(10) spinor and four-unit winding response</title><rect width="1200" height="800" fill="#f4f6f7"/>
-<text x="600" y="82" font-family="Source Sans 3,Arial,sans-serif" font-size="40" fill="#15263b" text-anchor="middle">A single chiral Spin(10) spinor</text>
+<text x="600" y="82" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="40" fill="#15263b" text-anchor="middle">A single chiral Spin(10) spinor</text>
 <path d="M180 180 L390 380 L600 180 Z" fill="#d4e4e0" stroke="#719f99" stroke-width="2" opacity="0.85"/>
 <path d="M180 580 L390 380 L600 580 Z" fill="#edd9cb" stroke="#c77c55" stroke-width="2" opacity="0.85"/>
 <ellipse cx="390" cy="180" rx="210" ry="42" fill="#d4e4e0" stroke="#719f99" stroke-width="3"/>
 <ellipse cx="390" cy="580" rx="210" ry="42" fill="#edd9cb" stroke="#c77c55" stroke-width="3"/>
 <line x1="390" y1="130" x2="390" y2="640" stroke="#7f95a5" stroke-width="2" stroke-dasharray="7 7"/>
 <circle cx="390" cy="380" r="9" fill="#15263b" stroke="#15263b" stroke-width="3"/>
-<text x="390" y="690" font-family="Source Sans 3,Arial,sans-serif" font-size="31" fill="#15263b" text-anchor="middle">One left-handed Weyl cone</text>
-<text x="390" y="735" font-family="Source Sans 3,Arial,sans-serif" font-size="29" fill="#4f6072" text-anchor="middle">16 internal components</text>
-<text x="925" y="180" font-family="Source Sans 3,Arial,sans-serif" font-size="32" fill="#15263b" text-anchor="middle">Winding background</text>
-<text x="925" y="248" font-family="Source Sans 3,Arial,sans-serif" font-size="28" fill="#4f6072" text-anchor="middle">Final soft occupations</text>
+<text x="390" y="690" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="31" fill="#15263b" text-anchor="middle">One left-handed Weyl cone</text>
+<text x="390" y="735" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="29" fill="#4f6072" text-anchor="middle">16 internal components</text>
+<text x="925" y="180" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="32" fill="#15263b" text-anchor="middle">Winding background</text>
+<text x="925" y="248" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#4f6072" text-anchor="middle">Final soft occupations</text>
 <line x1="754" y1="290" x2="806" y2="290" stroke="#7f95a5" stroke-width="3"/>
 <line x1="754" y1="500" x2="806" y2="500" stroke="#7f95a5" stroke-width="3"/>
 <circle cx="780" cy="500" r="12" fill="#c77c55" stroke="#c77c55" stroke-width="3"/>
@@ -34,8 +34,8 @@
 <circle cx="1065" cy="290" r="12" fill="#719f99" stroke="#719f99" stroke-width="3"/>
 <line x1="1065" y1="465" x2="1065" y2="325" stroke="#719f99" stroke-width="4"/>
 <path d="M1071.2325320018547 336.4085733045749 L1065 325 L1058.7674679981453 336.4085733045748" fill="none" stroke="#719f99" stroke-width="4" opacity="1"/>
-<text x="925" y="548" font-family="Source Sans 3,Arial,sans-serif" font-size="28" fill="#4f6072" text-anchor="middle">Initial occupations</text>
-<text x="925" y="600" font-family="Source Sans 3,Arial,sans-serif" font-size="39" fill="#719f99" text-anchor="middle">ΔNsoft = 4ν</text>
-<text x="925" y="678" font-family="Source Sans 3,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="middle">Positive optical weight</text>
-<text x="925" y="723" font-family="Source Sans 3,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle">∫(0,b] dσᵢ′ = b²/(24π) + o(b²)</text>
+<text x="925" y="548" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#4f6072" text-anchor="middle">Initial occupations</text>
+<text x="925" y="600" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="39" fill="#719f99" text-anchor="middle">ΔNsoft = 4ν</text>
+<text x="925" y="678" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="29" fill="#15263b" text-anchor="middle">Positive optical weight</text>
+<text x="925" y="723" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="middle">∫(0,b] dσᵢ′ = b²/(24π) + o(b²)</text>
 </svg>

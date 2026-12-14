@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800"><defs><marker id="ar" markerWidth="11" markerHeight="11" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 Z" fill="#15263b"/></marker></defs><rect width="1200" height="800" fill="#f7f9fa"/>
-<text x="58" y="65" font-family="DejaVu Sans,Arial,sans-serif" font-size="40" font-weight="600" text-anchor="start" fill="#15263b">Five electric-flux cells read chirality</text>
-<text x="60" y="108" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="start" fill="#7f95a5">Equal-time Gauss-law measurements use an oriented spatial shape</text>
+<text x="58" y="65" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="40" font-weight="600" text-anchor="start" fill="#15263b">Five electric-flux cells read chirality</text>
+<text x="60" y="108" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" font-weight="400" text-anchor="start" fill="#7f95a5">Equal-time Gauss-law measurements use an oriented spatial shape</text>
 <line x1="60" y1="132" x2="1140" y2="132" stroke="#e6ecef" stroke-width="2"/>
 <line x1="200" y1="560" x2="430" y2="560" stroke="#e6ecef" stroke-width="3" stroke-dasharray="8 6"/>
 <line x1="430" y1="560" x2="540" y2="460" stroke="#e6ecef" stroke-width="3" stroke-dasharray="8 6"/>
@@ -9,30 +9,30 @@
 <rect x="180" y="540" width="45" height="45" rx="0" fill="#f7f9fa" stroke="#719f99" stroke-width="3"/>
 <path d="M180,540 l14.4,-14.4 h45 v45 l-14.4,14.4 M225,540 l14.4,-14.4" stroke="#719f99" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <line x1="225" y1="585" x2="239.4" y2="570.6" stroke="#719f99" stroke-width="3"/>
-<text x="155" y="635" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="start" fill="#15263b">(0,0,0)</text>
+<text x="155" y="635" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" font-weight="400" text-anchor="start" fill="#15263b">(0,0,0)</text>
 <rect x="410" y="540" width="45" height="45" rx="0" fill="#f7f9fa" stroke="#719f99" stroke-width="3"/>
 <path d="M410,540 l14.4,-14.4 h45 v45 l-14.4,14.4 M455,540 l14.4,-14.4" stroke="#719f99" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <line x1="455" y1="585" x2="469.4" y2="570.6" stroke="#719f99" stroke-width="3"/>
-<text x="385" y="635" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="start" fill="#15263b">(1,0,0)</text>
+<text x="385" y="635" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" font-weight="400" text-anchor="start" fill="#15263b">(1,0,0)</text>
 <rect x="520" y="440" width="45" height="45" rx="0" fill="#f7f9fa" stroke="#719f99" stroke-width="3"/>
 <path d="M520,440 l14.4,-14.4 h45 v45 l-14.4,14.4 M565,440 l14.4,-14.4" stroke="#719f99" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <line x1="565" y1="485" x2="579.4" y2="470.6" stroke="#719f99" stroke-width="3"/>
-<text x="495" y="535" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="start" fill="#15263b">(1,1,0)</text>
+<text x="495" y="535" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" font-weight="400" text-anchor="start" fill="#15263b">(1,1,0)</text>
 <rect x="520" y="285" width="45" height="45" rx="0" fill="#f7f9fa" stroke="#719f99" stroke-width="3"/>
 <path d="M520,285 l14.4,-14.4 h45 v45 l-14.4,14.4 M565,285 l14.4,-14.4" stroke="#719f99" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <line x1="565" y1="330" x2="579.4" y2="315.6" stroke="#719f99" stroke-width="3"/>
-<text x="495" y="380" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="start" fill="#15263b">(1,1,1)</text>
+<text x="495" y="380" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" font-weight="400" text-anchor="start" fill="#15263b">(1,1,1)</text>
 <rect x="180" y="230" width="45" height="45" rx="0" fill="#f7f9fa" stroke="#719f99" stroke-width="3"/>
 <path d="M180,230 l14.4,-14.4 h45 v45 l-14.4,14.4 M225,230 l14.4,-14.4" stroke="#719f99" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <line x1="225" y1="275" x2="239.4" y2="260.6" stroke="#719f99" stroke-width="3"/>
-<text x="155" y="325" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="start" fill="#15263b">(0,0,2)</text>
-<text x="755" y="230" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="start" fill="#15263b">Left-handed target</text>
-<text x="755" y="285" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="start" fill="#15263b">C₅ / (−C₂)⁵ᐟ²</text>
-<text x="755" y="355" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="start" fill="#719f99">−0.000236276…</text>
-<text x="755" y="440" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="start" fill="#15263b">Mirror: opposite sign</text>
-<text x="755" y="490" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="start" fill="#15263b">Extra charged pair:</text>
-<text x="755" y="540" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="start" fill="#15263b">magnitude falls by ≈ 6%</text>
+<text x="155" y="325" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" font-weight="400" text-anchor="start" fill="#15263b">(0,0,2)</text>
+<text x="755" y="230" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="32" font-weight="400" text-anchor="start" fill="#15263b">Left-handed target</text>
+<text x="755" y="285" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="32" font-weight="400" text-anchor="start" fill="#15263b">C₅ / (−C₂)⁵ᐟ²</text>
+<text x="755" y="355" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="32" font-weight="400" text-anchor="start" fill="#719f99">−0.000236276…</text>
+<text x="755" y="440" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" font-weight="400" text-anchor="start" fill="#15263b">Mirror: opposite sign</text>
+<text x="755" y="490" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" font-weight="400" text-anchor="start" fill="#15263b">Extra charged pair:</text>
+<text x="755" y="540" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" font-weight="400" text-anchor="start" fill="#15263b">magnitude falls by ≈ 6%</text>
 <line x1="60" y1="662" x2="1140" y2="662" stroke="#e6ecef" stroke-width="2"/>
-<text x="600" y="712" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="middle" fill="#15263b">Squared-charge sum S₂ = 80; fifth signed moment S₅ = 1920</text>
-<text x="600" y="757" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="middle" fill="#15263b">The oriented five-cell geometry has a nonzero shape factor</text>
+<text x="600" y="712" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="32" font-weight="400" text-anchor="middle" fill="#15263b">Squared-charge sum S₂ = 80; fifth signed moment S₅ = 1920</text>
+<text x="600" y="757" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="32" font-weight="400" text-anchor="middle" fill="#15263b">The oriented five-cell geometry has a nonzero shape factor</text>
 </svg>

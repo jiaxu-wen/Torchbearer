@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800"><defs><marker id="ar" markerWidth="11" markerHeight="11" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 Z" fill="#15263b"/></marker></defs><rect width="1200" height="800" fill="#f7f9fa"/>
-<text x="58" y="65" font-family="DejaVu Sans,Arial,sans-serif" font-size="39" font-weight="600" text-anchor="start" fill="#15263b">Two weak AdS modes resist mass concentration</text>
-<text x="60" y="108" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="start" fill="#7f95a5">A shrinking central ball contains a vanishing share of the mass</text>
+<text x="58" y="65" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="39" font-weight="600" text-anchor="start" fill="#15263b">Two weak AdS modes resist mass concentration</text>
+<text x="60" y="108" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" font-weight="400" text-anchor="start" fill="#7f95a5">A shrinking central ball contains a vanishing share of the mass</text>
 <line x1="60" y1="132" x2="1140" y2="132" stroke="#e6ecef" stroke-width="2"/>
 <circle cx="340" cy="395" r="205" fill="#e4eeec" stroke="#7f95a5" stroke-width="6"/>
 <circle cx="340" cy="395" r="65" fill="#f7f9fa" stroke="#c77c55" stroke-width="4"/>
 <line x1="340" y1="395" x2="405" y2="395" stroke="#c77c55" stroke-width="4"/>
 <polygon points="405,395 391.0,400.88 391.0,389.12" fill="#c77c55"/>
-<text x="360" y="376" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" font-weight="400" text-anchor="start" fill="#c77c55">x</text>
-<text x="340" y="495" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="middle" fill="#c77c55">m(t,x)</text>
+<text x="360" y="376" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" font-weight="400" text-anchor="start" fill="#c77c55">x</text>
+<text x="340" y="495" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="32" font-weight="400" text-anchor="middle" fill="#c77c55">m(t,x)</text>
 <line x1="520.0" y1="395.0" x2="490.0" y2="395.0" stroke="#719f99" stroke-width="4"/>
 <polygon points="490.0,395.0 504.0,389.12 504.0,400.88" fill="#719f99"/>
 <line x1="340.0" y1="575.0" x2="340.0" y2="545.0" stroke="#719f99" stroke-width="4"/>
@@ -16,13 +16,13 @@
 <polygon points="190.0,395.0 176.0,400.88 176.0,389.12" fill="#719f99"/>
 <line x1="339.99999999999994" y1="215.0" x2="340.0" y2="245.0" stroke="#719f99" stroke-width="4"/>
 <polygon points="340.0,245.0 334.12,231.0 345.88,231.0" fill="#719f99"/>
-<text x="340" y="635" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="middle" fill="#15263b">Reflecting AdS boundary</text>
-<text x="720" y="240" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" font-weight="400" text-anchor="start" fill="#15263b">Initial standing modes</text>
-<text x="720" y="300" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" font-weight="400" text-anchor="start" fill="#15263b">φ = 2a(e₀/3 + e₁/5)</text>
+<text x="340" y="635" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" font-weight="400" text-anchor="middle" fill="#15263b">Reflecting AdS boundary</text>
+<text x="720" y="240" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" font-weight="400" text-anchor="start" fill="#15263b">Initial standing modes</text>
+<text x="720" y="300" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" font-weight="400" text-anchor="start" fill="#15263b">φ = 2a(e₀/3 + e₁/5)</text>
 <line x1="720" y1="350" x2="1090" y2="350" stroke="#e6ecef" stroke-width="3"/>
-<text x="720" y="415" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="start" fill="#719f99">Central mass fraction</text>
-<text x="720" y="475" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="start" fill="#719f99">m(t,x) / M → 0</text>
+<text x="720" y="415" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="32" font-weight="400" text-anchor="start" fill="#719f99">Central mass fraction</text>
+<text x="720" y="475" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="32" font-weight="400" text-anchor="start" fill="#719f99">m(t,x) / M → 0</text>
 <line x1="60" y1="662" x2="1140" y2="662" stroke="#e6ecef" stroke-width="2"/>
-<text x="600" y="712" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="middle" fill="#15263b">limsup log(1/x) [m(t,x) / M]² ≤ 23 / 120</text>
-<text x="600" y="757" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="middle" fill="#15263b">The bound holds throughout the controlled weak-field window</text>
+<text x="600" y="712" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="32" font-weight="400" text-anchor="middle" fill="#15263b">limsup log(1/x) [m(t,x) / M]² ≤ 23 / 120</text>
+<text x="600" y="757" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="32" font-weight="400" text-anchor="middle" fill="#15263b">The bound holds throughout the controlled weak-field window</text>
 </svg>

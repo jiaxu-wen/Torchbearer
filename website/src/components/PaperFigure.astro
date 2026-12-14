@@ -1,11 +1,79 @@
 ---
 import FigureImage from './FigureImage.astro';
-const {work}=Astro.props;
+import { tr } from '../lib/catalogue.js';
+const {work, lang = 'en'}=Astro.props;
 ---
-{(work.figurePanel || work.highlightFigure) && <figure class="paper-figure">
-  <div class={work.figureKey ? 'mechanism-mat' : 'figure-mat'}><FigureImage {work}/></div>
+{(work.figurePanel || work.highlightFigure) && (
+ <figure class="paper-figure">
+  <div class:list={[work.figureKey ? 'mechanism-mat' : 'figure-mat', 'zoomable-figure']}>
+   <button type="button" class="figure-zoom-trigger" data-zoom-figure aria-label={tr(lang, 'Enlarge figure', '放大查看插图')}>
+    <FigureImage {work}/>
+    <span class="zoom-hint" aria-hidden="true">{tr(lang, 'Click to enlarge', '点击放大')}</span>
+   </button>
+  </div>
   <figcaption>{work.figureCaption || work.figureAlt || work.title}</figcaption>
-</figure>}
+  <dialog class="figure-dialog" aria-label={work.figureAlt || work.title}>
+   <div class="figure-dialog-inner">
+    <div class="figure-dialog-bar">
+     <span>{work.id}</span>
+     <button type="button" class="figure-dialog-close" data-close-figure>{tr(lang, 'Close', '关闭')}</button>
+    </div>
+    <div class="figure-dialog-body">
+     <FigureImage {work}/>
+    </div>
+    <p class="figure-dialog-caption">{work.figureCaption || work.figureAlt || work.title}</p>
+   </div>
+  </dialog>
+ </figure>
+)}
 <style>
- .mechanism-mat { overflow: hidden; border: 1px solid var(--line); }
+ .mechanism-mat { overflow: hidden; border: 1px solid var(--line); border-radius: 8px; }
+ .figure-mat { border-radius: 8px; }
+ .zoomable-figure { position: relative; }
+ .figure-zoom-trigger {
+  display: block; width: 100%; padding: 0; border: 0; background: transparent;
+  text-align: left; cursor: zoom-in; position: relative;
+ }
+ .zoom-hint {
+  position: absolute; right: .65rem; bottom: .65rem;
+  padding: .2rem .55rem; border-radius: 4px;
+  background: rgba(21, 38, 59, .78); color: #fff;
+  font: 550 .8rem/1.3 var(--sans); opacity: 0; transition: opacity .15s ease;
+  pointer-events: none;
+ }
+ .figure-zoom-trigger:hover .zoom-hint,
+ .figure-zoom-trigger:focus-visible .zoom-hint { opacity: 1; }
+ .figure-dialog {
+  max-width: min(94vw, 72rem); width: 100%; padding: 0;
+  border: 1px solid var(--control-border); border-radius: 10px;
+  background: var(--page); color: var(--body);
+  box-shadow: 0 1.2rem 3rem rgba(8, 20, 34, .35);
+ }
+ .figure-dialog::backdrop { background: rgba(12, 20, 32, .68); backdrop-filter: blur(3px); }
+ .figure-dialog-inner { padding: 1rem 1.2rem 1.2rem; }
+ .figure-dialog-bar {
+  display: flex; align-items: center; justify-content: space-between;
+  margin-bottom: .75rem; font: 600 .95rem/1.3 var(--sans); color: var(--muted);
+ }
+ .figure-dialog-close {
+  padding: .3rem .75rem; border: 1px solid var(--control-border); border-radius: 4px;
+  background: var(--soft); color: var(--ink); font: 600 .9rem/1.3 var(--sans);
+ }
+ .figure-dialog-close:hover { border-color: var(--blue); color: var(--blue); }
+ .figure-dialog-body { border: 1px solid var(--line); border-radius: 6px; overflow: hidden; background: #fff; }
+ .figure-dialog-body :global(img) { max-height: 75vh; width: 100%; object-fit: contain; }
+ .figure-dialog-caption { margin-top: .75rem; font-size: .95rem; line-height: 1.55; color: var(--muted); }
 </style>
+<script>
+ document.querySelectorAll('.paper-figure').forEach(fig => {
+  const trigger = fig.querySelector('[data-zoom-figure]');
+  const dialog = fig.querySelector('dialog.figure-dialog');
+  const close = fig.querySelector('[data-close-figure]');
+  if (!trigger || !dialog) return;
+  trigger.addEventListener('click', () => dialog.showModal());
+  close?.addEventListener('click', () => dialog.close());
+  dialog.addEventListener('click', e => {
+   if (e.target === dialog) dialog.close();
+  });
+ });
+</script>

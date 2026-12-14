@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800"><defs><marker id="ar" markerWidth="11" markerHeight="11" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 Z" fill="#15263b"/></marker></defs><rect width="1200" height="800" fill="#f7f9fa"/>
-<text x="58" y="65" font-family="DejaVu Sans,Arial,sans-serif" font-size="35" font-weight="600" text-anchor="start" fill="#15263b">Spatial pairing destabilizes before uniform oscillation</text>
-<text x="60" y="108" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="start" fill="#7f95a5">A collisionless neutral BCS gas after an interaction quench</text>
+<text x="58" y="65" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="35" font-weight="600" text-anchor="start" fill="#15263b">Spatial pairing destabilizes before uniform oscillation</text>
+<text x="60" y="108" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" font-weight="400" text-anchor="start" fill="#7f95a5">A collisionless neutral BCS gas after an interaction quench</text>
 <line x1="60" y1="132" x2="1140" y2="132" stroke="#e6ecef" stroke-width="2"/>
 <circle cx="153" cy="305" r="18" fill="#719f99" stroke="none" stroke-width="3"/>
 <circle cx="197" cy="305" r="18" fill="#719f99" stroke="none" stroke-width="3"/>
@@ -37,20 +37,20 @@
 <polygon points="973,244 978.88,258.0 967.12,258.0" fill="#719f99"/>
 <line x1="1017" y1="244" x2="1017" y2="280" stroke="#719f99" stroke-width="4"/>
 <polygon points="1017,280 1011.12,266.0 1022.88,266.0" fill="#719f99"/>
-<text x="600" y="380" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" font-weight="400" text-anchor="middle" fill="#15263b">Growing spatial modulation of the paired state</text>
+<text x="600" y="380" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" font-weight="400" text-anchor="middle" fill="#15263b">Growing spatial modulation of the paired state</text>
 <rect x="630" y="467" width="285.3981633974483" height="66" rx="0" fill="#e4eeec" stroke="none" stroke-width="3"/>
 <line x1="130" y1="500" x2="1100" y2="500" stroke="#7f95a5" stroke-width="4"/>
 <polygon points="1100,500 1086.0,505.88 1086.0,494.12" fill="#7f95a5"/>
 <line x1="130" y1="483" x2="130" y2="518" stroke="#15263b" stroke-width="3"/>
-<text x="130" y="565" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" font-weight="400" text-anchor="middle" fill="#15263b">0</text>
+<text x="130" y="565" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" font-weight="400" text-anchor="middle" fill="#15263b">0</text>
 <line x1="630" y1="483" x2="630" y2="518" stroke="#15263b" stroke-width="3"/>
-<text x="630" y="565" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" font-weight="400" text-anchor="middle" fill="#15263b">1</text>
+<text x="630" y="565" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" font-weight="400" text-anchor="middle" fill="#15263b">1</text>
 <line x1="915.3981633974482" y1="483" x2="915.3981633974482" y2="518" stroke="#15263b" stroke-width="3"/>
-<text x="915.3981633974482" y="565" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" font-weight="400" text-anchor="middle" fill="#15263b">π / 2</text>
-<text x="630" y="445" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="middle" fill="#719f99">spatial onset</text>
-<text x="915.3981633974482" y="610" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="middle" fill="#c77c55">uniform oscillation onset</text>
-<text x="150" y="610" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" font-weight="400" text-anchor="start" fill="#15263b">b = log(Δf / Δi)</text>
+<text x="915.3981633974482" y="565" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" font-weight="400" text-anchor="middle" fill="#15263b">π / 2</text>
+<text x="630" y="445" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" font-weight="400" text-anchor="middle" fill="#719f99">spatial onset</text>
+<text x="915.3981633974482" y="610" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" font-weight="400" text-anchor="middle" fill="#c77c55">uniform oscillation onset</text>
+<text x="150" y="610" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" font-weight="400" text-anchor="start" fill="#15263b">b = log(Δf / Δi)</text>
 <line x1="60" y1="662" x2="1140" y2="662" stroke="#e6ecef" stroke-width="2"/>
-<text x="600" y="712" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="middle" fill="#15263b">Spatial threshold: Δf / Δi = e &lt; e^(π/2)</text>
-<text x="600" y="757" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="middle" fill="#15263b">Near onset: γphase ≈ 0.73662144 (Δi / ℏ)(b − 1)³ᐟ²</text>
+<text x="600" y="712" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="32" font-weight="400" text-anchor="middle" fill="#15263b">Spatial threshold: Δf / Δi = e &lt; e^(π/2)</text>
+<text x="600" y="757" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="32" font-weight="400" text-anchor="middle" fill="#15263b">Near onset: γphase ≈ 0.73662144 (Δi / ℏ)(b − 1)³ᐟ²</text>
 </svg>

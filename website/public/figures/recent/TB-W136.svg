@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc"><title id="title">Hide a qubit locally, then bring it back</title><desc id="desc">Engineered finite circuits with a maximally mixed environment</desc>
 <rect width="1200" height="800" fill="#f4f6f7"/>
-<text x="60" y="68" font-family="DejaVu Sans,Arial,sans-serif" font-size="36" fill="#15263b" text-anchor="start" font-weight="600" opacity="1">Hide a qubit locally, then bring it back</text>
-<text x="60" y="113" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#7f95a5" text-anchor="start" font-weight="400" opacity="1">Engineered finite circuits with a maximally mixed environment</text>
+<text x="60" y="68" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="36" fill="#15263b" text-anchor="start" font-weight="600" opacity="1">Hide a qubit locally, then bring it back</text>
+<text x="60" y="113" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#7f95a5" text-anchor="start" font-weight="400" opacity="1">Engineered finite circuits with a maximally mixed environment</text>
 <rect x="60" y="164" width="340" height="460" rx="16" fill="#ffffff" stroke="none" stroke-width="2" opacity="1"/>
 <rect x="430" y="164" width="340" height="460" rx="16" fill="#ffffff" stroke="none" stroke-width="2" opacity="1"/>
 <rect x="800" y="164" width="340" height="460" rx="16" fill="#ffffff" stroke="none" stroke-width="2" opacity="1"/>
-<text x="230" y="217" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="600" opacity="1">Input</text>
-<text x="600" y="217" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="600" opacity="1">Intermediate time</text>
-<text x="970" y="217" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="600" opacity="1">Return</text>
+<text x="230" y="217" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" fill="#15263b" text-anchor="middle" font-weight="600" opacity="1">Input</text>
+<text x="600" y="217" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" fill="#15263b" text-anchor="middle" font-weight="600" opacity="1">Intermediate time</text>
+<text x="970" y="217" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" fill="#15263b" text-anchor="middle" font-weight="600" opacity="1">Return</text>
 <line x1="93" y1="338" x2="363" y2="338" stroke="#7f95a5" stroke-width="4" stroke-linecap="round" opacity="1"/>
 <circle cx="93" cy="338" r="12" fill="#ffffff" stroke="#15263b" stroke-width="2"/>
 <circle cx="123" cy="338" r="12" fill="#ffffff" stroke="#15263b" stroke-width="2"/>
@@ -44,8 +44,8 @@
 <circle cx="213" cy="338" r="25" fill="none" stroke="#719f99" stroke-width="4"/>
 <line x1="213" y1="290" x2="213" y2="260" stroke="#719f99" stroke-width="3" stroke-linecap="round" opacity="1"/>
 <path d="M219.23253200185465 271.4085733045749 L213 260 L206.76746799814535 271.4085733045748" stroke="#719f99" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
-<text x="230" y="456" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">One encoded qubit</text>
-<text x="230" y="504" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">Mixed spins around it</text>
+<text x="230" y="456" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">One encoded qubit</text>
+<text x="230" y="504" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">Mixed spins around it</text>
 <line x1="475" y1="281" x2="724" y2="281" stroke="#c77c55" stroke-width="5" stroke-linecap="round" opacity="1"/>
 <line x1="475" y1="273" x2="475" y2="289" stroke="#c77c55" stroke-width="3" stroke-linecap="round" opacity="1"/>
 <line x1="724" y1="273" x2="724" y2="289" stroke="#c77c55" stroke-width="3" stroke-linecap="round" opacity="1"/>
@@ -58,14 +58,14 @@
 <line x1="475" y1="397" x2="724" y2="397" stroke="#c77c55" stroke-width="5" stroke-linecap="round" opacity="1"/>
 <line x1="475" y1="389" x2="475" y2="405" stroke="#c77c55" stroke-width="3" stroke-linecap="round" opacity="1"/>
 <line x1="724" y1="389" x2="724" y2="405" stroke="#c77c55" stroke-width="3" stroke-linecap="round" opacity="1"/>
-<text x="600" y="456" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">Long Pauli strings</text>
-<text x="600" y="498" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">Every 1- or 2-site port:</text>
-<text x="600" y="559" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#c77c55" text-anchor="middle" font-weight="400" opacity="1">F_Petz &lt; 0.250001</text>
+<text x="600" y="456" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">Long Pauli strings</text>
+<text x="600" y="498" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">Every 1- or 2-site port:</text>
+<text x="600" y="559" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#c77c55" text-anchor="middle" font-weight="400" opacity="1">F_Petz &lt; 0.250001</text>
 <circle cx="983" cy="338" r="25" fill="none" stroke="#719f99" stroke-width="4"/>
-<text x="970" y="456" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#719f99" text-anchor="middle" font-weight="400" opacity="1">One-site return</text>
-<text x="970" y="503" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#719f99" text-anchor="middle" font-weight="400" opacity="1">F_Petz ≈ 0.858915</text>
-<text x="970" y="550" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#719f99" text-anchor="middle" font-weight="400" opacity="1">I_c ≈ 0.533347 bits</text>
+<text x="970" y="456" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#719f99" text-anchor="middle" font-weight="400" opacity="1">One-site return</text>
+<text x="970" y="503" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#719f99" text-anchor="middle" font-weight="400" opacity="1">F_Petz ≈ 0.858915</text>
+<text x="970" y="550" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#719f99" text-anchor="middle" font-weight="400" opacity="1">I_c ≈ 0.533347 bits</text>
 <rect x="60" y="660" width="1080" height="102" rx="18" fill="#ffffff" stroke="none" stroke-width="2" opacity="1"/>
-<text x="600" y="704" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">F_Petz(A) = (1 + 3q_A) / 4</text>
-<text x="600" y="743" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">q_A is the Pauli weight supported entirely inside the port A.</text>
+<text x="600" y="704" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">F_Petz(A) = (1 + 3q_A) / 4</text>
+<text x="600" y="743" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">q_A is the Pauli weight supported entirely inside the port A.</text>
 </svg>

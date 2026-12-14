@@ -39,13 +39,13 @@
 <circle cx="555.0" cy="360.0" r="18" fill="#c77c55" />
 <circle cx="542.6" cy="430.1" r="18" fill="#c77c55" />
 <circle cx="507.0" cy="491.8" r="18" fill="#c77c55" />
-<text x="350" y="342" font-family="Source Sans 3,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle">Interacting Ising ring</text>
-<text x="350" y="386" font-family="Source Sans 3,Arial,sans-serif" font-size="32" fill="#15263b" text-anchor="middle">Jg ≠ 0   ·   T &gt; 0</text>
+<text x="350" y="342" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" fill="#15263b" text-anchor="middle">Interacting Ising ring</text>
+<text x="350" y="386" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="32" fill="#15263b" text-anchor="middle">Jg ≠ 0   ·   T &gt; 0</text>
 <line x1="665.0" y1="175.0" x2="665.0" y2="570.0" stroke="#d4dfe4" stroke-width="2" />
-<text x="905" y="260" font-family="Source Sans 3,Arial,sans-serif" font-size="34" fill="#15263b" text-anchor="middle">Exact KMS symmetry</text>
-<text x="905" y="330" font-family="Source Sans 3,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle">Nonzero thermal generator</text>
-<text x="905" y="415" font-family="Source Sans 3,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle">At least one jump has</text>
-<text x="905" y="463" font-family="Source Sans 3,Arial,sans-serif" font-size="35" fill="#719f99" text-anchor="middle">macroscopic support</text>
-<text x="600" y="660" font-family="Source Sans 3,Arial,sans-serif" font-size="42" fill="#15263b" text-anchor="middle">Rmax ≥ ⌈⌊N/2⌋ / 3⌉</text>
-<text x="600" y="720" font-family="Source Sans 3,Arial,sans-serif" font-size="28" fill="#4f6072" text-anchor="middle">Hard support is constrained; tail amplitude is not.</text>
+<text x="905" y="260" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="34" fill="#15263b" text-anchor="middle">Exact KMS symmetry</text>
+<text x="905" y="330" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="middle">Nonzero thermal generator</text>
+<text x="905" y="415" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" fill="#15263b" text-anchor="middle">At least one jump has</text>
+<text x="905" y="463" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="35" fill="#719f99" text-anchor="middle">macroscopic support</text>
+<text x="600" y="660" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="42" fill="#15263b" text-anchor="middle">Rmax ≥ ⌈⌊N/2⌋ / 3⌉</text>
+<text x="600" y="720" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#4f6072" text-anchor="middle">Hard support is constrained; tail amplitude is not.</text>
 </svg>

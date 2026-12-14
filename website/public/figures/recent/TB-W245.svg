@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc"><title id="title">A cold pulse can select vacuum conversion</title><desc id="desc">A scalar-field theorem and a specified Hawking-source example</desc>
 <rect width="1200" height="800" fill="#f4f6f7"/>
-<text x="60" y="68" font-family="DejaVu Sans,Arial,sans-serif" font-size="36" fill="#15263b" text-anchor="start" font-weight="600" opacity="1">A cold pulse can select vacuum conversion</text>
-<text x="60" y="113" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#7f95a5" text-anchor="start" font-weight="400" opacity="1">A scalar-field theorem and a specified Hawking-source example</text>
+<text x="60" y="68" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="36" fill="#15263b" text-anchor="start" font-weight="600" opacity="1">A cold pulse can select vacuum conversion</text>
+<text x="60" y="113" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#7f95a5" text-anchor="start" font-weight="400" opacity="1">A scalar-field theorem and a specified Hawking-source example</text>
 <rect x="60" y="164" width="500" height="460" rx="16" fill="#ffffff" stroke="none" stroke-width="2" opacity="1"/>
-<text x="310.0" y="212" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="middle" font-weight="600" opacity="1">Cold Hawking source</text>
+<text x="310.0" y="212" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="29" fill="#15263b" text-anchor="middle" font-weight="600" opacity="1">Cold Hawking source</text>
 <rect x="590" y="164" width="550" height="460" rx="16" fill="#ffffff" stroke="none" stroke-width="2" opacity="1"/>
-<text x="865.0" y="212" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="middle" font-weight="600" opacity="1">After the source is released</text>
+<text x="865.0" y="212" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="29" fill="#15263b" text-anchor="middle" font-weight="600" opacity="1">After the source is released</text>
 <circle cx="310" cy="367" r="110" fill="#edf3f2" stroke="#719f99" stroke-width="2"/>
 <line x1="365.0" y1="367.0" x2="450.0" y2="367.0" stroke="#c77c55" stroke-width="3" stroke-linecap="round" opacity="1"/>
 <path d="M438.5914266954251 373.2325320018546 L450.0 367.0 L438.5914266954251 360.7674679981454" stroke="#c77c55" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
@@ -39,9 +39,9 @@
 <circle cx="387.1488287233651" cy="331.32005848361194" r="5" fill="#c77c55" stroke="#c77c55" stroke-width="1"/>
 <circle cx="310" cy="367" r="38" fill="#15263b" stroke="#15263b" stroke-width="1"/>
 <circle cx="310" cy="367" r="24" fill="#0b1522" stroke="#0b1522" stroke-width="1"/>
-<text x="310" y="548" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">T_H &lt; M / 13.83</text>
-<text x="310" y="582" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">Heavy-particle share of lost mass</text>
-<text x="310" y="616" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">≈ 1.41 × 10⁻⁴</text>
+<text x="310" y="548" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">T_H &lt; M / 13.83</text>
+<text x="310" y="582" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">Heavy-particle share of lost mass</text>
+<text x="310" y="616" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">≈ 1.41 × 10⁻⁴</text>
 <circle cx="865" cy="390" r="145" fill="#e3eeeb" stroke="#c77c55" stroke-width="7"/>
 <line x1="1020.0" y1="390.0" x2="1039.0" y2="390.0" stroke="#c77c55" stroke-width="3" stroke-linecap="round" opacity="1"/>
 <path d="M1027.591426695425 396.2325320018546 L1039.0 390.0 L1027.591426695425 383.7674679981454" stroke="#c77c55" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
@@ -63,11 +63,11 @@
 <path d="M921.6977778637639 237.48712029694266 L919.3398450970574 224.70274885882762 L909.8561639838103 233.5943062332273" stroke="#c77c55" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
 <line x1="989.952754816031" y1="298.28408500219354" x2="1005.2695441160605" y2="287.04148897020434" stroke="#c77c55" stroke-width="3" stroke-linecap="round" opacity="1"/>
 <path d="M999.7604454862279 298.8164553092975 L1005.2695441160605 287.04148897020434 L992.3846729016705 288.76778378528707" stroke="#c77c55" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
-<text x="865" y="351" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">True vacuum</text>
-<text x="865" y="394" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">fills the causal ball</text>
-<text x="865" y="437" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">U ≈ −ε</text>
-<text x="865" y="600" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#c77c55" text-anchor="middle" font-weight="400" opacity="1">Outgoing derivative energy</text>
+<text x="865" y="351" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">True vacuum</text>
+<text x="865" y="394" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">fills the causal ball</text>
+<text x="865" y="437" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">U ≈ −ε</text>
+<text x="865" y="600" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#c77c55" text-anchor="middle" font-weight="400" opacity="1">Outgoing derivative energy</text>
 <rect x="60" y="660" width="1080" height="102" rx="18" fill="#ffffff" stroke="none" stroke-width="2" opacity="1"/>
-<text x="600" y="704" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">Negative finite-time witness ⇒ full-volume conversion</text>
-<text x="600" y="743" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">Negative potential energy and outgoing energy scale as t³</text>
+<text x="600" y="704" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">Negative finite-time witness ⇒ full-volume conversion</text>
+<text x="600" y="743" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">Negative potential energy and outgoing energy scale as t³</text>
 </svg>

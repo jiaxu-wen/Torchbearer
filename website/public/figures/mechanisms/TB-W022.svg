@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+<title id="title">Endpoint width in passive one-way lattices</title>
+<desc id="desc">Required sender/receiver width w⋆(L) scales as L¹/², L¹/³, or L¹/⁴</desc>
+<defs>
+  <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#15263b"/>
+  </marker>
+  <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#3d7a74"/>
+  </marker>
+  <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#a85730"/>
+  </marker>
+  <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#7f95a5"/>
+  </marker>
+</defs>
+<rect width="1200" height="800" fill="#f4f6f7"/>
+<text x="60" y="68" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="33" font-weight="650" fill="#15263b">Endpoint width in passive one-way lattices</text>
+<text x="60" y="108" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="24" font-weight="400" fill="#4f6072">Required sender/receiver width w⋆(L) scales as L¹/², L¹/³, or L¹/⁴</text>
+<rect x="60" y="145" width="1080" height="520" rx="14" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
+<text x="105" y="195" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="25" font-weight="650" fill="#15263b" text-anchor="start" >One-way chain of two-orbital unit cells (distance L)</text>
+<rect x="135" y="310" width="82" height="110" rx="10" fill="#fdf6f2" stroke="#a85730" stroke-width="2.5"/>
+<circle cx="176" cy="342" r="10" fill="#a85730"/>
+<circle cx="176" cy="388" r="10" fill="#a85730"/>
+<line x1="217" y1="365" x2="243" y2="365" stroke="#3d7a74" stroke-width="3" marker-end="url(#arr-teal)"/>
+<rect x="243" y="310" width="82" height="110" rx="10" fill="#fdf6f2" stroke="#a85730" stroke-width="2.5"/>
+<circle cx="284" cy="342" r="10" fill="#a85730"/>
+<circle cx="284" cy="388" r="10" fill="#a85730"/>
+<line x1="325" y1="365" x2="351" y2="365" stroke="#3d7a74" stroke-width="3" marker-end="url(#arr-teal)"/>
+<rect x="351" y="310" width="82" height="110" rx="10" fill="#edf2f5" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="392" cy="342" r="10" fill="#7f95a5"/>
+<circle cx="392" cy="388" r="10" fill="#7f95a5"/>
+<line x1="433" y1="365" x2="459" y2="365" stroke="#3d7a74" stroke-width="3" marker-end="url(#arr-teal)"/>
+<rect x="459" y="310" width="82" height="110" rx="10" fill="#edf2f5" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="500" cy="342" r="10" fill="#7f95a5"/>
+<circle cx="500" cy="388" r="10" fill="#7f95a5"/>
+<line x1="541" y1="365" x2="567" y2="365" stroke="#3d7a74" stroke-width="3" marker-end="url(#arr-teal)"/>
+<rect x="567" y="310" width="82" height="110" rx="10" fill="#edf2f5" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="608" cy="342" r="10" fill="#7f95a5"/>
+<circle cx="608" cy="388" r="10" fill="#7f95a5"/>
+<line x1="649" y1="365" x2="675" y2="365" stroke="#3d7a74" stroke-width="3" marker-end="url(#arr-teal)"/>
+<rect x="675" y="310" width="82" height="110" rx="10" fill="#edf2f5" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="716" cy="342" r="10" fill="#7f95a5"/>
+<circle cx="716" cy="388" r="10" fill="#7f95a5"/>
+<line x1="757" y1="365" x2="783" y2="365" stroke="#3d7a74" stroke-width="3" marker-end="url(#arr-teal)"/>
+<rect x="783" y="310" width="82" height="110" rx="10" fill="#edf2f5" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="824" cy="342" r="10" fill="#7f95a5"/>
+<circle cx="824" cy="388" r="10" fill="#7f95a5"/>
+<line x1="865" y1="365" x2="891" y2="365" stroke="#3d7a74" stroke-width="3" marker-end="url(#arr-teal)"/>
+<rect x="891" y="310" width="82" height="110" rx="10" fill="#fdf6f2" stroke="#a85730" stroke-width="2.5"/>
+<circle cx="932" cy="342" r="10" fill="#a85730"/>
+<circle cx="932" cy="388" r="10" fill="#a85730"/>
+<line x1="973" y1="365" x2="999" y2="365" stroke="#3d7a74" stroke-width="3" marker-end="url(#arr-teal)"/>
+<rect x="999" y="310" width="82" height="110" rx="10" fill="#fdf6f2" stroke="#a85730" stroke-width="2.5"/>
+<circle cx="1040" cy="342" r="10" fill="#a85730"/>
+<circle cx="1040" cy="388" r="10" fill="#a85730"/>
+<path d="M 140 285 Q 580 230 1030 285" fill="none" stroke="#3d7a74" stroke-width="3.5" stroke-dasharray="8 6"/>
+<text x="600" y="245" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="21" font-weight="600" fill="#3d7a74" text-anchor="middle" >Wave packet spreads across multiple receiving cells</text>
+<text x="230" y="465" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="22" font-weight="650" fill="#a85730" text-anchor="middle" >Sender width w⋆</text>
+<text x="970" y="465" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="22" font-weight="650" fill="#a85730" text-anchor="middle" >Receiver width w⋆</text>
+<rect x="145" y="510" width="910" height="105" rx="12" fill="#f7f9fb" stroke="#d3dde3" stroke-width="1.5"/>
+<text x="600" y="558" font-family='"STIX Two Text Variable", Georgia, serif' font-size="28" font-weight="650" fill="#204e99" text-anchor="middle" >w⋆(L) ∝ L¹/²,   L¹/³,   L¹/⁴</text>
+<text x="600" y="595" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="21" font-weight="400" fill="#4f6072" text-anchor="middle" >Mode matching and internal orbital structure reduce sub-linear endpoint scaling.</text>
+<rect x="60" y="690" width="1080" height="72" rx="12" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
+<text x="600" y="734" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="23" font-weight="400" fill="#15263b" text-anchor="middle" >Passive one-way lattices achieve high-fidelity transmission using sub-linear endpoint widths.</text>
+</svg>

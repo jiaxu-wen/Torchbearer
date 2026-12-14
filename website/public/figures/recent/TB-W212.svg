@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc"><title id="title">Pairs conduct through a quadratic band touching</title><desc id="desc">Charge-2e carriers · interband absorption at the neutral filling</desc>
 <defs><marker id="a0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#15263b"/></marker><marker id="a1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#7f95a5"/></marker><marker id="a2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#719f99"/></marker><marker id="a3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#c77c55"/></marker></defs>
 <rect x="0.00" y="0.00" width="1200.00" height="800.00" rx="0" fill="#f4f6f7" stroke="none" stroke-width="2" opacity="1"/>
-<text x="60.00" y="69.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="36" fill="#15263b" text-anchor="start" font-weight="600">Pairs conduct through a quadratic band touching</text>
-<text x="60.00" y="114.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#7f95a5" text-anchor="start" font-weight="400">Charge-2e carriers · interband absorption at the neutral filling</text>
+<text x="60.00" y="69.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="36" fill="#15263b" text-anchor="start" font-weight="600">Pairs conduct through a quadratic band touching</text>
+<text x="60.00" y="114.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#7f95a5" text-anchor="start" font-weight="400">Charge-2e carriers · interband absorption at the neutral filling</text>
 <line x1="110.00" y1="392.00" x2="600.00" y2="392.00" stroke="#15263b" stroke-width="3" stroke-linecap="round"/>
 <polygon points="600.00,392.00 587.00,386.00 587.00,398.00" fill="#15263b"/>
 <line x1="355.00" y1="595.00" x2="355.00" y2="190.00" stroke="#15263b" stroke-width="3" stroke-linecap="round"/>
@@ -14,20 +14,20 @@
 <polygon points="225.00,330.00 217.00,346.00 233.00,346.00" fill="#c77c55"/>
 <line x1="480.00" y1="450.00" x2="480.00" y2="334.00" stroke="#c77c55" stroke-width="4" stroke-linecap="round"/>
 <polygon points="480.00,334.00 472.00,350.00 488.00,350.00" fill="#c77c55"/>
-<text x="578.00" y="434.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="start" font-weight="400">k</text>
-<text x="332.00" y="191.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="end" font-weight="400">E</text>
-<text x="355.00" y="625.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="middle" font-weight="400">Quadratic touching</text>
-<text x="920.00" y="210.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="middle" font-weight="400">Regular optical response</text>
+<text x="578.00" y="434.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="29" fill="#15263b" text-anchor="start" font-weight="400">k</text>
+<text x="332.00" y="191.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="29" fill="#15263b" text-anchor="end" font-weight="400">E</text>
+<text x="355.00" y="625.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="29" fill="#15263b" text-anchor="middle" font-weight="400">Quadratic touching</text>
+<text x="920.00" y="210.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="29" fill="#15263b" text-anchor="middle" font-weight="400">Regular optical response</text>
 <line x1="720.00" y1="495.00" x2="1120.00" y2="495.00" stroke="#15263b" stroke-width="3" stroke-linecap="round"/>
 <polygon points="1120.00,495.00 1107.00,489.00 1107.00,501.00" fill="#15263b"/>
 <line x1="760.00" y1="520.00" x2="760.00" y2="270.00" stroke="#15263b" stroke-width="3" stroke-linecap="round"/>
 <polygon points="760.00,270.00 754.00,283.00 766.00,283.00" fill="#15263b"/>
 <line x1="785.00" y1="335.00" x2="1090.00" y2="335.00" stroke="#719f99" stroke-width="7" stroke-linecap="round"/>
-<text x="920.00" y="300.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="35" fill="#719f99" text-anchor="middle" font-weight="400">Q² / 8ℏ</text>
-<text x="1110.00" y="545.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="end" font-weight="400">ω</text>
-<text x="760.00" y="548.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400">0</text>
-<text x="930.00" y="588.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="31" fill="#15263b" text-anchor="middle" font-weight="400">D = 0  ·  Kᵀ = 0</text>
+<text x="920.00" y="300.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="35" fill="#719f99" text-anchor="middle" font-weight="400">Q² / 8ℏ</text>
+<text x="1110.00" y="545.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" fill="#15263b" text-anchor="end" font-weight="400">ω</text>
+<text x="760.00" y="548.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="middle" font-weight="400">0</text>
+<text x="930.00" y="588.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="31" fill="#15263b" text-anchor="middle" font-weight="400">D = 0  ·  Kᵀ = 0</text>
 <line x1="60.00" y1="648.00" x2="1140.00" y2="648.00" stroke="#dce4e8" stroke-width="2" stroke-linecap="round"/>
-<text x="600.00" y="701.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="34" fill="#15263b" text-anchor="middle" font-weight="500">At Q = 2e, the low-frequency plateau is πe²/h</text>
-<text x="600.00" y="747.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#7f95a5" text-anchor="middle" font-weight="400">Infinitesimal doping adds a Drude component</text>
+<text x="600.00" y="701.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="34" fill="#15263b" text-anchor="middle" font-weight="500">At Q = 2e, the low-frequency plateau is πe²/h</text>
+<text x="600.00" y="747.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#7f95a5" text-anchor="middle" font-weight="400">Infinitesimal doping adds a Drude component</text>
 </svg>

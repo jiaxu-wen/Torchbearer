@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+<title id="title">Single-fermion coherence at a screening transition</title>
+<desc id="desc">Partial recovery of coherent scattering |S_±1|_crit = cos(5π/22) / cos(π/22)</desc>
+<defs>
+  <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#15263b"/>
+  </marker>
+  <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#3d7a74"/>
+  </marker>
+  <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#a85730"/>
+  </marker>
+  <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#7f95a5"/>
+  </marker>
+</defs>
+<rect width="1200" height="800" fill="#f4f6f7"/>
+<text x="60" y="68" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="33" font-weight="650" fill="#15263b">Single-fermion coherence at a screening transition</text>
+<text x="60" y="108" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="24" font-weight="400" fill="#4f6072">Partial recovery of coherent scattering |S_±1|_crit = cos(5π/22) / cos(π/22)</text>
+<rect x="60" y="145" width="530" height="520" rx="14" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
+<rect x="620" y="145" width="520" height="520" rx="14" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
+<circle cx="325.0" cy="280.0" r="42" fill="#dce4e8" fill-opacity="0.35" stroke="#7f95a5" stroke-width="3"/>
+<text x="325.0" y="287.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="20" font-weight="650" fill="#15263b" text-anchor="middle">m=-2</text>
+<circle cx="443.9" cy="366.4" r="42" fill="#719f99" fill-opacity="0.35" stroke="#3d7a74" stroke-width="3"/>
+<text x="443.9" y="373.4" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="20" font-weight="650" fill="#15263b" text-anchor="middle">m=-1</text>
+<circle cx="398.5" cy="506.1" r="42" fill="#dce4e8" fill-opacity="0.35" stroke="#7f95a5" stroke-width="3"/>
+<text x="398.5" y="513.1" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="20" font-weight="650" fill="#15263b" text-anchor="middle">m=+0</text>
+<circle cx="251.5" cy="506.1" r="42" fill="#dce4e8" fill-opacity="0.35" stroke="#7f95a5" stroke-width="3"/>
+<text x="251.5" y="513.1" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="20" font-weight="650" fill="#15263b" text-anchor="middle">m=+1</text>
+<circle cx="206.1" cy="366.4" r="42" fill="#719f99" fill-opacity="0.35" stroke="#3d7a74" stroke-width="3"/>
+<text x="206.1" y="373.4" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="20" font-weight="650" fill="#15263b" text-anchor="middle">m=+2</text>
+<circle cx="325" cy="405" r="32" fill="#c77c55" stroke="#a85730" stroke-width="3"/>
+<text x="325" y="412" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="20" font-weight="700" fill="#fff" text-anchor="middle" >Imp</text>
+<text x="325" y="195" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="23" font-weight="650" fill="#15263b" text-anchor="middle" >Five angular channels around impurity</text>
+<text x="325" y="610" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="21" font-weight="400" fill="#4f6072" text-anchor="middle" >Two shared channels (teal) remain active</text>
+<text x="880" y="195" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="24" font-weight="650" fill="#15263b" text-anchor="middle" >Critical scattering amplitude |S_±1|</text>
+<rect x="665" y="250" width="430" height="125" rx="12" fill="#eef6f5" stroke="#3d7a74" stroke-width="2"/>
+<text x="880" y="305" font-family='"STIX Two Text Variable", Georgia, serif' font-size="25" font-weight="650" fill="#15263b" text-anchor="middle" >|S_±1|_crit = cos(5π/22) / cos(π/22)</text>
+<text x="880" y="348" font-family='"STIX Two Text Variable", Georgia, serif' font-size="28" font-weight="700" fill="#204e99" text-anchor="middle" >≈ 0.763521…</text>
+<line x1="680" y1="530" x2="1080" y2="530" stroke="#15263b" stroke-width="2"/>
+<polyline points="695,515 840,515 880,435 920,515 1065,515" fill="none" stroke="#a85730" stroke-width="4.5"/>
+<text x="880" y="575" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="21" font-weight="400" fill="#4f6072" text-anchor="middle" >Phase A  ←  Critical point  →  Phase B</text>
+<rect x="60" y="690" width="1080" height="72" rx="12" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
+<text x="600" y="734" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="23" font-weight="400" fill="#15263b" text-anchor="middle" >Coherent single-fermion scattering re-emerges specifically at the critical boundary.</text>
+</svg>

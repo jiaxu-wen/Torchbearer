@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc"><title id="title">Quantum memory needs independent phase controls</title><desc id="desc">Code distance and control diversity set a joint lifetime scale</desc>
 <defs><marker id="a0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#15263b"/></marker><marker id="a1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#7f95a5"/></marker><marker id="a2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#719f99"/></marker><marker id="a3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#c77c55"/></marker></defs>
 <rect x="0.00" y="0.00" width="1200.00" height="800.00" rx="0" fill="#f4f6f7" stroke="none" stroke-width="2" opacity="1"/>
-<text x="60.00" y="69.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="36" fill="#15263b" text-anchor="start" font-weight="600">Quantum memory needs independent phase controls</text>
-<text x="60.00" y="114.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#7f95a5" text-anchor="start" font-weight="400">Code distance and control diversity set a joint lifetime scale</text>
+<text x="60.00" y="69.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="36" fill="#15263b" text-anchor="start" font-weight="600">Quantum memory needs independent phase controls</text>
+<text x="60.00" y="114.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#7f95a5" text-anchor="start" font-weight="400">Code distance and control diversity set a joint lifetime scale</text>
 <line x1="190.00" y1="270.00" x2="265.00" y2="270.00" stroke="#dce4e8" stroke-width="4" stroke-linecap="round"/>
 <line x1="190.00" y1="270.00" x2="190.00" y2="345.00" stroke="#dce4e8" stroke-width="4" stroke-linecap="round"/>
 <line x1="265.00" y1="270.00" x2="340.00" y2="270.00" stroke="#dce4e8" stroke-width="4" stroke-linecap="round"/>
@@ -44,10 +44,10 @@
 <circle cx="340.00" cy="495.00" r="12.00" fill="#7f95a5" stroke="none" stroke-width="2"/>
 <circle cx="415.00" cy="495.00" r="12.00" fill="#7f95a5" stroke="none" stroke-width="2"/>
 <circle cx="118.00" cy="195.00" r="35.00" fill="#ffffff" stroke="#719f99" stroke-width="4"/>
-<text x="118.00" y="205.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400">R</text>
+<text x="118.00" y="205.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" fill="#15263b" text-anchor="middle" font-weight="400">R</text>
 <path d="M 150,205 C 255,175 300,190 300,258" fill="none" stroke="#719f99" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="300.00" y="567.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="middle" font-weight="400">Encoded half of a Bell pair</text>
-<text x="885.00" y="205.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400">m independent controls</text>
+<text x="300.00" y="567.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="29" fill="#15263b" text-anchor="middle" font-weight="400">Encoded half of a Bell pair</text>
+<text x="885.00" y="205.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" fill="#15263b" text-anchor="middle" font-weight="400">m independent controls</text>
 <circle cx="750.00" cy="300.00" r="37.00" fill="#ffffff" stroke="#7f95a5" stroke-width="3"/>
 <line x1="750.00" y1="300.00" x2="769.00" y2="280.00" stroke="#c77c55" stroke-width="4" stroke-linecap="round"/>
 <line x1="750.00" y1="355.00" x2="750.00" y2="430.00" stroke="#7f95a5" stroke-width="3" stroke-linecap="round"/>
@@ -63,9 +63,9 @@
 <line x1="720.00" y1="450.00" x2="1050.00" y2="450.00" stroke="#c77c55" stroke-width="5" stroke-linecap="round"/>
 <line x1="720.00" y1="450.00" x2="555.00" y2="450.00" stroke="#c77c55" stroke-width="5" stroke-linecap="round"/>
 <polygon points="555.00,450.00 575.00,460.00 575.00,440.00" fill="#c77c55"/>
-<text x="900.00" y="510.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="middle" font-weight="400">A common π phase</text>
-<text x="900.00" y="550.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="middle" font-weight="400">acts as a logical Pauli</text>
+<text x="900.00" y="510.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="29" fill="#15263b" text-anchor="middle" font-weight="400">A common π phase</text>
+<text x="900.00" y="550.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="29" fill="#15263b" text-anchor="middle" font-weight="400">acts as a logical Pauli</text>
 <line x1="60.00" y1="648.00" x2="1140.00" y2="648.00" stroke="#dce4e8" stroke-width="2" stroke-linecap="round"/>
-<text x="600.00" y="701.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="34" fill="#15263b" text-anchor="middle" font-weight="500">log(1 + lifetime) ∼ min{d, m}</text>
-<text x="600.00" y="747.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#7f95a5" text-anchor="middle" font-weight="400">Increasing code distance pays off when control diversity also grows</text>
+<text x="600.00" y="701.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="34" fill="#15263b" text-anchor="middle" font-weight="500">log(1 + lifetime) ∼ min{d, m}</text>
+<text x="600.00" y="747.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#7f95a5" text-anchor="middle" font-weight="400">Increasing code distance pays off when control diversity also grows</text>
 </svg>

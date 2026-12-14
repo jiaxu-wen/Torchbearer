@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc"><title id="title">Extended eigenstates across a clean ring</title><desc id="desc">48 specified particle-conserving non-Hermitian models</desc>
 <rect width="1200" height="800" fill="#f4f6f7"/>
-<text x="60" y="68" font-family="DejaVu Sans,Arial,sans-serif" font-size="36" fill="#15263b" text-anchor="start" font-weight="600" opacity="1">Extended eigenstates across a clean ring</text>
-<text x="60" y="113" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#7f95a5" text-anchor="start" font-weight="400" opacity="1">48 specified particle-conserving non-Hermitian models</text>
+<text x="60" y="68" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="36" fill="#15263b" text-anchor="start" font-weight="600" opacity="1">Extended eigenstates across a clean ring</text>
+<text x="60" y="113" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#7f95a5" text-anchor="start" font-weight="400" opacity="1">48 specified particle-conserving non-Hermitian models</text>
 <rect x="60" y="164" width="510" height="460" rx="16" fill="#ffffff" stroke="none" stroke-width="2" opacity="1"/>
 <rect x="600" y="164" width="540" height="216" rx="16" fill="#ffffff" stroke="none" stroke-width="2" opacity="1"/>
 <rect x="600" y="405" width="540" height="219" rx="16" fill="#ffffff" stroke="none" stroke-width="2" opacity="1"/>
@@ -31,19 +31,19 @@
 <circle cx="492.5352077758099" cy="320.49999999999994" r="12" fill="#7f95a5" stroke="#ffffff" stroke-width="2"/>
 <circle cx="513.0147943892589" cy="354.0241527307495" r="12" fill="#7f95a5" stroke="#ffffff" stroke-width="2"/>
 <line x1="315" y1="210" x2="315" y2="565" stroke="#c77c55" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 8" opacity="1"/>
-<text x="175" y="223" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">A</text>
-<text x="450" y="223" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">B</text>
+<text x="175" y="223" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">A</text>
+<text x="450" y="223" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">B</text>
 <path d="M145 345 Q315 210 485 345" stroke="#c77c55" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
 <path d="M145 390 Q315 255 485 390" stroke="#c77c55" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
 <path d="M145 435 Q315 300 485 435" stroke="#c77c55" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
-<text x="315" y="576" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">Extended occupied orbitals</text>
-<text x="635" y="214" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="start" font-weight="600" opacity="1">40 dilute-state constructions</text>
-<text x="870" y="289" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">S ≥ log L / (6π²) − O(1)</text>
-<text x="635" y="344" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#7f95a5" text-anchor="start" font-weight="400" opacity="1">Growing entropy across the cut</text>
-<text x="635" y="456" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="start" font-weight="600" opacity="1">8 half-filled Dicke eigenstates</text>
-<text x="870" y="532" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">S ≥ ½ log L − O(1)</text>
-<text x="635" y="589" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#7f95a5" text-anchor="start" font-weight="400" opacity="1">Ordinary right-state entropy</text>
+<text x="315" y="576" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">Extended occupied orbitals</text>
+<text x="635" y="214" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="29" fill="#15263b" text-anchor="start" font-weight="600" opacity="1">40 dilute-state constructions</text>
+<text x="870" y="289" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">S ≥ log L / (6π²) − O(1)</text>
+<text x="635" y="344" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#7f95a5" text-anchor="start" font-weight="400" opacity="1">Growing entropy across the cut</text>
+<text x="635" y="456" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="29" fill="#15263b" text-anchor="start" font-weight="600" opacity="1">8 half-filled Dicke eigenstates</text>
+<text x="870" y="532" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="32" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">S ≥ ½ log L − O(1)</text>
+<text x="635" y="589" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#7f95a5" text-anchor="start" font-weight="400" opacity="1">Ordinary right-state entropy</text>
 <rect x="60" y="660" width="1080" height="102" rx="18" fill="#ffffff" stroke="none" stroke-width="2" opacity="1"/>
-<text x="600" y="704" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">Each specified model has an unbounded-entropy sequence.</text>
-<text x="600" y="743" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">The two colors mark the spatial bipartition.</text>
+<text x="600" y="704" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">Each specified model has an unbounded-entropy sequence.</text>
+<text x="600" y="743" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">The two colors mark the spatial bipartition.</text>
 </svg>

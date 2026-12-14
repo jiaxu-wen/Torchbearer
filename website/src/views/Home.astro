@@ -6,7 +6,7 @@ import FilterOptions from '../components/FilterOptions.astro';
 import InternalEvaluation from '../components/InternalEvaluation.astro';
 import InternalScore from '../components/InternalScore.astro';
 import WorkSort from '../components/WorkSort.astro';
-import {works,localWork,uniqueNodes,filterTrail,taxonomyPath,workUrl,tr,url,categoryLabel,verified} from '../lib/catalogue.js';
+import {works,localWork,uniqueNodes,filterTrail,taxonomyPath,workUrl,tr,url,categoryLabel,verified,status} from '../lib/catalogue.js';
 import {searchDocument} from '../lib/search-document.js';
 const {lang,path}=Astro.props;
 const t=(en,zh)=>tr(lang,en,zh);
@@ -22,18 +22,20 @@ const indexJSON=JSON.stringify(listed.map(searchDocument)).replace(/</g,'\\u003c
  <section class="hero">
   <div class="shell hero-grid">
    <div class="hero-copy">
-    <p class="overline">{t('Theoretical physics','理论物理')}</p>
+    <p class="overline">{t('Theoretical physics · Open catalogue','理论物理 · 公开成果目录')}</p>
     <h1>{t('AI derives. Physicists interpret.','AI 推导，人来诠释。')}</h1>
-    <p class="hero-deck">{t('We envision a way of doing theoretical physics in which AI derives results from a model and its assumptions. Physicists check the reasoning, establish its limits and explain what the result means.','我们设想，AI 从给定的模型和假设出发推导理论结果，物理学家独立检验推导，判断结论的适用条件，并诠释其物理意义。')}</p>
-    <p class="credit-note">{t('The Torchbearer project coordinator is sharing selected results and invites colleagues to verify them. Researchers who independently check a result and take responsibility for it deserve credit for that work.','Torchbearer 项目负责人在此公开部分成果，邀请同行独立核验。亲自核验成果并愿意为结论承担学术责任的研究者，应获得相应的学术认可。')}</p>
-    <a class="hero-button" href={url(lang,'#catalogue')}>{t('Browse the research catalogue','浏览研究成果')}</a>
-    <a class="hero-collaboration" href={url(lang,'about/#collaboration')}>{t('Request a manuscript or data','合作与资料索取')}</a>
+    <p class="hero-deck">{t('Torchbearer explores a division of labour in theoretical physics: AI derives results from explicit models and assumptions, while physicists verify every step, map the boundaries of validity, and explain the physical meaning.','Torchbearer 尝试一种新的理论物理研究分工：AI 从明确的模型与假设出发完成推导，物理学家负责独立核验每一步论证、界定适用边界，并阐明背后的物理意义。')}</p>
+    <p class="credit-note">{t('We openly share 108 selected results—complete with assumptions, equations, and review status—and invite colleagues to inspect them. Anyone who independently verifies a result and stands behind it deserves full academic credit.','这里公开了 108 项精选成果（包含完整假设、核心公式与审阅状态），欢迎同行检验。任何独立核验结论并愿为其承担学术责任的研究者，都应获得相应的学术署名与认可。')}</p>
+    <div class="hero-actions">
+     <a class="hero-button" href={url(lang,'#catalogue')}>{t('Browse the catalogue','浏览研究成果')}</a>
+     <a class="hero-collaboration" href={url(lang,'about/#collaboration')}>{t('Request a manuscript or data','索取手稿或数据')}</a>
+    </div>
    </div>
    {featured && <figure class="featured-result">
     <div class="figure-meta">
-     {verified(featured) && <span class="verification reviewed">{t('Human-reviewed','有人类审阅')}</span>}
+     <span class:list={['status', verified(featured) ? 'reviewed' : 'pending']}>{status(featured,lang)}</span>
      <InternalScore work={featured} {lang}/>
-     <span class="figure-source"><bdi>{featured.id}</bdi> · {t('Physical mechanism','物理机制')}</span>
+     <span class="figure-source"><bdi>{featured.id}</bdi> · {t('Featured result','代表成果')}</span>
     </div>
     <a class="figure-link" href={workUrl(featured,lang)}>
      <FigureImage work={featured} />
@@ -41,8 +43,8 @@ const indexJSON=JSON.stringify(listed.map(searchDocument)).replace(/</g,'\\u003c
     <figcaption>
      <a class="figure-title" href={workUrl(featured,lang)}>{t('What does it cost to keep a quantum memory?','保存量子记忆，需要付出多少热力学代价？')}</a>
      <p>{t(
-      'How much free energy does it take to preserve a qubit? This work gives an exact threshold: the thermal weight of protected quantum information determines the minimum free-energy budget for long-lived, arbitrarily accurate storage. It connects a dynamical capability to a property of thermal equilibrium.',
-      '保存一个量子比特，最低需要多少自由能？这项成果给出一个精确门槛：受保护量子信息在热平衡中占据的权重，决定长期、高精度量子存储的最低自由能预算。它把一个动力学问题，转化为平衡态的性质。'
+      'How much free energy does it take to preserve a qubit? This result gives an exact threshold: the thermal weight of protected quantum information sets the minimum free-energy budget for arbitrarily accurate, long-lived storage—linking a dynamical capability directly to thermal equilibrium.',
+      '保存一个量子比特，最低需要多少自由能？这项工作给出一个精确阈值：受保护量子信息在热平衡中的权重，决定了长期高精度存储所需的最低自由能预算——把一个动力学问题直接联系到热平衡性质。'
      )}</p>
     </figcaption>
    </figure>}
@@ -63,7 +65,7 @@ const indexJSON=JSON.stringify(listed.map(searchDocument)).replace(/</g,'\\u003c
    <details open class="filters">
     <summary class="filter-toggle"><span>{t('Filters','筛选条件')}</span></summary>
     <div class="filter-body">
-     <div class="field"><label for="catalogue-search">{t('Search works','搜索成果')}</label><input id="catalogue-search" type="search" placeholder={t('Term or ID','词或编号')} autocomplete="off"/></div>
+     <div class="field"><label for="catalogue-search">{t('Search works','搜索成果')}</label><input id="catalogue-search" type="search" placeholder={t('Term, ID, or press /','关键词、编号（按 / 聚焦）')} autocomplete="off"/></div>
      <FilterOptions {groups} {topics} {lang}/>
     </div>
    </details>
@@ -72,7 +74,7 @@ const indexJSON=JSON.stringify(listed.map(searchDocument)).replace(/</g,'\\u003c
      <div class="result-count"><p id="count" aria-live="polite">{t(listed.length+' research works','共 '+listed.length+' 项研究')}</p><button id="reset" type="button" hidden>{t('Clear filters','清除筛选')}</button></div>
      <WorkSort {lang}/>
     </div>
-    <p id="empty" hidden>{t('No matching works. Try another term or clear a filter.','没有找到匹配的工作。请换个关键词，或清除筛选条件。')}</p>
+    <p id="empty" hidden>{t('No matching works. Try another term or clear a filter.','没有找到匹配的研究。请换个关键词，或清除筛选条件。')}</p>
     <div id="work-list">{listed.map(record=><WorkRow {record} {lang}/>)}</div>
    </div>
   </div>
@@ -82,6 +84,28 @@ const indexJSON=JSON.stringify(listed.map(searchDocument)).replace(/</g,'\\u003c
 <style>
  .result-bar { flex-wrap: wrap; }
  .result-count { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; }
+ .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1rem; margin-top: 1.45rem; }
+ .hero-actions .hero-button {
+  margin-top: 0;
+  padding: .62rem 1.15rem;
+  border-radius: 5px;
+  background: var(--blue);
+  color: var(--on-accent);
+  text-decoration: none;
+  font-weight: 620;
+  transition: background-color .15s ease;
+ }
+ .hero-actions .hero-button:hover { background: var(--blue-hover); color: var(--on-accent); text-decoration: none; }
+ .hero-actions .hero-collaboration {
+  margin-inline-start: 0;
+  padding: .6rem 1.05rem;
+  border: 1px solid var(--control-border);
+  border-radius: 5px;
+  color: var(--ink);
+  text-decoration: none;
+  font-weight: 560;
+ }
+ .hero-actions .hero-collaboration:hover { border-color: var(--blue); color: var(--blue); background: var(--mist); text-decoration: none; }
  .featured-result {
   min-width: 0;
   max-width: 37rem;
@@ -91,17 +115,16 @@ const indexJSON=JSON.stringify(listed.map(searchDocument)).replace(/</g,'\\u003c
  }
  .figure-meta {
   display: flex;
-  align-items: baseline;
+  align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
-  gap: .25rem .8rem;
+  gap: .35rem .7rem;
   padding-block: .65rem;
   font: 600 .88rem/1.4 var(--sans);
  }
- .verification { color: var(--muted); }
- .verification.reviewed { color: light-dark(#146057, #8ed1c4); }
  .figure-source { color: var(--muted); font-variant-numeric: tabular-nums; }
- .figure-link { display: block; border: 1px solid var(--line); text-decoration: none; }
+ .figure-link { display: block; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; text-decoration: none; transition: border-color .18s ease; }
+ .figure-link:hover { border-color: var(--blue); }
  .featured-result figcaption { padding-block-start: .85rem; }
  .figure-title {
   color: var(--ink);

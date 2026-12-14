@@ -7,7 +7,7 @@ import Page from '../layouts/Page.astro';
 import Crumbs from '../components/Crumbs.astro';
 import PaperFigure from '../components/PaperFigure.astro';
 import InternalScore from '../components/InternalScore.astro';
-import { href, url, tr, verified, status, trailsFor } from '../lib/catalogue.js';
+import { href, url, tr, verified, status, trailsFor, taxonomyPath } from '../lib/catalogue.js';
 
 const { lang, path, work } = Astro.props;
 const t = (en, zh) => tr(lang, en, zh);
@@ -18,11 +18,14 @@ const assumptions = work.conditions || [];
 const details = work.publicDetails || [];
 const discussion = paragraphs(work.interpretation);
 const references = work.references || [];
+const trails = trailsFor(work) || [];
 const labels = {
   abstract:t('Abstract','摘要'),
-  introduction:t('Introduction','引言'),
-  methods:t('Model and methods','模型与方法'),
-  results:t('Results and significance','结果与意义'),
+  introduction:t('Introduction','研究背景与问题'),
+  methods:t('Model & methods','模型与方法'),
+  assumptions:t('Assumptions & scope','适用条件与假设边界'),
+  results:t('Results & significance','核心结果与意义'),
+  notation:t('Notation','符号说明'),
   discussion:t('Physical significance','物理意义'),
   references:t('References','参考文献')
 };
@@ -37,28 +40,48 @@ const secondaryFigure = work.additionalFigureSrc && href(work.additionalFigureSr
 ---
 <Page {lang} {path} title={work.title} description={work.summary}>
  <div class="shell document work-document">
-  <Crumbs {lang} trails={trailsFor(work)} />
+  <Crumbs {lang} trails={trails} />
   <header class="doc-head">
-   <div class="meta"><span class="id">{t('Work','研究编号')} {work.id}</span>{verified(work) && <span class="status reviewed">{status(work,lang)}</span>}<InternalScore {work} {lang}/></div>
+   <div class="meta">
+    <span class="id">{t('Work','研究编号')} {work.id}</span>
+    <span class:list={['status', verified(work) ? 'reviewed' : 'pending']}>{status(work,lang)}</span>
+    <InternalScore {work} {lang}/>
+    {references.length > 0 && <span class="ref-count">{t(`${references.length} references`, `${references.length} 篇参考文献`)}</span>}
+   </div>
    <h1><WorkTitle {work} {lang}/></h1>
+   {trails.length > 0 && <div class="work-topics">
+    {trails.map(trail => (
+     <a class="topic-chip" href={url(lang, taxonomyPath(trail))}>
+      {tr(lang, trail[0].en, trail[0].zh)} · {tr(lang, trail[1].en, trail[1].zh)}
+     </a>
+    ))}
+   </div>}
   </header>
   <div class="doc-grid">
    <aside class="doc-aside">
     <nav class="contents" aria-label={t('On this page','本页目录')}>
-     <h2>{t('On this page','本页目录')}</h2>{sections.map(section => <a href={'#'+section.id}>{section.title}</a>)}
+     <h2>{t('On this page','本页目录')}</h2>
+     {sections.map(section => <a href={'#'+section.id}>{section.title}</a>)}
+     <a class="back-top" href="#main">↑ {t('Back to top','返回顶部')}</a>
     </nav>
    </aside>
    <article class="prose paper-text">
-    {work.summary && <section id="abstract"><h2>{labels.abstract}</h2><p>{work.summary}</p></section>}
+    {work.summary && <section id="abstract" class="abstract-box"><h2>{labels.abstract}</h2><p>{work.summary}</p></section>}
     {introduction.length > 0 && <section id="question"><h2>{labels.introduction}</h2>{introduction.map(text => <p><CitedText {text} {lang}/></p>)}</section>}
     {(methods.length > 0 || assumptions.length > 0) && <section id="scope"><h2>{labels.methods}</h2>
      {methods.map(text => <p><CitedText {text} {lang}/></p>)}
-     {assumptions.length > 0 && <ul>{assumptions.map(condition => <li>{condition}</li>)}</ul>}
+     {assumptions.length > 0 && <div class="scope-callout">
+      <h3>{labels.assumptions}</h3>
+      <ul>{assumptions.map(condition => <li>{condition}</li>)}</ul>
+     </div>}
     </section>}
     {sections.some(section => section.id === 'findings') && <section id="findings">
      <h2>{labels.results}</h2>{paragraphs(work.result).map(text => <p><CitedText {text} {lang}/></p>)}
      <Formula expression={work.equation}/>
-     {work.symbols && <p class="math-symbols">{work.symbols}</p>}
+     {work.symbols && <div class="notation-box">
+      <span class="notation-label">{labels.notation}</span>
+      <p class="math-symbols">{work.symbols}</p>
+     </div>}
      {work.benchmark && <BenchmarkTable benchmark={work.benchmark}/>}
      <PaperFigure {work} {lang}/>
      {discussion.length > 0 && <section id="discussion" class="result-detail"><h3>{labels.discussion}</h3>
@@ -74,3 +97,72 @@ const secondaryFigure = work.additionalFigureSrc && href(work.additionalFigureSr
   </div>
  </div>
 </Page>
+<style>
+ .ref-count {
+  font: 500 .86rem/1.4 var(--sans);
+  color: var(--muted);
+ }
+ .work-topics {
+  display: flex; flex-wrap: wrap; gap: .45rem;
+  margin-top: .4rem;
+ }
+ .topic-chip {
+  display: inline-block;
+  font: 550 .86rem/1.35 var(--sans);
+  color: var(--blue);
+  background: var(--soft);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: .22rem .6rem;
+  text-decoration: none;
+ }
+ .topic-chip:hover { border-color: var(--blue); background: var(--mist); text-decoration: none; }
+ .abstract-box {
+  background: var(--soft);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--blue);
+  border-radius: 6px;
+  padding: 1.05rem 1.25rem;
+ }
+ .abstract-box h2 { font-size: 1.15rem; margin-bottom: .45rem; }
+ .scope-callout {
+  margin-top: 1.1rem;
+  padding: .95rem 1.15rem;
+  background: var(--soft);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--orange);
+  border-radius: 6px;
+ }
+ .scope-callout h3 {
+  font: 650 1rem/1.4 var(--sans);
+  color: var(--ink);
+  margin-bottom: .45rem;
+ }
+ .notation-box {
+  margin-top: .5rem;
+  padding: .65rem .95rem;
+  background: var(--soft);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font-size: .96rem;
+ }
+ .notation-label {
+  display: inline-block;
+  font: 650 .82rem/1.3 var(--sans);
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  color: var(--muted);
+  margin-bottom: .25rem;
+ }
+ .notation-box .math-symbols { margin-top: 0; }
+ .doc-aside { position: sticky; top: var(--mast-clearance, 5.5rem); }
+ .back-top {
+  margin-top: .55rem; padding-top: .55rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted); font-size: .9rem;
+ }
+ @media (max-width: 730px) {
+  .doc-aside { position: static; }
+  .back-top { margin-top: 0; padding-top: 0; border-top: 0; }
+ }
+</style>

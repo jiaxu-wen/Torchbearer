@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc"><title id="title">Stretching and direction govern magnetic growth</title><desc id="desc">An axial tube of the ABC flow exchanges field with its surrounding history</desc>
 <defs><marker id="a0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#15263b"/></marker><marker id="a1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#7f95a5"/></marker><marker id="a2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#719f99"/></marker><marker id="a3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#c77c55"/></marker></defs>
 <rect x="0.00" y="0.00" width="1200.00" height="800.00" rx="0" fill="#f4f6f7" stroke="none" stroke-width="2" opacity="1"/>
-<text x="60.00" y="69.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="36" fill="#15263b" text-anchor="start" font-weight="600">Stretching and direction govern magnetic growth</text>
-<text x="60.00" y="114.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#7f95a5" text-anchor="start" font-weight="400">An axial tube of the ABC flow exchanges field with its surrounding history</text>
+<text x="60.00" y="69.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="36" fill="#15263b" text-anchor="start" font-weight="600">Stretching and direction govern magnetic growth</text>
+<text x="60.00" y="114.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#7f95a5" text-anchor="start" font-weight="400">An axial tube of the ABC flow exchanges field with its surrounding history</text>
 <ellipse cx="175.00" cy="385.00" rx="65.00" ry="130.00" fill="none" stroke="#7f95a5" stroke-width="3"/>
 <ellipse cx="680.00" cy="385.00" rx="65.00" ry="130.00" fill="none" stroke="#7f95a5" stroke-width="3"/>
 <line x1="175.00" y1="255.00" x2="680.00" y2="255.00" stroke="#7f95a5" stroke-width="3" stroke-linecap="round"/>
@@ -17,15 +17,15 @@
 <line x1="550.00" y1="420.00" x2="420.00" y2="420.00" stroke="#c77c55" stroke-width="5" stroke-linecap="round"/>
 <polygon points="420.00,420.00 440.00,430.00 440.00,410.00" fill="#c77c55"/>
 <path d="M 670,260 C 785,175 125,175 172,255" fill="none" stroke="#c77c55" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="425.00" y="175.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="middle" font-weight="400">Return and replenishment</text>
-<text x="932.00" y="292.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400">Unsigned stretching</text>
-<text x="932.00" y="342.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400">h</text>
+<text x="425.00" y="175.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="29" fill="#15263b" text-anchor="middle" font-weight="400">Return and replenishment</text>
+<text x="932.00" y="292.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" fill="#15263b" text-anchor="middle" font-weight="400">Unsigned stretching</text>
+<text x="932.00" y="342.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" fill="#15263b" text-anchor="middle" font-weight="400">h</text>
 <line x1="845.00" y1="420.00" x2="1000.00" y2="420.00" stroke="#719f99" stroke-width="6" stroke-linecap="round"/>
 <polygon points="1000.00,420.00 976.00,408.00 976.00,432.00" fill="#719f99"/>
 <line x1="1000.00" y1="465.00" x2="880.00" y2="465.00" stroke="#c77c55" stroke-width="6" stroke-linecap="round"/>
 <polygon points="880.00,465.00 904.00,477.00 904.00,453.00" fill="#c77c55"/>
-<text x="930.00" y="535.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400">Directional cancellation</text>
+<text x="930.00" y="535.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#15263b" text-anchor="middle" font-weight="400">Directional cancellation</text>
 <line x1="60.00" y1="648.00" x2="1140.00" y2="648.00" stroke="#dce4e8" stroke-width="2" stroke-linecap="round"/>
-<text x="600.00" y="701.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="34" fill="#15263b" text-anchor="middle" font-weight="500">Growth = stretching − directional loss</text>
-<text x="600.00" y="747.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#7f95a5" text-anchor="middle" font-weight="400">Signed magnetic replenishment depends on the external field history</text>
+<text x="600.00" y="701.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="34" fill="#15263b" text-anchor="middle" font-weight="500">Growth = stretching − directional loss</text>
+<text x="600.00" y="747.00" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" fill="#7f95a5" text-anchor="middle" font-weight="400">Signed magnetic replenishment depends on the external field history</text>
 </svg>

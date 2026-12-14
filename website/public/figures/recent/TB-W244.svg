@@ -1,46 +1,46 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800"><defs><marker id="ar" markerWidth="11" markerHeight="11" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 Z" fill="#15263b"/></marker></defs><rect width="1200" height="800" fill="#f7f9fa"/>
-<text x="58" y="65" font-family="DejaVu Sans,Arial,sans-serif" font-size="34" font-weight="600" text-anchor="start" fill="#15263b">Dressed parity preserves fixed-number vortex braiding</text>
-<text x="60" y="108" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="start" fill="#7f95a5">Four vortices share one compressible paired fluid</text>
+<text x="58" y="65" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="34" font-weight="600" text-anchor="start" fill="#15263b">Dressed parity preserves fixed-number vortex braiding</text>
+<text x="60" y="108" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" font-weight="400" text-anchor="start" fill="#7f95a5">Four vortices share one compressible paired fluid</text>
 <line x1="60" y1="132" x2="1140" y2="132" stroke="#e6ecef" stroke-width="2"/>
 <ellipse cx="395" cy="360" rx="290" ry="185" fill="#e4eeec" stroke="#7f95a5" stroke-width="3"/>
 <circle cx="245" cy="290" r="29" fill="#f7f9fa" stroke="#719f99" stroke-width="3"/>
 <path d="M224.7,290 C224.7,263.9 271.1,269.7 265.3,290 C259.5,313.2 233.4,307.4 236.3,290 C239.2,281.3 250.8,284.2 245,290" stroke="#719f99" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <polygon points="245.0,290.0 250.74170706323477,275.9427171900114 259.0572828099886,284.2582929367652" fill="#719f99"/>
-<text x="245" y="353" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="middle" fill="#15263b">1</text>
+<text x="245" y="353" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" font-weight="400" text-anchor="middle" fill="#15263b">1</text>
 <circle cx="475" cy="290" r="29" fill="#f7f9fa" stroke="#719f99" stroke-width="3"/>
 <path d="M454.7,290 C454.7,263.9 501.1,269.7 495.3,290 C489.5,313.2 463.4,307.4 466.3,290 C469.2,281.3 480.8,284.2 475,290" stroke="#719f99" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <polygon points="475.0,290.0 480.7417070632348,275.9427171900114 489.0572828099886,284.2582929367652" fill="#719f99"/>
-<text x="475" y="353" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="middle" fill="#15263b">2</text>
+<text x="475" y="353" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" font-weight="400" text-anchor="middle" fill="#15263b">2</text>
 <circle cx="245" cy="440" r="29" fill="#f7f9fa" stroke="#719f99" stroke-width="3"/>
 <path d="M224.7,440 C224.7,413.9 271.1,419.7 265.3,440 C259.5,463.2 233.4,457.4 236.3,440 C239.2,431.3 250.8,434.2 245,440" stroke="#719f99" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <polygon points="245.0,440.0 250.74170706323477,425.9427171900114 259.0572828099886,434.2582929367652" fill="#719f99"/>
-<text x="245" y="503" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="middle" fill="#15263b">3</text>
+<text x="245" y="503" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" font-weight="400" text-anchor="middle" fill="#15263b">3</text>
 <circle cx="475" cy="440" r="29" fill="#f7f9fa" stroke="#719f99" stroke-width="3"/>
 <path d="M454.7,440 C454.7,413.9 501.1,419.7 495.3,440 C489.5,463.2 463.4,457.4 466.3,440 C469.2,431.3 480.8,434.2 475,440" stroke="#719f99" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <polygon points="475.0,440.0 480.7417070632348,425.9427171900114 489.0572828099886,434.2582929367652" fill="#719f99"/>
-<text x="475" y="503" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="middle" fill="#15263b">4</text>
+<text x="475" y="503" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" font-weight="400" text-anchor="middle" fill="#15263b">4</text>
 <path d="M245,245 C300,160 425,160 475,245" stroke="#c77c55" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <polygon points="475.0,245.0 461.9645125460551,235.26521356998285 472.824883657043,228.87675997528407" fill="#c77c55"/>
 <path d="M475,330 C425,400 300,400 245,330" stroke="#c77c55" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <polygon points="245.0,330.0 259.2211288135598,337.90249930516535 249.3135177443973,345.68705085950734" fill="#c77c55"/>
 <ellipse cx="475" cy="440" rx="90" ry="70" fill="none" stroke="#c77c55" stroke-width="3"/>
-<text x="395" y="610" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="middle" fill="#15263b">Exchange with a local collection region</text>
-<text x="800" y="230" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" font-weight="400" text-anchor="start" fill="#15263b">B₁₂ = exp(−iπZ/4)</text>
-<text x="800" y="290" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" font-weight="400" text-anchor="start" fill="#15263b">B₂₃ = exp(−iπX/4)</text>
-<text x="850" y="415" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="middle" fill="#15263b">Opposite-fusion probability</text>
+<text x="395" y="610" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" font-weight="400" text-anchor="middle" fill="#15263b">Exchange with a local collection region</text>
+<text x="800" y="230" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" font-weight="400" text-anchor="start" fill="#15263b">B₁₂ = exp(−iπZ/4)</text>
+<text x="800" y="290" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="30" font-weight="400" text-anchor="start" fill="#15263b">B₂₃ = exp(−iπX/4)</text>
+<text x="850" y="415" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" font-weight="400" text-anchor="middle" fill="#15263b">Opposite-fusion probability</text>
 <rect x="735" y="460" width="50" height="110" rx="0" fill="#e6ecef" stroke="none" stroke-width="3"/>
 <rect x="735" y="570" width="50" height="0" rx="0" fill="#719f99" stroke="none" stroke-width="3"/>
-<text x="760" y="610" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="middle" fill="#15263b">inverse</text>
-<text x="760" y="447" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="middle" fill="#15263b">0</text>
+<text x="760" y="610" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" font-weight="400" text-anchor="middle" fill="#15263b">inverse</text>
+<text x="760" y="447" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" font-weight="400" text-anchor="middle" fill="#15263b">0</text>
 <rect x="875" y="460" width="50" height="110" rx="0" fill="#e6ecef" stroke="none" stroke-width="3"/>
 <rect x="875" y="515.0" width="50" height="55.0" rx="0" fill="#719f99" stroke="none" stroke-width="3"/>
-<text x="900" y="610" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="middle" fill="#15263b">single</text>
-<text x="900" y="447" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="middle" fill="#15263b">1/2</text>
+<text x="900" y="610" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" font-weight="400" text-anchor="middle" fill="#15263b">single</text>
+<text x="900" y="447" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" font-weight="400" text-anchor="middle" fill="#15263b">1/2</text>
 <rect x="1015" y="460" width="50" height="110" rx="0" fill="#e6ecef" stroke="none" stroke-width="3"/>
 <rect x="1015" y="460" width="50" height="110" rx="0" fill="#719f99" stroke="none" stroke-width="3"/>
-<text x="1040" y="610" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="middle" fill="#15263b">double</text>
-<text x="1040" y="447" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="middle" fill="#15263b">1</text>
+<text x="1040" y="610" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" font-weight="400" text-anchor="middle" fill="#15263b">double</text>
+<text x="1040" y="447" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="28" font-weight="400" text-anchor="middle" fill="#15263b">1</text>
 <line x1="60" y1="662" x2="1140" y2="662" stroke="#e6ecef" stroke-width="2"/>
-<text x="600" y="712" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="middle" fill="#15263b">Transport error O(L⁻¹) at duration T = L⁶</text>
-<text x="600" y="757" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="middle" fill="#15263b">A dressed readout collects the parity carried near the cores</text>
+<text x="600" y="712" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="32" font-weight="400" text-anchor="middle" fill="#15263b">Transport error O(L⁻¹) at duration T = L⁶</text>
+<text x="600" y="757" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="32" font-weight="400" text-anchor="middle" fill="#15263b">A dressed readout collects the parity carried near the cores</text>
 </svg>

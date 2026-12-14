@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+<title id="title">Thermal long-range entanglement in 3D fermionic toric code</title>
+<desc id="desc">Gibbs state remains separated from shallow local preparations Sₖ(L)</desc>
+<defs>
+  <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#15263b"/>
+  </marker>
+  <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#3d7a74"/>
+  </marker>
+  <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#a85730"/>
+  </marker>
+  <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#7f95a5"/>
+  </marker>
+</defs>
+<rect width="1200" height="800" fill="#f4f6f7"/>
+<text x="60" y="68" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="33" font-weight="650" fill="#15263b">Thermal long-range entanglement in 3D fermionic toric code</text>
+<text x="60" y="108" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="24" font-weight="400" fill="#4f6072">Gibbs state remains separated from shallow local preparations Sₖ(L)</text>
+<rect x="60" y="145" width="530" height="520" rx="14" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
+<rect x="620" y="145" width="520" height="520" rx="14" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
+<line x1="175" y1="460" x2="270" y2="460" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="222.5" cy="460.0" r="6" fill="#c77c55"/>
+<line x1="175" y1="460" x2="217" y2="424" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="196.0" cy="442.0" r="6" fill="#c77c55"/>
+<line x1="175" y1="460" x2="175" y2="375" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="175.0" cy="417.5" r="6" fill="#c77c55"/>
+<line x1="175" y1="375" x2="270" y2="375" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="222.5" cy="375.0" r="6" fill="#c77c55"/>
+<line x1="175" y1="375" x2="217" y2="339" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="196.0" cy="357.0" r="6" fill="#c77c55"/>
+<line x1="175" y1="375" x2="175" y2="290" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="175.0" cy="332.5" r="6" fill="#c77c55"/>
+<line x1="175" y1="290" x2="270" y2="290" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="222.5" cy="290.0" r="6" fill="#c77c55"/>
+<line x1="175" y1="290" x2="217" y2="254" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="196.0" cy="272.0" r="6" fill="#c77c55"/>
+<line x1="217" y1="424" x2="312" y2="424" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="264.5" cy="424.0" r="6" fill="#c77c55"/>
+<line x1="217" y1="424" x2="259" y2="388" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="238.0" cy="406.0" r="6" fill="#c77c55"/>
+<line x1="217" y1="424" x2="217" y2="339" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="217.0" cy="381.5" r="6" fill="#c77c55"/>
+<line x1="217" y1="339" x2="312" y2="339" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="264.5" cy="339.0" r="6" fill="#c77c55"/>
+<line x1="217" y1="339" x2="259" y2="303" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="238.0" cy="321.0" r="6" fill="#c77c55"/>
+<line x1="217" y1="339" x2="217" y2="254" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="217.0" cy="296.5" r="6" fill="#c77c55"/>
+<line x1="217" y1="254" x2="312" y2="254" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="264.5" cy="254.0" r="6" fill="#c77c55"/>
+<line x1="217" y1="254" x2="259" y2="218" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="238.0" cy="236.0" r="6" fill="#c77c55"/>
+<line x1="259" y1="388" x2="354" y2="388" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="306.5" cy="388.0" r="6" fill="#c77c55"/>
+<line x1="259" y1="388" x2="259" y2="303" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="259.0" cy="345.5" r="6" fill="#c77c55"/>
+<line x1="259" y1="303" x2="354" y2="303" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="306.5" cy="303.0" r="6" fill="#c77c55"/>
+<line x1="259" y1="303" x2="259" y2="218" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="259.0" cy="260.5" r="6" fill="#c77c55"/>
+<line x1="259" y1="218" x2="354" y2="218" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="306.5" cy="218.0" r="6" fill="#c77c55"/>
+<line x1="270" y1="460" x2="365" y2="460" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="317.5" cy="460.0" r="6" fill="#c77c55"/>
+<line x1="270" y1="460" x2="312" y2="424" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="291.0" cy="442.0" r="6" fill="#c77c55"/>
+<line x1="270" y1="460" x2="270" y2="375" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="270.0" cy="417.5" r="6" fill="#c77c55"/>
+<line x1="270" y1="375" x2="365" y2="375" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="317.5" cy="375.0" r="6" fill="#c77c55"/>
+<line x1="270" y1="375" x2="312" y2="339" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="291.0" cy="357.0" r="6" fill="#c77c55"/>
+<line x1="270" y1="375" x2="270" y2="290" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="270.0" cy="332.5" r="6" fill="#c77c55"/>
+<line x1="270" y1="290" x2="365" y2="290" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="317.5" cy="290.0" r="6" fill="#c77c55"/>
+<line x1="270" y1="290" x2="312" y2="254" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="291.0" cy="272.0" r="6" fill="#c77c55"/>
+<line x1="312" y1="424" x2="407" y2="424" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="359.5" cy="424.0" r="6" fill="#c77c55"/>
+<line x1="312" y1="424" x2="354" y2="388" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="333.0" cy="406.0" r="6" fill="#c77c55"/>
+<line x1="312" y1="424" x2="312" y2="339" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="312.0" cy="381.5" r="6" fill="#c77c55"/>
+<line x1="312" y1="339" x2="407" y2="339" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="359.5" cy="339.0" r="6" fill="#c77c55"/>
+<line x1="312" y1="339" x2="354" y2="303" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="333.0" cy="321.0" r="6" fill="#c77c55"/>
+<line x1="312" y1="339" x2="312" y2="254" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="312.0" cy="296.5" r="6" fill="#c77c55"/>
+<line x1="312" y1="254" x2="407" y2="254" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="359.5" cy="254.0" r="6" fill="#c77c55"/>
+<line x1="312" y1="254" x2="354" y2="218" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="333.0" cy="236.0" r="6" fill="#c77c55"/>
+<line x1="354" y1="388" x2="449" y2="388" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="401.5" cy="388.0" r="6" fill="#c77c55"/>
+<line x1="354" y1="388" x2="354" y2="303" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="354.0" cy="345.5" r="6" fill="#c77c55"/>
+<line x1="354" y1="303" x2="449" y2="303" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="401.5" cy="303.0" r="6" fill="#c77c55"/>
+<line x1="354" y1="303" x2="354" y2="218" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="354.0" cy="260.5" r="6" fill="#c77c55"/>
+<line x1="354" y1="218" x2="449" y2="218" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="401.5" cy="218.0" r="6" fill="#c77c55"/>
+<line x1="365" y1="460" x2="407" y2="424" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="386.0" cy="442.0" r="6" fill="#c77c55"/>
+<line x1="365" y1="460" x2="365" y2="375" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="365.0" cy="417.5" r="6" fill="#c77c55"/>
+<line x1="365" y1="375" x2="407" y2="339" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="386.0" cy="357.0" r="6" fill="#c77c55"/>
+<line x1="365" y1="375" x2="365" y2="290" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="365.0" cy="332.5" r="6" fill="#c77c55"/>
+<line x1="365" y1="290" x2="407" y2="254" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="386.0" cy="272.0" r="6" fill="#c77c55"/>
+<line x1="407" y1="424" x2="449" y2="388" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="428.0" cy="406.0" r="6" fill="#c77c55"/>
+<line x1="407" y1="424" x2="407" y2="339" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="407.0" cy="381.5" r="6" fill="#c77c55"/>
+<line x1="407" y1="339" x2="449" y2="303" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="428.0" cy="321.0" r="6" fill="#c77c55"/>
+<line x1="407" y1="339" x2="407" y2="254" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="407.0" cy="296.5" r="6" fill="#c77c55"/>
+<line x1="407" y1="254" x2="449" y2="218" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="428.0" cy="236.0" r="6" fill="#c77c55"/>
+<line x1="449" y1="388" x2="449" y2="303" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="449.0" cy="345.5" r="6" fill="#c77c55"/>
+<line x1="449" y1="303" x2="449" y2="218" stroke="#7f95a5" stroke-width="2.5"/>
+<circle cx="449.0" cy="260.5" r="6" fill="#c77c55"/>
+<path d="M 190 420 Q 320 460 445 360 Q 410 230 275 245 Q 165 290 190 420 Z" fill="none" stroke="#3d7a74" stroke-width="4.5"/>
+<text x="325" y="595" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="22" font-weight="600" fill="#15263b" text-anchor="middle" >3D cubic lattice: link qubits &amp; nonlocal loop</text>
+<text x="660" y="200" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="25" font-weight="650" fill="#15263b" text-anchor="start" >Separation from shallow local states</text>
+<rect x="660" y="235" width="440" height="110" rx="12" fill="#eef6f5" stroke="#3d7a74" stroke-width="2"/>
+<text x="880" y="285" font-family='"STIX Two Text Variable", Georgia, serif' font-size="28" font-weight="650" fill="#15263b" text-anchor="middle" >sup  F(ρ_β,g,L , σ) = O(L⁻∞)</text>
+<text x="880" y="322" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="20" font-weight="400" fill="#4f6072" text-anchor="middle" >σ ∈ Sₖ(L) (depth-k local circuits)</text>
+<rect x="660" y="380" width="440" height="125" rx="12" fill="#fdf6f2" stroke="#a85730" stroke-width="2"/>
+<text x="685" y="420" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="22" font-weight="650" fill="#a85730" text-anchor="start" >Stability regime</text>
+<text x="685" y="455" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="21" font-weight="400" fill="#15263b" text-anchor="start" >• Finite temperature β &gt; β_c</text>
+<text x="685" y="488" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="21" font-weight="400" fill="#15263b" text-anchor="start" >• Weak local perturbations g</text>
+<text x="660" y="565" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="21" font-weight="400" fill="#4f6072" text-anchor="start" >No classical mixture of shallow local</text>
+<text x="660" y="595" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="21" font-weight="400" fill="#4f6072" text-anchor="start" >preparations approximates ρ_β,g,L.</text>
+<rect x="60" y="690" width="1080" height="72" rx="12" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
+<text x="600" y="734" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="23" font-weight="400" fill="#15263b" text-anchor="middle" >Nonlocal fermionic loop order survives at finite temperature and weak local perturbations.</text>
+</svg>

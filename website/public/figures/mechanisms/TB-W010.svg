@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+<title id="title">Helicity control of electronic Raman sidebands</title>
+<desc id="desc">Mixed-phonon interference redistributes weight between ω₊ and ω₋</desc>
+<defs>
+  <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#15263b"/>
+  </marker>
+  <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#3d7a74"/>
+  </marker>
+  <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#a85730"/>
+  </marker>
+  <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#7f95a5"/>
+  </marker>
+</defs>
+<rect width="1200" height="800" fill="#f4f6f7"/>
+<text x="60" y="68" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="33" font-weight="650" fill="#15263b">Helicity control of electronic Raman sidebands</text>
+<text x="60" y="108" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="24" font-weight="400" fill="#4f6072">Mixed-phonon interference redistributes weight between ω₊ and ω₋</text>
+<rect x="60" y="145" width="530" height="520" rx="14" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
+<rect x="620" y="145" width="520" height="520" rx="14" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
+<text x="325" y="195" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="24" font-weight="650" fill="#15263b" text-anchor="middle" >Coherent lattice helicity (±)</text>
+<circle cx="240" cy="390" r="70" fill="none" stroke="#3d7a74" stroke-width="4"/>
+<path d="M 285 335 A 70 70 0 0 1 308 380" fill="none" stroke="#3d7a74" stroke-width="4" marker-end="url(#arr-teal)"/>
+<circle cx="410" cy="390" r="70" fill="none" stroke="#a85730" stroke-width="4"/>
+<path d="M 365 335 A 70 70 0 0 0 342 380" fill="none" stroke="#a85730" stroke-width="4" marker-end="url(#arr-orange)"/>
+<text x="240" y="398" font-family='"STIX Two Text Variable", Georgia, serif' font-size="26" font-weight="650" fill="#3d7a74" text-anchor="middle" >AₓGₓ</text>
+<text x="410" y="398" font-family='"STIX Two Text Variable", Georgia, serif' font-size="24" font-weight="650" fill="#a85730" text-anchor="middle" >±ih A_yG_y</text>
+<text x="325" y="540" font-family='"STIX Two Text Variable", Georgia, serif' font-size="26" font-weight="650" fill="#204e99" text-anchor="middle" >M± = AₓGₓ ± i h A_yG_y</text>
+<text x="325" y="585" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="20" font-weight="400" fill="#4f6072" text-anchor="middle" >Fixed combination frequencies ω± = ω_m ± ω_g</text>
+<text x="880" y="195" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="24" font-weight="650" fill="#15263b" text-anchor="middle" >Resolved electronic sideband intensity</text>
+<line x1="680" y1="530" x2="1080" y2="530" stroke="#15263b" stroke-width="2.5"/>
+<line x1="680" y1="530" x2="680" y2="250" stroke="#15263b" stroke-width="2.5"/>
+<rect x="760" y="295" width="70" height="235" rx="6" fill="#719f99"/>
+<rect x="930" y="435" width="70" height="95" rx="6" fill="#c77c55"/>
+<text x="795" y="565" font-family='"STIX Two Text Variable", Georgia, serif' font-size="24" font-weight="650" fill="#15263b" text-anchor="middle" >ω₋</text>
+<text x="965" y="565" font-family='"STIX Two Text Variable", Georgia, serif' font-size="24" font-weight="650" fill="#15263b" text-anchor="middle" >ω₊</text>
+<text x="795" y="280" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="22" font-weight="650" fill="#3d7a74" text-anchor="middle" >|M₋|²</text>
+<text x="965" y="420" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="22" font-weight="650" fill="#a85730" text-anchor="middle" >|M₊|²</text>
+<text x="880" y="615" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="21" font-weight="400" fill="#4f6072" text-anchor="middle" >Flipping helicity h swaps sideband weights</text>
+<rect x="60" y="690" width="1080" height="72" rx="12" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
+<text x="600" y="734" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="23" font-weight="400" fill="#15263b" text-anchor="middle" >Interference between orthogonal phonon coordinates selectively suppresses or enhances sidebands.</text>
+</svg>

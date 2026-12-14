@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+<title id="title">Lattice stability of Jain-to-4e/6e transitions</title>
+<desc id="desc">Leading N_f = 5 extrapolation: y_4e &gt; 0 (relevant) vs. y_6e &lt; 0 (irrelevant)</desc>
+<defs>
+  <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#15263b"/>
+  </marker>
+  <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#3d7a74"/>
+  </marker>
+  <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#a85730"/>
+  </marker>
+  <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#7f95a5"/>
+  </marker>
+</defs>
+<rect width="1200" height="800" fill="#f4f6f7"/>
+<text x="60" y="68" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="33" font-weight="650" fill="#15263b">Lattice stability of Jain-to-4e/6e transitions</text>
+<text x="60" y="108" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="24" font-weight="400" fill="#4f6072">Leading N_f = 5 extrapolation: y_4e &gt; 0 (relevant) vs. y_6e &lt; 0 (irrelevant)</text>
+<rect x="60" y="145" width="520" height="520" rx="14" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
+<rect x="620" y="145" width="520" height="520" rx="14" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
+<text x="320" y="195" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="25" font-weight="650" fill="#15263b" text-anchor="middle" >Charge-4e route</text>
+<circle cx="320" cy="370" r="95" fill="#fdf6f2" stroke="#a85730" stroke-width="3.5"/>
+<text x="320" y="380" font-family='"STIX Two Text Variable", Georgia, serif' font-size="38" font-weight="700" fill="#a85730" text-anchor="middle" >4e</text>
+<path d="M 320 480 L 320 555" stroke="#a85730" stroke-width="4" marker-end="url(#arr-orange)"/>
+<text x="320" y="595" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="22" font-weight="650" fill="#a85730" text-anchor="middle" >y_4e &gt; 0  (lattice perturbation relevant)</text>
+<text x="880" y="195" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="25" font-weight="650" fill="#15263b" text-anchor="middle" >Charge-6e route</text>
+<circle cx="880" cy="370" r="95" fill="#eef6f5" stroke="#3d7a74" stroke-width="3.5"/>
+<text x="880" y="380" font-family='"STIX Two Text Variable", Georgia, serif' font-size="38" font-weight="700" fill="#3d7a74" text-anchor="middle" >6e</text>
+<path d="M 880 555 L 880 480" stroke="#3d7a74" stroke-width="4" marker-end="url(#arr-teal)"/>
+<text x="880" y="595" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="22" font-weight="650" fill="#3d7a74" text-anchor="middle" >y_6e &lt; 0  (lattice perturbation irrelevant)</text>
+<rect x="60" y="690" width="1080" height="72" rx="12" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
+<text x="600" y="734" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="23" font-weight="400" fill="#15263b" text-anchor="middle" >Crystal-lattice operators destabilize the 4e transition while leaving the 6e critical point stable.</text>
+</svg>

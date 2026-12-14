@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+<title id="title">Quantized thermal Hall jumps in gapless superconductors</title>
+<desc id="desc">Local band inversion changes κ̄ across the transition while pockets persist</desc>
+<defs>
+  <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#15263b"/>
+  </marker>
+  <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#3d7a74"/>
+  </marker>
+  <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#a85730"/>
+  </marker>
+  <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#7f95a5"/>
+  </marker>
+</defs>
+<rect width="1200" height="800" fill="#f4f6f7"/>
+<text x="60" y="68" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="33" font-weight="650" fill="#15263b">Quantized thermal Hall jumps in gapless superconductors</text>
+<text x="60" y="108" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="24" font-weight="400" fill="#4f6072">Local band inversion changes κ̄ across the transition while pockets persist</text>
+<rect x="60" y="145" width="530" height="520" rx="14" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
+<rect x="620" y="145" width="520" height="520" rx="14" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
+<line x1="120" y1="400" x2="530" y2="400" stroke="#7f95a5" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="535" y="407" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="18" font-weight="400" fill="#4f6072" text-anchor="start" >E=0</text>
+<path d="M 140 240 Q 250 400 140 540" fill="none" stroke="#a85730" stroke-width="4"/>
+<path d="M 360 240 Q 250 400 360 540" fill="none" stroke="#3d7a74" stroke-width="4"/>
+<circle cx="250" cy="400" r="8" fill="#204e99"/>
+<text x="250" y="210" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="23" font-weight="600" fill="#15263b" text-anchor="middle" >Local band inversion</text>
+<ellipse cx="465" cy="400" rx="45" ry="26" fill="#eef6f5" stroke="#3d7a74" stroke-width="3"/>
+<text x="465" y="460" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="19" font-weight="600" fill="#3d7a74" text-anchor="middle" >Persistent</text>
+<text x="465" y="485" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="19" font-weight="600" fill="#3d7a74" text-anchor="middle" >pockets</text>
+<text x="325" y="610" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="21" font-weight="400" fill="#4f6072" text-anchor="middle" >Band character exchanges locally</text>
+<line x1="690" y1="540" x2="1080" y2="540" stroke="#15263b" stroke-width="2.5"/>
+<line x1="690" y1="540" x2="690" y2="230" stroke="#15263b" stroke-width="2.5"/>
+<line x1="885" y1="540" x2="885" y2="230" stroke="#7f95a5" stroke-width="2" stroke-dasharray="6 5"/>
+<polyline points="710,455 885,455" fill="none" stroke="#a85730" stroke-width="5"/>
+<polyline points="885,305 1060,305" fill="none" stroke="#3d7a74" stroke-width="5"/>
+<line x1="885" y1="455" x2="885" y2="305" stroke="#204e99" stroke-width="3" marker-end="url(#arr-ink)"/>
+<text x="955" y="385" font-family='"STIX Two Text Variable", Georgia, serif' font-size="28" font-weight="700" fill="#204e99" text-anchor="start" >Δκ̄_D</text>
+<text x="885" y="580" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="22" font-weight="400" fill="#15263b" text-anchor="middle" >Tuning parameter m</text>
+<text x="668" y="385" font-family='"STIX Two Text Variable", Georgia, serif' font-size="24" font-weight="600" fill="#15263b" text-anchor="end" >κ̄</text>
+<text x="880" y="195" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="23" font-weight="650" fill="#15263b" text-anchor="middle" >Quantized jump despite noninteger tails</text>
+<rect x="60" y="690" width="1080" height="72" rx="12" fill="#ffffff" stroke="#d3dde3" stroke-width="1.5"/>
+<text x="600" y="734" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="23" font-weight="400" fill="#15263b" text-anchor="middle" >Δκ̄_D = Q_D / max{1, √(β_t² + η²)} remains exact even in gapless regimes.</text>
+</svg>
