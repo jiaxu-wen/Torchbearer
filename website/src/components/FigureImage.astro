@@ -7,7 +7,7 @@ const {work}=Astro.props;
  {work.figureKey.map(({mark,label})=><span><i class={mark} aria-hidden="true"></i>{label}</span>)}
 </span>}
 <style>
- img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: contain; }
+ img { display: block; width: 100%; height: auto; object-fit: contain; }
  .figure-key {
   display: flex; flex-wrap: wrap; gap: .4rem 1.35rem;
   padding: .5rem .85rem; background: var(--page); color: var(--ink);
