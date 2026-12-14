@@ -1,175 +1,118 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="t d">
-<title id="t">Thermodynamic cost of a long-lived quantum memory</title>
-<desc id="d">Protected thermal quantum weight Q_α determines minimum marginal free energy ΔF_min / k_B T = −log Q_α</desc>
+<title id="t">Thermodynamic cost of a quantum memory</title>
+<desc id="d">Exact bound linking thermal quantum weight Q_alpha to minimum free energy.</desc>
 <defs>
-  <linearGradient id="g-teal" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0%" stop-color="#2b7a78" stop-opacity="0.28"/>
-    <stop offset="100%" stop-color="#2b7a78" stop-opacity="0.02"/>
-  </linearGradient>
-  <linearGradient id="g-orange" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0%" stop-color="#c25934" stop-opacity="0.28"/>
-    <stop offset="100%" stop-color="#c25934" stop-opacity="0.02"/>
-  </linearGradient>
-  <linearGradient id="g-slate" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0%" stop-color="#64748b" stop-opacity="0.20"/>
-    <stop offset="100%" stop-color="#64748b" stop-opacity="0.02"/>
-  </linearGradient>
-  <radialGradient id="g-glow-o" cx="50%" cy="50%" r="50%">
-    <stop offset="0%" stop-color="#c25934" stop-opacity="0.32"/>
-    <stop offset="100%" stop-color="#c25934" stop-opacity="0"/>
-  </radialGradient>
-  <radialGradient id="g-glow-t" cx="50%" cy="50%" r="50%">
-    <stop offset="0%" stop-color="#2b7a78" stop-opacity="0.28"/>
-    <stop offset="100%" stop-color="#2b7a78" stop-opacity="0"/>
-  </radialGradient>
-  <marker id="a-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M0 1.5 L9 5 L0 8.5 z" fill="#15263b"/>
-  </marker>
-  <marker id="a-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M0 1.5 L9 5 L0 8.5 z" fill="#2b7a78"/>
-  </marker>
-  <marker id="a-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M0 1.5 L9 5 L0 8.5 z" fill="#c25934"/>
-  </marker>
-  <marker id="a-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M0 1.5 L9 5 L0 8.5 z" fill="#64748b"/>
-  </marker>
+  <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0 1.5 L9 5 L0 8.5 z" fill="#0f172a"/></marker>
+  <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0 1.5 L9 5 L0 8.5 z" fill="#0f766e"/></marker>
+  <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0 1.5 L9 5 L0 8.5 z" fill="#c2410c"/></marker>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0 1.5 L9 5 L0 8.5 z" fill="#1d4ed8"/></marker>
+  
+    <linearGradient id="bath-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0fdfa"/><stop offset="100%" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <linearGradient id="forbid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c2410c" stop-opacity="0.16"/><stop offset="100%" stop-color="#c2410c" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="allow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f766e" stop-opacity="0.22"/><stop offset="100%" stop-color="#0f766e" stop-opacity="0.03"/>
+    </linearGradient>
+    
 </defs>
 <rect width="1200" height="800" fill="#ffffff"/>
-<line x1="600" y1="44" x2="600" y2="756" stroke="#e2e8f0" stroke-width="1.5"/>
-<circle cx="55" cy="58" r="16" fill="#15263b"/><text x="55" y="64" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">a</text><text x="83" y="65" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="22" font-weight="650" fill="#15263b" text-anchor="start">Protected qubit &amp; local thermal bath</text>
-<ellipse cx="300" cy="400" rx="235" ry="205" fill="url(#g-glow-t)" stroke="#719f99" stroke-width="1.5" stroke-dasharray="6 5"/>
-<ellipse cx="300" cy="400" rx="175" ry="150" fill="#f8fbfb" stroke="#2b7a78" stroke-width="2"/>
-<line x1="175" y1="330" x2="217" y2="330" stroke="#64748b" stroke-width="2"/>
-<line x1="175" y1="368" x2="217" y2="368" stroke="#64748b" stroke-width="2"/>
-<line x1="175" y1="406" x2="217" y2="406" stroke="#64748b" stroke-width="2"/>
-<line x1="175" y1="444" x2="217" y2="444" stroke="#64748b" stroke-width="2"/>
-<line x1="217" y1="330" x2="259" y2="330" stroke="#64748b" stroke-width="2"/>
-<line x1="217" y1="368" x2="259" y2="368" stroke="#64748b" stroke-width="2"/>
-<line x1="217" y1="406" x2="259" y2="406" stroke="#64748b" stroke-width="2"/>
-<line x1="217" y1="444" x2="259" y2="444" stroke="#64748b" stroke-width="2"/>
-<line x1="259" y1="330" x2="301" y2="330" stroke="#64748b" stroke-width="2"/>
-<line x1="259" y1="368" x2="301" y2="368" stroke="#64748b" stroke-width="2"/>
-<line x1="259" y1="406" x2="301" y2="406" stroke="#64748b" stroke-width="2"/>
-<line x1="259" y1="444" x2="301" y2="444" stroke="#64748b" stroke-width="2"/>
-<line x1="301" y1="330" x2="343" y2="330" stroke="#64748b" stroke-width="2"/>
-<line x1="301" y1="368" x2="343" y2="368" stroke="#64748b" stroke-width="2"/>
-<line x1="301" y1="406" x2="343" y2="406" stroke="#64748b" stroke-width="2"/>
-<line x1="301" y1="444" x2="343" y2="444" stroke="#64748b" stroke-width="2"/>
-<line x1="343" y1="330" x2="385" y2="330" stroke="#64748b" stroke-width="2"/>
-<line x1="343" y1="368" x2="385" y2="368" stroke="#64748b" stroke-width="2"/>
-<line x1="343" y1="406" x2="385" y2="406" stroke="#64748b" stroke-width="2"/>
-<line x1="343" y1="444" x2="385" y2="444" stroke="#64748b" stroke-width="2"/>
-<line x1="175" y1="330" x2="175" y2="368" stroke="#64748b" stroke-width="2"/>
-<line x1="175" y1="368" x2="175" y2="406" stroke="#64748b" stroke-width="2"/>
-<line x1="175" y1="406" x2="175" y2="444" stroke="#64748b" stroke-width="2"/>
-<line x1="217" y1="330" x2="217" y2="368" stroke="#64748b" stroke-width="2"/>
-<line x1="217" y1="368" x2="217" y2="406" stroke="#64748b" stroke-width="2"/>
-<line x1="217" y1="406" x2="217" y2="444" stroke="#64748b" stroke-width="2"/>
-<line x1="259" y1="330" x2="259" y2="368" stroke="#64748b" stroke-width="2"/>
-<line x1="259" y1="368" x2="259" y2="406" stroke="#64748b" stroke-width="2"/>
-<line x1="259" y1="406" x2="259" y2="444" stroke="#64748b" stroke-width="2"/>
-<line x1="301" y1="330" x2="301" y2="368" stroke="#64748b" stroke-width="2"/>
-<line x1="301" y1="368" x2="301" y2="406" stroke="#64748b" stroke-width="2"/>
-<line x1="301" y1="406" x2="301" y2="444" stroke="#64748b" stroke-width="2"/>
-<line x1="343" y1="330" x2="343" y2="368" stroke="#64748b" stroke-width="2"/>
-<line x1="343" y1="368" x2="343" y2="406" stroke="#64748b" stroke-width="2"/>
-<line x1="343" y1="406" x2="343" y2="444" stroke="#64748b" stroke-width="2"/>
-<line x1="385" y1="330" x2="385" y2="368" stroke="#64748b" stroke-width="2"/>
-<line x1="385" y1="368" x2="385" y2="406" stroke="#64748b" stroke-width="2"/>
-<line x1="385" y1="406" x2="385" y2="444" stroke="#64748b" stroke-width="2"/>
-<circle cx="175" cy="330" r="4.5" fill="#15263b"/>
-<circle cx="175" cy="368" r="4.5" fill="#15263b"/>
-<circle cx="175" cy="406" r="4.5" fill="#15263b"/>
-<circle cx="175" cy="444" r="4.5" fill="#15263b"/>
-<circle cx="217" cy="330" r="4.5" fill="#15263b"/>
-<circle cx="217" cy="368" r="4.5" fill="#15263b"/>
-<circle cx="217" cy="406" r="4.5" fill="#15263b"/>
-<circle cx="217" cy="444" r="4.5" fill="#15263b"/>
-<circle cx="259" cy="330" r="4.5" fill="#15263b"/>
-<circle cx="259" cy="368" r="4.5" fill="#15263b"/>
-<circle cx="259" cy="406" r="4.5" fill="#15263b"/>
-<circle cx="259" cy="444" r="4.5" fill="#15263b"/>
-<circle cx="301" cy="330" r="4.5" fill="#15263b"/>
-<circle cx="301" cy="368" r="4.5" fill="#15263b"/>
-<circle cx="301" cy="406" r="4.5" fill="#15263b"/>
-<circle cx="301" cy="444" r="4.5" fill="#15263b"/>
-<circle cx="343" cy="330" r="4.5" fill="#15263b"/>
-<circle cx="343" cy="368" r="4.5" fill="#15263b"/>
-<circle cx="343" cy="406" r="4.5" fill="#15263b"/>
-<circle cx="343" cy="444" r="4.5" fill="#15263b"/>
-<circle cx="385" cy="330" r="4.5" fill="#15263b"/>
-<circle cx="385" cy="368" r="4.5" fill="#15263b"/>
-<circle cx="385" cy="406" r="4.5" fill="#15263b"/>
-<circle cx="385" cy="444" r="4.5" fill="#15263b"/>
-<path d="M 175 368 L 259 368 L 259 406 L 385 406" fill="none" stroke="#c25934" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="175" cy="368" r="7.5" fill="#c25934" stroke="#fff" stroke-width="1.5"/>
-<circle cx="217" cy="368" r="7.5" fill="#c25934" stroke="#fff" stroke-width="1.5"/>
-<circle cx="259" cy="368" r="7.5" fill="#c25934" stroke="#fff" stroke-width="1.5"/>
-<circle cx="259" cy="406" r="7.5" fill="#c25934" stroke="#fff" stroke-width="1.5"/>
-<circle cx="301" cy="406" r="7.5" fill="#c25934" stroke="#fff" stroke-width="1.5"/>
-<circle cx="343" cy="406" r="7.5" fill="#c25934" stroke="#fff" stroke-width="1.5"/>
-<circle cx="385" cy="406" r="7.5" fill="#c25934" stroke="#fff" stroke-width="1.5"/>
-<path d="M 130 275 Q 165 305 185 320" fill="none" stroke="#2b7a78" stroke-width="2.5" marker-end="url(#a-teal)"/>
-<path d="M 470 525 Q 435 495 415 480" fill="none" stroke="#2b7a78" stroke-width="2.5" marker-end="url(#a-teal)"/>
-<text x="300" y="215" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="19" font-weight="650" fill="#2b7a78" text-anchor="middle" >Equilibrium Gibbs ensemble ρ_β</text>
-<text x="300" y="505" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="19" font-weight="650" fill="#c25934" text-anchor="middle" >Logical subspace weight Q_α</text>
-<text x="300" y="665" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="18" font-weight="400" fill="#4f6072" text-anchor="middle" >Equilibrium thermal weight fixes dynamical storage budget</text>
-<circle cx="650" cy="58" r="16" fill="#15263b"/><text x="650" y="64" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">b</text><text x="678" y="65" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="22" font-weight="650" fill="#15263b" text-anchor="start">Exact free-energy threshold</text>
-<rect x="695" y="130" width="440" height="520" fill="#fcfdfe" stroke="#334155" stroke-width="1.6"/>
-<line x1="695.0" y1="130" x2="695.0" y2="650" stroke="#e8eef4" stroke-width="1"/>
-<line x1="695.0" y1="650" x2="695.0" y2="644" stroke="#334155" stroke-width="1.4"/>
-<line x1="695.0" y1="130" x2="695.0" y2="136" stroke="#334155" stroke-width="1.4"/>
-<text x="695.0" y="674" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="middle" >0</text>
-<line x1="783.0" y1="130" x2="783.0" y2="650" stroke="#e8eef4" stroke-width="1"/>
-<line x1="783.0" y1="650" x2="783.0" y2="644" stroke="#334155" stroke-width="1.4"/>
-<line x1="783.0" y1="130" x2="783.0" y2="136" stroke="#334155" stroke-width="1.4"/>
-<text x="783.0" y="674" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="middle" >0.2</text>
-<line x1="871.0" y1="130" x2="871.0" y2="650" stroke="#e8eef4" stroke-width="1"/>
-<line x1="871.0" y1="650" x2="871.0" y2="644" stroke="#334155" stroke-width="1.4"/>
-<line x1="871.0" y1="130" x2="871.0" y2="136" stroke="#334155" stroke-width="1.4"/>
-<text x="871.0" y="674" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="middle" >0.4</text>
-<line x1="959.0" y1="130" x2="959.0" y2="650" stroke="#e8eef4" stroke-width="1"/>
-<line x1="959.0" y1="650" x2="959.0" y2="644" stroke="#334155" stroke-width="1.4"/>
-<line x1="959.0" y1="130" x2="959.0" y2="136" stroke="#334155" stroke-width="1.4"/>
-<text x="959.0" y="674" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="middle" >0.6</text>
-<line x1="1047.0" y1="130" x2="1047.0" y2="650" stroke="#e8eef4" stroke-width="1"/>
-<line x1="1047.0" y1="650" x2="1047.0" y2="644" stroke="#334155" stroke-width="1.4"/>
-<line x1="1047.0" y1="130" x2="1047.0" y2="136" stroke="#334155" stroke-width="1.4"/>
-<text x="1047.0" y="674" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="middle" >0.8</text>
-<line x1="1135.0" y1="130" x2="1135.0" y2="650" stroke="#e8eef4" stroke-width="1"/>
-<line x1="1135.0" y1="650" x2="1135.0" y2="644" stroke="#334155" stroke-width="1.4"/>
-<line x1="1135.0" y1="130" x2="1135.0" y2="136" stroke="#334155" stroke-width="1.4"/>
-<text x="1135.0" y="674" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="middle" >1.0</text>
-<line x1="695" y1="650.0" x2="1135" y2="650.0" stroke="#e8eef4" stroke-width="1"/>
-<line x1="695" y1="650.0" x2="701" y2="650.0" stroke="#334155" stroke-width="1.4"/>
-<line x1="1135" y1="650.0" x2="1129" y2="650.0" stroke="#334155" stroke-width="1.4"/>
-<text x="683" y="656.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="end" >0</text>
-<line x1="695" y1="520.0" x2="1135" y2="520.0" stroke="#e8eef4" stroke-width="1"/>
-<line x1="695" y1="520.0" x2="701" y2="520.0" stroke="#334155" stroke-width="1.4"/>
-<line x1="1135" y1="520.0" x2="1129" y2="520.0" stroke="#334155" stroke-width="1.4"/>
-<text x="683" y="526.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="end" >1</text>
-<line x1="695" y1="390.0" x2="1135" y2="390.0" stroke="#e8eef4" stroke-width="1"/>
-<line x1="695" y1="390.0" x2="701" y2="390.0" stroke="#334155" stroke-width="1.4"/>
-<line x1="1135" y1="390.0" x2="1129" y2="390.0" stroke="#334155" stroke-width="1.4"/>
-<text x="683" y="396.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="end" >2</text>
-<line x1="695" y1="260.0" x2="1135" y2="260.0" stroke="#e8eef4" stroke-width="1"/>
-<line x1="695" y1="260.0" x2="701" y2="260.0" stroke="#334155" stroke-width="1.4"/>
-<line x1="1135" y1="260.0" x2="1129" y2="260.0" stroke="#334155" stroke-width="1.4"/>
-<text x="683" y="266.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="end" >3</text>
-<line x1="695" y1="130.0" x2="1135" y2="130.0" stroke="#e8eef4" stroke-width="1"/>
-<line x1="695" y1="130.0" x2="701" y2="130.0" stroke="#334155" stroke-width="1.4"/>
-<line x1="1135" y1="130.0" x2="1129" y2="130.0" stroke="#334155" stroke-width="1.4"/>
-<text x="683" y="136.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="end" >4</text>
-<text x="915.0" y="704" font-family='"STIX Two Text Variable", Georgia, serif' font-size="20" font-weight="600" fill="#15263b" text-anchor="middle" >Protected thermal quantum weight Q_α</text>
-<text x="643" y="390.0" font-family='"STIX Two Text Variable", Georgia, serif' font-size="20" font-weight="600" fill="#15263b" text-anchor="middle" transform="rotate(-90 643 390.0)">ΔF_min / k_B T</text>
-<polygon points="695.0,130.0 695.0,130.0 697.4,163.8 699.9,190.7 702.3,212.9 704.8,231.9 707.2,248.5 709.7,263.2 712.1,276.4 714.6,288.4 717.0,299.3 719.4,309.5 721.9,318.9 724.3,327.6 726.8,335.8 729.2,343.5 731.7,350.8 734.1,357.7 736.6,364.2 739.0,370.5 741.4,376.4 743.9,382.1 746.3,387.6 748.8,392.8 751.2,397.8 753.7,402.7 756.1,407.3 758.6,411.8 761.0,416.2 763.4,420.4 765.9,424.5 768.3,428.5 770.8,432.3 773.2,436.0 775.7,439.6 778.1,443.2 780.6,446.6 783.0,450.0 785.4,453.2 787.9,456.4 790.3,459.5 792.8,462.5 795.2,465.5 797.7,468.4 800.1,471.2 802.6,474.0 805.0,476.7 807.4,479.4 809.9,482.0 812.3,484.6 814.8,487.1 817.2,489.5 819.7,491.9 822.1,494.3 824.6,496.6 827.0,498.9 829.4,501.2 831.9,503.4 834.3,505.5 836.8,507.7 839.2,509.8 841.7,511.9 844.1,513.9 846.6,515.9 849.0,517.9 851.4,519.8 853.9,521.7 856.3,523.6 858.8,525.5 861.2,527.3 863.7,529.1 866.1,530.9 868.6,532.7 871.0,534.4 873.4,536.1 875.9,537.8 878.3,539.5 880.8,541.1 883.2,542.8 885.7,544.4 888.1,546.0 890.6,547.5 893.0,549.1 895.4,550.6 897.9,552.1 900.3,553.6 902.8,555.1 905.2,556.6 907.7,558.0 910.1,559.4 912.6,560.8 915.0,562.2 917.4,563.6 919.9,565.0 922.3,566.4 924.8,567.7 927.2,569.0 929.7,570.3 932.1,571.6 934.6,572.9 937.0,574.2 939.4,575.5 941.9,576.7 944.3,578.0 946.8,579.2 949.2,580.4 951.7,581.6 954.1,582.8 956.6,584.0 959.0,585.2 961.4,586.3 963.9,587.5 966.3,588.6 968.8,589.8 971.2,590.9 973.7,592.0 976.1,593.1 978.6,594.2 981.0,595.3 983.4,596.3 985.9,597.4 988.3,598.5 990.8,599.5 993.2,600.6 995.7,601.6 998.1,602.6 1000.6,603.6 1003.0,604.6 1005.4,605.6 1007.9,606.6 1010.3,607.6 1012.8,608.6 1015.2,609.6 1017.7,610.5 1020.1,611.5 1022.6,612.4 1025.0,613.4 1027.4,614.3 1029.9,615.3 1032.3,616.2 1034.8,617.1 1037.2,618.0 1039.7,618.9 1042.1,619.8 1044.6,620.7 1047.0,621.6 1049.4,622.5 1051.9,623.3 1054.3,624.2 1056.8,625.1 1059.2,625.9 1061.7,626.8 1064.1,627.6 1066.6,628.5 1069.0,629.3 1071.4,630.1 1073.9,630.9 1076.3,631.8 1078.8,632.6 1081.2,633.4 1083.7,634.2 1086.1,635.0 1088.6,635.8 1091.0,636.6 1093.4,637.4 1095.9,638.1 1098.3,638.9 1100.8,639.7 1103.2,640.4 1105.7,641.2 1108.1,642.0 1110.6,642.7 1113.0,643.5 1115.4,644.2 1117.9,644.9 1120.3,645.7 1122.8,646.4 1125.2,647.1 1127.7,647.9 1130.1,648.6 1132.6,649.3 1135.0,650.0 1135.0,130.0" fill="url(#g-teal)"/>
-<polyline points="695.0,130.0 697.4,163.8 699.9,190.7 702.3,212.9 704.8,231.9 707.2,248.5 709.7,263.2 712.1,276.4 714.6,288.4 717.0,299.3 719.4,309.5 721.9,318.9 724.3,327.6 726.8,335.8 729.2,343.5 731.7,350.8 734.1,357.7 736.6,364.2 739.0,370.5 741.4,376.4 743.9,382.1 746.3,387.6 748.8,392.8 751.2,397.8 753.7,402.7 756.1,407.3 758.6,411.8 761.0,416.2 763.4,420.4 765.9,424.5 768.3,428.5 770.8,432.3 773.2,436.0 775.7,439.6 778.1,443.2 780.6,446.6 783.0,450.0 785.4,453.2 787.9,456.4 790.3,459.5 792.8,462.5 795.2,465.5 797.7,468.4 800.1,471.2 802.6,474.0 805.0,476.7 807.4,479.4 809.9,482.0 812.3,484.6 814.8,487.1 817.2,489.5 819.7,491.9 822.1,494.3 824.6,496.6 827.0,498.9 829.4,501.2 831.9,503.4 834.3,505.5 836.8,507.7 839.2,509.8 841.7,511.9 844.1,513.9 846.6,515.9 849.0,517.9 851.4,519.8 853.9,521.7 856.3,523.6 858.8,525.5 861.2,527.3 863.7,529.1 866.1,530.9 868.6,532.7 871.0,534.4 873.4,536.1 875.9,537.8 878.3,539.5 880.8,541.1 883.2,542.8 885.7,544.4 888.1,546.0 890.6,547.5 893.0,549.1 895.4,550.6 897.9,552.1 900.3,553.6 902.8,555.1 905.2,556.6 907.7,558.0 910.1,559.4 912.6,560.8 915.0,562.2 917.4,563.6 919.9,565.0 922.3,566.4 924.8,567.7 927.2,569.0 929.7,570.3 932.1,571.6 934.6,572.9 937.0,574.2 939.4,575.5 941.9,576.7 944.3,578.0 946.8,579.2 949.2,580.4 951.7,581.6 954.1,582.8 956.6,584.0 959.0,585.2 961.4,586.3 963.9,587.5 966.3,588.6 968.8,589.8 971.2,590.9 973.7,592.0 976.1,593.1 978.6,594.2 981.0,595.3 983.4,596.3 985.9,597.4 988.3,598.5 990.8,599.5 993.2,600.6 995.7,601.6 998.1,602.6 1000.6,603.6 1003.0,604.6 1005.4,605.6 1007.9,606.6 1010.3,607.6 1012.8,608.6 1015.2,609.6 1017.7,610.5 1020.1,611.5 1022.6,612.4 1025.0,613.4 1027.4,614.3 1029.9,615.3 1032.3,616.2 1034.8,617.1 1037.2,618.0 1039.7,618.9 1042.1,619.8 1044.6,620.7 1047.0,621.6 1049.4,622.5 1051.9,623.3 1054.3,624.2 1056.8,625.1 1059.2,625.9 1061.7,626.8 1064.1,627.6 1066.6,628.5 1069.0,629.3 1071.4,630.1 1073.9,630.9 1076.3,631.8 1078.8,632.6 1081.2,633.4 1083.7,634.2 1086.1,635.0 1088.6,635.8 1091.0,636.6 1093.4,637.4 1095.9,638.1 1098.3,638.9 1100.8,639.7 1103.2,640.4 1105.7,641.2 1108.1,642.0 1110.6,642.7 1113.0,643.5 1115.4,644.2 1117.9,644.9 1120.3,645.7 1122.8,646.4 1125.2,647.1 1127.7,647.9 1130.1,648.6 1132.6,649.3 1135.0,650.0" fill="none" stroke="#2b7a78" stroke-width="4" stroke-linejoin="round"/>
-<line x1="695" y1="469.8" x2="805.0" y2="469.8" stroke="#c25934" stroke-width="1.5" stroke-dasharray="5 4"/>
-<line x1="805.0" y1="650" x2="805.0" y2="469.8" stroke="#c25934" stroke-width="1.5" stroke-dasharray="5 4"/>
-<circle cx="805.0" cy="469.8" r="6.5" fill="#c25934" stroke="#fff" stroke-width="1.5"/>
-<circle cx="1135" cy="650" r="6.5" fill="#15263b" stroke="#fff" stroke-width="1.5"/>
-<text x="945" y="225" font-family='"STIX Two Text Variable", Georgia, serif' font-size="25" font-weight="700" fill="#15263b" text-anchor="middle" >ΔF_min / k_B T = −log Q_α</text>
-<text x="945" y="260" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="600" fill="#2b7a78" text-anchor="middle" >Accessible storage regime (shaded)</text>
-<text x="790" y="585" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="middle" >Insufficient budget</text>
+<line x1="580" y1="36" x2="580" y2="764" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="38" y="38" width="28" height="28" rx="6" fill="#0f172a"/><text x="52" y="58" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="16" font-weight="700" fill="#fff" text-anchor="middle">a</text><text x="76" y="59" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="21" font-weight="650" fill="#0f172a" text-anchor="start">Quantum memory embedded in a local thermal bath</text>
+<ellipse cx="295" cy="355" rx="235" ry="165" fill="url(#bath-bg)" stroke="#0f766e" stroke-width="1.5" stroke-dasharray="6 4"/>
+<polyline points="110.0,250.0 112.5,252.9 115.0,254.8 117.5,254.8 120.0,252.9 122.5,250.0 125.0,247.1 127.5,245.2 130.0,245.2 132.5,247.1 135.0,250.0 137.5,252.9 140.0,254.8 142.5,254.8 145.0,252.9 147.5,250.0 150.0,247.1 152.5,245.2 155.0,245.2 157.5,247.1 160.0,250.0" fill="none" stroke="#14b8a6" stroke-width="2" opacity="0.75"/>
+<polyline points="455.0,240.0 457.5,242.9 460.0,244.8 462.5,244.8 465.0,242.9 467.5,240.0 470.0,237.1 472.5,235.2 475.0,235.2 477.5,237.1 480.0,240.0 482.5,242.9 485.0,244.8 487.5,244.8 490.0,242.9 492.5,240.0 495.0,237.1 497.5,235.2 500.0,235.2 502.5,237.1 505.0,240.0" fill="none" stroke="#14b8a6" stroke-width="2" opacity="0.75"/>
+<polyline points="105.0,455.0 107.5,457.9 110.0,459.8 112.5,459.8 115.0,457.9 117.5,455.0 120.0,452.1 122.5,450.2 125.0,450.2 127.5,452.1 130.0,455.0 132.5,457.9 135.0,459.8 137.5,459.8 140.0,457.9 142.5,455.0 145.0,452.1 147.5,450.2 150.0,450.2 152.5,452.1 155.0,455.0" fill="none" stroke="#14b8a6" stroke-width="2" opacity="0.75"/>
+<polyline points="465.0,465.0 467.5,467.9 470.0,469.8 472.5,469.8 475.0,467.9 477.5,465.0 480.0,462.1 482.5,460.2 485.0,460.2 487.5,462.1 490.0,465.0 492.5,467.9 495.0,469.8 497.5,469.8 500.0,467.9 502.5,465.0 505.0,462.1 507.5,460.2 510.0,460.2 512.5,462.1 515.0,465.0" fill="none" stroke="#14b8a6" stroke-width="2" opacity="0.75"/>
+<polygon points="295.0,275.0 333.0,295.0 295.0,315.0 257.0,295.0" fill="#e6f4f1" stroke="#64748b" stroke-width="1.3"/>
+<text x="295.0" y="300.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="12" font-weight="700" fill="#0f766e" text-anchor="middle" >X</text>
+<polygon points="257.0,295.0 295.0,315.0 257.0,335.0 219.0,315.0" fill="#f1f5f9" stroke="#64748b" stroke-width="1.3"/>
+<text x="257.0" y="320.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="12" font-weight="700" fill="#64748b" text-anchor="middle" >Z</text>
+<polygon points="219.0,315.0 257.0,335.0 219.0,355.0 181.0,335.0" fill="#e6f4f1" stroke="#64748b" stroke-width="1.3"/>
+<text x="219.0" y="340.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="12" font-weight="700" fill="#0f766e" text-anchor="middle" >X</text>
+<polygon points="181.0,335.0 219.0,355.0 181.0,375.0 143.0,355.0" fill="#f1f5f9" stroke="#64748b" stroke-width="1.3"/>
+<text x="181.0" y="360.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="12" font-weight="700" fill="#64748b" text-anchor="middle" >Z</text>
+<polygon points="333.0,295.0 371.0,315.0 333.0,335.0 295.0,315.0" fill="#f1f5f9" stroke="#64748b" stroke-width="1.3"/>
+<text x="333.0" y="320.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="12" font-weight="700" fill="#64748b" text-anchor="middle" >Z</text>
+<polygon points="295.0,315.0 333.0,335.0 295.0,355.0 257.0,335.0" fill="#e6f4f1" stroke="#64748b" stroke-width="1.3"/>
+<text x="295.0" y="340.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="12" font-weight="700" fill="#0f766e" text-anchor="middle" >X</text>
+<polygon points="257.0,335.0 295.0,355.0 257.0,375.0 219.0,355.0" fill="#f1f5f9" stroke="#64748b" stroke-width="1.3"/>
+<text x="257.0" y="360.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="12" font-weight="700" fill="#64748b" text-anchor="middle" >Z</text>
+<polygon points="219.0,355.0 257.0,375.0 219.0,395.0 181.0,375.0" fill="#e6f4f1" stroke="#64748b" stroke-width="1.3"/>
+<text x="219.0" y="380.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="12" font-weight="700" fill="#0f766e" text-anchor="middle" >X</text>
+<polygon points="371.0,315.0 409.0,335.0 371.0,355.0 333.0,335.0" fill="#e6f4f1" stroke="#64748b" stroke-width="1.3"/>
+<text x="371.0" y="340.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="12" font-weight="700" fill="#0f766e" text-anchor="middle" >X</text>
+<polygon points="333.0,335.0 371.0,355.0 333.0,375.0 295.0,355.0" fill="#f1f5f9" stroke="#64748b" stroke-width="1.3"/>
+<text x="333.0" y="360.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="12" font-weight="700" fill="#64748b" text-anchor="middle" >Z</text>
+<polygon points="295.0,355.0 333.0,375.0 295.0,395.0 257.0,375.0" fill="#e6f4f1" stroke="#64748b" stroke-width="1.3"/>
+<text x="295.0" y="380.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="12" font-weight="700" fill="#0f766e" text-anchor="middle" >X</text>
+<polygon points="257.0,375.0 295.0,395.0 257.0,415.0 219.0,395.0" fill="#f1f5f9" stroke="#64748b" stroke-width="1.3"/>
+<text x="257.0" y="400.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="12" font-weight="700" fill="#64748b" text-anchor="middle" >Z</text>
+<polygon points="409.0,335.0 447.0,355.0 409.0,375.0 371.0,355.0" fill="#f1f5f9" stroke="#64748b" stroke-width="1.3"/>
+<text x="409.0" y="360.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="12" font-weight="700" fill="#64748b" text-anchor="middle" >Z</text>
+<polygon points="371.0,355.0 409.0,375.0 371.0,395.0 333.0,375.0" fill="#e6f4f1" stroke="#64748b" stroke-width="1.3"/>
+<text x="371.0" y="380.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="12" font-weight="700" fill="#0f766e" text-anchor="middle" >X</text>
+<polygon points="333.0,375.0 371.0,395.0 333.0,415.0 295.0,395.0" fill="#f1f5f9" stroke="#64748b" stroke-width="1.3"/>
+<text x="333.0" y="400.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="12" font-weight="700" fill="#64748b" text-anchor="middle" >Z</text>
+<polygon points="295.0,395.0 333.0,415.0 295.0,435.0 257.0,415.0" fill="#e6f4f1" stroke="#64748b" stroke-width="1.3"/>
+<text x="295.0" y="420.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="12" font-weight="700" fill="#0f766e" text-anchor="middle" >X</text>
+<polyline points="219.0,315.0 257.0,335.0 295.0,355.0 257.0,375.0 295.0,395.0 333.0,415.0" fill="none" stroke="#c2410c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="219.0" cy="315.0" r="6" fill="#c2410c" stroke="#fff" stroke-width="1.5"/>
+<circle cx="257.0" cy="335.0" r="6" fill="#c2410c" stroke="#fff" stroke-width="1.5"/>
+<circle cx="295.0" cy="355.0" r="6" fill="#c2410c" stroke="#fff" stroke-width="1.5"/>
+<circle cx="257.0" cy="375.0" r="6" fill="#c2410c" stroke="#fff" stroke-width="1.5"/>
+<circle cx="295.0" cy="395.0" r="6" fill="#c2410c" stroke="#fff" stroke-width="1.5"/>
+<circle cx="333.0" cy="415.0" r="6" fill="#c2410c" stroke="#fff" stroke-width="1.5"/>
+<text x="295" y="165" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="16" font-weight="600" fill="#0f766e" text-anchor="middle" >Local bath at inverse temperature β = 1/(k_B T)</text>
+<text x="295" y="512" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="16" font-weight="650" fill="#c2410c" text-anchor="middle" >Logical string Z̄  (arbitrarily accurate storage)</text>
+<rect x="70" y="545" width="460" height="175" rx="8" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="90" y="575" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="16" font-weight="650" fill="#0f172a" text-anchor="start" >Thermal spectrum of protected subspace</text>
+<line x1="95" y1="680" x2="505" y2="680" stroke="#334155" stroke-width="1.5"/>
+<rect x="115" y="598" width="22" height="82" rx="2" fill="#c2410c" opacity="0.9"/>
+<rect x="151" y="606" width="22" height="74" rx="2" fill="#c2410c" opacity="0.9"/>
+<rect x="187" y="615" width="22" height="65" rx="2" fill="#c2410c" opacity="0.9"/>
+<rect x="223" y="638" width="22" height="42" rx="2" fill="#64748b" opacity="0.45"/>
+<rect x="259" y="646" width="22" height="34" rx="2" fill="#64748b" opacity="0.45"/>
+<rect x="295" y="654" width="22" height="26" rx="2" fill="#64748b" opacity="0.45"/>
+<rect x="331" y="661" width="22" height="19" rx="2" fill="#64748b" opacity="0.45"/>
+<rect x="367" y="666" width="22" height="14" rx="2" fill="#64748b" opacity="0.45"/>
+<rect x="403" y="670" width="22" height="10" rx="2" fill="#64748b" opacity="0.45"/>
+<rect x="439" y="673" width="22" height="7" rx="2" fill="#64748b" opacity="0.45"/>
+<text x="160" y="704" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="14" font-weight="650" fill="#c2410c" text-anchor="middle" >Protected sector (Q_α)</text>
+<text x="385" y="704" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="14" font-weight="400" fill="#475569" text-anchor="middle" >Excited / thermal bath modes</text>
+<rect x="616" y="38" width="28" height="28" rx="6" fill="#0f172a"/><text x="630" y="58" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="16" font-weight="700" fill="#fff" text-anchor="middle">b</text><text x="654" y="59" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="21" font-weight="650" fill="#0f172a" text-anchor="start">Exact thermodynamic storage bound</text>
+<rect x="695" y="115" width="445" height="535" fill="#fff" stroke="#334155" stroke-width="1.6"/>
+<line x1="695.0" y1="115" x2="695.0" y2="650" stroke="#e2e8f0"/><text x="695.0" y="674" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="16" font-weight="400" fill="#475569" text-anchor="middle" >0</text>
+<line x1="784.0" y1="115" x2="784.0" y2="650" stroke="#e2e8f0"/><text x="784.0" y="674" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="16" font-weight="400" fill="#475569" text-anchor="middle" >0.2</text>
+<line x1="873.0" y1="115" x2="873.0" y2="650" stroke="#e2e8f0"/><text x="873.0" y="674" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="16" font-weight="400" fill="#475569" text-anchor="middle" >0.4</text>
+<line x1="962.0" y1="115" x2="962.0" y2="650" stroke="#e2e8f0"/><text x="962.0" y="674" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="16" font-weight="400" fill="#475569" text-anchor="middle" >0.6</text>
+<line x1="1051.0" y1="115" x2="1051.0" y2="650" stroke="#e2e8f0"/><text x="1051.0" y="674" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="16" font-weight="400" fill="#475569" text-anchor="middle" >0.8</text>
+<line x1="1140.0" y1="115" x2="1140.0" y2="650" stroke="#e2e8f0"/><text x="1140.0" y="674" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="16" font-weight="400" fill="#475569" text-anchor="middle" >1.0</text>
+<line x1="695" y1="650.0" x2="1140" y2="650.0" stroke="#e2e8f0"/><text x="683" y="655.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="16" font-weight="400" fill="#475569" text-anchor="end" >0</text>
+<line x1="695" y1="516.2" x2="1140" y2="516.2" stroke="#e2e8f0"/><text x="683" y="521.2" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="16" font-weight="400" fill="#475569" text-anchor="end" >1</text>
+<line x1="695" y1="382.5" x2="1140" y2="382.5" stroke="#e2e8f0"/><text x="683" y="387.5" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="16" font-weight="400" fill="#475569" text-anchor="end" >2</text>
+<line x1="695" y1="248.8" x2="1140" y2="248.8" stroke="#e2e8f0"/><text x="683" y="253.8" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="16" font-weight="400" fill="#475569" text-anchor="end" >3</text>
+<line x1="695" y1="115.0" x2="1140" y2="115.0" stroke="#e2e8f0"/><text x="683" y="120.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="16" font-weight="400" fill="#475569" text-anchor="end" >4</text>
+<text x="917.5" y="706" font-family='"STIX Two Text Variable", Georgia, serif' font-size="19" font-weight="600" fill="#0f172a" text-anchor="middle" >Protected thermal quantum weight Q_α</text>
+<text x="647" y="382.5" font-family='"STIX Two Text Variable", Georgia, serif' font-size="19" font-weight="600" fill="#0f172a" text-anchor="middle" transform="rotate(-90 647 382.5)">Minimum free energy  ΔF_min / k_B T</text>
+<polygon points="695.0,115.0 695.0,115.0 697.0,144.1 699.0,168.0 701.1,188.3 703.1,205.9 705.1,221.5 707.1,235.4 709.2,248.1 711.2,259.6 713.2,270.2 715.2,280.1 717.2,289.2 719.3,297.8 721.3,305.9 723.3,313.5 725.3,320.7 727.4,327.5 729.4,334.0 731.4,340.2 733.4,346.1 735.5,351.8 737.5,357.2 739.5,362.4 741.5,367.4 743.5,372.3 745.6,377.0 747.6,381.5 749.6,385.9 751.6,390.1 753.7,394.2 755.7,398.2 757.7,402.0 759.7,405.8 761.8,409.5 763.8,413.0 765.8,416.5 767.8,419.9 769.8,423.2 771.9,426.4 773.9,429.5 775.9,432.6 777.9,435.6 780.0,438.5 782.0,441.4 784.0,444.2 786.0,446.9 788.0,449.6 790.1,452.3 792.1,454.9 794.1,457.4 796.1,459.9 798.2,462.4 800.2,464.8 802.2,467.1 804.2,469.4 806.2,471.7 808.3,474.0 810.3,476.2 812.3,478.4 814.3,480.5 816.4,482.6 818.4,484.7 820.4,486.7 822.4,488.7 824.5,490.7 826.5,492.6 828.5,494.6 830.5,496.5 832.5,498.3 834.6,500.2 836.6,502.0 838.6,503.8 840.6,505.5 842.7,507.3 844.7,509.0 846.7,510.7 848.7,512.4 850.8,514.1 852.8,515.7 854.8,517.3 856.8,518.9 858.8,520.5 860.9,522.1 862.9,523.6 864.9,525.1 866.9,526.6 869.0,528.1 871.0,529.6 873.0,531.1 875.0,532.5 877.0,533.9 879.1,535.4 881.1,536.8 883.1,538.1 885.1,539.5 887.2,540.9 889.2,542.2 891.2,543.5 893.2,544.9 895.2,546.2 897.3,547.4 899.3,548.7 901.3,550.0 903.3,551.2 905.4,552.5 907.4,553.7 909.4,554.9 911.4,556.2 913.5,557.4 915.5,558.5 917.5,559.7 919.5,560.9 921.5,562.0 923.6,563.2 925.6,564.3 927.6,565.5 929.6,566.6 931.7,567.7 933.7,568.8 935.7,569.9 937.7,571.0 939.8,572.0 941.8,573.1 943.8,574.1 945.8,575.2 947.8,576.2 949.9,577.3 951.9,578.3 953.9,579.3 955.9,580.3 958.0,581.3 960.0,582.3 962.0,583.3 964.0,584.3 966.0,585.3 968.1,586.2 970.1,587.2 972.1,588.1 974.1,589.1 976.2,590.0 978.2,590.9 980.2,591.9 982.2,592.8 984.2,593.7 986.3,594.6 988.3,595.5 990.3,596.4 992.3,597.3 994.4,598.2 996.4,599.0 998.4,599.9 1000.4,600.8 1002.5,601.6 1004.5,602.5 1006.5,603.3 1008.5,604.2 1010.5,605.0 1012.6,605.9 1014.6,606.7 1016.6,607.5 1018.6,608.3 1020.7,609.1 1022.7,609.9 1024.7,610.7 1026.7,611.5 1028.8,612.3 1030.8,613.1 1032.8,613.9 1034.8,614.7 1036.8,615.5 1038.9,616.2 1040.9,617.0 1042.9,617.8 1044.9,618.5 1047.0,619.3 1049.0,620.0 1051.0,620.8 1053.0,621.5 1055.0,622.2 1057.1,623.0 1059.1,623.7 1061.1,624.4 1063.1,625.1 1065.2,625.9 1067.2,626.6 1069.2,627.3 1071.2,628.0 1073.2,628.7 1075.3,629.4 1077.3,630.1 1079.3,630.8 1081.3,631.5 1083.4,632.1 1085.4,632.8 1087.4,633.5 1089.4,634.2 1091.5,634.8 1093.5,635.5 1095.5,636.2 1097.5,636.8 1099.5,637.5 1101.6,638.2 1103.6,638.8 1105.6,639.4 1107.6,640.1 1109.7,640.7 1111.7,641.4 1113.7,642.0 1115.7,642.6 1117.8,643.3 1119.8,643.9 1121.8,644.5 1123.8,645.1 1125.8,645.8 1127.9,646.4 1129.9,647.0 1131.9,647.6 1133.9,648.2 1136.0,648.8 1138.0,649.4 1140.0,650.0 1140.0,115.0" fill="url(#allow)"/>
+<polygon points="695.0,650.0 695.0,115.0 697.0,144.1 699.0,168.0 701.1,188.3 703.1,205.9 705.1,221.5 707.1,235.4 709.2,248.1 711.2,259.6 713.2,270.2 715.2,280.1 717.2,289.2 719.3,297.8 721.3,305.9 723.3,313.5 725.3,320.7 727.4,327.5 729.4,334.0 731.4,340.2 733.4,346.1 735.5,351.8 737.5,357.2 739.5,362.4 741.5,367.4 743.5,372.3 745.6,377.0 747.6,381.5 749.6,385.9 751.6,390.1 753.7,394.2 755.7,398.2 757.7,402.0 759.7,405.8 761.8,409.5 763.8,413.0 765.8,416.5 767.8,419.9 769.8,423.2 771.9,426.4 773.9,429.5 775.9,432.6 777.9,435.6 780.0,438.5 782.0,441.4 784.0,444.2 786.0,446.9 788.0,449.6 790.1,452.3 792.1,454.9 794.1,457.4 796.1,459.9 798.2,462.4 800.2,464.8 802.2,467.1 804.2,469.4 806.2,471.7 808.3,474.0 810.3,476.2 812.3,478.4 814.3,480.5 816.4,482.6 818.4,484.7 820.4,486.7 822.4,488.7 824.5,490.7 826.5,492.6 828.5,494.6 830.5,496.5 832.5,498.3 834.6,500.2 836.6,502.0 838.6,503.8 840.6,505.5 842.7,507.3 844.7,509.0 846.7,510.7 848.7,512.4 850.8,514.1 852.8,515.7 854.8,517.3 856.8,518.9 858.8,520.5 860.9,522.1 862.9,523.6 864.9,525.1 866.9,526.6 869.0,528.1 871.0,529.6 873.0,531.1 875.0,532.5 877.0,533.9 879.1,535.4 881.1,536.8 883.1,538.1 885.1,539.5 887.2,540.9 889.2,542.2 891.2,543.5 893.2,544.9 895.2,546.2 897.3,547.4 899.3,548.7 901.3,550.0 903.3,551.2 905.4,552.5 907.4,553.7 909.4,554.9 911.4,556.2 913.5,557.4 915.5,558.5 917.5,559.7 919.5,560.9 921.5,562.0 923.6,563.2 925.6,564.3 927.6,565.5 929.6,566.6 931.7,567.7 933.7,568.8 935.7,569.9 937.7,571.0 939.8,572.0 941.8,573.1 943.8,574.1 945.8,575.2 947.8,576.2 949.9,577.3 951.9,578.3 953.9,579.3 955.9,580.3 958.0,581.3 960.0,582.3 962.0,583.3 964.0,584.3 966.0,585.3 968.1,586.2 970.1,587.2 972.1,588.1 974.1,589.1 976.2,590.0 978.2,590.9 980.2,591.9 982.2,592.8 984.2,593.7 986.3,594.6 988.3,595.5 990.3,596.4 992.3,597.3 994.4,598.2 996.4,599.0 998.4,599.9 1000.4,600.8 1002.5,601.6 1004.5,602.5 1006.5,603.3 1008.5,604.2 1010.5,605.0 1012.6,605.9 1014.6,606.7 1016.6,607.5 1018.6,608.3 1020.7,609.1 1022.7,609.9 1024.7,610.7 1026.7,611.5 1028.8,612.3 1030.8,613.1 1032.8,613.9 1034.8,614.7 1036.8,615.5 1038.9,616.2 1040.9,617.0 1042.9,617.8 1044.9,618.5 1047.0,619.3 1049.0,620.0 1051.0,620.8 1053.0,621.5 1055.0,622.2 1057.1,623.0 1059.1,623.7 1061.1,624.4 1063.1,625.1 1065.2,625.9 1067.2,626.6 1069.2,627.3 1071.2,628.0 1073.2,628.7 1075.3,629.4 1077.3,630.1 1079.3,630.8 1081.3,631.5 1083.4,632.1 1085.4,632.8 1087.4,633.5 1089.4,634.2 1091.5,634.8 1093.5,635.5 1095.5,636.2 1097.5,636.8 1099.5,637.5 1101.6,638.2 1103.6,638.8 1105.6,639.4 1107.6,640.1 1109.7,640.7 1111.7,641.4 1113.7,642.0 1115.7,642.6 1117.8,643.3 1119.8,643.9 1121.8,644.5 1123.8,645.1 1125.8,645.8 1127.9,646.4 1129.9,647.0 1131.9,647.6 1133.9,648.2 1136.0,648.8 1138.0,649.4 1140.0,650.0 1140.0,650.0" fill="url(#forbid)"/>
+<polyline points="695.0,115.0 697.0,144.1 699.0,168.0 701.1,188.3 703.1,205.9 705.1,221.5 707.1,235.4 709.2,248.1 711.2,259.6 713.2,270.2 715.2,280.1 717.2,289.2 719.3,297.8 721.3,305.9 723.3,313.5 725.3,320.7 727.4,327.5 729.4,334.0 731.4,340.2 733.4,346.1 735.5,351.8 737.5,357.2 739.5,362.4 741.5,367.4 743.5,372.3 745.6,377.0 747.6,381.5 749.6,385.9 751.6,390.1 753.7,394.2 755.7,398.2 757.7,402.0 759.7,405.8 761.8,409.5 763.8,413.0 765.8,416.5 767.8,419.9 769.8,423.2 771.9,426.4 773.9,429.5 775.9,432.6 777.9,435.6 780.0,438.5 782.0,441.4 784.0,444.2 786.0,446.9 788.0,449.6 790.1,452.3 792.1,454.9 794.1,457.4 796.1,459.9 798.2,462.4 800.2,464.8 802.2,467.1 804.2,469.4 806.2,471.7 808.3,474.0 810.3,476.2 812.3,478.4 814.3,480.5 816.4,482.6 818.4,484.7 820.4,486.7 822.4,488.7 824.5,490.7 826.5,492.6 828.5,494.6 830.5,496.5 832.5,498.3 834.6,500.2 836.6,502.0 838.6,503.8 840.6,505.5 842.7,507.3 844.7,509.0 846.7,510.7 848.7,512.4 850.8,514.1 852.8,515.7 854.8,517.3 856.8,518.9 858.8,520.5 860.9,522.1 862.9,523.6 864.9,525.1 866.9,526.6 869.0,528.1 871.0,529.6 873.0,531.1 875.0,532.5 877.0,533.9 879.1,535.4 881.1,536.8 883.1,538.1 885.1,539.5 887.2,540.9 889.2,542.2 891.2,543.5 893.2,544.9 895.2,546.2 897.3,547.4 899.3,548.7 901.3,550.0 903.3,551.2 905.4,552.5 907.4,553.7 909.4,554.9 911.4,556.2 913.5,557.4 915.5,558.5 917.5,559.7 919.5,560.9 921.5,562.0 923.6,563.2 925.6,564.3 927.6,565.5 929.6,566.6 931.7,567.7 933.7,568.8 935.7,569.9 937.7,571.0 939.8,572.0 941.8,573.1 943.8,574.1 945.8,575.2 947.8,576.2 949.9,577.3 951.9,578.3 953.9,579.3 955.9,580.3 958.0,581.3 960.0,582.3 962.0,583.3 964.0,584.3 966.0,585.3 968.1,586.2 970.1,587.2 972.1,588.1 974.1,589.1 976.2,590.0 978.2,590.9 980.2,591.9 982.2,592.8 984.2,593.7 986.3,594.6 988.3,595.5 990.3,596.4 992.3,597.3 994.4,598.2 996.4,599.0 998.4,599.9 1000.4,600.8 1002.5,601.6 1004.5,602.5 1006.5,603.3 1008.5,604.2 1010.5,605.0 1012.6,605.9 1014.6,606.7 1016.6,607.5 1018.6,608.3 1020.7,609.1 1022.7,609.9 1024.7,610.7 1026.7,611.5 1028.8,612.3 1030.8,613.1 1032.8,613.9 1034.8,614.7 1036.8,615.5 1038.9,616.2 1040.9,617.0 1042.9,617.8 1044.9,618.5 1047.0,619.3 1049.0,620.0 1051.0,620.8 1053.0,621.5 1055.0,622.2 1057.1,623.0 1059.1,623.7 1061.1,624.4 1063.1,625.1 1065.2,625.9 1067.2,626.6 1069.2,627.3 1071.2,628.0 1073.2,628.7 1075.3,629.4 1077.3,630.1 1079.3,630.8 1081.3,631.5 1083.4,632.1 1085.4,632.8 1087.4,633.5 1089.4,634.2 1091.5,634.8 1093.5,635.5 1095.5,636.2 1097.5,636.8 1099.5,637.5 1101.6,638.2 1103.6,638.8 1105.6,639.4 1107.6,640.1 1109.7,640.7 1111.7,641.4 1113.7,642.0 1115.7,642.6 1117.8,643.3 1119.8,643.9 1121.8,644.5 1123.8,645.1 1125.8,645.8 1127.9,646.4 1129.9,647.0 1131.9,647.6 1133.9,648.2 1136.0,648.8 1138.0,649.4 1140.0,650.0" fill="none" stroke="#0f766e" stroke-width="3.8"/>
+<line x1="695" y1="342.0" x2="739.5" y2="342.0" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4 3"/>
+<line x1="739.5" y1="650" x2="739.5" y2="342.0" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4 3"/>
+<circle cx="739.5" cy="342.0" r="5.5" fill="#c2410c" stroke="#fff" stroke-width="1.5"/>
+<text x="749.5" y="332.02924381204645" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="14" font-weight="600" fill="#0f172a" text-anchor="start" >(0.10, 2.30)</text>
+<line x1="695" y1="509.6" x2="850.8" y2="509.6" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4 3"/>
+<line x1="850.8" y1="650" x2="850.8" y2="509.6" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4 3"/>
+<circle cx="850.8" cy="509.6" r="5.5" fill="#c2410c" stroke="#fff" stroke-width="1.5"/>
+<text x="860.75" y="499.5862908483018" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="14" font-weight="600" fill="#0f172a" text-anchor="start" >(0.35, 1.05)</text>
+<line x1="695" y1="592.4" x2="984.2" y2="592.4" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4 3"/>
+<line x1="984.2" y1="650" x2="984.2" y2="592.4" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4 3"/>
+<circle cx="984.2" cy="592.4" r="5.5" fill="#c2410c" stroke="#fff" stroke-width="1.5"/>
+<text x="994.25" y="582.3827849726342" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="14" font-weight="600" fill="#0f172a" text-anchor="start" >(0.65, 0.43)</text>
+<text x="965" y="185" font-family='"STIX Two Text Variable", Georgia, serif' font-size="24" font-weight="700" fill="#0f172a" text-anchor="middle" >ΔF_min / k_B T = −log Q_α</text>
+<text x="965" y="218" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="15" font-weight="600" fill="#0f766e" text-anchor="middle" >Long-time storage feasible (shaded teal)</text>
+<text x="805" y="595" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="15" font-weight="600" fill="#c2410c" text-anchor="middle" >Insufficient free energy</text>
 </svg>
