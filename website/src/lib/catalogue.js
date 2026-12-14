@@ -4,6 +4,7 @@ import oldWorkLinks from '../data/legacy-work-links.json';
 import additional from '../data/showcase.json';
 import archiveWorks from '../data/archive-works.json';
 import manuscripts from '../data/manuscript-works.json';
+import recent from '../data/recent-works.json';
 import taxonomy from '../data/taxonomy.json';
 import olderArchives from '../data/legacy-archives.json';
 import internalEvaluations from '../data/internal-evaluations.json';
@@ -18,7 +19,7 @@ export const repository = 'https://github.com/liuxian201812/Torchbearer';
 export const paperTitle = 'An autonomous theoretical research system with persistent scientific memory';
 export const contactEmail = import.meta.env.PUBLIC_COLLABORATION_EMAIL?.trim() || 'wenjiaxu@mail.ustc.edu.cn';
 export const verified = work => work.verification === 'human_verified';
-export const status = (work, lang) => verified(work) ? tr(lang,'Human-verified','已被人类核验') : tr(lang,'Unverified','未核验');
+export const status = (work, lang) => verified(work) ? tr(lang,'Human-reviewed','有人类审阅') : '';
 const mostWorksFirst = (left, right) => right.count - left.count;
 const fields = taxonomy.map(field => {
   const directions = field.directions.map(direction => ({
@@ -45,7 +46,7 @@ for (const field of fields) {
     }
   }
 }
-export const works = [...results, ...additional, ...archiveWorks, ...manuscripts, ...acoustic].map(work => ({
+export const works = [...results, ...additional, ...archiveWorks, ...manuscripts, ...acoustic, ...recent].map(work => ({
   ...work,
   ...mechanismFigures[work.id],
   zh:{...work.zh,...mechanismFigures[work.id]?.zh},

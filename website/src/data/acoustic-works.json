@@ -100,8 +100,14 @@
     "figureWidth": 1200,
     "figureHeight": 800,
     "figureKey": [
-      {"mark": "center", "label": "Optical centers"},
-      {"mark": "wave", "label": "Acoustic wavefronts"}
+      {
+        "mark": "center",
+        "label": "Optical centers"
+      },
+      {
+        "mark": "wave",
+        "label": "Acoustic wavefronts"
+      }
     ],
     "figureAlt": "Teal acoustic wavefronts pass through two orange optical centers in a crystal. Curved fronts near the left center show the scattered wave.",
     "figureCaption": "The shift of an optical line under static strain measures the elastic-dipole change. Thermal phonons scatter differently from the ground and excited states, dephasing the optical transition. Two centers in the same host with identical elastic-dipole changes must have positively correlated low-temperature frequency fluctuations when both are near their minimum local Raman scattering strength.",
@@ -234,60 +240,6 @@
     ],
     "equation": "\\sigma_{rr}(r)\\propto\\frac{|\\mu|}{r^2},\\qquad -\\ln\\mathcal O\\propto|\\mu|",
     "symbols": "Here μ is the strength of a smooth local curvature source, σᵣᵣ is the far-field radial stress, and 𝒪 is vibrational overlap. In the weak-source semiclassical regime, self-consistent stretching gives an overlap exponent linear in |μ|. Expanding about a flat membrane gives a term proportional to μ² ln(L/a), with sample size L and core scale a."
-  },
-  {
-    "id": "TB-W104",
-    "verification": "unverified",
-    "title": "Pole–zero tomography of finite-wave-vector polar phonons in SrTiO₃",
-    "summary": "A coherent phonon peak can disappear when a particular excitation and readout interfere. Comparing acoustic and polar responses makes it possible to distinguish an invisible mode from a change in equilibrium stability.",
-    "question": "Which features in a finite-wave-vector spectrum of strontium titanate identify an equilibrium polar mode, and which depend on how light or stress couples to that mode?",
-    "result": "In a coupled acoustic–polar model, the two mode frequencies together determine the relaxed static polar stiffness once the kinematic coefficients are known. Static and dynamic flexoelectric couplings can cancel in the polar-to-mechanical response. A mode may then disappear in that measurement while remaining visible when the same variable is driven and detected.",
-    "interpretation": [
-      "In the conservative two-coordinate model, the product of the two squared mode frequencies fixes the relaxed static polar stiffness once the kinematic and acoustic coefficients are known. By contrast, static and dynamic flexoelectric terms can cancel the contribution of one mode to a polar-to-mechanical response. The mode remains present when the polar coordinate is both driven and measured.",
-      "Reported elastic and electromechanical tensors for cubic SrTiO₃ put this competition in an appreciable range and give it a directional dependence. They do not locate an exact cancellation in any particular specimen. Comparing propagation directions and changing the drive–detection pair gives a way to distinguish softening of an equilibrium mode from loss of visibility in a single spectrum."
-    ],
-    "conditions": [
-      "Finite-wave-vector, linear acoustic and polar response with static and dynamic flexoelectric coupling.",
-      "Interpreting a measured visibility minimum also requires characterizing the excitation and detection channels."
-    ],
-    "zh": {
-      "title": "利用响应函数的极点和零点重建钛酸锶中的有限波矢极性声子响应",
-      "summary": "改变激发或探测方式，就可能使钛酸锶中的一个相干声子峰消失。联合测量声学和极性响应，有助于区分现有振动模在某一通道中变暗与平衡态失稳。",
-      "question": "在有限波矢的钛酸锶光谱中，哪些特征反映固有的极性振动模，哪些取决于外场和探测器如何耦合到它？",
-      "result": "在声学模与极性模耦合的模型中，两支本征频率与已知动力学系数共同决定弛豫后的静态极性刚度。静态和动态挠曲电耦合可以在从极性激发到机械响应的通道中相消，使某个本征模消失于这一通道，同时仍能在同一物理量的激发和探测中看到它。",
-      "interpretation": [
-        "在由两个坐标描述的保守模型中，若已知惯性和声学系数，就能用两支模式频率平方的乘积确定弛豫后的静态极化刚度。在极化激发、机械探测的交叉响应中，静态和动态挠曲电耦合却可以相互抵消，使其中一个峰消失；改用极化坐标同时激发和探测，该模式仍然存在。",
-        "立方钛酸锶已报道的弹性及机电耦合张量表明，这种抵消可以很强，并随传播方向变化。具体样品出现精确抵消的位置仍需测量。更换驱动与读出的组合，同时比较多个传播方向，可以判断一条谱线变弱究竟反映极化模软化，还是该测量通道对原有模式失去了灵敏度。"
-      ],
-      "conditions": [
-        "有限波矢下的线性声学与极性响应，同时计入静态和动态挠曲电耦合。",
-        "将计算与峰强比较时还需确定激发场和探测器各自的选择性。"
-      ],
-      "figureAlt": "两个响应通道的定性谱线。交叉响应中由于相消而看不见其中一个本征模。",
-      "figureCaption": "两个响应通道的定性谱线。交叉响应中由于相消而看不见其中一个本征模。",
-      "methodsText": "我们在有限波矢下计算声学振动与极性振动的耦合响应，同时保留静态和动态挠曲电耦合。将响应矩阵的极点与各激发、探测通道中的响应零点作比较，再用已有的立方相钛酸锶材料张量考察它们对传播方向的依赖。",
-      "context": [
-        "极化晶格在什么波矢处软化，关系到体系趋向均匀铁电序还是空间调制的极化序。在钛酸锶中，实验已观察到声学支在特定动力学结构因子中的强度几乎消失[1]。因此，一个峰消失可能源于平衡激发本身发生变化，也可能只是该模式与所用探针的耦合很弱。",
-        "我们在有限波矢下研究相互耦合的极化位移和声学位移。同样一对模式，可以通过不同的坐标来激发和探测。比较这些响应，既能推断晶格充分弛豫后的静态极化刚度，也能检验静态和动态挠曲电耦合是否相互抵消。"
-      ],
-      "symbols": "在声学位移与极化耦合的保守双坐标模型中，对非零波数 q，M 是惯性矩阵，Kᵤᵤ 为声学刚度。两支频率平方的乘积给出声学坐标弛豫后的极化刚度。交叉响应的零点可抹去一支谱峰，而刚度关系中仍包含两支本征频率。"
-    },
-    "highlightFigure": "figures/work-104.svg",
-    "figureAlt": "Schematic spectra in two response channels. A cancellation hides one equilibrium mode in the cross response.",
-    "figureCaption": "Schematic spectra in two response channels. A cancellation hides one equilibrium mode in the cross response.",
-    "methodsText": "We calculate the coupled acoustic and polar response at finite wave vector, retaining both static and dynamic flexoelectric coupling. We compare the poles of the response matrix with zeros in individual excitation–detection channels and evaluate the directional dependence using reported tensors for cubic strontium titanate.",
-    "references": [
-      {
-        "title": "Anharmonic Eigenvectors and Acoustic Phonon Disappearance in Quantum Paraelectric SrTiO₃",
-        "url": "https://doi.org/10.1103/PhysRevLett.124.145901"
-      }
-    ],
-    "context": [
-      "The wave vector at which a polar lattice softens helps distinguish a uniform ferroelectric tendency from a modulated one. In SrTiO₃ an acoustic phonon branch can lose nearly all its intensity in a measured dynamical structure factor [1]. A missing peak therefore raises two different physical possibilities: the equilibrium excitation may have changed, or the chosen probe may couple to it very weakly.",
-      "We study this ambiguity for coupled polar and acoustic displacements at finite wave vector. The same pair of modes can be driven and detected through different coordinates. Comparing these responses gives access both to equilibrium stiffness and to cancellation between static and dynamic flexoelectric coupling."
-    ],
-    "equation": "K_{\\rm rel}(q)=\\frac{\\det M(q)}{K_{uu}(q)}\\,\\omega_+^2(q)\\,\\omega_-^2(q)",
-    "symbols": "At nonzero wave number q in the conservative two-coordinate model, M is the kinetic matrix and Kᵤᵤ is the acoustic stiffness. The product of the two squared mode frequencies gives the polar stiffness after the acoustic coordinate relaxes. A zero in the cross response can remove one spectral peak even when both eigenfrequencies enter this identity."
   },
   {
     "id": "TB-W105",
@@ -444,60 +396,6 @@
       ],
       "note": "The harmonic α-quartz mode atlas uses a positive-helicity drive in one crystal orientation. The table gives the angular momentum of one optically prepared phonon. A separate force and Born-charge calculation also finds opposite signs, with χ₄χ₆ ≈ −0.26716."
     }
-  },
-  {
-    "id": "TB-W107",
-    "verification": "unverified",
-    "title": "Pressure, tension, and internal modes of ferroelectric domain walls driven by nonlinear phononics",
-    "summary": "A vibrational drive can strongly modify a ferroelectric wall without pushing it. The theory separates the pressure exerted by the two domains from changes in the wall’s energy and internal vibrations.",
-    "question": "Which signals of nonlinear phonon excitation diagnose a force translating a domain wall, and which arise from motion or deformation inside the wall?",
-    "result": "For an isolated straight wall under spatially uniform conservative driving, the translational force is fixed by the driven energy difference of the domains on its two sides. If their endpoint energies remain equal, the first-order translation force vanishes even when the wall has a strong local optical or vibrational response.",
-    "interpretation": [
-      "Translating a straight isolated wall replaces a strip of one domain by an equal strip of the other. Its driving pressure is therefore the difference between the driven bulk energy densities on the two sides. When the endpoints remain degenerate, this first-order pressure vanishes, even if the wall absorbs strongly or develops a large internal displacement.",
-      "Changing the wall tension still changes the cost of its length and can affect the radius of a curved domain. Measurements on domains of different radii can accordingly separate a pressure contribution from a tension contribution under a common linear response. Spatial gradients and momentum delivered by a traveling wave supply additional forces outside the uniform conservative limit."
-    ],
-    "conditions": [
-      "The endpoint-force result assumes a straight isolated wall and a spatially uniform conservative drive.",
-      "Gradients and nonconservative wave momentum require separate contributions."
-    ],
-    "zh": {
-      "title": "非线性声子驱动下铁电畴壁的压强、张力与内部模式",
-      "summary": "声子激发可以显著改变铁电畴壁内部的振动，却不一定推动整面畴壁。该研究区分了相邻铁电畴施加的压力、畴壁自身的能量变化及其内部振动。",
-      "question": "非线性声子激发使畴壁附近出现明亮信号时，如何判断畴壁是在平移，还是仅在改变形状或发生内部振动？",
-      "result": "对于受空间均匀保守驱动的孤立平直畴壁，作用于其平移自由度的力由两侧铁电畴在驱动下的能量差决定。如果两侧仍然等能，即便畴壁局部的光学或振动响应很强，一阶平移力仍然为零。",
-      "interpretation": [
-        "平直孤立畴壁平移，相当于一侧畴占据的面积增加、另一侧减少。因此推动畴壁的压力由两侧体相在驱动下的能量密度差确定。若两侧依然等能，即使畴壁处的吸收很强、局域位移很大，一阶平移压力仍为零。",
-        "畴壁张力的变化依然能改变单位长度的能量，从而影响弯曲畴壁的半径。在共同的线性响应条件下，比较不同半径畴的演化有助于分辨压力和张力。若驱动具有空间梯度，或传播波向畴壁传递动量，还会出现均匀保守模型以外的力。"
-      ],
-      "conditions": [
-        "两侧能量差决定受力的结论适用于空间均匀保守驱动下的孤立平直畴壁。",
-        "驱动梯度和非保守的波动量传递需要分别处理。"
-      ],
-      "figureAlt": "极化方向在畴壁两侧反转。即使中心不平移，畴壁也可以发生局域形变。",
-      "figureCaption": "极化方向在畴壁两侧反转。即使中心不平移，畴壁也可以发生局域形变。",
-      "methodsText": "我们先在均匀保守驱动下计算一条直畴壁整体平移所对应的能量变化，并与改变畴壁张力或激发内部振动的效应区分开。随后分别考察驱动的空间梯度和波传递的动量能够产生的附加力。",
-      "context": [
-        "铁电极化翻转常通过不同极化畴之间的畴壁移动来完成，光照改变畴结构、驱动畴壁的现象也已在实验中观察到[1]。然而，受驱晶格振动也会改变畴壁内部的局域结构。一条畴壁在光谱上响应很强，可能来自平移、张力变化或内部变形，三者对应不同的物理机制。",
-        "我们计算空间均匀的保守声子驱动对平直畴壁的作用力，并与畴壁自身能量和形状的变化相比较。这样可以区分驱动偏向某一侧体相的作用，以及只发生在畴壁内部的结构响应。"
-      ],
-      "symbols": "取畴 A 向畴 B 扩展的位移为正，fA、fB 为驱动下两畴的体能量密度。对孤立直畴壁，二者之差给出单位壁面积的平移力。两端能量相等时一阶驱动压强为零，畴壁仍可改变张力或激发内部振动。"
-    },
-    "highlightFigure": "figures/work-107.svg",
-    "figureAlt": "The polarization reverses across the wall. The wall can deform locally while its center remains fixed.",
-    "figureCaption": "The polarization reverses across the wall. The wall can deform locally while its center remains fixed.",
-    "methodsText": "We evaluate the change in energy under a rigid translation of a straight domain wall and compare it with changes in wall tension and internal modes. The calculation first treats a uniform conservative drive, then separates the forces that a spatial gradient or momentum transfer from a wave can produce.",
-    "references": [
-      {
-        "title": "Optical Control of In-Plane Domain Configuration and Domain Wall Motion in Ferroelectric and Ferroelastic Materials",
-        "url": "https://doi.org/10.1021/acsami.4c02901"
-      }
-    ],
-    "context": [
-      "Ferroelectric switching often proceeds through the motion of boundaries between differently polarized domains. Optical experiments have shown that illumination can reconfigure such domains and move their walls [1]. Driving a lattice vibration also changes the local structure at a wall, raising an interpretive problem: a large wall signal could accompany translation, a change of wall tension, or an internal distortion.",
-      "We compute the force on a straight wall under a spatially uniform conservative phonon drive and compare it with the changes in the wall’s own energy and shape. This separates the mechanism that favors one bulk domain over the other from the mechanisms acting only inside the wall."
-    ],
-    "equation": "p_{A\\to B}=f_B-f_A,\\qquad f_A=f_B\\ \\Longrightarrow\\ p_{A\\to B}=0",
-    "symbols": "Positive wall displacement expands domain A into domain B. The driven bulk energy densities fA and fB then fix the force per wall area for a straight, isolated wall. Equal endpoint energies give zero first-order pressure, although the wall can change its tension or excite an internal vibration."
   },
   {
     "id": "TB-W109",

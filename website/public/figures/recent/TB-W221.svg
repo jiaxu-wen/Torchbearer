@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img"><title>Identical driven flow and dissipation with different backward histories</title><rect width="1200" height="800" fill="#f4f6f7"/>
+<text x="600" y="82" font-family="Source Sans 3,Arial,sans-serif" font-size="36" fill="#15263b" text-anchor="middle">Same force · same initial flow · different histories</text>
+<rect x="65" y="180" width="495" height="385" rx="5" fill="#edf2f4" stroke="#d5dfe4" stroke-width="2"/>
+<text x="312" y="145" font-family="Source Sans 3,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="middle">Coinciding backward paths</text>
+<line x1="150" y1="220" x2="205.0" y2="220" stroke="#d5dfe4" stroke-width="2"/>
+<path d="M193.59142669542516 226.23253200185465 L205.0 220 L193.59142669542516 213.76746799814535" fill="none" stroke="#d5dfe4" stroke-width="2" opacity="1"/>
+<line x1="245" y1="220" x2="300.0" y2="220" stroke="#d5dfe4" stroke-width="2"/>
+<path d="M288.5914266954251 226.23253200185465 L300.0 220 L288.5914266954251 213.76746799814535" fill="none" stroke="#d5dfe4" stroke-width="2" opacity="1"/>
+<line x1="340" y1="220" x2="395.0" y2="220" stroke="#d5dfe4" stroke-width="2"/>
+<path d="M383.5914266954251 226.23253200185465 L395.0 220 L383.5914266954251 213.76746799814535" fill="none" stroke="#d5dfe4" stroke-width="2" opacity="1"/>
+<line x1="435" y1="220" x2="490.0" y2="220" stroke="#d5dfe4" stroke-width="2"/>
+<path d="M478.5914266954251 226.23253200185465 L490.0 220 L478.5914266954251 213.76746799814535" fill="none" stroke="#d5dfe4" stroke-width="2" opacity="1"/>
+<line x1="150" y1="290" x2="150.0" y2="290" stroke="#d5dfe4" stroke-width="2"/>
+<path d="M138.59142669542516 296.2325320018546 L150.0 290 L138.59142669542516 283.7674679981454" fill="none" stroke="#d5dfe4" stroke-width="2" opacity="1"/>
+<line x1="245" y1="290" x2="245.0" y2="290" stroke="#d5dfe4" stroke-width="2"/>
+<path d="M233.59142669542516 296.2325320018546 L245.0 290 L233.59142669542516 283.7674679981454" fill="none" stroke="#d5dfe4" stroke-width="2" opacity="1"/>
+<line x1="340" y1="290" x2="340.0" y2="290" stroke="#d5dfe4" stroke-width="2"/>
+<path d="M328.5914266954251 296.2325320018546 L340.0 290 L328.5914266954251 283.7674679981454" fill="none" stroke="#d5dfe4" stroke-width="2" opacity="1"/>
+<line x1="435" y1="290" x2="435.0" y2="290" stroke="#d5dfe4" stroke-width="2"/>
+<path d="M423.5914266954251 296.2325320018546 L435.0 290 L423.5914266954251 283.7674679981454" fill="none" stroke="#d5dfe4" stroke-width="2" opacity="1"/>
+<line x1="150" y1="360" x2="95.0" y2="360" stroke="#d5dfe4" stroke-width="2"/>
+<path d="M106.40857330457484 353.7674679981454 L95.0 360 L106.40857330457484 366.2325320018546" fill="none" stroke="#d5dfe4" stroke-width="2" opacity="1"/>
+<line x1="245" y1="360" x2="190.0" y2="360" stroke="#d5dfe4" stroke-width="2"/>
+<path d="M201.40857330457484 353.7674679981454 L190.0 360 L201.40857330457484 366.2325320018546" fill="none" stroke="#d5dfe4" stroke-width="2" opacity="1"/>
+<line x1="340" y1="360" x2="285.0" y2="360" stroke="#d5dfe4" stroke-width="2"/>
+<path d="M296.4085733045748 353.7674679981454 L285.0 360 L296.4085733045749 366.2325320018546" fill="none" stroke="#d5dfe4" stroke-width="2" opacity="1"/>
+<line x1="435" y1="360" x2="380.0" y2="360" stroke="#d5dfe4" stroke-width="2"/>
+<path d="M391.4085733045748 353.7674679981454 L380.0 360 L391.4085733045749 366.2325320018546" fill="none" stroke="#d5dfe4" stroke-width="2" opacity="1"/>
+<line x1="150" y1="430" x2="150.0" y2="430" stroke="#d5dfe4" stroke-width="2"/>
+<path d="M138.59142669542516 436.2325320018546 L150.0 430 L138.59142669542516 423.7674679981454" fill="none" stroke="#d5dfe4" stroke-width="2" opacity="1"/>
+<line x1="245" y1="430" x2="245.0" y2="430" stroke="#d5dfe4" stroke-width="2"/>
+<path d="M233.59142669542516 436.2325320018546 L245.0 430 L233.59142669542516 423.7674679981454" fill="none" stroke="#d5dfe4" stroke-width="2" opacity="1"/>
+<line x1="340" y1="430" x2="340.0" y2="430" stroke="#d5dfe4" stroke-width="2"/>
+<path d="M328.5914266954251 436.2325320018546 L340.0 430 L328.5914266954251 423.7674679981454" fill="none" stroke="#d5dfe4" stroke-width="2" opacity="1"/>
+<line x1="435" y1="430" x2="435.0" y2="430" stroke="#d5dfe4" stroke-width="2"/>
+<path d="M423.5914266954251 436.2325320018546 L435.0 430 L423.5914266954251 423.7674679981454" fill="none" stroke="#d5dfe4" stroke-width="2" opacity="1"/>
+<line x1="150" y1="500" x2="205.0" y2="500" stroke="#d5dfe4" stroke-width="2"/>
+<path d="M193.59142669542516 506.2325320018546 L205.0 500 L193.59142669542516 493.7674679981454" fill="none" stroke="#d5dfe4" stroke-width="2" opacity="1"/>
+<line x1="245" y1="500" x2="300.0" y2="500" stroke="#d5dfe4" stroke-width="2"/>
+<path d="M288.5914266954251 506.2325320018546 L300.0 500 L288.5914266954251 493.7674679981454" fill="none" stroke="#d5dfe4" stroke-width="2" opacity="1"/>
+<line x1="340" y1="500" x2="395.0" y2="500" stroke="#d5dfe4" stroke-width="2"/>
+<path d="M383.5914266954251 506.2325320018546 L395.0 500 L383.5914266954251 493.7674679981454" fill="none" stroke="#d5dfe4" stroke-width="2" opacity="1"/>
+<line x1="435" y1="500" x2="490.0" y2="500" stroke="#d5dfe4" stroke-width="2"/>
+<path d="M478.5914266954251 506.2325320018546 L490.0 500 L478.5914266954251 493.7674679981454" fill="none" stroke="#d5dfe4" stroke-width="2" opacity="1"/>
+<circle cx="495" cy="355" r="12" fill="#15263b" stroke="#15263b" stroke-width="3"/>
+<path d="M495 355 C395 250 290 500 135 350" fill="none" stroke="#719f99" stroke-width="9" opacity="1"/>
+<path d="M495 355 C395 250 290 500 135 350" fill="none" stroke="#c77c55" stroke-width="3" opacity="1" stroke-dasharray="12 10"/>
+<line x1="157" y1="357" x2="135" y2="350" stroke="#719f99" stroke-width="5"/>
+<path d="M147.7612501121584 347.51998073093426 L135 350 L143.98179711804252 359.3982615695842" fill="none" stroke="#719f99" stroke-width="5" opacity="1"/>
+<text x="312" y="624" font-family="Source Sans 3,Arial,sans-serif" font-size="28" fill="#4f6072" text-anchor="middle">One common terminal point</text>
+<rect x="640" y="180" width="495" height="385" rx="5" fill="#edf2f4" stroke="#d5dfe4" stroke-width="2"/>
+<text x="887" y="145" font-family="Source Sans 3,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="middle">Separating backward paths</text>
+<line x1="725" y1="220" x2="780.0" y2="220" stroke="#d5dfe4" stroke-width="2"/>
+<path d="M768.5914266954252 226.23253200185465 L780.0 220 L768.5914266954252 213.76746799814535" fill="none" stroke="#d5dfe4" stroke-width="2" opacity="1"/>
+<line x1="820" y1="220" x2="875.0" y2="220" stroke="#d5dfe4" stroke-width="2"/>
+<path d="M863.5914266954252 226.23253200185465 L875.0 220 L863.5914266954252 213.76746799814535" fill="none" stroke="#d5dfe4" stroke-width="2" opacity="1"/>
+<line x1="915" y1="220" x2="970.0" y2="220" stroke="#d5dfe4" stroke-width="2"/>
+<path d="M958.5914266954252 226.23253200185465 L970.0 220 L958.5914266954252 213.76746799814535" fill="none" stroke="#d5dfe4" stroke-width="2" opacity="1"/>
+<line x1="1010" y1="220" x2="1065.0" y2="220" stroke="#d5dfe4" stroke-width="2"/>
+<path d="M1053.591426695425 226.23253200185465 L1065.0 220 L1053.591426695425 213.76746799814535" fill="none" stroke="#d5dfe4" stroke-width="2" opacity="1"/>
+<line x1="725" y1="290" x2="725.0" y2="290" stroke="#d5dfe4" stroke-width="2"/>
+<path d="M713.5914266954252 296.2325320018546 L725.0 290 L713.5914266954252 283.7674679981454" fill="none" stroke="#d5dfe4" stroke-width="2" opacity="1"/>
+<line x1="820" y1="290" x2="820.0" y2="290" stroke="#d5dfe4" stroke-width="2"/>
+<path d="M808.5914266954252 296.2325320018546 L820.0 290 L808.5914266954252 283.7674679981454" fill="none" stroke="#d5dfe4" stroke-width="2" opacity="1"/>
+<line x1="915" y1="290" x2="915.0" y2="290" stroke="#d5dfe4" stroke-width="2"/>
+<path d="M903.5914266954252 296.2325320018546 L915.0 290 L903.5914266954252 283.7674679981454" fill="none" stroke="#d5dfe4" stroke-width="2" opacity="1"/>
+<line x1="1010" y1="290" x2="1010.0" y2="290" stroke="#d5dfe4" stroke-width="2"/>
+<path d="M998.5914266954252 296.2325320018546 L1010.0 290 L998.5914266954252 283.7674679981454" fill="none" stroke="#d5dfe4" stroke-width="2" opacity="1"/>
+<line x1="725" y1="360" x2="670.0" y2="360" stroke="#d5dfe4" stroke-width="2"/>
+<path d="M681.4085733045748 353.7674679981454 L670.0 360 L681.4085733045748 366.2325320018546" fill="none" stroke="#d5dfe4" stroke-width="2" opacity="1"/>
+<line x1="820" y1="360" x2="765.0" y2="360" stroke="#d5dfe4" stroke-width="2"/>
+<path d="M776.4085733045748 353.7674679981454 L765.0 360 L776.4085733045748 366.2325320018546" fill="none" stroke="#d5dfe4" stroke-width="2" opacity="1"/>
+<line x1="915" y1="360" x2="860.0" y2="360" stroke="#d5dfe4" stroke-width="2"/>
+<path d="M871.4085733045748 353.7674679981454 L860.0 360 L871.4085733045748 366.2325320018546" fill="none" stroke="#d5dfe4" stroke-width="2" opacity="1"/>
+<line x1="1010" y1="360" x2="955.0" y2="360" stroke="#d5dfe4" stroke-width="2"/>
+<path d="M966.4085733045748 353.7674679981454 L955.0 360 L966.4085733045748 366.2325320018546" fill="none" stroke="#d5dfe4" stroke-width="2" opacity="1"/>
+<line x1="725" y1="430" x2="725.0" y2="430" stroke="#d5dfe4" stroke-width="2"/>
+<path d="M713.5914266954252 436.2325320018546 L725.0 430 L713.5914266954252 423.7674679981454" fill="none" stroke="#d5dfe4" stroke-width="2" opacity="1"/>
+<line x1="820" y1="430" x2="820.0" y2="430" stroke="#d5dfe4" stroke-width="2"/>
+<path d="M808.5914266954252 436.2325320018546 L820.0 430 L808.5914266954252 423.7674679981454" fill="none" stroke="#d5dfe4" stroke-width="2" opacity="1"/>
+<line x1="915" y1="430" x2="915.0" y2="430" stroke="#d5dfe4" stroke-width="2"/>
+<path d="M903.5914266954252 436.2325320018546 L915.0 430 L903.5914266954252 423.7674679981454" fill="none" stroke="#d5dfe4" stroke-width="2" opacity="1"/>
+<line x1="1010" y1="430" x2="1010.0" y2="430" stroke="#d5dfe4" stroke-width="2"/>
+<path d="M998.5914266954252 436.2325320018546 L1010.0 430 L998.5914266954252 423.7674679981454" fill="none" stroke="#d5dfe4" stroke-width="2" opacity="1"/>
+<line x1="725" y1="500" x2="780.0" y2="500" stroke="#d5dfe4" stroke-width="2"/>
+<path d="M768.5914266954252 506.2325320018546 L780.0 500 L768.5914266954252 493.7674679981454" fill="none" stroke="#d5dfe4" stroke-width="2" opacity="1"/>
+<line x1="820" y1="500" x2="875.0" y2="500" stroke="#d5dfe4" stroke-width="2"/>
+<path d="M863.5914266954252 506.2325320018546 L875.0 500 L863.5914266954252 493.7674679981454" fill="none" stroke="#d5dfe4" stroke-width="2" opacity="1"/>
+<line x1="915" y1="500" x2="970.0" y2="500" stroke="#d5dfe4" stroke-width="2"/>
+<path d="M958.5914266954252 506.2325320018546 L970.0 500 L958.5914266954252 493.7674679981454" fill="none" stroke="#d5dfe4" stroke-width="2" opacity="1"/>
+<line x1="1010" y1="500" x2="1065.0" y2="500" stroke="#d5dfe4" stroke-width="2"/>
+<path d="M1053.591426695425 506.2325320018546 L1065.0 500 L1053.591426695425 493.7674679981454" fill="none" stroke="#d5dfe4" stroke-width="2" opacity="1"/>
+<circle cx="1070" cy="355" r="12" fill="#15263b" stroke="#15263b" stroke-width="3"/>
+<path d="M1070 355 C950 360 865 235 710 240" fill="none" stroke="#719f99" stroke-width="6" opacity="1"/>
+<path d="M1070 355 C950 350 865 470 710 480" fill="none" stroke="#c77c55" stroke-width="6" opacity="1"/>
+<line x1="735" y1="240" x2="710" y2="240" stroke="#719f99" stroke-width="4"/>
+<path d="M721.4085733045748 233.76746799814535 L710 240 L721.4085733045748 246.23253200185465" fill="none" stroke="#719f99" stroke-width="4" opacity="1"/>
+<line x1="735" y1="479" x2="710" y2="480" stroke="#c77c55" stroke-width="4"/>
+<path d="M721.1503553055184 473.3164697531395 L710 480 L721.6485594616397 485.7715736561742" fill="none" stroke="#c77c55" stroke-width="4" opacity="1"/>
+<text x="887" y="624" font-family="Source Sans 3,Arial,sans-serif" font-size="28" fill="#4f6072" text-anchor="middle">One common terminal point</text>
+<text x="600" y="694" font-family="Source Sans 3,Arial,sans-serif" font-size="37" fill="#15263b" text-anchor="middle">Same limiting kinetic-energy loss: 1/4</text>
+<text x="600" y="744" font-family="Source Sans 3,Arial,sans-serif" font-size="31" fill="#4f6072" text-anchor="middle">Two vanishing-viscosity subsequences</text>
+</svg>

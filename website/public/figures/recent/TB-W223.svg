@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800"><defs><marker id="ar" markerWidth="11" markerHeight="11" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 Z" fill="#15263b"/></marker></defs><rect width="1200" height="800" fill="#f7f9fa"/>
+<text x="58" y="65" font-family="DejaVu Sans,Arial,sans-serif" font-size="40" font-weight="600" text-anchor="start" fill="#15263b">Vortices change the thermal Hall contrast</text>
+<text x="60" y="108" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="start" fill="#7f95a5">A finite positive switching rate resolves the scattering response</text>
+<line x1="60" y1="132" x2="1140" y2="132" stroke="#e6ecef" stroke-width="2"/>
+<rect x="100" y="205" width="560" height="360" rx="24" fill="#e4eeec" stroke="#7f95a5" stroke-width="3"/>
+<circle cx="220" cy="290" r="30" fill="#f7f9fa" stroke="#c77c55" stroke-width="3"/>
+<path d="M199.0,290 C199.0,263.0 247.0,269.0 241.0,290 C235.0,314.0 208.0,308.0 211.0,290 C214.0,281.0 226.0,284.0 220,290" stroke="#c77c55" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="220.0,290.0 225.74170706323477,275.9427171900114 234.05728280998855,284.2582929367652" fill="#c77c55"/>
+<circle cx="455" cy="390" r="30" fill="#f7f9fa" stroke="#c77c55" stroke-width="3"/>
+<path d="M434.0,390 C434.0,363.0 482.0,369.0 476.0,390 C470.0,414.0 443.0,408.0 446.0,390 C449.0,381.0 461.0,384.0 455,390" stroke="#c77c55" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="455.0,390.0 460.7417070632348,375.9427171900114 469.0572828099886,384.2582929367652" fill="#c77c55"/>
+<circle cx="320" cy="475" r="30" fill="#f7f9fa" stroke="#c77c55" stroke-width="3"/>
+<path d="M299.0,475 C299.0,448.0 347.0,454.0 341.0,475 C335.0,499.0 308.0,493.0 311.0,475 C314.0,466.0 326.0,469.0 320,475" stroke="#c77c55" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="320.0,475.0 325.7417070632348,460.9427171900114 334.0572828099886,469.2582929367652" fill="#c77c55"/>
+<path d="M130,430 Q245,350 340,350 Q420,350 535,265 L620,225" stroke="#719f99" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="620.0,225.0 604.7543371142086,241.92223871634022 597.2432773933496,225.9612368095147" fill="#719f99"/>
+<text x="120" y="605" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="start" fill="#15263b">Chiral energy propagation through vortices</text>
+<line x1="130" y1="205" x2="600" y2="205" stroke="#c77c55" stroke-width="5"/>
+<polygon points="600,205 585.0,211.3 585.0,198.7" fill="#c77c55"/>
+<text x="360" y="184" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="middle" fill="#15263b">thermal gradient</text>
+<text x="725" y="250" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="start" fill="#719f99">Clean contrast</text>
+<text x="725" y="302" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="start" fill="#719f99">4π / 3</text>
+<line x1="770" y1="330" x2="770" y2="380" stroke="#7f95a5" stroke-width="3"/>
+<polygon points="770,380 764.12,366.0 775.88,366.0" fill="#7f95a5"/>
+<text x="725" y="430" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" font-weight="400" text-anchor="start" fill="#c77c55">Scattering correction</text>
+<text x="725" y="480" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" font-weight="400" text-anchor="start" fill="#c77c55">contrast → 4π / 3 − s</text>
+<text x="725" y="555" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="start" fill="#15263b">s = 4π / 3: cancellation</text>
+<line x1="60" y1="662" x2="1140" y2="662" stroke="#e6ecef" stroke-width="2"/>
+<text x="600" y="712" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="middle" fill="#15263b">Positive vortex term:  Pq / (T² η²)</text>
+<text x="600" y="757" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="middle" fill="#15263b">The result keeps η &gt; 0 in the propagation window</text>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800"><defs><marker id="ar" markerWidth="11" markerHeight="11" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 Z" fill="#15263b"/></marker></defs><rect width="1200" height="800" fill="#f7f9fa"/>
+<text x="58" y="65" font-family="DejaVu Sans,Arial,sans-serif" font-size="40" font-weight="600" text-anchor="start" fill="#15263b">The Josephson port has a signed reflection</text>
+<text x="60" y="108" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="start" fill="#7f95a5">A finite-capacitance junction terminates a one-channel line</text>
+<line x1="60" y1="132" x2="1140" y2="132" stroke="#e6ecef" stroke-width="2"/>
+<line x1="100" y1="420" x2="1085" y2="420" stroke="#7f95a5" stroke-width="4"/>
+<line x1="100" y1="280" x2="130" y2="280" stroke="#7f95a5" stroke-width="4"/>
+<path d="M130.00,280.00 L132.50,288.49 L135.00,292.00 L137.50,288.49 L140.00,280.00 L142.50,271.51 L145.00,268.00 L147.50,271.51 L150.00,280.00 L152.50,288.49 L155.00,292.00 L157.50,288.49 L160.00,280.00 L162.50,271.51 L165.00,268.00 L167.50,271.51 L170.00,280.00 L172.50,288.49 L175.00,292.00 L177.50,288.49 L180.00,280.00 L182.50,271.51 L185.00,268.00 L187.50,271.51 L190.00,280.00 L192.50,288.49 L195.00,292.00 L197.50,288.49 L200.00,280.00 L202.50,271.51 L205.00,268.00 L207.50,271.51 L210.00,280.00 L212.50,288.49 L215.00,292.00 L217.50,288.49 L220.00,280.00 L222.50,271.51 L225.00,268.00 L227.50,271.51 L230.00,280.00" stroke="#7f95a5" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="230" y1="280" x2="270" y2="280" stroke="#7f95a5" stroke-width="4"/>
+<line x1="250" y1="280" x2="250" y2="330" stroke="#7f95a5" stroke-width="3"/>
+<line x1="225" y1="330" x2="275" y2="330" stroke="#7f95a5" stroke-width="3"/>
+<line x1="225" y1="346" x2="275" y2="346" stroke="#7f95a5" stroke-width="3"/>
+<line x1="250" y1="346" x2="250" y2="420" stroke="#7f95a5" stroke-width="3"/>
+<line x1="270" y1="280" x2="300" y2="280" stroke="#7f95a5" stroke-width="4"/>
+<path d="M300.00,280.00 L302.50,288.49 L305.00,292.00 L307.50,288.49 L310.00,280.00 L312.50,271.51 L315.00,268.00 L317.50,271.51 L320.00,280.00 L322.50,288.49 L325.00,292.00 L327.50,288.49 L330.00,280.00 L332.50,271.51 L335.00,268.00 L337.50,271.51 L340.00,280.00 L342.50,288.49 L345.00,292.00 L347.50,288.49 L350.00,280.00 L352.50,271.51 L355.00,268.00 L357.50,271.51 L360.00,280.00 L362.50,288.49 L365.00,292.00 L367.50,288.49 L370.00,280.00 L372.50,271.51 L375.00,268.00 L377.50,271.51 L380.00,280.00 L382.50,288.49 L385.00,292.00 L387.50,288.49 L390.00,280.00 L392.50,271.51 L395.00,268.00 L397.50,271.51 L400.00,280.00" stroke="#7f95a5" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="400" y1="280" x2="440" y2="280" stroke="#7f95a5" stroke-width="4"/>
+<line x1="420" y1="280" x2="420" y2="330" stroke="#7f95a5" stroke-width="3"/>
+<line x1="395" y1="330" x2="445" y2="330" stroke="#7f95a5" stroke-width="3"/>
+<line x1="395" y1="346" x2="445" y2="346" stroke="#7f95a5" stroke-width="3"/>
+<line x1="420" y1="346" x2="420" y2="420" stroke="#7f95a5" stroke-width="3"/>
+<line x1="440" y1="280" x2="470" y2="280" stroke="#7f95a5" stroke-width="4"/>
+<path d="M470.00,280.00 L472.50,288.49 L475.00,292.00 L477.50,288.49 L480.00,280.00 L482.50,271.51 L485.00,268.00 L487.50,271.51 L490.00,280.00 L492.50,288.49 L495.00,292.00 L497.50,288.49 L500.00,280.00 L502.50,271.51 L505.00,268.00 L507.50,271.51 L510.00,280.00 L512.50,288.49 L515.00,292.00 L517.50,288.49 L520.00,280.00 L522.50,271.51 L525.00,268.00 L527.50,271.51 L530.00,280.00 L532.50,288.49 L535.00,292.00 L537.50,288.49 L540.00,280.00 L542.50,271.51 L545.00,268.00 L547.50,271.51 L550.00,280.00 L552.50,288.49 L555.00,292.00 L557.50,288.49 L560.00,280.00 L562.50,271.51 L565.00,268.00 L567.50,271.51 L570.00,280.00" stroke="#7f95a5" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="570" y1="280" x2="610" y2="280" stroke="#7f95a5" stroke-width="4"/>
+<line x1="590" y1="280" x2="590" y2="330" stroke="#7f95a5" stroke-width="3"/>
+<line x1="565" y1="330" x2="615" y2="330" stroke="#7f95a5" stroke-width="3"/>
+<line x1="565" y1="346" x2="615" y2="346" stroke="#7f95a5" stroke-width="3"/>
+<line x1="590" y1="346" x2="590" y2="420" stroke="#7f95a5" stroke-width="3"/>
+<line x1="610" y1="280" x2="640" y2="280" stroke="#7f95a5" stroke-width="4"/>
+<path d="M640.00,280.00 L642.50,288.49 L645.00,292.00 L647.50,288.49 L650.00,280.00 L652.50,271.51 L655.00,268.00 L657.50,271.51 L660.00,280.00 L662.50,288.49 L665.00,292.00 L667.50,288.49 L670.00,280.00 L672.50,271.51 L675.00,268.00 L677.50,271.51 L680.00,280.00 L682.50,288.49 L685.00,292.00 L687.50,288.49 L690.00,280.00 L692.50,271.51 L695.00,268.00 L697.50,271.51 L700.00,280.00 L702.50,288.49 L705.00,292.00 L707.50,288.49 L710.00,280.00 L712.50,271.51 L715.00,268.00 L717.50,271.51 L720.00,280.00 L722.50,288.49 L725.00,292.00 L727.50,288.49 L730.00,280.00 L732.50,271.51 L735.00,268.00 L737.50,271.51 L740.00,280.00" stroke="#7f95a5" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="740" y1="280" x2="780" y2="280" stroke="#7f95a5" stroke-width="4"/>
+<line x1="760" y1="280" x2="760" y2="330" stroke="#7f95a5" stroke-width="3"/>
+<line x1="735" y1="330" x2="785" y2="330" stroke="#7f95a5" stroke-width="3"/>
+<line x1="735" y1="346" x2="785" y2="346" stroke="#7f95a5" stroke-width="3"/>
+<line x1="760" y1="346" x2="760" y2="420" stroke="#7f95a5" stroke-width="3"/>
+<line x1="780" y1="280" x2="1085" y2="280" stroke="#7f95a5" stroke-width="4"/>
+<line x1="900" y1="280" x2="900" y2="323" stroke="#7f95a5" stroke-width="4"/>
+<rect x="878" y="323" width="44" height="55" rx="0" fill="#f7f9fa" stroke="#c77c55" stroke-width="3"/>
+<line x1="878" y1="323" x2="922" y2="378" stroke="#c77c55" stroke-width="3"/>
+<line x1="922" y1="323" x2="878" y2="378" stroke="#c77c55" stroke-width="3"/>
+<line x1="900" y1="378" x2="900" y2="420" stroke="#7f95a5" stroke-width="4"/>
+<line x1="1040" y1="280" x2="1040" y2="337" stroke="#7f95a5" stroke-width="4"/>
+<line x1="1010" y1="337" x2="1070" y2="337" stroke="#7f95a5" stroke-width="4"/>
+<line x1="1010" y1="355" x2="1070" y2="355" stroke="#7f95a5" stroke-width="4"/>
+<line x1="1040" y1="355" x2="1040" y2="420" stroke="#7f95a5" stroke-width="4"/>
+<text x="900" y="470" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" font-weight="400" text-anchor="middle" fill="#15263b">EJ</text>
+<text x="1040" y="470" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" font-weight="400" text-anchor="middle" fill="#15263b">C</text>
+<line x1="130" y1="200" x2="480" y2="200" stroke="#719f99" stroke-width="5"/>
+<polygon points="480,200 465.0,206.3 465.0,193.7" fill="#719f99"/>
+<text x="155" y="180" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="start" fill="#15263b">incident voltage</text>
+<text x="205" y="555" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" font-weight="400" text-anchor="middle" fill="#719f99">R &gt; RQ</text>
+<text x="205" y="605" font-family="DejaVu Sans,Arial,sans-serif" font-size="34" font-weight="400" text-anchor="middle" fill="#719f99">r → +1</text>
+<text x="600" y="555" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" font-weight="400" text-anchor="middle" fill="#15263b">R = RQ</text>
+<text x="600" y="605" font-family="DejaVu Sans,Arial,sans-serif" font-size="34" font-weight="400" text-anchor="middle" fill="#15263b">|r| &lt; 1</text>
+<text x="980" y="555" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" font-weight="400" text-anchor="middle" fill="#c77c55">R &lt; RQ</text>
+<text x="980" y="605" font-family="DejaVu Sans,Arial,sans-serif" font-size="34" font-weight="400" text-anchor="middle" fill="#c77c55">r → −1</text>
+<line x1="60" y1="662" x2="1140" y2="662" stroke="#e6ecef" stroke-width="2"/>
+<text x="600" y="712" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="middle" fill="#15263b">At critical impedance, both voltage and pair noise survive</text>
+<text x="600" y="757" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="middle" fill="#15263b">RQ = h / (4e²); fixed fractional wave-packet width</text>
+</svg>

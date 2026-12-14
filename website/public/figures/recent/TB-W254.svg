@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800"><defs><marker id="ar" markerWidth="11" markerHeight="11" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 Z" fill="#15263b"/></marker></defs><rect width="1200" height="800" fill="#f7f9fa"/>
+<text x="58" y="65" font-family="DejaVu Sans,Arial,sans-serif" font-size="36" font-weight="600" text-anchor="start" fill="#15263b">A prepared quark-mass phase retains the pion force</text>
+<text x="60" y="108" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="start" fill="#7f95a5">The mass history and the static state can be compared locally</text>
+<line x1="60" y1="132" x2="1140" y2="132" stroke="#e6ecef" stroke-width="2"/>
+<ellipse cx="415" cy="345" rx="300" ry="165" fill="#e4eeec" stroke="#7f95a5" stroke-width="4"/>
+<circle cx="240" cy="345" r="48" fill="#719f99" stroke="none" stroke-width="3"/>
+<circle cx="590" cy="345" r="48" fill="#719f99" stroke="none" stroke-width="3"/>
+<text x="240" y="356" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="middle" fill="#f7f9fa">N</text>
+<text x="590" y="356" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="middle" fill="#f7f9fa">N</text>
+<path d="M290.00,345.00 L294.46,357.02 L298.93,362.00 L303.39,357.02 L307.86,345.00 L312.32,332.98 L316.79,328.00 L321.25,332.98 L325.71,345.00 L330.18,357.02 L334.64,362.00 L339.11,357.02 L343.57,345.00 L348.04,332.98 L352.50,328.00 L356.96,332.98 L361.43,345.00 L365.89,357.02 L370.36,362.00 L374.82,357.02 L379.29,345.00 L383.75,332.98 L388.21,328.00 L392.68,332.98 L397.14,345.00 L401.61,357.02 L406.07,362.00 L410.54,357.02 L415.00,345.00 L419.46,332.98 L423.93,328.00 L428.39,332.98 L432.86,345.00 L437.32,357.02 L441.79,362.00 L446.25,357.02 L450.71,345.00 L455.18,332.98 L459.64,328.00 L464.11,332.98 L468.57,345.00 L473.04,357.02 L477.50,362.00 L481.96,357.02 L486.43,345.00 L490.89,332.98 L495.36,328.00 L499.82,332.98 L504.29,345.00 L508.75,357.02 L513.21,362.00 L517.68,357.02 L522.14,345.00 L526.61,332.98 L531.07,328.00 L535.54,332.98 L540.00,345.00" stroke="#c77c55" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="415" y="310" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" font-weight="400" text-anchor="middle" fill="#c77c55">π exchange</text>
+<text x="415" y="550" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" font-weight="400" text-anchor="middle" fill="#15263b">Causal mass-phase plateau α</text>
+<text x="815" y="240" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" font-weight="400" text-anchor="start" fill="#15263b">Odd pion vertex</text>
+<text x="815" y="300" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" font-weight="400" text-anchor="start" fill="#15263b">∝ m × scalar charge</text>
+<line x1="800" y1="450" x2="1100" y2="450" stroke="#7f95a5" stroke-width="3"/>
+<line x1="800" y1="432" x2="800" y2="468" stroke="#7f95a5" stroke-width="3"/>
+<line x1="1100" y1="432" x2="1100" y2="468" stroke="#7f95a5" stroke-width="3"/>
+<text x="800" y="505" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="middle" fill="#15263b">−T</text>
+<text x="1100" y="505" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="middle" fill="#15263b">+T</text>
+<text x="950" y="575" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="middle" fill="#15263b">translated readout window</text>
+<line x1="60" y1="662" x2="1140" y2="662" stroke="#e6ecef" stroke-width="2"/>
+<text x="600" y="712" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="middle" fill="#15263b">Normalized odd residue → +1 after isolating the massive pole</text>
+<text x="600" y="757" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="middle" fill="#15263b">Preparation error ≤ Cb TV(u) / cosh(γT)</text>
+</svg>

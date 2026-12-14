@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc"><title id="title">A cold pulse can select vacuum conversion</title><desc id="desc">A scalar-field theorem and a specified Hawking-source example</desc>
+<rect width="1200" height="800" fill="#f4f6f7"/>
+<text x="60" y="68" font-family="DejaVu Sans,Arial,sans-serif" font-size="36" fill="#15263b" text-anchor="start" font-weight="600" opacity="1">A cold pulse can select vacuum conversion</text>
+<text x="60" y="113" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#7f95a5" text-anchor="start" font-weight="400" opacity="1">A scalar-field theorem and a specified Hawking-source example</text>
+<rect x="60" y="164" width="500" height="460" rx="16" fill="#ffffff" stroke="none" stroke-width="2" opacity="1"/>
+<text x="310.0" y="212" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="middle" font-weight="600" opacity="1">Cold Hawking source</text>
+<rect x="590" y="164" width="550" height="460" rx="16" fill="#ffffff" stroke="none" stroke-width="2" opacity="1"/>
+<text x="865.0" y="212" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="middle" font-weight="600" opacity="1">After the source is released</text>
+<circle cx="310" cy="367" r="110" fill="#edf3f2" stroke="#719f99" stroke-width="2"/>
+<line x1="365.0" y1="367.0" x2="450.0" y2="367.0" stroke="#c77c55" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<path d="M438.5914266954251 373.2325320018546 L450.0 367.0 L438.5914266954251 360.7674679981454" stroke="#c77c55" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<circle cx="395.0" cy="367.0" r="5" fill="#c77c55" stroke="#c77c55" stroke-width="1"/>
+<line x1="353.7846089201981" y1="400.2852523154822" x2="421.4517317968678" y2="451.72609680304555" stroke="#c77c55" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<path d="M408.59770778369926 449.7834010808888 L421.4517317968678 451.72609680304555 L416.1413950653738 439.86016557965877" stroke="#c77c55" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<circle cx="377.66712287666974" cy="418.44084448756337" r="5" fill="#c77c55" stroke="#c77c55" stroke-width="1"/>
+<line x1="324.7124355743523" y1="419.9957001979456" x2="347.44983600744223" y2="501.898145958407" stroke="#c77c55" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<path d="M338.39264878592905 492.5725167767132 L347.44983600744223 501.898145958407 L350.40346323845233 489.2381267569904" stroke="#c77c55" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<circle cx="332.73740043308993" cy="448.90244576046143" r="5" fill="#c77c55" stroke="#c77c55" stroke-width="1"/>
+<line x1="289.64005427567923" y1="418.0927843252128" x2="258.17468361081984" y2="497.0543601005417" stroke="#c77c55" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<path d="M256.60814760904407 484.14909121705307 L258.17468361081984 497.0543601005417 L268.18768991343484 488.76341897279315" stroke="#c77c55" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<circle cx="278.5346293351406" cy="445.9615757753289" r="5" fill="#c77c55" stroke="#c77c55" stroke-width="1"/>
+<line x1="262.8711185647079" y1="395.35257545018055" x2="190.03557452834738" y2="439.170192055005" stroke="#c77c55" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<path d="M196.59857388814552 427.94847028856964 L190.03557452834738 439.170192055005 L203.02433148190002 438.62964344337223" stroke="#c77c55" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<circle cx="237.16445596363948" cy="410.8176166048245" r="5" fill="#c77c55" stroke="#c77c55" stroke-width="1"/>
+<line x1="255.32286781556996" y1="361.049267600844" x2="170.8218453487235" y2="351.8526811657848" stroke="#c77c55" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<path d="M182.83777627094554 346.8910882691045 L170.8218453487235 351.8526811657848 L181.48911699413782 359.2829783094353" stroke="#c77c55" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<circle cx="225.49897753315355" cy="357.8034135649408" r="5" fill="#c77c55" stroke="#c77c55" stroke-width="1"/>
+<line x1="270.0737232689923" y1="329.17286124488146" x2="208.36947741198037" y2="270.71273771424364" stroke="#c77c55" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<path d="M220.93785391551336 274.03477204059243 L208.36947741198037 270.71273771424364 L212.3648047216998 283.08356467480735" stroke="#c77c55" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<circle cx="248.29575414298807" cy="308.53987646936224" r="5" fill="#c77c55" stroke="#c77c55" stroke-width="1"/>
+<line x1="301.10780810054723" y1="312.723587782322" x2="287.3653297104839" y2="228.8418598095469" stroke="#c77c55" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<path d="M295.3603606053163 239.09268811708742 L287.3653297104839 228.8418598095469 L283.0592887474061 241.10799250181367" stroke="#c77c55" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<circle cx="296.25752160993665" cy="283.11827202722486" r="5" fill="#c77c55" stroke="#c77c55" stroke-width="1"/>
+<line x1="335.7684169215207" y1="318.4099939353916" x2="375.59233398205276" y2="243.31634819917855" stroke="#c77c55" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<path d="M375.75338660707035 256.31535054751185 L375.59233398205276 243.31634819917855 L364.7410677791437 250.47526025294783" stroke="#c77c55" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<circle cx="349.82391706053204" cy="291.90635426378697" r="5" fill="#c77c55" stroke="#c77c55" stroke-width="1"/>
+<line x1="359.9198303504127" y1="343.91297901880773" x2="437.06865907377784" y2="308.2330375024196" stroke="#c77c55" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<path d="M429.330050949926 318.6787995284976 L437.06865907377784 308.2330375024196 L424.09766560109796 307.3650926126394" stroke="#c77c55" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<circle cx="387.1488287233651" cy="331.32005848361194" r="5" fill="#c77c55" stroke="#c77c55" stroke-width="1"/>
+<circle cx="310" cy="367" r="38" fill="#15263b" stroke="#15263b" stroke-width="1"/>
+<circle cx="310" cy="367" r="24" fill="#0b1522" stroke="#0b1522" stroke-width="1"/>
+<text x="310" y="548" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">T_H &lt; M / 13.83</text>
+<text x="310" y="582" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">Heavy-particle share of lost mass</text>
+<text x="310" y="616" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">≈ 1.41 × 10⁻⁴</text>
+<circle cx="865" cy="390" r="145" fill="#e3eeeb" stroke="#c77c55" stroke-width="7"/>
+<line x1="1020.0" y1="390.0" x2="1039.0" y2="390.0" stroke="#c77c55" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<path d="M1027.591426695425 396.2325320018546 L1039.0 390.0 L1027.591426695425 383.7674679981454" stroke="#c77c55" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<line x1="990.2442637883835" y1="481.3174374810518" x2="1005.5967864463144" y2="492.5111878819549" stroke="#c77c55" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<path d="M992.7064818280221 490.82594402789886 L1005.5967864463144 492.5111878819549 L1000.0502089432223 480.7538294200302" stroke="#c77c55" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<line x1="915.3434240880104" y1="536.5965199146785" x2="921.5145534923471" y2="554.5664159042198" stroke="#c77c55" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<path d="M911.9144622288625 545.8006730530539 L921.5145534923471 554.5664159042198 L923.7037203156851 541.7520665793576" stroke="#c77c55" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<line x1="814.890117136157" y1="536.6765135915492" x2="808.7476153657504" y2="554.6562152576101" stroke="#c77c55" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<path d="M806.5380425080473 541.8453687677602 L808.7476153657504 554.6562152576101 L818.3337336677866 545.8751939104452" stroke="#c77c55" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<line x1="738.992434249517" y1="480.2612506762327" x2="723.5463455446192" y2="491.32553301719025" stroke="#c77c55" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<path d="M729.191574044157 479.6152215273961 L723.5463455446192 491.32553301719025 L736.4503628617963 489.748720701792" stroke="#c77c55" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<line x1="710.0001965822314" y1="390.24686120205547" x2="691.0002206794081" y2="390.2771216074687" stroke="#c77c55" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<path d="M702.3988532545338 384.02642761261626 L691.0002206794081 390.2771216074687 L702.4187057750735 396.49147580722814" stroke="#c77c55" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<line x1="739.6104580723368" y1="298.8821489763352" x2="724.2401271263651" y2="287.712864012144" stroke="#c77c55" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<path d="M737.1330994047781 289.37757594760694 L724.2401271263651 287.712864012144 L729.8054229861302 299.461373789698" stroke="#c77c55" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<line x1="817.363405153345" y1="242.501678547125" x2="811.524080623755" y2="224.42123914322423" stroke="#c77c55" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<path d="M820.9612005783569 233.3621992126159 L811.524080623755 224.42123914322423 L809.0994198212616 237.19312310734054" stroke="#c77c55" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<line x1="913.4061838508269" y1="242.75244869608207" x2="919.3398450970574" y2="224.70274885882762" stroke="#c77c55" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<path d="M921.6977778637639 237.48712029694266 L919.3398450970574 224.70274885882762 L909.8561639838103 233.5943062332273" stroke="#c77c55" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<line x1="989.952754816031" y1="298.28408500219354" x2="1005.2695441160605" y2="287.04148897020434" stroke="#c77c55" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<path d="M999.7604454862279 298.8164553092975 L1005.2695441160605 287.04148897020434 L992.3846729016705 288.76778378528707" stroke="#c77c55" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<text x="865" y="351" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">True vacuum</text>
+<text x="865" y="394" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">fills the causal ball</text>
+<text x="865" y="437" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">U ≈ −ε</text>
+<text x="865" y="600" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#c77c55" text-anchor="middle" font-weight="400" opacity="1">Outgoing derivative energy</text>
+<rect x="60" y="660" width="1080" height="102" rx="18" fill="#ffffff" stroke="none" stroke-width="2" opacity="1"/>
+<text x="600" y="704" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">Negative finite-time witness ⇒ full-volume conversion</text>
+<text x="600" y="743" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">Negative potential energy and outgoing energy scale as t³</text>
+</svg>

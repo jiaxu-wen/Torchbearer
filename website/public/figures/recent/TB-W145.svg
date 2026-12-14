@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc"><title id="title">A Bell pentagon beyond the graph entropy cone</title><desc id="desc">Five physical sites share a common Bell-state label</desc>
+<rect width="1200" height="800" fill="#f4f6f7"/>
+<text x="60" y="68" font-family="DejaVu Sans,Arial,sans-serif" font-size="36" fill="#15263b" text-anchor="start" font-weight="600" opacity="1">A Bell pentagon beyond the graph entropy cone</text>
+<text x="60" y="113" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#7f95a5" text-anchor="start" font-weight="400" opacity="1">Five physical sites share a common Bell-state label</text>
+<rect x="60" y="164" width="650" height="460" rx="16" fill="#ffffff" stroke="none" stroke-width="2" opacity="1"/>
+<rect x="740" y="164" width="400" height="460" rx="16" fill="#ffffff" stroke="none" stroke-width="2" opacity="1"/>
+<line x1="380.0" y1="227.0" x2="546.4348903516518" y2="347.9220259843842" stroke="#719f99" stroke-width="7" stroke-linecap="round" opacity="1"/>
+<line x1="546.4348903516518" y1="347.9220259843842" x2="482.8624191511828" y2="543.5779740156158" stroke="#719f99" stroke-width="7" stroke-linecap="round" opacity="1"/>
+<line x1="482.8624191511828" y1="543.5779740156158" x2="277.1375808488172" y2="543.5779740156158" stroke="#719f99" stroke-width="7" stroke-linecap="round" opacity="1"/>
+<line x1="277.1375808488172" y1="543.5779740156158" x2="213.5651096483481" y2="347.9220259843842" stroke="#719f99" stroke-width="7" stroke-linecap="round" opacity="1"/>
+<line x1="213.5651096483481" y1="347.9220259843842" x2="380.0" y2="227.0" stroke="#719f99" stroke-width="7" stroke-linecap="round" opacity="1"/>
+<ellipse cx="380.0" cy="227.0" rx="35" ry="25" fill="#ffffff" stroke="#15263b" stroke-width="3"/>
+<circle cx="367.0" cy="227.0" r="7" fill="#719f99" stroke="#719f99" stroke-width="1"/>
+<circle cx="393.0" cy="227.0" r="7" fill="#719f99" stroke="#719f99" stroke-width="1"/>
+<text x="380.0" y="187.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">A</text>
+<ellipse cx="546.4348903516518" cy="347.9220259843842" rx="35" ry="25" fill="#ffffff" stroke="#15263b" stroke-width="3"/>
+<circle cx="533.4348903516518" cy="347.9220259843842" r="7" fill="#719f99" stroke="#719f99" stroke-width="1"/>
+<circle cx="559.4348903516518" cy="347.9220259843842" r="7" fill="#719f99" stroke="#719f99" stroke-width="1"/>
+<text x="593.9877161664095" y="342.4711762656368" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">B</text>
+<ellipse cx="482.8624191511828" cy="543.5779740156158" rx="35" ry="25" fill="#ffffff" stroke="#15263b" stroke-width="3"/>
+<circle cx="469.8624191511828" cy="543.5779740156158" r="7" fill="#719f99" stroke="#719f99" stroke-width="1"/>
+<circle cx="495.8624191511828" cy="543.5779740156158" r="7" fill="#719f99" stroke="#719f99" stroke-width="1"/>
+<text x="512.2516817658064" y="594.0288237343632" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">C</text>
+<ellipse cx="277.1375808488172" cy="543.5779740156158" rx="35" ry="25" fill="#ffffff" stroke="#15263b" stroke-width="3"/>
+<circle cx="264.1375808488172" cy="543.5779740156158" r="7" fill="#719f99" stroke="#719f99" stroke-width="1"/>
+<circle cx="290.1375808488172" cy="543.5779740156158" r="7" fill="#719f99" stroke="#719f99" stroke-width="1"/>
+<text x="247.74831823419356" y="594.0288237343632" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">D</text>
+<ellipse cx="213.5651096483481" cy="347.9220259843842" rx="35" ry="25" fill="#ffffff" stroke="#15263b" stroke-width="3"/>
+<circle cx="200.5651096483481" cy="347.9220259843842" r="7" fill="#719f99" stroke="#719f99" stroke-width="1"/>
+<circle cx="226.5651096483481" cy="347.9220259843842" r="7" fill="#719f99" stroke="#719f99" stroke-width="1"/>
+<text x="166.01228383359043" y="342.47117626563687" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">E</text>
+<text x="380" y="417" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#719f99" text-anchor="middle" font-weight="400" opacity="1">Bell factors</text>
+<rect x="790" y="212" width="300" height="112" rx="15" fill="#ffffff" stroke="#c77c55" stroke-width="3" opacity="1"/>
+<text x="940" y="256" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">Shared register F</text>
+<text x="940" y="298" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#c77c55" text-anchor="middle" font-weight="400" opacity="1">label (p, q)</text>
+<path d="M790 265 L698 265 L698 195 L100 195 L100 585 L640 585" stroke="#c77c55" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 8" opacity="1"/>
+<text x="940" y="415" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">Every grouped</text>
+<text x="940" y="453" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">four-block test:</text>
+<text x="940" y="512" font-family="DejaVu Sans,Arial,sans-serif" font-size="42" fill="#719f99" text-anchor="middle" font-weight="400" opacity="1">I₃ ≤ 0</text>
+<rect x="60" y="660" width="1080" height="102" rx="18" fill="#ffffff" stroke="none" stroke-width="2" opacity="1"/>
+<text x="600" y="704" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">Five-cycle entropy combination: C₅ = −2 log₂ d</text>
+<text x="600" y="743" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">Two Bell factors meet at each physical site.</text>
+</svg>

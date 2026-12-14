@@ -59,65 +59,6 @@
     "symbols": "For the same self-consistent pairing state, a projected band has a zero-energy contour while the two-orbital spectrum is gapped. Coupling to the remote band moves the pairing zeros but preserves their total phase winding ν."
   },
   {
-    "id": "TB-W021",
-    "slug": "valley-hall-and-chern-transfer",
-    "title": "Fermi-surface control of valley Hall reversal across a bias-driven Chern transfer in a multiorbital moiré band",
-    "summary": "A layer bias transfers one Chern unit between moiré bands. The sign of the Hall response at partial filling depends on how much redistributed Berry curvature lies inside the occupied region.",
-    "context": [
-      "Carriers in time-reversed valleys can deflect in opposite transverse directions under the same electric field. This valley Hall effect gives a way to detect valley-dependent band geometry even when the net charge Hall current cancels [1]. In a partially filled band the intrinsic Hall response depends on which momenta are occupied, a dependence closely tied to the Fermi surface [2].",
-      "In a multiorbital moiré model the layer bias moves Berry curvature between two bands near a band touching. Integrating the curvature over a complete band records the transfer of one Chern unit. A transport measurement at partial filling samples only part of that redistribution. We track the occupied states as bias and hole filling vary and ask when the transferred flux is sufficient to reverse the valley Hall response."
-    ],
-    "question": "If two bands exchange a Chern unit, which fillings exhibit a sign change in the valley Hall response?",
-    "result": "The occupied share of the transferred Berry flux must outweigh the smooth background from the rest of the Fermi sea. A lattice comparison gives examples with the same Chern transfer and opposite answers about sign reversal. In the continuum model, changing the filling takes the occupied states from a connected sea to separate pockets.",
-    "figureCaption": "Shading identifies occupied momenta. Berry curvature concentrated near a band touching contributes in proportion to the part enclosed by the Fermi sea.",
-    "publicDetails": [],
-    "conditions": [
-      "Multiorbital, unrelaxed low-angle moiré continuum model, with a lattice family as a comparison. The filling and valley populations enter the transport prediction."
-    ],
-    "figureAlt": "Shading identifies occupied momenta. Berry curvature concentrated near a band touching contributes in proportion to the part enclosed by the Fermi sea.",
-    "zh": {
-      "title": "多轨道莫尔能带中偏压驱动的陈数转移与费米面对谷霍尔响应反号的调控",
-      "summary": "层间偏压使两条莫尔能带交换一个单位的陈数。在部分填充时，谷霍尔响应是否反号，取决于转移的贝里曲率有多少落在占据区内。",
-      "context": [
-        "同一电场可使时间反演相关的两个谷中的载流子向相反方向偏转。即使横向电荷流恰好抵消，谷霍尔效应仍能反映两个谷的能带几何[1]。在部分填充的能带中，本征霍尔响应取决于哪些动量态被占据，因而与费米面的形状密切相关[2]。",
-        "在多轨道莫尔模型中，层间偏压会使贝里曲率在能带相接处重新分布。对整条能带积分可以看出两带交换了一个单位的陈数，部分填充下的输运却只采样其中一部分。我们随偏压和空穴填充率跟踪占据区域，考察被占据的那部分贝里通量何时足以使谷霍尔响应反号。"
-      ],
-      "question": "两条能带交换一个单位的陈数后，哪些填充下的谷霍尔响应会改变符号？",
-      "result": "占据区截获的贝里通量必须足以抵消费米海其余部分的平滑背景。稿件在一个晶格模型族中给出两种情形：陈数交换完全相同，霍尔响应却可以反号，也可以保持原来的符号。在莫尔连续模型中，调节填充可使连通的费米海分裂为不同的口袋。",
-      "figureCaption": "阴影表示动量空间的占据区。接触点附近集中的贝里曲率对输运的贡献取决于费米海覆盖的范围。",
-      "publicDetails": [],
-      "conditions": [
-        "计算使用未计入晶格弛豫的小转角多轨道莫尔连续模型，并与一族晶格模型对照。输运结果依赖载流子填充和两个谷的占据数。"
-      ],
-      "figureAlt": "阴影表示动量空间的占据区。接触点附近集中的贝里曲率对输运的贡献取决于费米海覆盖的范围。",
-      "methodsText": "用多轨道连续模型跟踪偏压和填充改变时的贝里曲率与占据区，并借助晶格模型区分陈数转移和费米海形状对输运的影响。",
-      "interpretation": [
-        "当占据区域内重新分布的贝里通量压过其余占据态贡献的平滑背景时，谷霍尔响应才会反号。在晶格模型中，同样的陈数转移可以给出反号和不反号两种结果。连续模型说明，填充率影响反号的一个原因，是连通的占据区域会分裂成若干口袋，各口袋对曲率集中区域的覆盖随之改变。在所考察的参数下，最上面一条带的贡献已经反号，计入完全占据的第二条带后，两带之和仍可保持原来的符号。",
-        "若要在电输运中读出反号，还要知道两个谷的载流子数。两谷等占据时，电荷霍尔响应相消；在计算考察的热展宽和谱展宽下，谷霍尔响应仍保留反号。总空穴填充为 1.5 时，只有当谷极化接近该填充允许的最大值，电荷霍尔响应才反号。因此，偏压、填充率和谷极化各自控制着输运信号的不同环节。"
-      ],
-      "symbols": "s± 是固定填充下陈数转移一个单位前后的单谷霍尔响应。在空穴填充 0.75、偏压由 0 变为 2 meV 的计算中，转角 1.89° 和 2.00° 时顶带贡献均反号；计入已填满的第二带后，两端的小计仍为负。"
-    },
-    "verification": "unverified",
-    "highlightFigure": "figures/work-021.svg",
-    "methodsText": "A multiorbital continuum calculation tracks Berry curvature and the occupied momenta as bias and filling vary. A lattice comparison separates effects of Chern transfer from those of the occupied Fermi sea.",
-    "interpretation": [
-      "The sign reverses when the occupied part of the redistributed Berry flux exceeds the smooth Hall background. In a lattice comparison, the same full-band Chern transfer can give either outcome. The continuum calculation reveals why filling matters. As the occupied region breaks into separate pockets, those pockets sample the concentrated curvature differently. In the cases examined, the contribution of the upper band can even reverse while the subtotal that includes the filled second band retains its sign.",
-      "The measurable electrical signal also depends on the valley populations. With equal time-reversed populations the charge Hall contributions cancel while the valley Hall signal survives and reverses under the thermal and spectral broadenings tested. At a total hole filling of 1.5 the electrical sign reversal occurs only close to the largest allowed valley polarization. Bias, filling and valley imbalance thus enter a transport interpretation in distinct ways."
-    ],
-    "references": [
-      {
-        "title": "Valley-Contrasting Physics in Graphene: Magnetic Moment and Topological Transport",
-        "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.99.236809"
-      },
-      {
-        "title": "Berry Curvature on the Fermi Surface: Anomalous Hall Effect as a Topological Fermi-Liquid Property",
-        "url": "https://doi.org/10.1103/PhysRevLett.93.206602"
-      }
-    ],
-    "equation": "s_+s_-<0\\quad\\Longleftrightarrow\\quad|\\delta s|>|\\bar s|,\\qquad s_\\pm=\\bar s\\pm\\delta s",
-    "symbols": "s± are the single-valley Hall responses on the two sides of a one-unit Chern transfer at fixed filling. In the sampled continuum model with hole filling 0.75 and bias swept from 0 to 2 meV, the top-band contribution flips at both 1.89° and 2.00° twist; adding the filled second band leaves a negative subtotal at both endpoints."
-  },
-  {
     "id": "TB-W022",
     "slug": "endpoint-width-for-quantum-transmission",
     "title": "Endpoint width for quantum transmission in passive one-way lattices",
@@ -177,65 +118,6 @@
     "symbols": "w★ is the port width needed to collect a spreading excitation after L cells. The three powers correspond to a generic scalar chain, a tuned scalar chain with both quadratic loss and quadratic phase removed, and a two-orbital example with aligned ports."
   },
   {
-    "id": "TB-W023",
-    "slug": "kagome-plateau-mirror-order",
-    "title": "Competition between mirror-odd composite order and primary magnetic order on a kagome magnetization plateau",
-    "summary": "A mirror-odd composite mode is singled out by the quadratic response. A competing 27-site magnetic crystal intervenes in the nonlinear calculation at the benchmark parameters.",
-    "context": [
-      "A magnetization plateau fixes the net moment over a range of fields, yet spins may still order in several different patterns. Kagome antiferromagnets provide examples in which fluctuations select a state with broken lattice symmetry on a plateau [1]. More generally, a combination of fluctuating magnetic order parameters can acquire long-range order before the individual magnetic modes condense [2]. In that case a crystal symmetry is lost before the full spin pattern appears.",
-      "On the spin-one-half kagome plateau studied here, six low-energy ordering modes allow a spatially uniform composite that changes sign under reflection. Its susceptibility tests the tendency to break mirror symmetry. To decide whether there is an interval of mirror order, we also compare the nonlinear free energy of a competing crystal in which the primary magnetic modes themselves order."
-    ],
-    "question": "Can mirror symmetry break first in the six-mode ordering problem on a spin-one-half kagome plateau?",
-    "result": "The composite response selects one uniform mirror-odd mode. The low band filters out a scalar cubic coupling present in the full problem. Including the companion band and comparing nonlinear free energies yields a locally stable 27-site primary crystal which retains a mirror and preempts the composite instability at the benchmark.",
-    "figureCaption": "Corner-sharing triangles form the kagome lattice. The two symmetry channels describe different possible orders on this same lattice.",
-    "publicDetails": [],
-    "conditions": [
-      "Spin-one-half six-mode kagome model with an exchange-striction channel and the specified nonlinear completion. The ordering sequence is a benchmark result for this model."
-    ],
-    "figureAlt": "Corner-sharing triangles form the kagome lattice. The two symmetry channels describe different possible orders on this same lattice.",
-    "zh": {
-      "title": "笼目晶格磁化平台上镜面奇复合序与主磁序的竞争",
-      "summary": "二阶响应选出一个镜面反射下变号的复合模式。计入非线性项后，在所考察的参数处，一个含 27 个格点的磁性超结构更早出现。",
-      "context": [
-        "磁化平台意味着磁场在一段范围内变化时总磁矩保持不变，而平台内部的自旋仍可能采取不同的排列。笼目反铁磁体已有涨落在平台上选出低晶格对称性状态的例子[1]。在一些磁性体系中，若干磁序参量的组合还可能先于各个磁模式取得长程序，使晶体对称性在完整自旋图案出现以前就发生破缺[2]。",
-        "在这里考察的自旋二分之一笼目晶格平台上，六个低能排序模式可以组成一个空间均匀、在镜面反射下变号的复合序参量。它的响应表征了镜面对称性自发破缺的趋势。要判断这种序能否单独占据一段相区，我们还计算主磁模式凝聚所形成的竞争磁晶体的非线性自由能。"
-      ],
-      "question": "在自旋二分之一笼目晶格的磁化平台的六个磁序模式中，镜面对称性会先于主磁序破缺吗？",
-      "result": "复合响应选出唯一的均匀镜面奇模式。把问题限制在最低模式带中，会滤掉完整问题允许的标量三次耦合。计入与之相邻的模式带并比较非线性自由能后，计算得到一个保留一条镜面对称线的 27 格点磁性超结构。在基准参数处，它先于复合模式失稳出现。",
-      "figureCaption": "笼目晶格由共顶点三角形构成。图示的两种有序途径作用于同一个磁性晶格。",
-      "publicDetails": [],
-      "conditions": [
-        "结论针对含交换致伸缩耦合的自旋二分之一六模式模型，以及稿件采用的非线性自由能。相变次序对应文中给定的一组参数。"
-      ],
-      "figureAlt": "笼目晶格由共顶点三角形构成。图示的两种有序途径作用于同一个磁性晶格。",
-      "methodsText": "先按对称性分解复合序参量的二阶易感性，再保留相邻模式带，对非线性自由能作极小化。",
-      "interpretation": [
-        "最强的复合响应选出了一个均匀的镜面奇模式。若只保留最低的模式带，完整模式空间中的一项标量三次耦合会在投影后消失，此时复合序看似可能率先出现。计入相邻模式带后，主磁模式的组合更容易满足每个格点的自旋大小约束。在基准参数下，一个局域稳定、仍保留一个镜面的 27 格点磁晶体先形成，抢在复合模式失稳之前。",
-        "这一竞争说明，仅凭最大的响应率无法排定相变次序。即使提高标量三次耦合的能量代价，其他各向异性项仍能稳定自由能较低的主磁序。因此，判断镜面序是否能单独成相，既要考虑哪些模式可参与磁结构，也要比较这些候选结构的非线性能量。这里得到的先后关系对应所考察的平台模型和基准参数。"
-      ],
-      "symbols": "M 表示镜反射。最强的均匀复合响应具有镜奇宇称；在所研究的自旋 ½ 基准模型中，保留一面镜对称的 27 格点原生磁晶体先获得更低的非线性自由能。"
-    },
-    "verification": "unverified",
-    "highlightFigure": "figures/work-023.svg",
-    "methodsText": "The calculation resolves the quadratic composite susceptibility into symmetry channels, then minimizes the nonlinear free energy while retaining the neighboring mode band.",
-    "interpretation": [
-      "The strongest composite response singles out a uniform mirror-odd combination. Projecting onto the lowest mode band removes a scalar cubic coupling present in the larger mode space, which makes a composite instability plausible in that projection. Retaining the neighboring band gives the primary magnetic pattern enough freedom to satisfy the local spin bound. At the benchmark parameters a locally stable 27-site magnetic crystal retains a mirror symmetry and preempts the composite instability.",
-      "This competition explains why the leading susceptibility alone cannot settle the phase sequence. Even when the scalar cubic couplings are penalized, other anisotropic terms still favor a primary minimum in the free-energy comparison. The order of the two instabilities is thus sensitive both to the available mode space and to nonlinear energetics. The conclusion concerns the specified plateau model and parameters."
-    ],
-    "references": [
-      {
-        "title": "Magnetization Plateaus and Sublattice Ordering in Easy-Axis Kagome Lattice Antiferromagnets",
-        "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.100.097202"
-      },
-      {
-        "title": "Preemptive nematic order, pseudogap, and orbital order in the iron pnictides",
-        "url": "https://doi.org/10.1103/PhysRevB.85.024534"
-      }
-    ],
-    "equation": "\\mathbf q_{\\rm comp}=0,\\qquad M\\Phi_{\\rm comp}=-\\Phi_{\\rm comp},\\qquad N_{\\rm cell}=27",
-    "symbols": "M is a mirror operation. The leading uniform composite mode is mirror-odd. In the spin-½ benchmark a 27-site primary crystal retains a mirror and has lower nonlinear free energy before the composite instability sets in."
-  },
-  {
     "id": "TB-W024",
     "slug": "magnetic-domains-route-anyons",
     "title": "Anyon transport along magnetic domain walls in a fractionalized altermagnet",
@@ -289,61 +171,6 @@
     ],
     "equation": "\\Delta S^z_{\\rm kink}=\\tfrac12\\pmod{1},\\qquad \\Delta\\gamma_{\\rm twist}\\longrightarrow\\pi\\pmod{2\\pi}",
     "symbols": "When translation doubles along the magnetic wall, a kink between its two dimerizations carries half-integer excess spin. A spin twist on a strip enclosing one wall gives a relative phase tending to π in the solvable fractionalized altermagnet."
-  },
-  {
-    "id": "TB-W025",
-    "slug": "six-spin-exchange-in-hubbard-plaquettes",
-    "title": "Six-spin exchange at finite repulsion in two coupled Hubbard plaquettes",
-    "summary": "At intermediate repulsion, exchange around a six-site perimeter accounts for most of the spectral error left by bond and square-plaquette interactions in a half-filled cluster.",
-    "context": [
-      "At half filling, electrons in a Mott insulator can exchange their spins by hopping virtually around closed paths. A four-spin exchange around one square can substantially change the predicted magnetic excitation spectrum and dynamical correlations [1]. At intermediate on-site repulsion the question is how much of the discrepancy with the underlying electron model comes from processes that span more than one square.",
-      "Two squares sharing an edge form the smallest open cluster on which exchange can act around a six-site perimeter. We use this geometry to compare the low-energy spectrum of the half-filled Hubbard model with spin Hamiltonians containing bonds, individual square plaquettes and a connected interaction on all six sites. Subtracting the contributions already present on smaller clusters lets us identify what the double plaquette adds."
-    ],
-    "question": "At what accuracy does the bond-plus-plaquette description reproduce the spin gap and low-lying spectrum on this cluster?",
-    "result": "At a repulsion seven times the hopping amplitude, the bond-plus-plaquette model underestimates the lowest Hubbard spin gap by 11.1%. Most of the missing connected operator has support on all six sites. Including one perimeter exchange term fixed independently of the energy levels reduces the error over the lowest twenty levels by about 93%.",
-    "figureCaption": "The inner link separates the two square plaquettes. The highlighted outer loop visits all six sites.",
-    "publicDetails": [],
-    "conditions": [
-      "Open two-by-three cluster at half filling. The quoted errors refer to the finite Hubbard cluster and the specified interaction ratio."
-    ],
-    "figureAlt": "The inner link separates the two square plaquettes. The highlighted outer loop visits all six sites.",
-    "zh": {
-      "title": "有限在位排斥下哈伯德双方格团簇中的六自旋交换",
-      "summary": "在中等排斥强度下，沿六格点外周的交换过程，可以解释半填充团簇中两体交换和单方格交换遗漏的大部分低能谱误差。",
-      "context": [
-        "在半填充莫特绝缘体中，电子可以沿闭合路径虚跃迁，从而交换自旋。即便只考虑绕一个方格的四自旋环交换，磁激发能谱和动力学关联也会显著改变[1]。当在位排斥处于中等强度时，需要进一步确定有效自旋模型与原电子模型之间的偏差中，有多少来自跨越多个方格的过程。",
-        "两个共边方格是包含六格点周界的最小开放团簇。我们在这个几何结构上，将半填充哈伯德模型的低能谱与不同的有效自旋模型比较，逐步纳入键交换、单方格相互作用及作用于六个格点的连通项。扣除较小团簇已有的贡献，便能单独考察第二个方格带来的新过程。"
-      ],
-      "question": "只保留键交换和单方格交换，能把这个团簇的自旋能隙与低能谱算准到什么程度？",
-      "result": "当在位排斥为跃迁振幅的七倍时，截断模型把最低自旋能隙低估了 11.1%。遗漏的连通算符的大部分权重同时作用于全部六个格点。加入一个沿外周的交换项，其强度由团簇约化独立确定，最低二十个能级的总体误差就下降约 93%。",
-      "figureCaption": "中间的键是两个方格的公共边。着色外周经过全部六个格点。",
-      "publicDetails": [],
-      "conditions": [
-        "开边界、半填充的两行三列哈伯德团簇。所引百分比对应这一有限团簇和给定相互作用强度。"
-      ],
-      "figureAlt": "中间的键是两个方格的公共边。着色外周经过全部六个格点。",
-      "methodsText": "对各个连通子团簇作严格对角化，分离同时涉及六个格点的过程，再以完整团簇的低能级和有限温度响应检验得到的有效交换项。",
-      "interpretation": [
-        "在位排斥为跃迁振幅的七倍时，只保留键和单方格相互作用会将最低自旋能隙低估 11.1%。缺失的连通相互作用主要分布在全部六个格点上。加入一项沿周界的环交换后，最低二十个能级的整体误差减少约 93%。该项的系数独立于用于检验的能级确定，因此这一改善同时考验了模型对多个激发态的预测。",
-        "若对探测算符和哈密顿量作一致的变换，这项修正也能改善有限温度下的响应谱线形。能级给出激发出现的位置，谱强还反映这些激发与探测算符的耦合；两者构成互补检验。对于这一有限团簇，结果定量说明了何时需要超出四格点交换的描述，也给出了用相位敏感响应识别六格点过程的思路。"
-      ],
-      "symbols": "开边界、半填充的 2 × 3 团簇中，键与方环交换模型低估最低自旋能隙 11.1%。独立确定六格点周边交换系数后，最低 20 个能级的误差整体减少约 93%。"
-    },
-    "verification": "unverified",
-    "highlightFigure": "figures/work-025.svg",
-    "methodsText": "Exact diagonalization of connected subclusters isolates the contributions of processes involving all six sites. The resulting effective exchange is tested against the low-energy levels and a finite-temperature response of the full cluster.",
-    "interpretation": [
-      "When the on-site repulsion is seven times the hopping amplitude, retaining bonds and single-plaquette terms underestimates the lowest spin gap by 11.1%. Most of the missing connected operator acts on all six sites. A single perimeter exchange, fixed independently of the excitation energies used to test it, removes about 93% of the error over the lowest twenty levels. The improvement therefore tests more than a fit to one gap.",
-      "The correction also improves a finite-temperature response line shape when the probe operator is transformed consistently with the Hamiltonian. Energies and spectral intensities provide complementary tests because intensities depend on how excitations couple to the probe as well as on where the levels lie. For this finite cluster the comparison identifies a concrete point at which four-site exchange ceases to be quantitatively sufficient and suggests a phase-sensitive probe for the missing process."
-    ],
-    "references": [
-      {
-        "title": "Exact diagonalization study of the Hubbard-parametrized four-spin ring exchange model on a square lattice",
-        "url": "https://journals.aps.org/prb/abstract/10.1103/PhysRevB.99.054432"
-      }
-    ],
-    "equation": "U/t=7,\\qquad\\frac{\\Delta_{\\rm bond+plaq}}{\\Delta_{\\rm Hubbard}}\\simeq0.889",
-    "symbols": "On the open, half-filled 2 × 3 cluster the bond-plus-plaquette model misses 11.1% of the lowest spin gap. A six-site perimeter exchange fixed independently of the levels removes about 93% of the error across the lowest 20 levels."
   },
   {
     "id": "TB-W026",
@@ -458,71 +285,6 @@
     ],
     "equation": "y_{4e}>0,\\qquad y_{6e}<0\\qquad(N_f=5\\;\\mathrm{extrapolation})",
     "symbols": "y is the scaling exponent of the specified lattice perturbation. The leading inverse-flavor expansion extrapolates to a relevant perturbation for charge 4e and an irrelevant one for charge 6e at five flavors. The separate rank-two ordered-state calculation finds an area-25 cell."
-  },
-  {
-    "id": "TB-W033",
-    "slug": "charged-loops-at-subsystem-criticality",
-    "title": "Parametric separation of charged-loop and collective scales at subsystem Ising criticality",
-    "summary": "A nonlocal loop can remain close to its critical behavior at a length scale where a collective energy response has already grown strong.",
-    "context": [
-      "Arrays of critical chains offer a way to build a two-dimensional system whose low-energy fluctuations remain strongly directional. A proposed realization with crossed Rydberg chains shows how a stack of critical Ising theories can emerge and how directional correlations can reveal it [1]. In models with symmetries acting along individual lines, an extended operator such as a charged loop is a natural way to diagnose this kind of critical behavior.",
-      "A loop and a bulk response sample the array differently. The loop probes correlations along its boundary, whereas a weak coupling at many intersections can build up a collective response in the energy channel. For a square loop in a gauged crossed-Ising model, we compare its size dependence with the length at which the calculated collective susceptibility becomes large."
-    ],
-    "question": "If the loop still has nearly its decoupled critical form, can one infer that the coupled chains remain critical?",
-    "result": "For a square loop in the decoupled gauged model, its free-energy cost grows as the perimeter times a logarithm of the side length. A weak local interaction at chain crossings changes the perimeter contribution at first order. At the collective scale indicated by the energy susceptibility, the calculated correction to the loop is still small relative to its critical value.",
-    "figureCaption": "The highlighted square passes through intersecting Ising chains. Interactions at crossings couple the chains whose collective response is compared with this loop.",
-    "publicDetails": [
-      {
-        "heading": "Which signal changes first?",
-        "text": "An explicit crossed-chain Hamiltonian fixes the lattice normalization. Within the static product-state and Gaussian independent-chain descriptions used to examine the collective response, a self-consistent mass cuts off the critical logarithm and stiffens the low-energy modes. The near-critical loop and the collective susceptibility therefore probe different scales."
-      }
-    ],
-    "conditions": [
-      "Weakly coupled intersecting Ising chains; the charged loop and collective ordering calculation have distinct approximation regimes."
-    ],
-    "figureAlt": "The highlighted square passes through intersecting Ising chains. Interactions at crossings couple the chains whose collective response is compared with this loop.",
-    "zh": {
-      "title": "子系统伊辛临界性下带荷回路与集体响应长度尺度的参数分离",
-      "summary": "在相交的临界伊辛链中，集体能量响应已经显著增强时，一个非局域带荷回路仍可能表现得非常接近临界状态。",
-      "context": [
-        "临界链的阵列可以构成一种二维体系，其中低能涨落仍具有很强的方向性。交叉里德伯链的理论方案表明，这类体系可出现多组临界伊辛自由度，并可用方向相关的关联函数来辨认[1]。对于沿不同格线分别具有对称性的模型，带荷回路等延展算符是考察这种临界行为的一种自然选择。",
-        "回路与体响应采样体系的方式不同。回路对边界上的关联敏感，而大量交叉点上的微弱耦合可能在能量通道中积累出显著的集体响应。我们在交叉伊辛链的规范理论中，计算方形回路随边长的变化，并与集体能量响应显著增强时的长度尺度比较。"
-      ],
-      "question": "引入链间耦合后，如果回路仍近似服从独立临界链的标度，能否据此判断整套系统依然临界？",
-      "result": "在各链解耦的规范模型中，正方形带荷回路的自由能代价随周长乘以边长的对数增长。位于交点的弱局域相互作用在一阶只修正周长项。到能量易感性所指示的集体响应尺度时，回路代价相对于临界值的修正仍然很小。",
-      "figureCaption": "高亮方框为穿过相交伊辛链的带荷回路。交点处的耦合可以激发涉及多条链的集体响应。",
-      "publicDetails": [
-        {
-          "heading": "哪种信号先发生变化？",
-          "text": "稿件以相交伊辛链的晶格哈密顿量确定归一化。在所用的静态乘积态和独立链高斯近似下，自洽产生的质量项会截断临界对数增长，并使低能集体模式变硬。带荷回路和集体易感性由此反映了不同的长度尺度。"
-        }
-      ],
-      "conditions": [
-        "研究对象为弱耦合的相交伊辛链。回路修正与集体有序的计算各有相应的近似条件。"
-      ],
-      "figureAlt": "高亮方框为穿过相交伊辛链的带荷回路。交点处的耦合可以激发涉及多条链的集体响应。",
-      "methodsText": "通过弱耦合展开求带荷回路的尺寸依赖，并用交叉伊辛链的能量易感性独立估算集体响应增强的尺度。",
-      "interpretation": [
-        "链间解耦时，方形带荷回路的自由能代价按周长乘以边长的对数增长。交叉点上的微弱局域相互作用在一阶首先修正周长项。当集体能量响应已变得很强时，算得的回路修正相对于解耦临界值仍很小。因此在弱耦合区，可以通过调节耦合强度使这两种观测量所反映的长度尺度明显分离。",
-        "在有限体系中，这种分离会影响临界行为的判断。回路在可达到的长度上可能始终表现出临界标度，体系的能量通道却已进入集体响应区。在所用的乘积态与高斯近似中，自洽产生的质量项截断临界对数，并提高低能激发的刚度。把能量响应与回路测量放在一起比较，可以辨认仅靠回路容易遗漏的交叉行为。"
-      ],
-      "symbols": "F□ 是边长 L 的带电方环的自由能代价，P 为周长，a 为晶格常数。在解耦伊辛临界点，周长律带有对数增强；交点上的弱相互作用在一阶修正周长项。"
-    },
-    "verification": "unverified",
-    "highlightFigure": "figures/work-033.svg",
-    "methodsText": "A weak-coupling expansion gives the size dependence of a charged loop. The energy susceptibility of the crossed Ising chains supplies a separate estimate of the scale at which their collective response becomes strong.",
-    "interpretation": [
-      "For decoupled chains the free-energy cost of a square charged loop grows as its perimeter times the logarithm of its side length. A weak local interaction at the crossings first corrects the perimeter contribution. At the length scale where the collective energy response becomes strong, the calculated correction to the loop remains small compared with its decoupled critical value. The two length scales thus separate parametrically at weak coupling.",
-      "This separation affects the interpretation of finite systems. A loop can follow its critical size dependence over all accessible lengths while the energy channel is already responding collectively. In the product-state and Gaussian treatments of the coupled chains, a self-consistent mass cuts off the critical logarithm and stiffens the low-energy modes. Comparing the loop with an energy-response measurement therefore reveals a crossover that the loop on its own can miss."
-    ],
-    "references": [
-      {
-        "title": "Fractonic criticality in Rydberg atom arrays",
-        "url": "https://doi.org/10.1103/PhysRevB.110.085144"
-      }
-    ],
-    "equation": "F_{\\square}(L)\\propto P\\log(L/a),\\qquad P=4L",
-    "symbols": "F□ is the free-energy cost of a square charged loop of side L, P its perimeter and a the lattice spacing. At decoupled Ising criticality the logarithm enhances the perimeter law; a weak crossing interaction changes the perimeter term at first order."
   },
   {
     "id": "TB-W034",

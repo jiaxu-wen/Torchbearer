@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc"><title id="title">Extended eigenstates across a clean ring</title><desc id="desc">48 specified particle-conserving non-Hermitian models</desc>
+<rect width="1200" height="800" fill="#f4f6f7"/>
+<text x="60" y="68" font-family="DejaVu Sans,Arial,sans-serif" font-size="36" fill="#15263b" text-anchor="start" font-weight="600" opacity="1">Extended eigenstates across a clean ring</text>
+<text x="60" y="113" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#7f95a5" text-anchor="start" font-weight="400" opacity="1">48 specified particle-conserving non-Hermitian models</text>
+<rect x="60" y="164" width="510" height="460" rx="16" fill="#ffffff" stroke="none" stroke-width="2" opacity="1"/>
+<rect x="600" y="164" width="540" height="216" rx="16" fill="#ffffff" stroke="none" stroke-width="2" opacity="1"/>
+<rect x="600" y="405" width="540" height="219" rx="16" fill="#ffffff" stroke="none" stroke-width="2" opacity="1"/>
+<ellipse cx="315" cy="390" rx="205" ry="139" fill="none" stroke="#dce4e8" stroke-width="8"/>
+<circle cx="520.0" cy="390.0" r="12" fill="#7f95a5" stroke="#ffffff" stroke-width="2"/>
+<circle cx="513.014794389259" cy="425.9758472692504" r="12" fill="#7f95a5" stroke="#ffffff" stroke-width="2"/>
+<circle cx="492.5352077758099" cy="459.5" r="12" fill="#7f95a5" stroke="#ffffff" stroke-width="2"/>
+<circle cx="459.9568901432423" cy="488.2878425849301" r="12" fill="#7f95a5" stroke="#ffffff" stroke-width="2"/>
+<circle cx="417.5" cy="510.37753112603696" r="12" fill="#7f95a5" stroke="#ffffff" stroke-width="2"/>
+<circle cx="368.05790424601673" cy="524.2636898541805" r="12" fill="#7f95a5" stroke="#ffffff" stroke-width="2"/>
+<circle cx="315.0" cy="529.0" r="12" fill="#7f95a5" stroke="#ffffff" stroke-width="2"/>
+<circle cx="261.94209575398327" cy="524.2636898541805" r="12" fill="#719f99" stroke="#ffffff" stroke-width="2"/>
+<circle cx="212.50000000000006" cy="510.37753112603696" r="12" fill="#719f99" stroke="#ffffff" stroke-width="2"/>
+<circle cx="170.04310985675778" cy="488.2878425849301" r="12" fill="#719f99" stroke="#ffffff" stroke-width="2"/>
+<circle cx="137.46479222419006" cy="459.5" r="12" fill="#719f99" stroke="#ffffff" stroke-width="2"/>
+<circle cx="116.98520561074102" cy="425.97584726925044" r="12" fill="#719f99" stroke="#ffffff" stroke-width="2"/>
+<circle cx="110.0" cy="390.0" r="12" fill="#719f99" stroke="#ffffff" stroke-width="2"/>
+<circle cx="116.98520561074099" cy="354.0241527307496" r="12" fill="#719f99" stroke="#ffffff" stroke-width="2"/>
+<circle cx="137.46479222419003" cy="320.50000000000006" r="12" fill="#719f99" stroke="#ffffff" stroke-width="2"/>
+<circle cx="170.04310985675767" cy="291.71215741506995" r="12" fill="#719f99" stroke="#ffffff" stroke-width="2"/>
+<circle cx="212.49999999999991" cy="269.62246887396304" r="12" fill="#719f99" stroke="#ffffff" stroke-width="2"/>
+<circle cx="261.94209575398327" cy="255.73631014581952" r="12" fill="#719f99" stroke="#ffffff" stroke-width="2"/>
+<circle cx="314.99999999999994" cy="251.0" r="12" fill="#719f99" stroke="#ffffff" stroke-width="2"/>
+<circle cx="368.0579042460167" cy="255.7363101458195" r="12" fill="#7f95a5" stroke="#ffffff" stroke-width="2"/>
+<circle cx="417.5" cy="269.62246887396304" r="12" fill="#7f95a5" stroke="#ffffff" stroke-width="2"/>
+<circle cx="459.9568901432422" cy="291.7121574150699" r="12" fill="#7f95a5" stroke="#ffffff" stroke-width="2"/>
+<circle cx="492.5352077758099" cy="320.49999999999994" r="12" fill="#7f95a5" stroke="#ffffff" stroke-width="2"/>
+<circle cx="513.0147943892589" cy="354.0241527307495" r="12" fill="#7f95a5" stroke="#ffffff" stroke-width="2"/>
+<line x1="315" y1="210" x2="315" y2="565" stroke="#c77c55" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 8" opacity="1"/>
+<text x="175" y="223" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">A</text>
+<text x="450" y="223" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">B</text>
+<path d="M145 345 Q315 210 485 345" stroke="#c77c55" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+<path d="M145 390 Q315 255 485 390" stroke="#c77c55" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+<path d="M145 435 Q315 300 485 435" stroke="#c77c55" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+<text x="315" y="576" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">Extended occupied orbitals</text>
+<text x="635" y="214" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="start" font-weight="600" opacity="1">40 dilute-state constructions</text>
+<text x="870" y="289" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">S ≥ log L / (6π²) − O(1)</text>
+<text x="635" y="344" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#7f95a5" text-anchor="start" font-weight="400" opacity="1">Growing entropy across the cut</text>
+<text x="635" y="456" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="start" font-weight="600" opacity="1">8 half-filled Dicke eigenstates</text>
+<text x="870" y="532" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">S ≥ ½ log L − O(1)</text>
+<text x="635" y="589" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#7f95a5" text-anchor="start" font-weight="400" opacity="1">Ordinary right-state entropy</text>
+<rect x="60" y="660" width="1080" height="102" rx="18" fill="#ffffff" stroke="none" stroke-width="2" opacity="1"/>
+<text x="600" y="704" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">Each specified model has an unbounded-entropy sequence.</text>
+<text x="600" y="743" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">The two colors mark the spatial bipartition.</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800"><defs><marker id="ar" markerWidth="11" markerHeight="11" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 Z" fill="#15263b"/></marker></defs><rect width="1200" height="800" fill="#f7f9fa"/>
+<text x="58" y="65" font-family="DejaVu Sans,Arial,sans-serif" font-size="37" font-weight="600" text-anchor="start" fill="#15263b">One ordered passage converts macroscopic counts</text>
+<text x="60" y="108" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="start" fill="#7f95a5">A pulse bin can reverse before the whole pulse does</text>
+<line x1="60" y1="132" x2="1140" y2="132" stroke="#e6ecef" stroke-width="2"/>
+<circle cx="140" cy="235" r="17" fill="#719f99" stroke="none" stroke-width="3"/>
+<circle cx="735" cy="305" r="17" fill="#c77c55" stroke="none" stroke-width="3"/>
+<circle cx="193" cy="235" r="17" fill="#719f99" stroke="none" stroke-width="3"/>
+<circle cx="788" cy="305" r="17" fill="#c77c55" stroke="none" stroke-width="3"/>
+<circle cx="246" cy="235" r="17" fill="#719f99" stroke="none" stroke-width="3"/>
+<circle cx="841" cy="305" r="17" fill="#c77c55" stroke="none" stroke-width="3"/>
+<circle cx="299" cy="235" r="17" fill="#719f99" stroke="none" stroke-width="3"/>
+<circle cx="894" cy="305" r="17" fill="#c77c55" stroke="none" stroke-width="3"/>
+<circle cx="352" cy="235" r="17" fill="#719f99" stroke="none" stroke-width="3"/>
+<circle cx="947" cy="305" r="17" fill="#c77c55" stroke="none" stroke-width="3"/>
+<circle cx="405" cy="235" r="17" fill="#719f99" stroke="none" stroke-width="3"/>
+<circle cx="1000" cy="305" r="17" fill="#c77c55" stroke="none" stroke-width="3"/>
+<circle cx="458" cy="235" r="17" fill="#719f99" stroke="none" stroke-width="3"/>
+<circle cx="1053" cy="305" r="17" fill="#c77c55" stroke="none" stroke-width="3"/>
+<line x1="155" y1="280" x2="480" y2="280" stroke="#719f99" stroke-width="4"/>
+<polygon points="480,280 466.0,285.88 466.0,274.12" fill="#719f99"/>
+<line x1="1060" y1="350" x2="735" y2="350" stroke="#c77c55" stroke-width="4"/>
+<polygon points="735,350 749.0,344.12 749.0,355.88" fill="#c77c55"/>
+<line x1="455" y1="400" x2="455" y2="560" stroke="#7f95a5" stroke-width="3"/>
+<line x1="410" y1="420" x2="630" y2="420" stroke="#7f95a5" stroke-width="3"/>
+<line x1="500" y1="400" x2="500" y2="560" stroke="#7f95a5" stroke-width="3"/>
+<line x1="410" y1="460" x2="630" y2="460" stroke="#7f95a5" stroke-width="3"/>
+<line x1="545" y1="400" x2="545" y2="560" stroke="#7f95a5" stroke-width="3"/>
+<line x1="410" y1="500" x2="630" y2="500" stroke="#7f95a5" stroke-width="3"/>
+<line x1="590" y1="400" x2="590" y2="560" stroke="#7f95a5" stroke-width="3"/>
+<line x1="410" y1="540" x2="630" y2="540" stroke="#7f95a5" stroke-width="3"/>
+<text x="520" y="610" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="middle" fill="#15263b">ordered pair crossings</text>
+<text x="750" y="435" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" font-weight="400" text-anchor="start" fill="#15263b">c = 1</text>
+<text x="750" y="495" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" font-weight="400" text-anchor="start" fill="#15263b">20–50% pulse bin: 54.44%</text>
+<text x="750" y="555" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" font-weight="400" text-anchor="start" fill="#15263b">whole pulse: 44.77%</text>
+<line x1="60" y1="662" x2="1140" y2="662" stroke="#e6ecef" stroke-width="2"/>
+<text x="600" y="712" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="middle" fill="#15263b">Local reversal begins before whole-beam reversal</text>
+<text x="600" y="757" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="middle" fill="#15263b">Counts concentrate after a single pass without resets</text>
+</svg>

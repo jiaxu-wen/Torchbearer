@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc"><title id="title">Passive modes tune phase ordering</title><desc id="desc">Josephson array · the same static charging term and magnetic return</desc>
+<defs><marker id="a0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#15263b"/></marker><marker id="a1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#7f95a5"/></marker><marker id="a2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#719f99"/></marker><marker id="a3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#c77c55"/></marker></defs>
+<rect x="0.00" y="0.00" width="1200.00" height="800.00" rx="0" fill="#f4f6f7" stroke="none" stroke-width="2" opacity="1"/>
+<text x="60.00" y="69.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="36" fill="#15263b" text-anchor="start" font-weight="600">Passive modes tune phase ordering</text>
+<text x="60.00" y="114.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#7f95a5" text-anchor="start" font-weight="400">Josephson array · the same static charging term and magnetic return</text>
+<rect x="60.00" y="160.00" width="495.00" height="435.00" rx="18" fill="#ffffff" stroke="none" stroke-width="2" opacity="1"/>
+<rect x="585.00" y="160.00" width="555.00" height="435.00" rx="18" fill="#ffffff" stroke="none" stroke-width="2" opacity="1"/>
+<line x1="135.00" y1="225.00" x2="225.00" y2="225.00" stroke="#dce4e8" stroke-width="4" stroke-linecap="round"/>
+<line x1="135.00" y1="225.00" x2="135.00" y2="315.00" stroke="#dce4e8" stroke-width="4" stroke-linecap="round"/>
+<line x1="225.00" y1="225.00" x2="315.00" y2="225.00" stroke="#dce4e8" stroke-width="4" stroke-linecap="round"/>
+<line x1="225.00" y1="225.00" x2="225.00" y2="315.00" stroke="#dce4e8" stroke-width="4" stroke-linecap="round"/>
+<line x1="315.00" y1="225.00" x2="405.00" y2="225.00" stroke="#dce4e8" stroke-width="4" stroke-linecap="round"/>
+<line x1="315.00" y1="225.00" x2="315.00" y2="315.00" stroke="#dce4e8" stroke-width="4" stroke-linecap="round"/>
+<line x1="405.00" y1="225.00" x2="405.00" y2="315.00" stroke="#dce4e8" stroke-width="4" stroke-linecap="round"/>
+<line x1="135.00" y1="315.00" x2="225.00" y2="315.00" stroke="#dce4e8" stroke-width="4" stroke-linecap="round"/>
+<line x1="135.00" y1="315.00" x2="135.00" y2="405.00" stroke="#dce4e8" stroke-width="4" stroke-linecap="round"/>
+<line x1="225.00" y1="315.00" x2="315.00" y2="315.00" stroke="#dce4e8" stroke-width="4" stroke-linecap="round"/>
+<line x1="225.00" y1="315.00" x2="225.00" y2="405.00" stroke="#dce4e8" stroke-width="4" stroke-linecap="round"/>
+<line x1="315.00" y1="315.00" x2="405.00" y2="315.00" stroke="#dce4e8" stroke-width="4" stroke-linecap="round"/>
+<line x1="315.00" y1="315.00" x2="315.00" y2="405.00" stroke="#dce4e8" stroke-width="4" stroke-linecap="round"/>
+<line x1="405.00" y1="315.00" x2="405.00" y2="405.00" stroke="#dce4e8" stroke-width="4" stroke-linecap="round"/>
+<line x1="135.00" y1="405.00" x2="225.00" y2="405.00" stroke="#dce4e8" stroke-width="4" stroke-linecap="round"/>
+<line x1="135.00" y1="405.00" x2="135.00" y2="495.00" stroke="#dce4e8" stroke-width="4" stroke-linecap="round"/>
+<line x1="225.00" y1="405.00" x2="315.00" y2="405.00" stroke="#dce4e8" stroke-width="4" stroke-linecap="round"/>
+<line x1="225.00" y1="405.00" x2="225.00" y2="495.00" stroke="#dce4e8" stroke-width="4" stroke-linecap="round"/>
+<line x1="315.00" y1="405.00" x2="405.00" y2="405.00" stroke="#dce4e8" stroke-width="4" stroke-linecap="round"/>
+<line x1="315.00" y1="405.00" x2="315.00" y2="495.00" stroke="#dce4e8" stroke-width="4" stroke-linecap="round"/>
+<line x1="405.00" y1="405.00" x2="405.00" y2="495.00" stroke="#dce4e8" stroke-width="4" stroke-linecap="round"/>
+<line x1="135.00" y1="495.00" x2="225.00" y2="495.00" stroke="#dce4e8" stroke-width="4" stroke-linecap="round"/>
+<line x1="225.00" y1="495.00" x2="315.00" y2="495.00" stroke="#dce4e8" stroke-width="4" stroke-linecap="round"/>
+<line x1="315.00" y1="495.00" x2="405.00" y2="495.00" stroke="#dce4e8" stroke-width="4" stroke-linecap="round"/>
+<circle cx="135.00" cy="225.00" r="12.00" fill="#7f95a5" stroke="none" stroke-width="2"/>
+<line x1="135.00" y1="225.00" x2="154.00" y2="225.00" stroke="#15263b" stroke-width="3" stroke-linecap="round"/>
+<circle cx="225.00" cy="225.00" r="12.00" fill="#7f95a5" stroke="none" stroke-width="2"/>
+<line x1="225.00" y1="225.00" x2="240.68" y2="235.73" stroke="#15263b" stroke-width="3" stroke-linecap="round"/>
+<circle cx="315.00" cy="225.00" r="12.00" fill="#7f95a5" stroke="none" stroke-width="2"/>
+<line x1="315.00" y1="225.00" x2="321.88" y2="242.71" stroke="#15263b" stroke-width="3" stroke-linecap="round"/>
+<circle cx="405.00" cy="225.00" r="12.00" fill="#7f95a5" stroke="none" stroke-width="2"/>
+<line x1="405.00" y1="225.00" x2="400.68" y2="243.50" stroke="#15263b" stroke-width="3" stroke-linecap="round"/>
+<circle cx="135.00" cy="315.00" r="12.00" fill="#7f95a5" stroke="none" stroke-width="2"/>
+<line x1="135.00" y1="315.00" x2="150.68" y2="325.73" stroke="#15263b" stroke-width="3" stroke-linecap="round"/>
+<circle cx="225.00" cy="315.00" r="12.00" fill="#7f95a5" stroke="none" stroke-width="2"/>
+<line x1="225.00" y1="315.00" x2="231.88" y2="332.71" stroke="#15263b" stroke-width="3" stroke-linecap="round"/>
+<circle cx="315.00" cy="315.00" r="12.00" fill="#7f95a5" stroke="none" stroke-width="2"/>
+<line x1="315.00" y1="315.00" x2="310.68" y2="333.50" stroke="#15263b" stroke-width="3" stroke-linecap="round"/>
+<circle cx="405.00" cy="315.00" r="12.00" fill="#7f95a5" stroke="none" stroke-width="2"/>
+<line x1="405.00" y1="315.00" x2="390.99" y2="327.83" stroke="#15263b" stroke-width="3" stroke-linecap="round"/>
+<circle cx="135.00" cy="405.00" r="12.00" fill="#7f95a5" stroke="none" stroke-width="2"/>
+<line x1="135.00" y1="405.00" x2="141.88" y2="422.71" stroke="#15263b" stroke-width="3" stroke-linecap="round"/>
+<circle cx="225.00" cy="405.00" r="12.00" fill="#7f95a5" stroke="none" stroke-width="2"/>
+<line x1="225.00" y1="405.00" x2="220.68" y2="423.50" stroke="#15263b" stroke-width="3" stroke-linecap="round"/>
+<circle cx="315.00" cy="405.00" r="12.00" fill="#7f95a5" stroke="none" stroke-width="2"/>
+<line x1="315.00" y1="405.00" x2="300.99" y2="417.83" stroke="#15263b" stroke-width="3" stroke-linecap="round"/>
+<circle cx="405.00" cy="405.00" r="12.00" fill="#7f95a5" stroke="none" stroke-width="2"/>
+<line x1="405.00" y1="405.00" x2="386.19" y2="407.68" stroke="#15263b" stroke-width="3" stroke-linecap="round"/>
+<circle cx="135.00" cy="495.00" r="12.00" fill="#7f95a5" stroke="none" stroke-width="2"/>
+<line x1="135.00" y1="495.00" x2="130.68" y2="513.50" stroke="#15263b" stroke-width="3" stroke-linecap="round"/>
+<circle cx="225.00" cy="495.00" r="12.00" fill="#7f95a5" stroke="none" stroke-width="2"/>
+<line x1="225.00" y1="495.00" x2="210.99" y2="507.83" stroke="#15263b" stroke-width="3" stroke-linecap="round"/>
+<circle cx="315.00" cy="495.00" r="12.00" fill="#7f95a5" stroke="none" stroke-width="2"/>
+<line x1="315.00" y1="495.00" x2="296.19" y2="497.68" stroke="#15263b" stroke-width="3" stroke-linecap="round"/>
+<circle cx="405.00" cy="495.00" r="12.00" fill="#7f95a5" stroke="none" stroke-width="2"/>
+<line x1="405.00" y1="495.00" x2="387.96" y2="486.59" stroke="#15263b" stroke-width="3" stroke-linecap="round"/>
+<path d="M 170,510 L 465,510 L 480,552 L 155,552 Z" fill="#dce4e8" stroke="#7f95a5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="315.00" y="581.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400">Insulating magnetic return</text>
+<text x="860.00" y="210.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400">Passive spectral weight</text>
+<line x1="650.00" y1="340.00" x2="1080.00" y2="340.00" stroke="#7f95a5" stroke-width="3" stroke-linecap="round"/>
+<polygon points="1080.00,340.00 1067.00,334.00 1067.00,346.00" fill="#7f95a5"/>
+<line x1="650.00" y1="535.00" x2="1080.00" y2="535.00" stroke="#7f95a5" stroke-width="3" stroke-linecap="round"/>
+<polygon points="1080.00,535.00 1067.00,529.00 1067.00,541.00" fill="#7f95a5"/>
+<line x1="750.00" y1="338.00" x2="750.00" y2="262.00" stroke="#719f99" stroke-width="10" stroke-linecap="round"/>
+<circle cx="750.00" cy="262.00" r="7.00" fill="#719f99" stroke="none" stroke-width="2"/>
+<line x1="950.00" y1="338.00" x2="950.00" y2="262.00" stroke="#719f99" stroke-width="10" stroke-linecap="round"/>
+<circle cx="950.00" cy="262.00" r="7.00" fill="#719f99" stroke="none" stroke-width="2"/>
+<text x="750.00" y="380.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400">Ω₁</text>
+<text x="950.00" y="380.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400">Ω₂</text>
+<line x1="873.60" y1="535.00" x2="873.60" y2="383.00" stroke="#c77c55" stroke-width="12" stroke-linecap="round"/>
+<circle cx="873.60" cy="383.00" r="8.00" fill="#c77c55" stroke="none" stroke-width="2"/>
+<text x="875.00" y="580.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="31" fill="#15263b" text-anchor="middle" font-weight="400">Ω*² = ⟨Ω²⟩</text>
+<line x1="1060.00" y1="380.00" x2="1060.00" y2="455.00" stroke="#c77c55" stroke-width="3" stroke-linecap="round"/>
+<polygon points="1060.00,455.00 1066.00,442.00 1054.00,442.00" fill="#c77c55"/>
+<line x1="60.00" y1="648.00" x2="1140.00" y2="648.00" stroke="#dce4e8" stroke-width="2" stroke-linecap="round"/>
+<text x="600.00" y="701.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="34" fill="#15263b" text-anchor="middle" font-weight="500">Concentrating the mode spectrum raises the ordering scale</text>
+<text x="600.00" y="747.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#7f95a5" text-anchor="middle" font-weight="400">Dynamic charge screening controls the phase winding response</text>
+</svg>

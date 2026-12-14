@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800"><defs><marker id="ar" markerWidth="11" markerHeight="11" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 Z" fill="#15263b"/></marker></defs><rect width="1200" height="800" fill="#f7f9fa"/>
+<text x="58" y="65" font-family="DejaVu Sans,Arial,sans-serif" font-size="40" font-weight="600" text-anchor="start" fill="#15263b">An outward crossing can have a returning past</text>
+<text x="60" y="108" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="start" fill="#7f95a5">Thermal kink nucleation depends on the backward gap time</text>
+<line x1="60" y1="132" x2="1140" y2="132" stroke="#e6ecef" stroke-width="2"/>
+<line x1="80" y1="400" x2="1120" y2="400" stroke="#7f95a5" stroke-width="4"/>
+<path d="M255,475 Q270,320 345,325" stroke="#719f99" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M800,325 Q875,320 890,475" stroke="#c77c55" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="345" y="380" width="455" height="40" rx="0" fill="#e4eeec" stroke="none" stroke-width="3"/>
+<text x="570" y="455" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" font-weight="400" text-anchor="middle" fill="#15263b">lower-energy domain</text>
+<line x1="280" y1="275" x2="145" y2="275" stroke="#719f99" stroke-width="6"/>
+<polygon points="145,275 163.0,267.44 163.0,282.56" fill="#719f99"/>
+<line x1="865" y1="275" x2="1000" y2="275" stroke="#719f99" stroke-width="6"/>
+<polygon points="1000,275 982.0,282.56 982.0,267.44" fill="#719f99"/>
+<text x="570" y="235" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="middle" fill="#719f99">outward launch</text>
+<path d="M180,520 C300,625 440,600 485,515" stroke="#c77c55" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="485.0,515.0 483.549548066701,531.2045113838458 472.413820320728,525.309126106566" fill="#c77c55"/>
+<path d="M1010,520 C890,625 750,600 705,515" stroke="#c77c55" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="705.0,515.0 717.5861796792719,525.309126106566 706.4504519332991,531.2045113838458" fill="#c77c55"/>
+<text x="600" y="605" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" font-weight="400" text-anchor="middle" fill="#c77c55">backward history can return</text>
+<line x1="60" y1="662" x2="1140" y2="662" stroke="#e6ecef" stroke-width="2"/>
+<text x="600" y="712" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="middle" fill="#15263b">First exit:  1 − Se(t) = J ∫₀ᵗ Q(s) ds</text>
+<text x="600" y="757" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="middle" fill="#15263b">Radiative loss controls the nonreturning fraction</text>
+</svg>

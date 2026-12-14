@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800"><defs><marker id="ar" markerWidth="11" markerHeight="11" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 Z" fill="#15263b"/></marker></defs><rect width="1200" height="800" fill="#f7f9fa"/>
+<text x="58" y="65" font-family="DejaVu Sans,Arial,sans-serif" font-size="38" font-weight="600" text-anchor="start" fill="#15263b">Vacuum echoes require nontrivial light-ray optics</text>
+<text x="60" y="108" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="start" fill="#7f95a5">Angular return and affine contraction are linked by shear</text>
+<line x1="60" y1="132" x2="1140" y2="132" stroke="#e6ecef" stroke-width="2"/>
+<path d="M340,185 L100,550 Q340,680 580,550 Z" stroke="#7f95a5" stroke-width="3" fill="#e4eeec" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="340" y1="185" x2="100" y2="550" stroke="#7f95a5" stroke-width="2"/>
+<line x1="340" y1="185" x2="220" y2="595" stroke="#7f95a5" stroke-width="2"/>
+<line x1="340" y1="185" x2="460" y2="595" stroke="#7f95a5" stroke-width="2"/>
+<line x1="340" y1="185" x2="580" y2="550" stroke="#7f95a5" stroke-width="2"/>
+<ellipse cx="340" cy="550" rx="240" ry="70" fill="none" stroke="#7f95a5" stroke-width="4"/>
+<ellipse cx="340" cy="355" rx="112" ry="33" fill="#f7f9fa" stroke="#719f99" stroke-width="4"/>
+<line x1="340" y1="185" x2="340" y2="620" stroke="#c77c55" stroke-width="4"/>
+<text x="95" y="185" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="start" fill="#15263b">Past cone</text>
+<line x1="595" y1="355" x2="685" y2="355" stroke="#7f95a5" stroke-width="4"/>
+<polygon points="685,355 671.0,360.88 671.0,349.12" fill="#7f95a5"/>
+<circle cx="900" cy="355" r="125" fill="#f7f9fa" stroke="#7f95a5" stroke-width="3"/>
+<circle cx="900" cy="230" r="12" fill="#719f99" stroke="none" stroke-width="3"/>
+<circle cx="1008" cy="292" r="12" fill="#719f99" stroke="none" stroke-width="3"/>
+<circle cx="1019" cy="393" r="12" fill="#c77c55" stroke="none" stroke-width="3"/>
+<path d="M1008,292 Q1065,335 1019,393" stroke="#c77c55" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="1019.0,393.0 1023.3848852867666,377.3327481343441 1033.2569560432946,385.1623214929699" fill="#c77c55"/>
+<text x="900" y="190" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="middle" fill="#15263b">Rescaled angular return P</text>
+<text x="900" y="545" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" font-weight="400" text-anchor="middle" fill="#15263b">Polar tidal prediction</text>
+<text x="900" y="600" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" font-weight="400" text-anchor="middle" fill="#15263b">P′pole = exp(Ip)</text>
+<line x1="60" y1="662" x2="1140" y2="662" stroke="#e6ecef" stroke-width="2"/>
+<text x="600" y="712" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="middle" fill="#15263b">a = q √JP exp(−ℱ),     mean(a²) &lt; q²</text>
+<text x="600" y="757" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="middle" fill="#15263b">Uniform affine contraction requires angular drift</text>
+</svg>

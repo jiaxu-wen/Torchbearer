@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-15",
+  "minimumScore": 50,
+  "previousCount": 44,
+  "retainedCount": 34,
+  "retired": [
+    {
+      "id": "TB-W004",
+      "title": "Fusion-channel splitting of bound states in the continuum in a four-contact waveguide",
+      "titleZh": "四接触点波导中连续谱束缚态的融合通道劈裂",
+      "score": 46.85,
+      "reason": "Below the catalogue inclusion threshold of 50 adopted on 2026-12-15.",
+      "previousSourceFile": "records.json"
+    },
+    {
+      "id": "TB-W005",
+      "title": "A finite-time bound on quantum-seeded fast neutrino flavor conversion in a two-cone model",
+      "titleZh": "双锥模型中量子涨落所触发的中微子快速味转换的有限时间上界",
+      "score": 47,
+      "reason": "Below the catalogue inclusion threshold of 50 adopted on 2026-12-15.",
+      "previousSourceFile": "records.json"
+    },
+    {
+      "id": "TB-W018",
+      "title": "Bounds on single-mode graviton squeezing from a coherent axion source",
+      "titleZh": "相干轴子源辐射中单模引力子压缩的上界",
+      "score": 46.5,
+      "reason": "Below the catalogue inclusion threshold of 50 adopted on 2026-12-15.",
+      "previousSourceFile": "showcase.json"
+    },
+    {
+      "id": "TB-W019",
+      "title": "Stability bounds on the quasistatic gravitational response in kinetic gravity braiding",
+      "titleZh": "动能引力编织模型中准静态引力响应的稳定性界限",
+      "score": 46.425,
+      "reason": "Below the catalogue inclusion threshold of 50 adopted on 2026-12-15.",
+      "previousSourceFile": "showcase.json"
+    },
+    {
+      "id": "TB-W021",
+      "title": "Fermi-surface control of valley Hall reversal across a bias-driven Chern transfer in a multiorbital moiré band",
+      "titleZh": "多轨道莫尔能带中偏压驱动的陈数转移与费米面对谷霍尔响应反号的调控",
+      "score": 45.85,
+      "reason": "Below the catalogue inclusion threshold of 50 adopted on 2026-12-15.",
+      "previousSourceFile": "manuscript-works.json"
+    },
+    {
+      "id": "TB-W023",
+      "title": "Competition between mirror-odd composite order and primary magnetic order on a kagome magnetization plateau",
+      "titleZh": "笼目晶格磁化平台上镜面奇复合序与主磁序的竞争",
+      "score": 45.375,
+      "reason": "Below the catalogue inclusion threshold of 50 adopted on 2026-12-15.",
+      "previousSourceFile": "manuscript-works.json"
+    },
+    {
+      "id": "TB-W025",
+      "title": "Six-spin exchange at finite repulsion in two coupled Hubbard plaquettes",
+      "titleZh": "有限在位排斥下哈伯德双方格团簇中的六自旋交换",
+      "score": 48,
+      "reason": "Below the catalogue inclusion threshold of 50 adopted on 2026-12-15.",
+      "previousSourceFile": "manuscript-works.json"
+    },
+    {
+      "id": "TB-W033",
+      "title": "Parametric separation of charged-loop and collective scales at subsystem Ising criticality",
+      "titleZh": "子系统伊辛临界性下带荷回路与集体响应长度尺度的参数分离",
+      "score": 46.9,
+      "reason": "Below the catalogue inclusion threshold of 50 adopted on 2026-12-15.",
+      "previousSourceFile": "manuscript-works.json"
+    },
+    {
+      "id": "TB-W104",
+      "title": "Pole–zero tomography of finite-wave-vector polar phonons in SrTiO₃",
+      "titleZh": "利用响应函数的极点和零点重建钛酸锶中的有限波矢极性声子响应",
+      "score": 47.5,
+      "reason": "Below the catalogue inclusion threshold of 50 adopted on 2026-12-15.",
+      "previousSourceFile": "acoustic-works.json"
+    },
+    {
+      "id": "TB-W107",
+      "title": "Pressure, tension, and internal modes of ferroelectric domain walls driven by nonlinear phononics",
+      "titleZh": "非线性声子驱动下铁电畴壁的压强、张力与内部模式",
+      "score": 46.325,
+      "reason": "Below the catalogue inclusion threshold of 50 adopted on 2026-12-15.",
+      "previousSourceFile": "acoustic-works.json"
+    }
+  ],
+  "scorePreservation": "All original evaluation entries remain in src/data/internal-evaluations.json; prior public records remain in Git history."
+}

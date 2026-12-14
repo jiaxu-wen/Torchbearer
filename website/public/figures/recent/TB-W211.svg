@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc"><title id="title">A weak bottleneck has a bounded current cost</title><desc id="desc">A single exclusion bond has rate 1 − ε among unit-rate bonds</desc>
+<defs><marker id="a0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#15263b"/></marker><marker id="a1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#7f95a5"/></marker><marker id="a2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#719f99"/></marker><marker id="a3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#c77c55"/></marker></defs>
+<rect x="0.00" y="0.00" width="1200.00" height="800.00" rx="0" fill="#f4f6f7" stroke="none" stroke-width="2" opacity="1"/>
+<text x="60.00" y="69.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="36" fill="#15263b" text-anchor="start" font-weight="600">A weak bottleneck has a bounded current cost</text>
+<text x="60.00" y="114.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#7f95a5" text-anchor="start" font-weight="400">A single exclusion bond has rate 1 − ε among unit-rate bonds</text>
+<line x1="130.00" y1="285.00" x2="1066.00" y2="285.00" stroke="#dce4e8" stroke-width="5" stroke-linecap="round"/>
+<circle cx="130.00" cy="285.00" r="16.00" fill="#719f99" stroke="#7f95a5" stroke-width="2"/>
+<circle cx="202.00" cy="285.00" r="16.00" fill="#719f99" stroke="#7f95a5" stroke-width="2"/>
+<circle cx="274.00" cy="285.00" r="16.00" fill="#ffffff" stroke="#7f95a5" stroke-width="2"/>
+<circle cx="346.00" cy="285.00" r="16.00" fill="#719f99" stroke="#7f95a5" stroke-width="2"/>
+<circle cx="418.00" cy="285.00" r="16.00" fill="#719f99" stroke="#7f95a5" stroke-width="2"/>
+<circle cx="490.00" cy="285.00" r="16.00" fill="#ffffff" stroke="#7f95a5" stroke-width="2"/>
+<circle cx="562.00" cy="285.00" r="16.00" fill="#719f99" stroke="#7f95a5" stroke-width="2"/>
+<circle cx="634.00" cy="285.00" r="16.00" fill="#ffffff" stroke="#7f95a5" stroke-width="2"/>
+<circle cx="706.00" cy="285.00" r="16.00" fill="#719f99" stroke="#7f95a5" stroke-width="2"/>
+<circle cx="778.00" cy="285.00" r="16.00" fill="#ffffff" stroke="#7f95a5" stroke-width="2"/>
+<circle cx="850.00" cy="285.00" r="16.00" fill="#ffffff" stroke="#7f95a5" stroke-width="2"/>
+<circle cx="922.00" cy="285.00" r="16.00" fill="#719f99" stroke="#7f95a5" stroke-width="2"/>
+<circle cx="994.00" cy="285.00" r="16.00" fill="#ffffff" stroke="#7f95a5" stroke-width="2"/>
+<circle cx="1066.00" cy="285.00" r="16.00" fill="#ffffff" stroke="#7f95a5" stroke-width="2"/>
+<line x1="562.00" y1="285.00" x2="634.00" y2="285.00" stroke="#c77c55" stroke-width="12" stroke-linecap="round"/>
+<text x="600.00" y="225.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="35" fill="#c77c55" text-anchor="middle" font-weight="400">1 − ε</text>
+<text x="300.00" y="225.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#7f95a5" text-anchor="middle" font-weight="400">1</text>
+<text x="895.00" y="225.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#7f95a5" text-anchor="middle" font-weight="400">1</text>
+<text x="600.00" y="393.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" fill="#15263b" text-anchor="middle" font-weight="400">Bounds on −log Δ</text>
+<line x1="220.00" y1="478.00" x2="980.00" y2="478.00" stroke="#719f99" stroke-width="12" stroke-linecap="round"/>
+<circle cx="220.00" cy="478.00" r="12.00" fill="#c77c55" stroke="none" stroke-width="2"/>
+<circle cx="980.00" cy="478.00" r="12.00" fill="#c77c55" stroke="none" stroke-width="2"/>
+<text x="255.00" y="546.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400">c A² / log A</text>
+<text x="255.00" y="586.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400">A = log(1/ε)</text>
+<text x="960.00" y="546.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400">C / ε</text>
+<text x="960.00" y="586.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400">ε → 0</text>
+<line x1="60.00" y1="648.00" x2="1140.00" y2="648.00" stroke="#dce4e8" stroke-width="2" stroke-linecap="round"/>
+<text x="600.00" y="701.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="34" fill="#15263b" text-anchor="middle" font-weight="500">exp(−C/ε) ≤ Δ ≤ exp[−cA² / log A]</text>
+<text x="600.00" y="747.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#7f95a5" text-anchor="middle" font-weight="400">The finite-system scale needed to resolve the deficit is of order 1/Δ</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800"><defs><marker id="ar" markerWidth="11" markerHeight="11" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 Z" fill="#15263b"/></marker></defs><rect width="1200" height="800" fill="#f7f9fa"/>
+<text x="58" y="65" font-family="DejaVu Sans,Arial,sans-serif" font-size="35" font-weight="600" text-anchor="start" fill="#15263b">Permanent glass memory needs a persistent response</text>
+<text x="60" y="108" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="start" fill="#7f95a5">A constraint links initial overlap to sensitivity to an early impulse</text>
+<line x1="60" y1="132" x2="1140" y2="132" stroke="#e6ecef" stroke-width="2"/>
+<circle cx="335" cy="390" r="190" fill="#e4eeec" stroke="#7f95a5" stroke-width="4"/>
+<ellipse cx="335" cy="390" rx="190" ry="60" fill="none" stroke="#e6ecef" stroke-width="3"/>
+<line x1="335" y1="390" x2="335" y2="200" stroke="#719f99" stroke-width="5"/>
+<polygon points="335,200 341.3,215.0 328.7,215.0" fill="#719f99"/>
+<text x="355" y="220" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="start" fill="#719f99">initial state</text>
+<line x1="335" y1="390" x2="500" y2="295" stroke="#c77c55" stroke-width="5"/>
+<polygon points="500,295 490.14413914954923,307.94418815131144 483.8571871442257,297.02474519469695" fill="#c77c55"/>
+<text x="480" y="275" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="start" fill="#c77c55">late state</text>
+<line x1="500" y1="295" x2="335" y2="295" stroke="#c77c55" stroke-width="3" stroke-dasharray="8 7"/>
+<line x1="313" y1="390" x2="313" y2="295" stroke="#c77c55" stroke-width="5"/>
+<text x="245" y="350" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" font-weight="400" text-anchor="start" fill="#c77c55">m(t)</text>
+<path d="M175,450 C230,520 375,550 460,455" stroke="#7f95a5" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="460.0,455.0 455.04689089095,469.35413216303397 446.2828530438948,461.5126246156688" fill="#7f95a5"/>
+<text x="335" y="625" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="middle" fill="#15263b">Spherical configuration constraint</text>
+<text x="750" y="235" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="start" fill="#719f99">Early impulse</text>
+<text x="750" y="290" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="start" fill="#719f99">response h(t)</text>
+<line x1="860" y1="325" x2="860" y2="390" stroke="#7f95a5" stroke-width="3"/>
+<polygon points="860,390 854.12,376.0 865.88,376.0" fill="#7f95a5"/>
+<text x="750" y="440" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" font-weight="400" text-anchor="start" fill="#15263b">Permanent overlap</text>
+<text x="750" y="492" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" font-weight="400" text-anchor="start" fill="#15263b">requires persistent h(t)</text>
+<line x1="60" y1="662" x2="1140" y2="662" stroke="#e6ecef" stroke-width="2"/>
+<text x="600" y="712" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="middle" fill="#15263b">h(t) ≤ m(t): they share vanishing subsequences</text>
+<text x="600" y="757" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="middle" fill="#15263b">They also share the same logarithmic decay exponent</text>
+</svg>

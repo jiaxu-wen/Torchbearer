@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc"><title id="title">Imposed flux forces flavor polarization</title><desc id="desc">Massless two-flavor Maxwell QED in two spatial dimensions</desc>
+<rect width="1200" height="800" fill="#f4f6f7"/>
+<text x="60" y="68" font-family="DejaVu Sans,Arial,sans-serif" font-size="36" fill="#15263b" text-anchor="start" font-weight="600" opacity="1">Imposed flux forces flavor polarization</text>
+<text x="60" y="113" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#7f95a5" text-anchor="start" font-weight="400" opacity="1">Massless two-flavor Maxwell QED in two spatial dimensions</text>
+<rect x="60" y="164" width="510" height="460" rx="16" fill="#ffffff" stroke="none" stroke-width="2" opacity="1"/>
+<text x="315.0" y="212" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="middle" font-weight="600" opacity="1">Two imposed flux quanta</text>
+<rect x="600" y="164" width="540" height="460" rx="16" fill="#ffffff" stroke="none" stroke-width="2" opacity="1"/>
+<text x="870.0" y="212" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="middle" font-weight="600" opacity="1">Required ground-state weights</text>
+<path d="M110 459 L420 459 L514 330 L204 330 Z" stroke="#719f99" stroke-width="3" fill="#e4efec" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<line x1="187.5" y1="459" x2="281.5" y2="330" stroke="#dce4e8" stroke-width="2" stroke-linecap="round" opacity="1"/>
+<line x1="133.5" y1="426.75" x2="443.5" y2="426.75" stroke="#dce4e8" stroke-width="2" stroke-linecap="round" opacity="1"/>
+<line x1="265.0" y1="459" x2="359.0" y2="330" stroke="#dce4e8" stroke-width="2" stroke-linecap="round" opacity="1"/>
+<line x1="157.0" y1="394.5" x2="467.0" y2="394.5" stroke="#dce4e8" stroke-width="2" stroke-linecap="round" opacity="1"/>
+<line x1="342.5" y1="459" x2="436.5" y2="330" stroke="#dce4e8" stroke-width="2" stroke-linecap="round" opacity="1"/>
+<line x1="180.5" y1="362.25" x2="490.5" y2="362.25" stroke="#dce4e8" stroke-width="2" stroke-linecap="round" opacity="1"/>
+<line x1="258" y1="502" x2="258" y2="410" stroke="#c77c55" stroke-width="4" stroke-linecap="round" stroke-dasharray="7 6" opacity="1"/>
+<line x1="258" y1="410" x2="258" y2="272" stroke="#c77c55" stroke-width="4" stroke-linecap="round" opacity="1"/>
+<path d="M264.2325320018546 283.4085733045749 L258 272 L251.76746799814535 283.4085733045748" stroke="#c77c55" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<line x1="397" y1="502" x2="397" y2="410" stroke="#c77c55" stroke-width="4" stroke-linecap="round" stroke-dasharray="7 6" opacity="1"/>
+<line x1="397" y1="410" x2="397" y2="272" stroke="#c77c55" stroke-width="4" stroke-linecap="round" opacity="1"/>
+<path d="M403.2325320018546 283.4085733045749 L397 272 L390.7674679981454 283.4085733045748" stroke="#c77c55" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<text x="315" y="539" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">q = 2</text>
+<text x="315" y="589" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">∫ B d²x = 4π</text>
+<line x1="650" y1="496" x2="650" y2="280" stroke="#15263b" stroke-width="2" stroke-linecap="round" opacity="1"/>
+<path d="M656.2325320018547 291.4085733045749 L650 280 L643.7674679981453 291.4085733045748" stroke="#15263b" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<text x="650" y="266" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">E</text>
+<line x1="703" y1="367" x2="1092" y2="367" stroke="#c77c55" stroke-width="4" stroke-linecap="round" opacity="1"/>
+<circle cx="741" cy="367" r="19" fill="#7f95a5" stroke="#ffffff" stroke-width="3"/>
+<text x="741" y="432" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">F = −2</text>
+<circle cx="883" cy="367" r="19" fill="#719f99" stroke="#ffffff" stroke-width="3"/>
+<text x="883" y="432" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">F = 0</text>
+<circle cx="1025" cy="367" r="19" fill="#c77c55" stroke="#ffffff" stroke-width="3"/>
+<text x="1025" y="432" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">F = +2</text>
+<text x="883" y="312" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">Same minimum energy</text>
+<text x="870" y="523" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">At least one flavor multiplet</text>
+<text x="870" y="566" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">has j ≥ 1</text>
+<rect x="60" y="660" width="1080" height="102" rx="18" fill="#ffffff" stroke="none" stroke-width="2" opacity="1"/>
+<text x="600" y="704" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">j_ground ≥ |q| / 2</text>
+<text x="600" y="743" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">[K_f(p) + p²/e²] K_m(p) ≥ p²/(4π²)</text>
+</svg>

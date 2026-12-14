@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc"><title id="title">A halo must receive the cluster’s angular momentum</title><desc id="desc">Isochrone halo · a closed energy region has limited capacity</desc>
+<defs><marker id="a0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#15263b"/></marker><marker id="a1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#7f95a5"/></marker><marker id="a2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#719f99"/></marker><marker id="a3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#c77c55"/></marker></defs>
+<rect x="0.00" y="0.00" width="1200.00" height="800.00" rx="0" fill="#f4f6f7" stroke="none" stroke-width="2" opacity="1"/>
+<text x="60.00" y="69.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="36" fill="#15263b" text-anchor="start" font-weight="600">A halo must receive the cluster’s angular momentum</text>
+<text x="60.00" y="114.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#7f95a5" text-anchor="start" font-weight="400">Isochrone halo · a closed energy region has limited capacity</text>
+<circle cx="320.00" cy="390.00" r="80.00" fill="none" stroke="#7f95a5" stroke-width="3"/>
+<circle cx="320.00" cy="390.00" r="145.00" fill="none" stroke="#719f99" stroke-width="3"/>
+<circle cx="320.00" cy="390.00" r="215.00" fill="none" stroke="#7f95a5" stroke-width="3"/>
+<circle cx="320.00" cy="390.00" r="14.00" fill="#15263b" stroke="none" stroke-width="2"/>
+<circle cx="535.00" cy="390.00" r="18.00" fill="#c77c55" stroke="none" stroke-width="2"/>
+<circle cx="320.00" cy="245.00" r="12.00" fill="#c77c55" stroke="none" stroke-width="2"/>
+<path d="M 532,360 C 505,270 420,245 340,245" fill="none" stroke="#c77c55" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="520.00" y="500.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400">300 pc</text>
+<text x="320.00" y="210.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400">200 pc</text>
+<text x="320.00" y="615.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="middle" font-weight="400">Angular-momentum transfer</text>
+<text x="880.00" y="230.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="middle" font-weight="400">Closed initial energy region</text>
+<text x="880.00" y="270.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="middle" font-weight="400">Maximum accepted share</text>
+<rect x="685.00" y="350.00" width="420.00" height="68.00" rx="10" fill="#dce4e8" stroke="none" stroke-width="2" opacity="1"/>
+<rect x="685.00" y="350.00" width="49.98" height="68.00" rx="10" fill="#c77c55" stroke="none" stroke-width="2" opacity="1"/>
+<text x="895.00" y="478.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="49" fill="#c77c55" text-anchor="middle" font-weight="600">11.90%</text>
+<text x="895.00" y="535.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400">of the circular-orbit loss</text>
+<text x="895.00" y="575.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400">needed from 300 to 200 pc</text>
+<line x1="60.00" y1="648.00" x2="1140.00" y2="648.00" stroke="#dce4e8" stroke-width="2" stroke-linecap="round"/>
+<text x="600.00" y="701.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="34" fill="#15263b" text-anchor="middle" font-weight="500">Open exchange is essential for the larger inward migration</text>
+<text x="600.00" y="747.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#7f95a5" text-anchor="middle" font-weight="400">The energy cut constrains where the transferred spin can be stored</text>
+</svg>

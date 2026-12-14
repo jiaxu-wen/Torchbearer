@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc"><title id="title">Repeated monitoring creates persistent coherent cells</title><desc id="desc">The gates and measurement mask repeat from period to period</desc>
+<defs><marker id="a0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#15263b"/></marker><marker id="a1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#7f95a5"/></marker><marker id="a2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#719f99"/></marker><marker id="a3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#c77c55"/></marker></defs>
+<rect x="0.00" y="0.00" width="1200.00" height="800.00" rx="0" fill="#f4f6f7" stroke="none" stroke-width="2" opacity="1"/>
+<text x="60.00" y="69.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="36" fill="#15263b" text-anchor="start" font-weight="600">Repeated monitoring creates persistent coherent cells</text>
+<text x="60.00" y="114.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#7f95a5" text-anchor="start" font-weight="400">The gates and measurement mask repeat from period to period</text>
+<line x1="150.00" y1="210.00" x2="150.00" y2="540.00" stroke="#7f95a5" stroke-width="3" stroke-linecap="round"/>
+<line x1="250.00" y1="210.00" x2="250.00" y2="540.00" stroke="#7f95a5" stroke-width="3" stroke-linecap="round"/>
+<line x1="350.00" y1="210.00" x2="350.00" y2="540.00" stroke="#7f95a5" stroke-width="3" stroke-linecap="round"/>
+<line x1="450.00" y1="210.00" x2="450.00" y2="540.00" stroke="#7f95a5" stroke-width="3" stroke-linecap="round"/>
+<line x1="550.00" y1="210.00" x2="550.00" y2="540.00" stroke="#7f95a5" stroke-width="3" stroke-linecap="round"/>
+<line x1="650.00" y1="210.00" x2="650.00" y2="540.00" stroke="#7f95a5" stroke-width="3" stroke-linecap="round"/>
+<line x1="750.00" y1="210.00" x2="750.00" y2="540.00" stroke="#7f95a5" stroke-width="3" stroke-linecap="round"/>
+<line x1="850.00" y1="210.00" x2="850.00" y2="540.00" stroke="#7f95a5" stroke-width="3" stroke-linecap="round"/>
+<line x1="950.00" y1="210.00" x2="950.00" y2="540.00" stroke="#7f95a5" stroke-width="3" stroke-linecap="round"/>
+<line x1="1050.00" y1="210.00" x2="1050.00" y2="540.00" stroke="#7f95a5" stroke-width="3" stroke-linecap="round"/>
+<rect x="141.00" y="246.14" width="118.00" height="22.00" rx="6" fill="#719f99" stroke="none" stroke-width="2" opacity="0.9"/>
+<rect x="341.00" y="246.14" width="118.00" height="22.00" rx="6" fill="#719f99" stroke="none" stroke-width="2" opacity="0.9"/>
+<rect x="541.00" y="246.14" width="118.00" height="22.00" rx="6" fill="#719f99" stroke="none" stroke-width="2" opacity="0.9"/>
+<rect x="741.00" y="246.14" width="118.00" height="22.00" rx="6" fill="#719f99" stroke="none" stroke-width="2" opacity="0.9"/>
+<rect x="941.00" y="246.14" width="118.00" height="22.00" rx="6" fill="#719f99" stroke="none" stroke-width="2" opacity="0.9"/>
+<rect x="241.00" y="293.29" width="118.00" height="22.00" rx="6" fill="#719f99" stroke="none" stroke-width="2" opacity="0.9"/>
+<rect x="441.00" y="293.29" width="118.00" height="22.00" rx="6" fill="#719f99" stroke="none" stroke-width="2" opacity="0.9"/>
+<rect x="641.00" y="293.29" width="118.00" height="22.00" rx="6" fill="#719f99" stroke="none" stroke-width="2" opacity="0.9"/>
+<rect x="841.00" y="293.29" width="118.00" height="22.00" rx="6" fill="#719f99" stroke="none" stroke-width="2" opacity="0.9"/>
+<rect x="141.00" y="340.43" width="118.00" height="22.00" rx="6" fill="#719f99" stroke="none" stroke-width="2" opacity="0.9"/>
+<rect x="341.00" y="340.43" width="118.00" height="22.00" rx="6" fill="#719f99" stroke="none" stroke-width="2" opacity="0.9"/>
+<rect x="541.00" y="340.43" width="118.00" height="22.00" rx="6" fill="#719f99" stroke="none" stroke-width="2" opacity="0.9"/>
+<rect x="741.00" y="340.43" width="118.00" height="22.00" rx="6" fill="#719f99" stroke="none" stroke-width="2" opacity="0.9"/>
+<rect x="941.00" y="340.43" width="118.00" height="22.00" rx="6" fill="#719f99" stroke="none" stroke-width="2" opacity="0.9"/>
+<rect x="241.00" y="387.57" width="118.00" height="22.00" rx="6" fill="#719f99" stroke="none" stroke-width="2" opacity="0.9"/>
+<rect x="441.00" y="387.57" width="118.00" height="22.00" rx="6" fill="#719f99" stroke="none" stroke-width="2" opacity="0.9"/>
+<rect x="641.00" y="387.57" width="118.00" height="22.00" rx="6" fill="#719f99" stroke="none" stroke-width="2" opacity="0.9"/>
+<rect x="841.00" y="387.57" width="118.00" height="22.00" rx="6" fill="#719f99" stroke="none" stroke-width="2" opacity="0.9"/>
+<rect x="141.00" y="434.71" width="118.00" height="22.00" rx="6" fill="#719f99" stroke="none" stroke-width="2" opacity="0.9"/>
+<rect x="341.00" y="434.71" width="118.00" height="22.00" rx="6" fill="#719f99" stroke="none" stroke-width="2" opacity="0.9"/>
+<rect x="541.00" y="434.71" width="118.00" height="22.00" rx="6" fill="#719f99" stroke="none" stroke-width="2" opacity="0.9"/>
+<rect x="741.00" y="434.71" width="118.00" height="22.00" rx="6" fill="#719f99" stroke="none" stroke-width="2" opacity="0.9"/>
+<rect x="941.00" y="434.71" width="118.00" height="22.00" rx="6" fill="#719f99" stroke="none" stroke-width="2" opacity="0.9"/>
+<rect x="241.00" y="481.86" width="118.00" height="22.00" rx="6" fill="#719f99" stroke="none" stroke-width="2" opacity="0.9"/>
+<rect x="441.00" y="481.86" width="118.00" height="22.00" rx="6" fill="#719f99" stroke="none" stroke-width="2" opacity="0.9"/>
+<rect x="641.00" y="481.86" width="118.00" height="22.00" rx="6" fill="#719f99" stroke="none" stroke-width="2" opacity="0.9"/>
+<rect x="841.00" y="481.86" width="118.00" height="22.00" rx="6" fill="#719f99" stroke="none" stroke-width="2" opacity="0.9"/>
+<circle cx="450.00" cy="277.14" r="10.00" fill="#c77c55" stroke="none" stroke-width="2"/>
+<circle cx="750.00" cy="277.14" r="10.00" fill="#c77c55" stroke="none" stroke-width="2"/>
+<circle cx="450.00" cy="324.29" r="10.00" fill="#c77c55" stroke="none" stroke-width="2"/>
+<circle cx="750.00" cy="324.29" r="10.00" fill="#c77c55" stroke="none" stroke-width="2"/>
+<circle cx="450.00" cy="371.43" r="10.00" fill="#c77c55" stroke="none" stroke-width="2"/>
+<circle cx="750.00" cy="371.43" r="10.00" fill="#c77c55" stroke="none" stroke-width="2"/>
+<circle cx="450.00" cy="418.57" r="10.00" fill="#c77c55" stroke="none" stroke-width="2"/>
+<circle cx="750.00" cy="418.57" r="10.00" fill="#c77c55" stroke="none" stroke-width="2"/>
+<circle cx="450.00" cy="465.71" r="10.00" fill="#c77c55" stroke="none" stroke-width="2"/>
+<circle cx="750.00" cy="465.71" r="10.00" fill="#c77c55" stroke="none" stroke-width="2"/>
+<circle cx="450.00" cy="512.86" r="10.00" fill="#c77c55" stroke="none" stroke-width="2"/>
+<circle cx="750.00" cy="512.86" r="10.00" fill="#c77c55" stroke="none" stroke-width="2"/>
+<rect x="434.00" y="195.00" width="32.00" height="365.00" rx="0" fill="#c77c55" stroke="none" stroke-width="2" opacity="0.16"/>
+<rect x="734.00" y="195.00" width="32.00" height="365.00" rx="0" fill="#c77c55" stroke="none" stroke-width="2" opacity="0.16"/>
+<text x="275.00" y="600.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400">Cell A</text>
+<text x="600.00" y="600.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400">Cell B</text>
+<text x="925.00" y="600.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400">Cell C</text>
+<text x="600.00" y="170.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#c77c55" text-anchor="middle" font-weight="400">Persistent measured boundaries</text>
+<line x1="60.00" y1="648.00" x2="1140.00" y2="648.00" stroke="#dce4e8" stroke-width="2" stroke-linecap="round"/>
+<text x="600.00" y="701.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="34" fill="#15263b" text-anchor="middle" font-weight="500">At fixed generic δ ≠ 0, the long-time entropy density vanishes</text>
+<text x="600.00" y="747.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#7f95a5" text-anchor="middle" font-weight="400">A long near-Clifford plateau can persist when tδ² is small</text>
+</svg>

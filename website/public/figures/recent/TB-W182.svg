@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img"><title>Exact reversible thermalization requires a long-support jump</title><defs><radialGradient id="site" cx="30%" cy="25%"><stop stop-color="#e4edf1"/><stop offset=".5" stop-color="#7f95a5"/><stop offset="1" stop-color="#536d80"/></radialGradient></defs><rect width="1200" height="800" fill="#f4f6f7"/>
+<line x1="555.0" y1="360.0" x2="542.6" y2="430.1" stroke="#7f95a5" stroke-width="4" />
+<line x1="542.6" y1="430.1" x2="507.0" y2="491.8" stroke="#7f95a5" stroke-width="4" />
+<line x1="507.0" y1="491.8" x2="452.5" y2="537.5" stroke="#7f95a5" stroke-width="4" />
+<line x1="452.5" y1="537.5" x2="385.6" y2="561.9" stroke="#7f95a5" stroke-width="4" />
+<line x1="385.6" y1="561.9" x2="314.4" y2="561.9" stroke="#7f95a5" stroke-width="4" />
+<line x1="314.4" y1="561.9" x2="247.5" y2="537.5" stroke="#7f95a5" stroke-width="4" />
+<line x1="247.5" y1="537.5" x2="193.0" y2="491.8" stroke="#7f95a5" stroke-width="4" />
+<line x1="193.0" y1="491.8" x2="157.4" y2="430.1" stroke="#7f95a5" stroke-width="4" />
+<line x1="157.4" y1="430.1" x2="145.0" y2="360.0" stroke="#7f95a5" stroke-width="4" />
+<line x1="145.0" y1="360.0" x2="157.4" y2="289.9" stroke="#7f95a5" stroke-width="4" />
+<line x1="157.4" y1="289.9" x2="193.0" y2="228.2" stroke="#7f95a5" stroke-width="4" />
+<line x1="193.0" y1="228.2" x2="247.5" y2="182.5" stroke="#7f95a5" stroke-width="4" />
+<line x1="247.5" y1="182.5" x2="314.4" y2="158.1" stroke="#7f95a5" stroke-width="4" />
+<line x1="314.4" y1="158.1" x2="385.6" y2="158.1" stroke="#7f95a5" stroke-width="4" />
+<line x1="385.6" y1="158.1" x2="452.5" y2="182.5" stroke="#7f95a5" stroke-width="4" />
+<line x1="452.5" y1="182.5" x2="507.0" y2="228.2" stroke="#7f95a5" stroke-width="4" />
+<line x1="507.0" y1="228.2" x2="542.6" y2="289.9" stroke="#7f95a5" stroke-width="4" />
+<line x1="542.6" y1="289.9" x2="555.0" y2="360.0" stroke="#7f95a5" stroke-width="4" />
+<circle cx="555.0" cy="360.0" r="17" fill="#7f95a5" />
+<circle cx="542.6" cy="430.1" r="17" fill="#7f95a5" />
+<circle cx="507.0" cy="491.8" r="17" fill="#7f95a5" />
+<circle cx="452.5" cy="537.5" r="17" fill="#7f95a5" />
+<circle cx="385.6" cy="561.9" r="17" fill="#7f95a5" />
+<circle cx="314.4" cy="561.9" r="17" fill="#7f95a5" />
+<circle cx="247.5" cy="537.5" r="17" fill="#7f95a5" />
+<circle cx="193.0" cy="491.8" r="17" fill="#7f95a5" />
+<circle cx="157.4" cy="430.1" r="17" fill="#7f95a5" />
+<circle cx="145.0" cy="360.0" r="17" fill="#7f95a5" />
+<circle cx="157.4" cy="289.9" r="17" fill="#7f95a5" />
+<circle cx="193.0" cy="228.2" r="17" fill="#7f95a5" />
+<circle cx="247.5" cy="182.5" r="17" fill="#7f95a5" />
+<circle cx="314.4" cy="158.1" r="17" fill="#7f95a5" />
+<circle cx="385.6" cy="158.1" r="17" fill="#7f95a5" />
+<circle cx="452.5" cy="182.5" r="17" fill="#7f95a5" />
+<circle cx="507.0" cy="228.2" r="17" fill="#7f95a5" />
+<circle cx="542.6" cy="289.9" r="17" fill="#7f95a5" />
+<path d="M 145.0 360.0 A 205 205 0 1 1 555.0 360.0" fill="none" stroke="#719f99" stroke-width="24" stroke-opacity=".3"/>
+<circle cx="555.0" cy="360.0" r="18" fill="#c77c55" />
+<circle cx="542.6" cy="430.1" r="18" fill="#c77c55" />
+<circle cx="507.0" cy="491.8" r="18" fill="#c77c55" />
+<text x="350" y="342" font-family="Source Sans 3,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle">Interacting Ising ring</text>
+<text x="350" y="386" font-family="Source Sans 3,Arial,sans-serif" font-size="32" fill="#15263b" text-anchor="middle">Jg ≠ 0   ·   T &gt; 0</text>
+<line x1="665.0" y1="175.0" x2="665.0" y2="570.0" stroke="#d4dfe4" stroke-width="2" />
+<text x="905" y="260" font-family="Source Sans 3,Arial,sans-serif" font-size="34" fill="#15263b" text-anchor="middle">Exact KMS symmetry</text>
+<text x="905" y="330" font-family="Source Sans 3,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle">Nonzero thermal generator</text>
+<text x="905" y="415" font-family="Source Sans 3,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle">At least one jump has</text>
+<text x="905" y="463" font-family="Source Sans 3,Arial,sans-serif" font-size="35" fill="#719f99" text-anchor="middle">macroscopic support</text>
+<text x="600" y="660" font-family="Source Sans 3,Arial,sans-serif" font-size="42" fill="#15263b" text-anchor="middle">Rmax ≥ ⌈⌊N/2⌋ / 3⌉</text>
+<text x="600" y="720" font-family="Source Sans 3,Arial,sans-serif" font-size="28" fill="#4f6072" text-anchor="middle">Hard support is constrained; tail amplitude is not.</text>
+</svg>

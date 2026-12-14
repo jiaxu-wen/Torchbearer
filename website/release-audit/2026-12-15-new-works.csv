@@ -1,0 +1,75 @@
+id,scored_version,score,title_zh,title_en,url_zh
+TB-W122,R122 r1,56.45,洁净非厄米链中全谱面积律的纠缠障碍,Entanglement obstructions in clean non-Hermitian chains,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W122/
+TB-W130,R130 r2,59.6,部分非阿贝尔退相干后的量子记忆,Quantum memory after partial non-Abelian decoherence,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W130/
+TB-W132,R132 r2,59.175,隐藏多体非局域性的精确噪声阈值,Sharp noise thresholds for hidden multipartite nonlocality,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W132/
+TB-W133,R133 r2,63.55,单副本中继链的纠缠可达距离,The entanglement range of a single-copy relay chain,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W133/
+TB-W136,R136 r2,57.4,算符扩展后的局部恢复,Local recovery after operator spreading,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W136/
+TB-W145,R145 r2,58.025,互信息单配性之外的高阶熵约束,A higher-order entropy constraint beyond monogamy,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W145/
+TB-W148,R148 r3,62.4,自主量子传感中的工程强度约束与记忆,Engineering budgets in autonomous quantum sensing,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W148/
+TB-W154,R154 r1,61.125,局部不可区分低能带的面积律,Area laws for locally indistinguishable low-energy bands,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W154/
+TB-W155,R155 r1+r2,58.75,Werner 态蒸馏阈值的显式全副本界,Explicit all-copy bounds for Werner-state distillation,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W155/
+TB-W159,R159 r1+r2,61.0,纠缠增长与算符前沿偏好的相互作用不同,Entanglement growth and operator fronts favor different bonds,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W159/
+TB-W165,R165 r1–r5,57.175,相同局部状态可以隐藏不同的弛豫时间,Identical local states can hide different relaxation times,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W165/
+TB-W170,R170 r1–r3,56.6,全局子空间逸出与局部里德堡振荡,Global subspace escape and local Rydberg oscillations,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W170/
+TB-W176,R176 r1–r2,68.5,被动量子存储的空间结构成本,The spatial cost of passive quantum storage,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W176/
+TB-W182,R182 r1,61.0,相互作用伊辛链的精确可逆热化需要宏观跨度的量子跳变,Macroscopic jump support in exact reversible thermalization of an interacting Ising chain,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W182/
+TB-W183,R183 r1,66.05,三维 CSS 自旋体系热态的浅层线路混合制备,Shallow-circuit mixtures for thermal states of periodic three-dimensional CSS spin systems,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W183/
+TB-W185,R185,58.6,通过被动电磁环境排序超导相变温度,Ordering superconducting phase transitions through passive electromagnetic environments,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W185/
+TB-W187,R187,57.025,近饱和量子链中的局域相互作用重建与双粒子散射信息,Local interaction learning near saturation and the information in pair scattering,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W187/
+TB-W189,R189,58.6,个别轨迹无法恢复时，如何从含噪测量记录读出纠缠相,Reading a monitored-circuit entanglement phase when individual trajectories cannot be recovered,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W189/
+TB-W191,R191 r1,63.4,立方 Anderson 模型中的扩散尺度展宽与低频电导,Diffusive-scale spreading and low-frequency conductivity in the cubic Anderson model,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W191/
+TB-W192,R192 r1,60.4,稀薄玻色气体中不伴随凝聚的正化学势,Positive chemical potential without condensation in a dilute Bose gas,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W192/
+TB-W193,R193 r1,64.9,曲率发散视界上的有限能量延拓,Finite-energy continuation through a horizon with unbounded curvature,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W193/
+TB-W194,R194 r1,63.4,ABC 发电机的拉伸、抵消与磁通来源,"Stretching, cancellation and the source of ABC dynamo growth",https://liuxian201812.github.io/Torchbearer/zh/work/TB-W194/
+TB-W196,R196 r1,60.175,为何更大的量子存储器仍可能更早失效,Why a larger quantum memory can still lose time,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W196/
+TB-W197,R197 r1,56.95,星团向内迁移背后的角动量预算,The angular-momentum budget behind a cluster's inward migration,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W197/
+TB-W198,R198 r1,56.5,第二次波聚焦何时不增加极端事件机会,When a second wave focus adds no new chance of an extreme,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W198/
+TB-W200,R200 r1,61.75,有多少自旋参与了既大又延展的纠缠？,How many spins belong to entanglement that is both large and extended?,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W200/
+TB-W202,R202,59.4,完全混合态何时在动力学上不可达,When the fully mixed state is dynamically unreachable,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W202/
+TB-W203,R203,55.85,贯穿样品的剪切带并不自动卸载玻璃,A spanning shear band does not by itself unload a glass,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W203/
+TB-W204,R204,62.625,伊辛临界点的快速局部运动与缓慢磁弛豫,Fast local motion and slow magnetic relaxation at Ising criticality,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W204/
+TB-W205,R205,67.6,纠缠增长与局部热化共享的微观速度,One microscopic velocity for entanglement growth and local thermalization,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W205/
+TB-W208,R208 r1,62.2,比量子记忆存活更久的面积律,An area law that outlives quantum memory,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W208/
+TB-W209,R209 r1,60.05,固定正测量率下的广延量子记忆,Extensive quantum memory at a fixed positive monitoring rate,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W209/
+TB-W210,R210 r1,59.625,弱瓶颈与排队形成的共同起始尺度,The common onset scale of a weak bottleneck and its queue,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W210/
+TB-W211,R211 r1,55.125,为比缺陷任意幂次更小的电流损失建立界,Bounding a current loss smaller than every power of the defect,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W211/
+TB-W212,R212 r1,57.6,没有 Drude 峰与迈斯纳刚度的配对导体,A paired conductor without a Drude peak or Meissner stiffness,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W212/
+TB-W213,R213 r1+r2,59.025,相同扭转谱下的不同轨道磁响应,"Identical twist spectra, different orbital magnetic responses",https://liuxian201812.github.io/Torchbearer/zh/work/TB-W213/
+TB-W214,R214 r1+r2,69.2,被动量子存储的自由能门槛,The free-energy threshold for a passive quantum memory,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W214/
+TB-W215,R215 r1,61.75,测量记录的完整程度决定监测量子存储的寿命,Readout completeness sets a monitored quantum memory's lifetime,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W215/
+TB-W216,R216 r1 修订,56.4,热激发电子轨道产生两种电流弛豫尺度,A thermal electron orbit produces two current relaxation scales,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W216/
+TB-W217,R217 r1 修订,56.025,两个光学关联函数预测带电载流子的热输运,Two optical correlators predict charged heat transport,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W217/
+TB-W218,R218 r1+r2,70.5,具有单个手性 Spin(10) 旋量的局域量子物质,Local quantum matter with a single chiral Spin(10) spinor,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W218/
+TB-W220,R220 r1,57.45,没有微观高斯定律的整数电通量,Integer electric flux without a microscopic Gauss law,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W220/
+TB-W221,R221 r1+r2,64.375,同一驱动力下，粒子反向历史的两种极限,"One driven flow, two limits of backward particle histories",https://liuxian201812.github.io/Torchbearer/zh/work/TB-W221/
+TB-W222,R222 r1,61.8,二维准周期物质中共振密度弛豫的方向数限制,Resonant density relaxation in two-dimensional quasiperiodic matter,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W222/
+TB-W223,R223 r1,61.375,热涡旋散射与热霍尔响应中的极限次序,Thermal-vortex scattering and the order of limits in the thermal Hall response,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W223/
+TB-W225,R225 r1 + 数表修订 + r2,58.025,电弱交叉过程中的磁场波长权重与重子冻结,Magnetic wavelength weighting and baryon freeze-out through the electroweak crossover,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W225/
+TB-W226,R226 r1 + 正文修订,56.85,整体宇宙弦的源关联对轴子数目与辐射能量的限制,Source correlations constrain the number and energy of axions radiated by global strings,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W226/
+TB-W228,R228 r1 + r2,62.55,半满朗道能级中具有可观测谱权重的软五分量模式,A soft five-vector with observable spectral weight in a half-filled Landau level,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W228/
+TB-W229,R229 r1,57.75,临界泡作为返回碰撞的一部分时的热成核,Thermal nucleation when a critical bubble is part of a returning collision,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W229/
+TB-W230,R230 r1、r2,69.075,中性手征 Spin(10) 多重态的稳定性与电流响应,Stability and current response of a neutral chiral Spin(10) multiplet,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W230/
+TB-W231,R231 r1、r2（局部修订）,65.85,两束极化粒子一次有序穿越中的宏观味计数,Macroscopic flavor counts from one ordered passage of two polarized beams,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W231/
+TB-W232,R232 r1,60.9,配对宇称决定色味锁定夸克的引力响应,Pair parity fixes the gravitational response of color-flavor-locked quarks,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W232/
+TB-W233,R233 r1（局部修订）,60.375,反德西特空间中两个弱驻波的质量集中度上界,A mass-concentration bound for two weak standing waves in anti-de Sitter space,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W233/
+TB-W234,R234 r1、r2,66.2,关联阻碍带电德西特黑洞内视界上的正则延拓,Correlations obstruct regular continuation through a charged de Sitter inner horizon,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W234/
+TB-W235,R235 r1,60.625,模间关联抵消热输运中主导的声子退相干对数项,Cross-mode correlations cancel the leading phonon-dephasing logarithm in heat transport,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W235/
+TB-W236,R236 r1、r2、r2-feedback,64.25,闭合干涉仪间引力纠缠的反冲与资源上界,Recoil and resource bounds for gravitational entanglement between closed interferometers,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W236/
+TB-W237,R237 r1、r1-feedback,57.175,延迟原子波导中全部允许束缚扇区的自发装载,Spontaneous loading of every allowed bound sector in a delayed atomic waveguide,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W237/
+TB-W238,R238 r1、r1-feedback、式（4）勘误,62.9,德西特 QED 中释放光子的电场阻尼与制备记忆,Electric damping and preparation memory of released photons in de Sitter QED,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W238/
+TB-W240,R240 r1、r2、r2-input,67.075,Josephson 反射的符号与临界阻抗处的中间响应,Signed Josephson reflection and an intermediate response at the critical impedance,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W240/
+TB-W241,R241 r1-v2,61.625,空间配对不稳定性先于持续的均匀 BCS 振荡出现,Spatial pairing instability precedes persistent homogeneous BCS oscillations,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W241/
+TB-W242,R242 r1,58.025,电通量关联识别手性与额外带电模式,Electric-flux correlations identify chirality and additional charged modes,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W242/
+TB-W243,R243 r1,55.6,永久玻璃记忆要求对早期扰动保持响应,Permanent glass memory requires a persistent response to early perturbations,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W243/
+TB-W244,R244 r1+r2,60.375,固定粒子数的涡旋编织在共享连续谱中由修饰读出保留,Fixed-number vortex braiding survives a shared continuum with a dressed readout,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W244/
+TB-W245,R245 r1+r2,68.4,冷霍金辐射驱动真空转化的有限时刻判据,A finite-time criterion for vacuum conversion driven by cold Hawking emission,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W245/
+TB-W246,R246 r1,59.5,封闭宇宙中的内部读者可以认证相干擦除前的记录,An internal reader can certify a record after coherent erasure,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W246/
+TB-W247,R247 r1,56.875,量子辐射重叠拓宽逐事件半能沉积深度,Quantum overlap broadens event-by-event half-deposition depths,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W247/
+TB-W249,R249 r1+r2,67.3,角精度与受扰分子比例共同控制气体熵恢复,Angular precision and the fraction of perturbed molecules control entropy recovery,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W249/
+TB-W250,R250 r1 c1,57.175,有限区间自旋释放检验 XXX 链的高斯输运分布,Finite-interval spin release tests Gaussian transfer in the XXX chain,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W250/
+TB-W252,R252 r1,58.375,任意弱的外加通量迫使双味 QED 产生味极化,Arbitrarily weak imposed flux forces flavor polarization in two-flavor QED,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W252/
+TB-W254,R254 r1,64.0,有限时间制备保留 π 介子程的 CP 奇力,Finite-time preparation preserves the pion-range CP-odd force,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W254/
+TB-W255,R255 r1+r2,63.85,费米气体回波中的布居反转与局域性上限,Population inversion and a locality bound on Fermi-gas echoes,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W255/
+TB-W256,R256 r1,59.025,真空回响约束光线的角漂移与聚焦,Vacuum echoes constrain the angular drift and focusing of light rays,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W256/
+TB-W258,R258 r1,58.4,kagome 自旋探针能看见哪些低能模式？,Which low-energy kagome spins can a density probe see?,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W258/
+TB-W259,R259 r1+r2,61.0,在共振处暂停扫场，控制伊辛缺陷的相干配对,A resonant pause controls coherent Ising defect pairs,https://liuxian201812.github.io/Torchbearer/zh/work/TB-W259/

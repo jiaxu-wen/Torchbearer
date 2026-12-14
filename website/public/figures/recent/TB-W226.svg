@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800"><defs><marker id="ar" markerWidth="11" markerHeight="11" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 Z" fill="#15263b"/></marker></defs><rect width="1200" height="800" fill="#f7f9fa"/>
+<text x="58" y="65" font-family="DejaVu Sans,Arial,sans-serif" font-size="40" font-weight="600" text-anchor="start" fill="#15263b">Source memory sets axion yield</text>
+<text x="60" y="108" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="start" fill="#7f95a5">Global strings radiate energy and particle number with different weights</text>
+<line x1="60" y1="132" x2="1140" y2="132" stroke="#e6ecef" stroke-width="2"/>
+<path d="M100,550 C270,440 115,310 320,215 C490,140 450,330 570,365" stroke="#719f99" stroke-width="13" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M240,580 C450,600 440,415 580,510" stroke="#7f95a5" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="240" cy="360" r="20" fill="#c77c55" stroke="none" stroke-width="3"/>
+<ellipse cx="240" cy="360" rx="43" ry="27.95" fill="none" stroke="#e6ecef" stroke-width="3"/>
+<ellipse cx="240" cy="360" rx="70" ry="45.5" fill="none" stroke="#e6ecef" stroke-width="3"/>
+<circle cx="430" cy="240" r="20" fill="#c77c55" stroke="none" stroke-width="3"/>
+<ellipse cx="430" cy="240" rx="43" ry="27.95" fill="none" stroke="#e6ecef" stroke-width="3"/>
+<ellipse cx="430" cy="240" rx="70" ry="45.5" fill="none" stroke="#e6ecef" stroke-width="3"/>
+<circle cx="490" cy="480" r="20" fill="#c77c55" stroke="none" stroke-width="3"/>
+<ellipse cx="490" cy="480" rx="43" ry="27.95" fill="none" stroke="#e6ecef" stroke-width="3"/>
+<ellipse cx="490" cy="480" rx="70" ry="45.5" fill="none" stroke="#e6ecef" stroke-width="3"/>
+<text x="95" y="620" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" font-weight="400" text-anchor="start" fill="#15263b">Correlated moving string cores</text>
+<text x="735" y="230" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="start" fill="#15263b">Energy:  ∫ dE(k)</text>
+<text x="735" y="292" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="start" fill="#15263b">Number: ∫ dE(k) / k</text>
+<line x1="660" y1="360" x2="1090" y2="360" stroke="#e6ecef" stroke-width="3"/>
+<text x="735" y="430" font-family="DejaVu Sans,Arial,sans-serif" font-size="34" font-weight="400" text-anchor="start" fill="#719f99">Short source memory</text>
+<text x="735" y="495" font-family="DejaVu Sans,Arial,sans-serif" font-size="34" font-weight="400" text-anchor="start" fill="#719f99">Y = ℓ⁻¹⁺ᵒ⁽¹⁾</text>
+<line x1="60" y1="662" x2="1140" y2="662" stroke="#e6ecef" stroke-width="2"/>
+<text x="600" y="712" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="middle" fill="#15263b">Low-frequency energy is constrained by core covariance</text>
+<text x="600" y="757" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="middle" fill="#15263b">The number-to-energy law uses the stated memory conditions</text>
+</svg>

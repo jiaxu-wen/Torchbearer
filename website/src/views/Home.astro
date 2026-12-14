@@ -1,7 +1,6 @@
 ---
 import Page from '../layouts/Page.astro';
 import WorkRow from '../components/WorkRow.astro';
-import WorkTitle from '../components/WorkTitle.astro';
 import FigureImage from '../components/FigureImage.astro';
 import FilterOptions from '../components/FilterOptions.astro';
 import InternalEvaluation from '../components/InternalEvaluation.astro';
@@ -12,8 +11,8 @@ import {searchDocument} from '../lib/search-document.js';
 const {lang,path}=Astro.props;
 const t=(en,zh)=>tr(lang,en,zh);
 const topics=uniqueNodes(works,0);
-const ramanWork=works.find(work=>work.id==='TB-W101');
-const featured=ramanWork && verified(ramanWork) && localWork(ramanWork,lang);
+const memoryWork=works.find(work=>work.id==='TB-W214');
+const featured=memoryWork && localWork(memoryWork,lang);
 const browse=trail=>url(lang,taxonomyPath(trail));
 const groups=topics.map(topic=>({topic,directions:uniqueNodes(filterTrail(works,[topic]),1,[topic])}));
 const listed=[...works].sort((a,b)=>a.id.localeCompare(b.id));
@@ -27,13 +26,12 @@ const indexJSON=JSON.stringify(listed.map(searchDocument)).replace(/</g,'\\u003c
     <h1>{t('AI derives. Physicists interpret.','AI 推导，人来诠释。')}</h1>
     <p class="hero-deck">{t('We envision a way of doing theoretical physics in which AI derives results from a model and its assumptions. Physicists check the reasoning, establish its limits and explain what the result means.','我们设想，AI 从给定的模型和假设出发推导理论结果，物理学家独立检验推导，判断结论的适用条件，并诠释其物理意义。')}</p>
     <p class="credit-note">{t('The Torchbearer project coordinator is sharing selected results and invites colleagues to verify them. Researchers who independently check a result and take responsibility for it deserve credit for that work.','Torchbearer 项目负责人在此公开部分成果，邀请同行独立核验。亲自核验成果并愿意为结论承担学术责任的研究者，应获得相应的学术认可。')}</p>
-    <p class="credit-note authorship">{t('Authorship reflects each researcher’s own contribution. Work performed by AI does not count toward the project coordinator’s personal contribution. The coordinator has no priority in authorship.','署名依据每位研究者的实际贡献。AI 完成的工作不计入项目负责人的个人贡献，项目负责人也没有优先署名权。')}</p>
     <a class="hero-button" href={url(lang,'#catalogue')}>{t('Browse the research catalogue','浏览研究成果')}</a>
     <a class="hero-collaboration" href={url(lang,'about/#collaboration')}>{t('Request a manuscript or data','合作与资料索取')}</a>
    </div>
    {featured && <figure class="featured-result">
     <div class="figure-meta">
-     <span class="verification"><span aria-hidden="true">✓</span> {t('Human-verified','已有核验')}</span>
+     {verified(featured) && <span class="verification reviewed">{t('Human-reviewed','有人类审阅')}</span>}
      <InternalScore work={featured} {lang}/>
      <span class="figure-source"><bdi>{featured.id}</bdi> · {t('Physical mechanism','物理机制')}</span>
     </div>
@@ -41,10 +39,10 @@ const indexJSON=JSON.stringify(listed.map(searchDocument)).replace(/</g,'\\u003c
      <FigureImage work={featured} />
     </a>
     <figcaption>
-     <a class="figure-title" href={workUrl(featured,lang)}><WorkTitle work={featured} {lang}/></a>
+     <a class="figure-title" href={workUrl(featured,lang)}>{t('What does it cost to keep a quantum memory?','保存量子记忆，需要付出多少热力学代价？')}</a>
      <p>{t(
-      'Thermal phonons scatter differently from the ground and excited states of an optical center, broadening its spectral line. Two centers with the same elastic-dipole change in a shared host develop positively correlated frequency noise near their minimum Raman scattering strength.',
-      '热声子在光学中心的基态和激发态上散射不同，使光谱线展宽。同一晶体中，若两处的弹性偶极差张量相同，且拉曼散射都接近理论下限，两处的低温频率涨落就必然正相关。'
+      'How much free energy does it take to preserve a qubit? This work gives an exact threshold: the thermal weight of protected quantum information determines the minimum free-energy budget for long-lived, arbitrarily accurate storage. It connects a dynamical capability to a property of thermal equilibrium.',
+      '保存一个量子比特，最低需要多少自由能？这项成果给出一个精确门槛：受保护量子信息在热平衡中占据的权重，决定长期、高精度量子存储的最低自由能预算。它把一个动力学问题，转化为平衡态的性质。'
      )}</p>
     </figcaption>
    </figure>}
@@ -100,7 +98,8 @@ const indexJSON=JSON.stringify(listed.map(searchDocument)).replace(/</g,'\\u003c
   padding-block: .65rem;
   font: 600 .88rem/1.4 var(--sans);
  }
- .verification { color: light-dark(#146057, #8ed1c4); }
+ .verification { color: var(--muted); }
+ .verification.reviewed { color: light-dark(#146057, #8ed1c4); }
  .figure-source { color: var(--muted); font-variant-numeric: tabular-nums; }
  .figure-link { display: block; border: 1px solid var(--line); text-decoration: none; }
  .featured-result figcaption { padding-block-start: .85rem; }

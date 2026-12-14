@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc"><title id="title">All-copy certificates for NPT Werner states</title><desc id="desc">Reported intervals in local dimensions 3, 4, 5 and 6</desc>
+<rect width="1200" height="800" fill="#f4f6f7"/>
+<text x="60" y="68" font-family="DejaVu Sans,Arial,sans-serif" font-size="36" fill="#15263b" text-anchor="start" font-weight="600" opacity="1">All-copy certificates for NPT Werner states</text>
+<text x="60" y="113" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#7f95a5" text-anchor="start" font-weight="400" opacity="1">Reported intervals in local dimensions 3, 4, 5 and 6</text>
+<rect x="60" y="164" width="1080" height="460" rx="16" fill="#ffffff" stroke="none" stroke-width="2" opacity="1"/>
+<text x="95" y="213" font-family="DejaVu Sans,Arial,sans-serif" font-size="31" fill="#15263b" text-anchor="start" font-weight="400" opacity="1">ρ ∝ I − tF</text>
+<text x="650" y="213" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">p &gt; 0: negative partial transpose</text>
+<line x1="300.0" y1="254" x2="300.0" y2="535" stroke="#dce4e8" stroke-width="2" stroke-linecap="round" opacity="1"/>
+<text x="300.0" y="582" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">0.00</text>
+<line x1="467.5" y1="254" x2="467.5" y2="535" stroke="#dce4e8" stroke-width="2" stroke-linecap="round" opacity="1"/>
+<text x="467.5" y="582" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">0.02</text>
+<line x1="635.0" y1="254" x2="635.0" y2="535" stroke="#dce4e8" stroke-width="2" stroke-linecap="round" opacity="1"/>
+<text x="635.0" y="582" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">0.04</text>
+<line x1="802.5" y1="254" x2="802.5" y2="535" stroke="#dce4e8" stroke-width="2" stroke-linecap="round" opacity="1"/>
+<text x="802.5" y="582" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">0.06</text>
+<line x1="970.0" y1="254" x2="970.0" y2="535" stroke="#dce4e8" stroke-width="2" stroke-linecap="round" opacity="1"/>
+<text x="970.0" y="582" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">0.08</text>
+<text x="115" y="302" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="start" font-weight="400" opacity="1">d = 3</text>
+<line x1="300" y1="292" x2="400.61147124999997" y2="292" stroke="#719f99" stroke-width="15" stroke-linecap="round" opacity="1"/>
+<circle cx="300" cy="292" r="8" fill="#ffffff" stroke="#719f99" stroke-width="3"/>
+<circle cx="400.61147124999997" cy="292" r="9" fill="#719f99" stroke="#719f99" stroke-width="2"/>
+<text x="420.61147124999997" y="302" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="start" font-weight="400" opacity="1">0.01201331</text>
+<text x="115" y="372" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="start" font-weight="400" opacity="1">d = 4</text>
+<line x1="300" y1="362" x2="602.3436975" y2="362" stroke="#719f99" stroke-width="15" stroke-linecap="round" opacity="1"/>
+<circle cx="300" cy="362" r="8" fill="#ffffff" stroke="#719f99" stroke-width="3"/>
+<circle cx="602.3436975" cy="362" r="9" fill="#719f99" stroke="#719f99" stroke-width="2"/>
+<text x="622.3436975" y="372" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="start" font-weight="400" opacity="1">0.03610074</text>
+<text x="115" y="442" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="start" font-weight="400" opacity="1">d = 5</text>
+<line x1="300" y1="432" x2="793.92391625" y2="432" stroke="#719f99" stroke-width="15" stroke-linecap="round" opacity="1"/>
+<circle cx="300" cy="432" r="8" fill="#ffffff" stroke="#719f99" stroke-width="3"/>
+<circle cx="793.92391625" cy="432" r="9" fill="#719f99" stroke="#719f99" stroke-width="2"/>
+<text x="813.92391625" y="442" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="start" font-weight="400" opacity="1">0.05897599</text>
+<text x="115" y="512" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="start" font-weight="400" opacity="1">d = 6</text>
+<line x1="300" y1="502" x2="924.43623125" y2="502" stroke="#719f99" stroke-width="15" stroke-linecap="round" opacity="1"/>
+<circle cx="300" cy="502" r="8" fill="#ffffff" stroke="#719f99" stroke-width="3"/>
+<circle cx="924.43623125" cy="502" r="9" fill="#719f99" stroke="#719f99" stroke-width="2"/>
+<text x="944.43623125" y="512" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#15263b" text-anchor="start" font-weight="400" opacity="1">0.07455955</text>
+<line x1="300" y1="551" x2="970" y2="551" stroke="#15263b" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<text x="1030" y="583" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="start" font-weight="400" opacity="1">p</text>
+<rect x="60" y="660" width="1080" height="102" rx="18" fill="#ffffff" stroke="none" stroke-width="2" opacity="1"/>
+<text x="600" y="704" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">Rank-two positivity holds for every finite copy count N.</text>
+<text x="600" y="743" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#15263b" text-anchor="middle" font-weight="400" opacity="1">The markers are rounded-down certified endpoints.</text>
+</svg>

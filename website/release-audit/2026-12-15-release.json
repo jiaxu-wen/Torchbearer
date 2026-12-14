@@ -1,0 +1,2176 @@
+{
+  "releaseDate": "2026-12-15",
+  "scoringVersion": "V2.1",
+  "scoreSource": "share:scores/ROUTE_SCORES.csv",
+  "previousCount": 44,
+  "retainedCount": 34,
+  "retiredCount": 10,
+  "newCount": 74,
+  "publicCount": 108,
+  "inclusionThreshold": 50,
+  "newBatchThreshold": 55,
+  "selectionUsesUnroundedScores": true,
+  "completed": true,
+  "scoreDistribution": {
+    "min": 40,
+    "max": 80,
+    "binWidth": 5,
+    "counts": [
+      0,
+      0,
+      21,
+      46,
+      30,
+      10,
+      1,
+      0
+    ]
+  },
+  "newWorks": [
+    {
+      "id": "TB-W122",
+      "route": "R122",
+      "title": "Entanglement obstructions in clean non-Hermitian chains",
+      "titleZh": "洁净非厄米链中全谱面积律的纠缠障碍",
+      "scoredVersion": "R122 r1",
+      "score": 56.45,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "condensed-matter-theory-and-quantum-many-body-physics",
+          "non-hermitian-physics"
+        ],
+        [
+          "quantum-physics-information-and-foundations",
+          "quantum-information"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r120-r123-theory-r1-local-20261211/source/originals/R122-r1.zip::RESULTS.md",
+        "share:results/r120-r123-theory-r1-local-20261211/source/originals/R122-r1.zip::freeze/protocol.md"
+      ],
+      "sourceRevision": "r1",
+      "sourceCoverage": null,
+      "scientificLimits": [
+        "Exactly the frozen 48-model family.",
+        "Ordinary right-state entropy, not biorthogonal entropy.",
+        "No general no-go theorem for all clean non-Hermitian systems.",
+        "No inference that typical half-filled states delocalize; no closure of memory/flux/spacing criteria."
+      ]
+    },
+    {
+      "id": "TB-W130",
+      "route": "R130",
+      "title": "Quantum memory after partial non-Abelian decoherence",
+      "titleZh": "部分非阿贝尔退相干后的量子记忆",
+      "scoredVersion": "R130 r2",
+      "score": 59.6,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "quantum-physics-information-and-foundations",
+          "quantum-information"
+        ],
+        [
+          "condensed-matter-theory-and-quantum-many-body-physics",
+          "topological-matter"
+        ]
+      ],
+      "sourcePaths": [
+        "share:scores/materials/R130/r2/ANSWER.md",
+        "share:scores/materials/R130/r2/R130-r2.pdf"
+      ],
+      "sourceRevision": "r2",
+      "sourceCoverage": null,
+      "scientificLimits": [
+        "Static specified noise channel, not an all-temperature passive-memory claim.",
+        "21 classical messages and nine-dimensional quantum factor refer to M4.",
+        "All twelve positive-information tests survive; two extra V6 convergence claims fail.",
+        "M6 exact limit and classical optimum remain open."
+      ]
+    },
+    {
+      "id": "TB-W132",
+      "route": "R132",
+      "title": "Sharp noise thresholds for hidden multipartite nonlocality",
+      "titleZh": "隐藏多体非局域性的精确噪声阈值",
+      "scoredVersion": "R132 r2",
+      "score": 59.175,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "quantum-physics-information-and-foundations",
+          "quantum-foundations"
+        ]
+      ],
+      "sourcePaths": [
+        "share:scores/materials/R132/r2/ANSWER.md",
+        "share:scores/materials/R132/r2/R132-r2.pdf"
+      ],
+      "sourceRevision": "r2",
+      "sourceCoverage": null,
+      "scientificLimits": [
+        "Only H01,H04,H07,H08 have full all-direction multipartite boundary proofs.",
+        "H02,H03,H09,H10 boundaries remain open.",
+        "Success flag precedes Bell-input choice.",
+        "Network and ordinary Bell-locality notions are distinct and have stated measurement restrictions.",
+        "Equation checked against original PDF page4."
+      ]
+    },
+    {
+      "id": "TB-W133",
+      "route": "R133",
+      "title": "The entanglement range of a single-copy relay chain",
+      "titleZh": "单副本中继链的纠缠可达距离",
+      "scoredVersion": "R133 r2",
+      "score": 63.55,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "quantum-physics-information-and-foundations",
+          "quantum-communication"
+        ]
+      ],
+      "sourcePaths": [
+        "share:scores/materials/R133/r2/ANSWER.md",
+        "share:scores/materials/R133/r2/R133-r2.pdf"
+      ],
+      "sourceRevision": "r2",
+      "sourceCoverage": null,
+      "scientificLimits": [
+        "Positive-definite source assumption for the general iff criterion.",
+        "No minimum probability beyond positivity.",
+        "No endpoint filtering or cross-round memory.",
+        "The17-link example is source-specific.",
+        "Criterion and invariant normalization visually checked in original PDF pages21and24."
+      ]
+    },
+    {
+      "id": "TB-W136",
+      "route": "R136",
+      "title": "Local recovery after operator spreading",
+      "titleZh": "算符扩展后的局部恢复",
+      "scoredVersion": "R136 r2",
+      "score": 57.4,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "quantum-physics-information-and-foundations",
+          "quantum-dynamics"
+        ]
+      ],
+      "sourcePaths": [
+        "share:scores/materials/R136/r2/REPORT.md",
+        "share:scores/materials/R136/r2/analytic.md",
+        "share:scores/materials/R136/r2/boundary.md",
+        "share:scores/materials/R136/r2/floquet.md",
+        "share:scores/materials/R136/r2/methods.md"
+      ],
+      "sourceRevision": "r2",
+      "sourceCoverage": null,
+      "scientificLimits": [
+        "Finite10/12-site engineeredreturn only.",
+        "Petz fidelity differs from globally optimal decoder fidelity.",
+        "Small averageOTOC not equivalent to all-port hiding.",
+        "No thermodynamic continuation or generic-chaos claim."
+      ]
+    },
+    {
+      "id": "TB-W145",
+      "route": "R145",
+      "title": "A higher-order entropy constraint beyond monogamy",
+      "titleZh": "互信息单配性之外的高阶熵约束",
+      "scoredVersion": "R145 r2",
+      "score": 58.025,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "quantum-physics-information-and-foundations",
+          "quantum-information"
+        ]
+      ],
+      "sourcePaths": [
+        "share:scores/materials/R145/r2/REPORT.md",
+        "share:scores/materials/R145/r2/BellGraphs.md",
+        "share:scores/materials/R145/r2/Theorems.md",
+        "share:scores/materials/R145/r2/Sources.md"
+      ],
+      "sourceRevision": "r2",
+      "sourceCoverage": null,
+      "scientificLimits": [
+        "Classification is specific to shared-label family.",
+        "Whole physical sites cannot be split in entropy/interaction counting.",
+        "H12 qubitstate has one negativefacet; allfivevertex chordlesscycles generalize.",
+        "No holographic dual or intrinsic topological-order claim."
+      ]
+    },
+    {
+      "id": "TB-W148",
+      "route": "R148",
+      "title": "Engineering budgets in autonomous quantum sensing",
+      "titleZh": "自主量子传感中的工程强度约束与记忆",
+      "scoredVersion": "R148 r3",
+      "score": 62.4,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "quantum-physics-information-and-foundations",
+          "quantum-sensing"
+        ],
+        [
+          "quantum-physics-information-and-foundations",
+          "open-quantum-systems"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r148-r150-terminal-closeout-20261212/source-originals/R148-r3.zip::R148-r3.md",
+        "share:results/r148-r150-terminal-closeout-20261212/source-originals/R148-r3.zip::budget.md",
+        "share:results/r148-r150-terminal-closeout-20261212/source-originals/R148-r3.zip::envelope.md",
+        "share:results/r148-r150-terminal-closeout-20261212/source-originals/R148-r3.zip::histories.md",
+        "share:results/r148-r150-terminal-closeout-20261212/source-originals/R148-r3.zip::control.md",
+        "share:results/r148-r150-terminal-closeout-20261212/source-originals/R148-r3.zip::SOURCES.md"
+      ],
+      "sourceRevision": "r3",
+      "sourceCoverage": null,
+      "scientificLimits": [
+        "Normal means Hilbert-Schmidt normal generator on an open signal interval.",
+        "No-common-budget asymptotic is a sequence of finite devices, not one bounded-resource sensor.",
+        "Nonnormal pump advantage is restricted to the stated signal interval and cost convention.",
+        "No independent or experimental verification is inferred."
+      ]
+    },
+    {
+      "id": "TB-W154",
+      "route": "R154",
+      "title": "Area laws for locally indistinguishable low-energy bands",
+      "titleZh": "局部不可区分低能带的面积律",
+      "scoredVersion": "R154 r1",
+      "score": 61.125,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "quantum-physics-information-and-foundations",
+          "quantum-information"
+        ],
+        [
+          "condensed-matter-theory-and-quantum-many-body-physics",
+          "quantum-many-body-response"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r151-r158-local-curation-20261212/source/originals/R154-r1.zip::THEOREM.md"
+      ],
+      "sourceRevision": "r1",
+      "sourceCoverage": null,
+      "scientificLimits": [
+        "Theorem 1 explicitly depends on named results of the September 2026 OpenAI area-law preprint; not an independent first proof.",
+        "Diamond-norm erasure correctability on specified regions and band compression are hypotheses.",
+        "Every-cut conclusion requires the correctability hypothesis for a family of macroscopic boxes.",
+        "Independent Theorem 2 requires a common low-rank overlap condition not derived from a gap alone."
+      ]
+    },
+    {
+      "id": "TB-W155",
+      "route": "R155",
+      "title": "Explicit all-copy bounds for Werner-state distillation",
+      "titleZh": "Werner 态蒸馏阈值的显式全副本界",
+      "scoredVersion": "R155 r1+r2",
+      "score": 58.75,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "quantum-physics-information-and-foundations",
+          "quantum-information"
+        ]
+      ],
+      "sourcePaths": [
+        "share:scores/materials/R155/r1/R155.md",
+        "share:scores/materials/R155/r2/R155-r2.md",
+        "share:scores/materials/R155/r2/rectangle.md",
+        "share:scores/materials/R155/r2/method.md"
+      ],
+      "sourceRevision": "r1+r2",
+      "sourceCoverage": null,
+      "scientificLimits": [
+        "All-copy mathematical claim is sourced to an unverified manuscript; no independent correctness certification by this website.",
+        "Exact rational endpoints are in source; publicdecimals roundeddown.",
+        "Representationwidth≠physicalcopynumber.",
+        "Method ceilings are not upperbounds on physicaldistillation thresholds.",
+        "No claim that full one-copy-undistillable NPTinterval is resolved."
+      ]
+    },
+    {
+      "id": "TB-W159",
+      "route": "R159",
+      "title": "Entanglement growth and operator fronts favor different bonds",
+      "titleZh": "纠缠增长与算符前沿偏好的相互作用不同",
+      "scoredVersion": "R159 r1+r2",
+      "score": 61.0,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "quantum-physics-information-and-foundations",
+          "quantum-dynamics"
+        ],
+        [
+          "condensed-matter-theory-and-quantum-many-body-physics",
+          "quantum-many-body-response"
+        ]
+      ],
+      "sourcePaths": [
+        "share:scores/materials/R159/r1/REPORT.md",
+        "share:scores/materials/R159/r2/REPORT.md"
+      ],
+      "sourceRevision": "r1+r2",
+      "sourceCoverage": null,
+      "scientificLimits": [
+        "No-joint-maximizer theorem is for normalizedFrobenius front, not unresolved generaloperatornorm front.",
+        "Instantaneousentropyoptimizedoverpurestateswithancillas; productstateinitialderivativezero.",
+        "Unrestrictedonsitedimension has no finite dimension-independent absoluteentropymaximum.",
+        "OptimalSWAPentropyvalue not fullyknown.",
+        "R2 coversspatialinhomogeneousrankoneonly."
+      ]
+    },
+    {
+      "id": "TB-W165",
+      "route": "R165",
+      "title": "Identical local states can hide different relaxation times",
+      "titleZh": "相同局部状态可以隐藏不同的弛豫时间",
+      "scoredVersion": "R165 r1–r5",
+      "score": 57.175,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "quantum-physics-information-and-foundations",
+          "open-quantum-systems"
+        ],
+        [
+          "statistical-physics-and-complex-systems",
+          "non-equilibrium-dynamics"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r165-r4-r5-20261213/source/r4/REPORT.md",
+        "share:results/r165-r4-r5-20261213/source/r4/DERIVATION.md",
+        "share:results/r165-r4-r5-20261213/source/r5/REPORT.md",
+        "share:results/r165-r4-r5-20261213/source/r5/DERIVATION.md",
+        "share:results/r165-r4-r5-20261213/source/r5/SOURCES.md"
+      ],
+      "sourceRevision": "r1–r5",
+      "sourceCoverage": null,
+      "scientificLimits": [
+        "Initial matching covers arbitrary up-to-three-spin marginals, not all four-spin marginals.",
+        "Finite numerical intervals include an explicit floating-point allowance rather than certified interval arithmetic.",
+        "The scaling assumes independent background faults and a diverging minimum length.",
+        "Preparation-fault correlations and nonzero ongoing noise modify the available memory.",
+        "No experimental observations are supplied."
+      ]
+    },
+    {
+      "id": "TB-W170",
+      "route": "R170",
+      "title": "Global subspace escape and local Rydberg oscillations",
+      "titleZh": "全局子空间逸出与局部里德堡振荡",
+      "scoredVersion": "R170 r1–r3",
+      "score": 56.6,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "quantum-physics-information-and-foundations",
+          "quantum-dynamics"
+        ],
+        [
+          "quantum-physics-information-and-foundations",
+          "quantum-optics"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r170-rydberg-pxp-staggered-revival-decay-20261213/original-evidence/r3/DERIVATION.md",
+        "share:results/r170-rydberg-pxp-staggered-revival-decay-20261213/original-evidence/r3/update/REPORT.md",
+        "share:results/r170-rydberg-pxp-staggered-revival-decay-20261213/original-evidence/r3/update/SOURCES.md"
+      ],
+      "sourceRevision": "r1–r3",
+      "sourceCoverage": null,
+      "scientificLimits": [
+        "The initial escape theorem is ideal PXP and has specific boundary conditions.",
+        "Finite-blockade initial layer scales differently.",
+        "The complement of FSA can carry local contrast; projected density is not the full signal.",
+        "Peak-eight/nine crossing is a numerical result, not an independently confirmed experiment.",
+        "Ultimate long-time persistent oscillations remain unresolved.",
+        "Updated source audit preserves shared experimental samples rather than counting reductions as independent replication."
+      ]
+    },
+    {
+      "id": "TB-W176",
+      "route": "R176",
+      "title": "The spatial cost of passive quantum storage",
+      "titleZh": "被动量子存储的空间结构成本",
+      "scoredVersion": "R176 r1–r2",
+      "score": 68.5,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "quantum-physics-information-and-foundations",
+          "quantum-memory"
+        ],
+        [
+          "condensed-matter-theory-and-quantum-many-body-physics",
+          "topological-matter"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r176-periodic-pauli-crystal-passive-memory-20261213/source/r1/DERIVATION.md",
+        "share:results/r176-periodic-pauli-crystal-passive-memory-20261213/source/r2/REPORT.md",
+        "share:results/r176-periodic-pauli-crystal-passive-memory-20261213/source/r2/DERIVATION.md",
+        "share:results/r176-periodic-pauli-crystal-passive-memory-20261213/source/r2/PERIOD_BOUND.md",
+        "share:results/r176-periodic-pauli-crystal-passive-memory-20261213/source/r2/SOURCES.md"
+      ],
+      "sourceRevision": "r1–r2",
+      "sourceCoverage": null,
+      "scientificLimits": [
+        "Thermal syndrome encoding is essential; arbitrary cold starts have a different prefactor.",
+        "All XYZ Davies channels including zero-frequency moves must be present.",
+        "Classical memory can survive the quantum bound.",
+        "Matched positive construction is prior architecture, not a newly invented code.",
+        "Sharp edit cost remains open; no extensive-density necessity."
+      ]
+    },
+    {
+      "id": "TB-W182",
+      "route": "R182",
+      "title": "Macroscopic jump support in exact reversible thermalization of an interacting Ising chain",
+      "titleZh": "相互作用伊辛链的精确可逆热化需要宏观跨度的量子跳变",
+      "scoredVersion": "R182 r1",
+      "score": 61.0,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "quantum-physics-information-and-foundations",
+          "quantum-information"
+        ],
+        [
+          "statistical-physics-and-complex-systems",
+          "quantum-thermalization"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r182-local-kms-thermalization-20261213/PUBLIC_RESULTS.md",
+        "share:results/r182-local-kms-thermalization-20261213/source/r1/REPORT.md",
+        "share:results/r182-local-kms-thermalization-20261213/source/r1/DERIVATION.md",
+        "share:results/r182-local-kms-thermalization-20261213/source/r1/SOURCES.md"
+      ],
+      "sourceRevision": "r1",
+      "sourceCoverage": null,
+      "scientificLimits": "Specific interacting transverse-field Ising ring, finite positive beta and global exact KMS; not a ban on approximate Gibbs sampling."
+    },
+    {
+      "id": "TB-W183",
+      "route": "R183",
+      "title": "Shallow-circuit mixtures for thermal states of periodic three-dimensional CSS spin systems",
+      "titleZh": "三维 CSS 自旋体系热态的浅层线路混合制备",
+      "scoredVersion": "R183 r1",
+      "score": 66.05,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "condensed-matter-theory-and-quantum-many-body-physics",
+          "topological-matter"
+        ],
+        [
+          "quantum-physics-information-and-foundations",
+          "quantum-information"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r183-3d-css-thermal-preparation-20261213/PUBLIC_RESULTS.md",
+        "share:results/r183-3d-css-thermal-preparation-20261213/source/r1/REPORT.md",
+        "share:results/r183-3d-css-thermal-preparation-20261213/source/r1/DERIVATION.md",
+        "share:results/r183-3d-css-thermal-preparation-20261213/source/r1/SOURCES.md"
+      ],
+      "sourceRevision": "r1",
+      "sourceCoverage": null,
+      "scientificLimits": "Fixed positive temperature periodic CSS class; convex mixture with shared randomness, no efficient sampler or general Pauli no-go."
+    },
+    {
+      "id": "TB-W185",
+      "route": "R185",
+      "title": "Ordering superconducting phase transitions through passive electromagnetic environments",
+      "titleZh": "通过被动电磁环境排序超导相变温度",
+      "scoredVersion": "R185",
+      "score": 58.6,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "condensed-matter-theory-and-quantum-many-body-physics",
+          "superconductivity"
+        ],
+        [
+          "condensed-matter-theory-and-quantum-many-body-physics",
+          "cavity-materials"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r185-passive-environment-superconducting-transition-20261214/PUBLIC_RESULTS.md",
+        "share:results/r185-passive-environment-superconducting-transition-20261214/source/r1/REPORT.md",
+        "share:results/r185-passive-environment-superconducting-transition-20261214/source/r1/DERIVATION.md",
+        "share:results/r185-passive-environment-superconducting-transition-20261214/source/r1/SOURCES.md"
+      ],
+      "sourceRevision": "r1 with seven supplemental originals",
+      "sourceCoverage": null,
+      "scientificLimits": "Bulk relative-phase BKT edge, fixed islands/junctions/electrostatics, not resistance criterion or NbSe2 material attribution."
+    },
+    {
+      "id": "TB-W187",
+      "route": "R187",
+      "title": "Local interaction learning near saturation and the information in pair scattering",
+      "titleZh": "近饱和量子链中的局域相互作用重建与双粒子散射信息",
+      "scoredVersion": "R187",
+      "score": 57.025,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "quantum-physics-information-and-foundations",
+          "quantum-sensing"
+        ],
+        [
+          "condensed-matter-theory-and-quantum-many-body-physics",
+          "quantum-many-body-response"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r187-low-temperature-local-interaction-reconstruction-20261214/PUBLIC_RESULTS.md",
+        "share:results/r187-low-temperature-local-interaction-reconstruction-20261214/source/r1/REPORT.md",
+        "share:results/r187-low-temperature-local-interaction-reconstruction-20261214/source/r1/DERIVATION.md",
+        "share:results/r187-low-temperature-local-interaction-reconstruction-20261214/source/r1/SCATTERING.md",
+        "share:results/r187-low-temperature-local-interaction-reconstruction-20261214/source/r1/PATCH.md",
+        "share:results/r187-low-temperature-local-interaction-reconstruction-20261214/source/r1/PROTOCOL.md",
+        "share:results/r187-low-temperature-local-interaction-reconstruction-20261214/source/r1/SOURCES.md"
+      ],
+      "sourceRevision": "r1 with eight supplied originals",
+      "sourceCoverage": null,
+      "scientificLimits": "Restricted repulsive1D chain, thermodynamic Gibbs ensemble, fixed known hopping; logarithmic benefit for collective coordinate and known-medium pair target, not generic easy Hamiltonian learning."
+    },
+    {
+      "id": "TB-W189",
+      "route": "R189",
+      "title": "Reading a monitored-circuit entanglement phase when individual trajectories cannot be recovered",
+      "titleZh": "个别轨迹无法恢复时，如何从含噪测量记录读出纠缠相",
+      "scoredVersion": "R189",
+      "score": 58.6,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "quantum-physics-information-and-foundations",
+          "quantum-information"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r189-monitored-circuit-entanglement-20261214/PUBLIC_RESULTS.md",
+        "share:results/r189-monitored-circuit-entanglement-20261214/source/r1/REPORT.md",
+        "share:results/r189-monitored-circuit-entanglement-20261214/source/r1/DERIVATION.md",
+        "share:results/r189-monitored-circuit-entanglement-20261214/source/r1/SOURCES.md",
+        "share:results/r189-monitored-circuit-entanglement-20261214/source/r2/REPORT.md",
+        "share:results/r189-monitored-circuit-entanglement-20261214/source/r2/DERIVATION.md",
+        "share:results/r189-monitored-circuit-entanglement-20261214/source/r2/SOURCES.md",
+        "share:results/r189-monitored-circuit-entanglement-20261214/ERRATUM.md"
+      ],
+      "sourceRevision": "r1+r2 with corrected p=0.30 resource row",
+      "sourceCoverage": null,
+      "scientificLimits": "Classicalreportnoise only, reproducibleunknownarray, no practicalpc, severeconstantcost. Preservep0.30erratum2.00628557e9 ifeverdisplayed."
+    },
+    {
+      "id": "TB-W191",
+      "route": "R191",
+      "title": "Diffusive-scale spreading and low-frequency conductivity in the cubic Anderson model",
+      "titleZh": "立方 Anderson 模型中的扩散尺度展宽与低频电导",
+      "scoredVersion": "R191 r1",
+      "score": 63.4,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "condensed-matter-theory-and-quantum-many-body-physics",
+          "quantum-many-body-response"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r191-anderson-diffusion-conductivity-20261214/PUBLIC_RESULTS.md",
+        "share:results/r191-anderson-diffusion-conductivity-20261214/source/r1/REPORT.md",
+        "share:results/r191-anderson-diffusion-conductivity-20261214/source/r1/DERIVATION.md",
+        "share:results/r191-anderson-diffusion-conductivity-20261214/source/r1/SOURCES.md"
+      ],
+      "sourceRevision": "r1",
+      "sourceCoverage": null,
+      "scientificLimits": "ConditionalonSeptember23 spectralpreprint spatialestimates; alltimefixeddisorderbounds,positiveconductivitylimsupnotlimit; nofiniteDconvergenceclaimed."
+    },
+    {
+      "id": "TB-W192",
+      "route": "R192",
+      "title": "Positive chemical potential without condensation in a dilute Bose gas",
+      "titleZh": "稀薄玻色气体中不伴随凝聚的正化学势",
+      "scoredVersion": "R192 r1",
+      "score": 60.4,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "statistical-physics-and-complex-systems",
+          "equilibrium-statistical-physics"
+        ],
+        [
+          "condensed-matter-theory-and-quantum-many-body-physics",
+          "quantum-many-body-response"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r192-dilute-bose-condensation-20261214/PUBLIC_RESULTS.md",
+        "share:results/r192-dilute-bose-condensation-20261214/source/r1/REPORT.md",
+        "share:results/r192-dilute-bose-condensation-20261214/source/r1/DERIVATION.md",
+        "share:results/r192-dilute-bose-condensation-20261214/source/r1/SOURCES.md"
+      ],
+      "sourceRevision": "r1",
+      "sourceCoverage": null,
+      "scientificLimits": "Microscopiccanonicalupperbound3/4,errorresolutionnotactualshift; positiveµnocondensation; linearc*stillopen, dependsPriceadjacentsectorlemma."
+    },
+    {
+      "id": "TB-W193",
+      "route": "R193",
+      "title": "Finite-energy continuation through a horizon with unbounded curvature",
+      "titleZh": "曲率发散视界上的有限能量延拓",
+      "scoredVersion": "R193 r1",
+      "score": 64.9,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "gravitation-relativity-and-cosmology",
+          "black-hole-physics"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r193-cold-cauchy-horizon-continuation-20261214/PUBLIC_RESULTS.md",
+        "share:results/r193-cold-cauchy-horizon-continuation-20261214/source/r1/REPORT.md",
+        "share:results/r193-cold-cauchy-horizon-continuation-20261214/source/r1/DERIVATION.md",
+        "share:results/r193-cold-cauchy-horizon-continuation-20261214/source/r1/SOURCES.md",
+        "share:results/r193-cold-cauchy-horizon-continuation-20261214/source/r1/CURVATURE.md"
+      ],
+      "sourceRevision": "r1",
+      "sourceCoverage": null,
+      "scientificLimits": "Smooth constrained spherical neutral massless data only, cold subextremal branch, local positive-area horizon segment; additional curvature result needs nonzero transmitted mode. Openness relative specific topology, no generic nonspherical censorship claim."
+    },
+    {
+      "id": "TB-W194",
+      "route": "R194",
+      "title": "Stretching, cancellation and the source of ABC dynamo growth",
+      "titleZh": "ABC 发电机的拉伸、抵消与磁通来源",
+      "scoredVersion": "R194 r1",
+      "score": 63.4,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "statistical-physics-and-complex-systems",
+          "fluid-dynamics"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r194-abc-dynamo-stretch-and-return-20261214/PUBLIC_RESULTS.md",
+        "share:results/r194-abc-dynamo-stretch-and-return-20261214/source/r1/REPORT.md",
+        "share:results/r194-abc-dynamo-stretch-and-return-20261214/source/r1/DERIVATION.md",
+        "share:results/r194-abc-dynamo-stretch-and-return-20261214/source/r1/SOURCES.md"
+      ],
+      "sourceRevision": "r1",
+      "sourceCoverage": null,
+      "scientificLimits": "Exact unsigned entropy limit and finite-network occupation exclusion; positive fast-dynamo sign unresolved. Tube radius fixed before eta→0, longtime first; all amplitudes, not energy rates."
+    },
+    {
+      "id": "TB-W196",
+      "route": "R196",
+      "title": "Why a larger quantum memory can still lose time",
+      "titleZh": "为何更大的量子存储器仍可能更早失效",
+      "scoredVersion": "R196 r1",
+      "score": 60.175,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "quantum-physics-information-and-foundations",
+          "quantum-error-correction"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r196-bell-memory-phase-parity-20261214/PUBLIC_RESULTS.md",
+        "share:results/r196-bell-memory-phase-parity-20261214/source/r1/REPORT.md",
+        "share:results/r196-bell-memory-phase-parity-20261214/source/r1/DERIVATION.md",
+        "share:results/r196-bell-memory-phase-parity-20261214/source/r1/SOURCES.md"
+      ],
+      "sourceRevision": "r1",
+      "sourceCoverage": null,
+      "scientificLimits": "Conditional Pauli-covariant extraction, tracked physical axes, source/access/noise hypotheses. Forecast examples are proposed engineered scenarios, not production hardware claims. Source ledger still notes missing Helios raw archive; public text does not depend on it."
+    },
+    {
+      "id": "TB-W197",
+      "route": "R197",
+      "title": "The angular-momentum budget behind a cluster's inward migration",
+      "titleZh": "星团向内迁移背后的角动量预算",
+      "scoredVersion": "R197 r1",
+      "score": 56.95,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "gravitation-relativity-and-cosmology",
+          "galactic-dynamics"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r197-halo-spin-transport-20261214/PUBLIC_RESULTS.md",
+        "share:results/r197-halo-spin-transport-20261214/source/r1/REPORT.md",
+        "share:results/r197-halo-spin-transport-20261214/source/r1/DERIVATION.md",
+        "share:results/r197-halo-spin-transport-20261214/source/r1/SOURCES.md"
+      ],
+      "sourceRevision": "r1",
+      "sourceCoverage": null,
+      "scientificLimits": "Exact collisionless storage bounds versus conditional secular orbital proxy; 95.3%outside smaller energycut needs force ceiling, not generic physical spatial radius. 10/13Gyr live orbit open."
+    },
+    {
+      "id": "TB-W198",
+      "route": "R198",
+      "title": "When a second wave focus adds no new chance of an extreme",
+      "titleZh": "第二次波聚焦何时不增加极端事件机会",
+      "scoredVersion": "R198 r1",
+      "score": 56.5,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "statistical-physics-and-complex-systems",
+          "wave-dynamics"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r198-wave-window-exceedance-20261214/PUBLIC_RESULTS.md",
+        "share:results/r198-wave-window-exceedance-20261214/source/r1/REPORT.md",
+        "share:results/r198-wave-window-exceedance-20261214/source/r1/DERIVATION.md",
+        "share:results/r198-wave-window-exceedance-20261214/source/r1/SOURCES.md",
+        "share:results/r198-wave-window-exceedance-20261214/source/r1/RECORDS.md"
+      ],
+      "sourceRevision": "r1",
+      "sourceCoverage": null,
+      "scientificLimits": "Exact NLS coherent ensemble plus water observation map; not general ocean rogue-wave probability. Archive gate shifts conditional on recorded trajectory, not repeated independent launches; proposed paired ensemble not empirically measured."
+    },
+    {
+      "id": "TB-W200",
+      "route": "R200",
+      "title": "How many spins belong to entanglement that is both large and extended?",
+      "titleZh": "有多少自旋参与了既大又延展的纠缠？",
+      "scoredVersion": "R200 r1",
+      "score": 61.75,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "quantum-physics-information-and-foundations",
+          "entanglement-witnesses"
+        ],
+        [
+          "condensed-matter-theory-and-quantum-many-body-physics",
+          "quantum-magnetism"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r200-joint-spin-participation-20261214/PUBLIC_RESULTS.md",
+        "share:results/r200-joint-spin-participation-20261214/source/r1/REPORT.md",
+        "share:results/r200-joint-spin-participation-20261214/source/r1/DERIVATION.md",
+        "share:results/r200-joint-spin-participation-20261214/source/r1/SOURCES.md"
+      ],
+      "sourceRevision": "r1",
+      "sourceCoverage": "Full report and ledger; target definition, common covariance, thermal response conversion and block witness read.",
+      "scientificLimits": "Joint same-block size and diameter; main4spin bound no Bragg. All numerical neutron fractions conditional on calibration/error; lithium diagonal-data zero exact, added variance targets not supplied."
+    },
+    {
+      "id": "TB-W202",
+      "route": "R202",
+      "title": "When the fully mixed state is dynamically unreachable",
+      "titleZh": "完全混合态何时在动力学上不可达",
+      "scoredVersion": "R202",
+      "score": 59.4,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "statistical-physics-and-complex-systems",
+          "long-range-interactions"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r202-vlasov-waterbag-selection-20261214/PUBLIC_RESULTS.md",
+        "share:results/r202-vlasov-waterbag-selection-20261214/source/r1/REPORT.md",
+        "share:results/r202-vlasov-waterbag-selection-20261214/source/r1/DERIVATION.md",
+        "share:results/r202-vlasov-waterbag-selection-20261214/source/r1/SOURCES.md"
+      ],
+      "sourceRevision": "r1",
+      "sourceCoverage": "Full report and ledger; complete accessibility functional and kinetic-minimization proof cross-read.",
+      "scientificLimits": "Vlasovfirst, fixeddensitycap. Accessibility≠selection; explicitregionnotcompletephaseboundary. Static/rotating exactBGKnotstability. Threewaydampingrequiresfixedpositiveδfirst,notrectanglelimit."
+    },
+    {
+      "id": "TB-W203",
+      "route": "R203",
+      "title": "A spanning shear band does not by itself unload a glass",
+      "titleZh": "贯穿样品的剪切带并不自动卸载玻璃",
+      "scoredVersion": "R203",
+      "score": 55.85,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "statistical-physics-and-complex-systems",
+          "glassy-dynamics"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r203-glass-shear-unloading-20261214/PUBLIC_RESULTS.md",
+        "share:results/r203-glass-shear-unloading-20261214/source/r1/REPORT.md",
+        "share:results/r203-glass-shear-unloading-20261214/source/r1/DERIVATION.md",
+        "share:results/r203-glass-shear-unloading-20261214/source/r1/SOURCES.md"
+      ],
+      "sourceRevision": "r1",
+      "sourceCoverage": "Full report and sourceledger; exactparticledefinitionsandthermalreweightingtheorem proof read. Mechanicalhypotheses cross-checked report.",
+      "scientificLimits": "UnpinnedperiodicparticleAQSoverdamped, zero-stepfirst. Generalmechanicalbounds requireexteriorerrorscontrolled. Solubleplaneequationillustrative, notparticletrajectory. Nativecriticalpointopen."
+    },
+    {
+      "id": "TB-W204",
+      "route": "R204",
+      "title": "Fast local motion and slow magnetic relaxation at Ising criticality",
+      "titleZh": "伊辛临界点的快速局部运动与缓慢磁弛豫",
+      "scoredVersion": "R204",
+      "score": 62.625,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "statistical-physics-and-complex-systems",
+          "critical-phenomena"
+        ],
+        [
+          "statistical-physics-and-complex-systems",
+          "relaxation"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r204-critical-ising-magnetic-relaxation-20261214/PUBLIC_RESULTS.md",
+        "share:results/r204-critical-ising-magnetic-relaxation-20261214/source/r1/REPORT.md",
+        "share:results/r204-critical-ising-magnetic-relaxation-20261214/source/r1/DERIVATION.md",
+        "share:results/r204-critical-ising-magnetic-relaxation-20261214/source/r1/SOURCES.md"
+      ],
+      "sourceRevision": "r1",
+      "sourceCoverage": "Full report and sourceledger; generator/timeconventions/spectraldefinitions read; proof isauthoranalytic, notindependentlyverified.",
+      "scientificLimits": "CriticalperiodicIsingheatbath1persite. Displacement7/8upperboundnotactualexponent. Pinnedannulidivergence notperiodictorus. Numericalstaticamplitude lowerboundonly."
+    },
+    {
+      "id": "TB-W205",
+      "route": "R205",
+      "title": "One microscopic velocity for entanglement growth and local thermalization",
+      "titleZh": "纠缠增长与局部热化共享的微观速度",
+      "scoredVersion": "R205",
+      "score": 67.6,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "quantum-physics-information-and-foundations",
+          "quantum-dynamics"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r205-haar-qubit-entropy-growth-20261214/PUBLIC_RESULTS.md",
+        "share:results/r205-haar-qubit-entropy-growth-20261214/source/r1/REPORT.md",
+        "share:results/r205-haar-qubit-entropy-growth-20261214/source/r1/DERIVATION.md",
+        "share:results/r205-haar-qubit-entropy-growth-20261214/source/r1/SOURCES.md",
+        "share:results/r205-haar-qubit-entropy-growth-20261214/source/r1/THERMALIZATION.md",
+        "share:results/r205-haar-qubit-entropy-growth-20261214/source/r1/DISORDER.md"
+      ],
+      "sourceRevision": "r1",
+      "sourceCoverage": "Full report, sourceledger, THERMALIZATION and DISORDER read. MainDERIVATION definitions/composition/spectral upper bounds/algorithm/intervalmatching sections cross-read.",
+      "scientificLimits": "FreshHaarU4singlelayerclock, pureproductinput, bulkinterval. Strictpuritygap2^-72proofboundnotestimate; computablefinitealgorithm notpractical/evaluated. Generalprofile needs spectra atallrelevantcuts."
+    },
+    {
+      "id": "TB-W208",
+      "route": "R208",
+      "title": "An area law that outlives quantum memory",
+      "titleZh": "比量子记忆存活更久的面积律",
+      "scoredVersion": "R208 r1",
+      "score": 62.2,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "quantum-physics-information-and-foundations",
+          "monitored-quantum-dynamics"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r208-quenched-floquet-memory-20261214/PUBLIC_RESULTS.md",
+        "share:results/r208-quenched-floquet-memory-20261214/source/r1/REPORT.md",
+        "share:results/r208-quenched-floquet-memory-20261214/source/r1/DERIVATION.md",
+        "share:results/r208-quenched-floquet-memory-20261214/source/r1/SOURCES.md"
+      ],
+      "sourceRevision": "r1",
+      "sourceCoverage": "Full current main report and source ledger read; derivation setup and central definitions/first proof sections cross-read. Official table score adopted; no independent proof verification asserted.",
+      "scientificLimits": "Fixed masks and gates, δ nonzero generic absolutely continuous perturbations. Long-time zero density coexists with extensive rank and long last-bit lifetime. No claim about fresh-mask circuit."
+    },
+    {
+      "id": "TB-W209",
+      "route": "R209",
+      "title": "Extensive quantum memory at a fixed positive monitoring rate",
+      "titleZh": "固定正测量率下的广延量子记忆",
+      "scoredVersion": "R209 r1",
+      "score": 60.05,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "quantum-physics-information-and-foundations",
+          "monitored-quantum-dynamics"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r209-born-trajectory-memory-20261214/PUBLIC_RESULTS.md",
+        "share:results/r209-born-trajectory-memory-20261214/source/r1/REPORT.md",
+        "share:results/r209-born-trajectory-memory-20261214/source/r1/DERIVATION.md",
+        "share:results/r209-born-trajectory-memory-20261214/source/r1/SOURCES.md"
+      ],
+      "sourceRevision": "r1",
+      "sourceCoverage": "Full current main report and source ledger read; derivation setup and central definitions/first proof sections cross-read. Official table score adopted; no independent proof verification asserted.",
+      "scientificLimits": "Full Born records and known gates/masks; fixed encoder before realized circuit, final-only recovery. Constants sufficient, not observed thresholds. Distinct from quenched R208 and lost-record R215."
+    },
+    {
+      "id": "TB-W210",
+      "route": "R210",
+      "title": "The common onset scale of a weak bottleneck and its queue",
+      "titleZh": "弱瓶颈与排队形成的共同起始尺度",
+      "scoredVersion": "R210 r1",
+      "score": 59.625,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "statistical-physics-and-complex-systems",
+          "stochastic-transport"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r210-slow-bond-queue-20261214/PUBLIC_RESULTS.md",
+        "share:results/r210-slow-bond-queue-20261214/source/r1/REPORT.md",
+        "share:results/r210-slow-bond-queue-20261214/source/r1/DERIVATION.md",
+        "share:results/r210-slow-bond-queue-20261214/source/r1/SOURCES.md"
+      ],
+      "sourceRevision": "r1",
+      "sourceCoverage": "Full current main report and source ledger read; derivation setup and central definitions/first proof sections cross-read. Official table score adopted; no independent proof verification asserted.",
+      "scientificLimits": "Step TASEP, joint time/weak-rate limits. Δ actual infinite-time loss supplied independently of ε law. Variance comparisons two-sided, not prefactor equalities. Finite scaled crossover kernel uniqueness open."
+    },
+    {
+      "id": "TB-W211",
+      "route": "R211",
+      "title": "Bounding a current loss smaller than every power of the defect",
+      "titleZh": "为比缺陷任意幂次更小的电流损失建立界",
+      "scoredVersion": "R211 r1",
+      "score": 55.125,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "statistical-physics-and-complex-systems",
+          "stochastic-transport"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r211-weak-defect-current-loss-20261214/PUBLIC_RESULTS.md",
+        "share:results/r211-weak-defect-current-loss-20261214/source/r1/REPORT.md",
+        "share:results/r211-weak-defect-current-loss-20261214/source/r1/DERIVATION.md",
+        "share:results/r211-weak-defect-current-loss-20261214/source/r1/SOURCES.md"
+      ],
+      "sourceRevision": "r1",
+      "sourceCoverage": "Full current main report and source ledger read; derivation setup and central definitions/first proof sections cross-read. Official table score adopted; no independent proof verification asserted.",
+      "scientificLimits": "Main new claim is quantitative strength dependence, complementary to R210 temporal onset. Only finite limsup of −εlogΔ; positive liminf and exact essential-singularity law unresolved."
+    },
+    {
+      "id": "TB-W212",
+      "route": "R212",
+      "title": "A paired conductor without a Drude peak or Meissner stiffness",
+      "titleZh": "没有 Drude 峰与迈斯纳刚度的配对导体",
+      "scoredVersion": "R212 r1",
+      "score": 57.6,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "condensed-matter-theory-and-quantum-many-body-physics",
+          "superconductivity"
+        ],
+        [
+          "condensed-matter-theory-and-quantum-many-body-physics",
+          "quantum-many-body-response"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r212-paired-semimetal-20261214/PUBLIC_RESULTS.md",
+        "share:results/r212-paired-semimetal-20261214/source/r1/REPORT.md",
+        "share:results/r212-paired-semimetal-20261214/source/r1/DERIVATION.md",
+        "share:results/r212-paired-semimetal-20261214/source/r1/SOURCES.md"
+      ],
+      "sourceRevision": "r1",
+      "sourceCoverage": "Full current main report and source ledger read; derivation setup and central definitions/first proof sections cross-read. Official table score adopted; no independent proof verification asserted.",
+      "scientificLimits": "Fixed-filling paired semimetal, not generic-density Bose metal. Strict T=0 optical limit, not limT→0dc. Exact family not open ball of arbitrary interactions; perturbative attraction-sign caveat."
+    },
+    {
+      "id": "TB-W213",
+      "route": "R213",
+      "title": "Identical twist spectra, different orbital magnetic responses",
+      "titleZh": "相同扭转谱下的不同轨道磁响应",
+      "scoredVersion": "R213 r1+r2",
+      "score": 59.025,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "condensed-matter-theory-and-quantum-many-body-physics",
+          "superconductivity"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r213-pair-motion-orbital-response-20261214/PUBLIC_RESULTS.md",
+        "share:results/r213-pair-motion-orbital-response-20261214/source/r2/REPORT.md",
+        "share:results/r213-pair-motion-orbital-response-20261214/source/r2/DERIVATION.md",
+        "share:results/r213-pair-motion-orbital-response-20261214/source/r2/SOURCES.md",
+        "share:results/r213-pair-motion-orbital-response-20261214/source/r1/REPORT.md",
+        "share:results/r213-pair-motion-orbital-response-20261214/source/r1/DERIVATION.md",
+        "share:results/r213-pair-motion-orbital-response-20261214/source/r1/SOURCES.md"
+      ],
+      "sourceRevision": "r1+r2",
+      "sourceCoverage": "Full r2 REPORT and SOURCES read; r2 DERIVATION sections 1–3 and setup cross-read. Current report incorporates revised finite-gap and convexification estimates. r1 is a different projected-band model; public record uses r2 only. Full r1 REPORT and source ledger read, plus DERIVATION definitions and two-electron isospectrality. Its independent projected-band rigidity result is now included in the result paragraph with a separate condition and reference.",
+      "scientificLimits": "Entire uniform-twist spectrum isospectral, but homogeneous transverse kernels differ. Equilibrium convexification can give equal zero constants with different selected pair order. Tuned external-probe statement; do not portray a robust Coulomb-screened superconductor. Complementary r1 result holds the normal projector and twisted two-electron spectra fixed while allowing arbitrarily separated bulk rigidity bounds with ODLRO in both states; not conflated with r2 full-spectrum isospectrality."
+    },
+    {
+      "id": "TB-W214",
+      "route": "R214",
+      "title": "The free-energy threshold for a passive quantum memory",
+      "titleZh": "被动量子存储的自由能门槛",
+      "scoredVersion": "R214 r1+r2",
+      "score": 69.2,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "quantum-physics-information-and-foundations",
+          "quantum-memory"
+        ],
+        [
+          "statistical-physics-and-complex-systems",
+          "quantum-thermalization"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r214-thermal-weight-passive-memory-20261214/PUBLIC_RESULTS.md",
+        "share:results/r214-thermal-weight-passive-memory-20261214/source/r2/REPORT.md",
+        "share:results/r214-thermal-weight-passive-memory-20261214/source/r2/DERIVATION.md",
+        "share:results/r214-thermal-weight-passive-memory-20261214/source/r2/WEIGHT.md",
+        "share:results/r214-thermal-weight-passive-memory-20261214/source/r2/SOURCES.md"
+      ],
+      "sourceRevision": "r2, incorporating exact finite-budget cost supplement",
+      "sourceCoverage": "Full current main report, complete general-criterion derivation, complete finite-budget/intermediate-weight supplement and source ledger. Public scope/feedback read. Magnet/cold/recursive examples are contextual and not independently re-proved; hero confined to criterion.",
+      "scientificLimits": "Necessary and sufficient scale criterion for arbitrary bounded finite-range Hamiltonians under specified full filtered bath; not proof of periodic 3D passive memory. Accuracy-dependent time coefficient in supremal Qα; fixed-coefficient version requires positive coefficient attained. ΔF is marginal cost, not apparatus cost. Intermediate fidelity requires full triple or bounds, not scalar-only equality."
+    },
+    {
+      "id": "TB-W215",
+      "route": "R215",
+      "title": "Readout completeness sets a monitored quantum memory's lifetime",
+      "titleZh": "测量记录的完整程度决定监测量子存储的寿命",
+      "scoredVersion": "R215 r1",
+      "score": 61.75,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "quantum-physics-information-and-foundations",
+          "quantum-error-correction"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r215-monitored-record-loss-20261214/PUBLIC_RESULTS.md",
+        "share:results/r215-monitored-record-loss-20261214/source/r1/REPORT.md",
+        "share:results/r215-monitored-record-loss-20261214/source/r1/DERIVATION.md",
+        "share:results/r215-monitored-record-loss-20261214/source/r1/SOURCES.md"
+      ],
+      "sourceRevision": "r1",
+      "sourceCoverage": "Full current REPORT and source ledger read; DERIVATION sections 1–4 cross-read, including Born normalization, hidden Kraus matrix and achievable bound. Complete-record input from R209 separately read for its record.",
+      "scientificLimits": "Positive-rate theorem on certified low-p interval. Arbitrarily fixed q>0 yields vanishing optimal mean Bell fidelity at every diverging depth. Exponential-in-L lifetime iff exponentially small independent loss. Θ(1/pq) has a stricter parameter window."
+    },
+    {
+      "id": "TB-W216",
+      "route": "R216",
+      "title": "A thermal electron orbit produces two current relaxation scales",
+      "titleZh": "热激发电子轨道产生两种电流弛豫尺度",
+      "scoredVersion": "R216 r1 修订",
+      "score": 56.4,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "condensed-matter-theory-and-quantum-many-body-physics",
+          "quantum-many-body-response"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r216-lifshitz-current-relaxation-20261214/PUBLIC_RESULTS.md",
+        "share:results/r216-lifshitz-current-relaxation-20261214/source/r1-c1/REPORT.md",
+        "share:results/r216-lifshitz-current-relaxation-20261214/source/r1-c1/DERIVATION.md",
+        "share:results/r216-lifshitz-current-relaxation-20261214/source/r1/SOURCES.md"
+      ],
+      "sourceRevision": "r1-c1",
+      "sourceCoverage": "Full current REPORT and source ledger read; DERIVATION sections 1–5 cross-read: precise order of limits, local Hamiltonian, fixed-density equation, current weights and both collision cuts. Current r1-c1 REPORT and DERIVATION downloaded and diffed in full against read r1 originals: the only correction groups the Eq.(15) denominator as (Λ/(hω))². Public formula uses the kinetic scaling laws and is unchanged.",
+      "scientificLimits": "Controlled leading large-flavor weak-coupling normal window at a tuned fixed Lifshitz filling. Optical slow weight T and rate T² derived; broad response finite weight and rate T. Does not establish a generic material or a fixed-coupling zero-temperature phase."
+    },
+    {
+      "id": "TB-W217",
+      "route": "R217",
+      "title": "Two optical correlators predict charged heat transport",
+      "titleZh": "两个光学关联函数预测带电载流子的热输运",
+      "scoredVersion": "R217 r1 修订",
+      "score": 56.025,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "condensed-matter-theory-and-quantum-many-body-physics",
+          "quantum-many-body-response"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r217-marginal-metal-heat-inverse-20261214/PUBLIC_RESULTS.md",
+        "share:results/r217-marginal-metal-heat-inverse-20261214/source/r1-c1/REPORT.md",
+        "share:results/r217-marginal-metal-heat-inverse-20261214/source/r1/DERIVATION.md",
+        "share:results/r217-marginal-metal-heat-inverse-20261214/source/r1/SOURCES.md"
+      ],
+      "sourceRevision": "r1-c1",
+      "sourceCoverage": "Full current REPORT and SOURCES read; DERIVATION sections 1–4 cross-read: microscopic normal-saddle limit, energy polarization and charged/neutral currents, collision operator and imaginary-frequency input definition. Current r1-c1 REPORT downloaded and diffed in full against read r1: the sole correction specifies exact four-moment nodes/weights. Original DERIVATION section 6 read for their definition; public equation now uses symbolic exact nodes and gives decimals as approximate only.",
+      "scientificLimits": "Two inputs are imaginary-frequency Matsubara responses at reference temperatures, not arbitrary two real-frequency optical measurements. Error is scaling-theory quadrature only. Prediction covers charged heat; neutral transport requires independent velocity/density information. Continuum-of-types order is needed for T^(3/2) counterpart."
+    },
+    {
+      "id": "TB-W218",
+      "route": "R218",
+      "title": "Local quantum matter with a single chiral Spin(10) spinor",
+      "titleZh": "具有单个手性 Spin(10) 旋量的局域量子物质",
+      "scoredVersion": "R218 r1+r2",
+      "score": 70.5,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "particle-physics-and-quantum-field-theory",
+          "quantum-field-theory"
+        ],
+        [
+          "condensed-matter-theory-and-quantum-many-body-physics",
+          "topological-matter"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r218-filtered-chiral-spinor-20261214/PUBLIC_RESULTS.md",
+        "share:results/r218-filtered-chiral-spinor-20261214/source/r1/REPORT.md",
+        "share:results/r218-filtered-chiral-spinor-20261214/source/r1/DERIVATION.md",
+        "share:results/r218-filtered-chiral-spinor-20261214/source/r2/REPORT.md",
+        "share:results/r218-filtered-chiral-spinor-20261214/source/r2/DERIVATION.md",
+        "share:results/r218-filtered-chiral-spinor-20261214/source/r2/SOURCES.md",
+        "share:results/r218-filtered-chiral-spinor-20261214/source/r2/OPTICS.md",
+        "share:results/r218-filtered-chiral-spinor-20261214/source/r2/RESOLUTION.md",
+        "share:results/r218-filtered-chiral-spinor-20261214/source/r2/DETECTORS.md"
+      ],
+      "sourceRevision": "r1+r2",
+      "sourceCoverage": "Full r1 and r2 main reports and r2 source ledger read. r2 DERIVATION sections 1–3, OPTICS normalization and excitation-vector estimates, RESOLUTION high-energy elimination and comparison, and DETECTORS corrected local-window estimates cross-read. The original compact-commutator argument was replaced in r2; public claims use the repaired result. No independent verification of the all-state proof is asserted.",
+      "scientificLimits": "Matter existence claim for fixed finite local Hamiltonian with filtered interactions; node neutrality requires tuning outside that class. r1 all-state spectrum excludes extra mirrors; r2 absorption alone would not. Counted common soft occupation is not an exact microscopic U(1) or gauge charge. Classical-background probes only."
+    },
+    {
+      "id": "TB-W220",
+      "route": "R220",
+      "title": "Integer electric flux without a microscopic Gauss law",
+      "titleZh": "没有微观高斯定律的整数电通量",
+      "scoredVersion": "R220 r1",
+      "score": 57.45,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "condensed-matter-theory-and-quantum-many-body-physics",
+          "topological-matter"
+        ],
+        [
+          "particle-physics-and-quantum-field-theory",
+          "gauge-theory"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r220-reconstructed-integer-flux-20261214/PUBLIC_RESULTS.md",
+        "share:results/r220-reconstructed-integer-flux-20261214/source/r1/REPORT.md",
+        "share:results/r220-reconstructed-integer-flux-20261214/source/r1/DERIVATION.md",
+        "share:results/r220-reconstructed-integer-flux-20261214/source/r1/SOURCES.md"
+      ],
+      "sourceRevision": "r1",
+      "sourceCoverage": "Full current main report and source ledger read; DERIVATION D1–D3 cross-read for exact finite-spin model, absence of local integrals, positivity and history bound. Integer reconstruction and pin/Maxwell consequences checked against main report.",
+      "scientificLimits": "Norm theorem for reconstructed integer electric flux on fixed low-energy window with strict positivity and small hopping conditions. Conditional antipodal parity doublet if pin cost is within window. A bulk photon/Maxwell phase and magnetic-defect stability remain separate; Coulomb coefficient is conditional on independently established single Maxwell sector."
+    },
+    {
+      "id": "TB-W221",
+      "route": "R221",
+      "title": "One driven flow, two limits of backward particle histories",
+      "titleZh": "同一驱动力下，粒子反向历史的两种极限",
+      "scoredVersion": "R221 r1+r2",
+      "score": 64.375,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "statistical-physics-and-complex-systems",
+          "fluid-dynamics"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r221-pressure-reversals-backward-pairs-20261214/PUBLIC_RESULTS.md",
+        "share:results/r221-pressure-reversals-backward-pairs-20261214/source/r2/REPORT.md",
+        "share:results/r221-pressure-reversals-backward-pairs-20261214/source/r2/DERIVATION.md",
+        "share:results/r221-pressure-reversals-backward-pairs-20261214/source/r2/SOURCES.md"
+      ],
+      "sourceRevision": "r2",
+      "sourceCoverage": "Full r2 main report and source ledger read; DERIVATION theorem, stability sections, pressure-impulse and regularity conclusion cross-read, including continuation beyond line637. The public record adopts the r2 single fixed-force result, not r1's viscosity-dependent force sequence.",
+      "scientificLimits": "Unique strong Navier–Stokes solutions at selected viscosities with one fixed f in C∞t Lp_x for all finite p, but f not L1t L∞x. Positive kinetic dissipation does not force pair separation in this class. Jointly smooth variant permits arbitrarily small viscosity-dependent force errors, distinct from exact fixed-force theorem. Not a stationary-turbulence prevalence or unforced theorem."
+    },
+    {
+      "id": "TB-W222",
+      "route": "R222",
+      "title": "Resonant density relaxation in two-dimensional quasiperiodic matter",
+      "titleZh": "二维准周期物质中共振密度弛豫的方向数限制",
+      "scoredVersion": "R222 r1",
+      "score": 61.8,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "condensed-matter-theory-and-quantum-many-body-physics",
+          "disorder-and-localization"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r222-quasiperiodic-density-memory-20261214"
+      ],
+      "sourceRevision": null,
+      "sourceCoverage": null,
+      "scientificLimits": [
+        "Strong modulation W and generic analytic mixed harmonics with the stated transversality and Diophantine bounds.",
+        "Bounded, nonvanishing nearest-neighbor hopping and bounded density interactions; translation-invariant directional bonds for the explicit averaged spectral law.",
+        "Infinite-temperature density correlations; the shrinking frequency cutoff remains positive at every finite W.",
+        "Permanent memory remains unresolved. The remaining spectrum below the cutoff can contain a zero-frequency atom, a very narrow continuum, or both. The long plateau and the restriction on faster local relaxation therefore do not establish many-body localization at fixed finite field."
+      ]
+    },
+    {
+      "id": "TB-W223",
+      "route": "R223",
+      "title": "Thermal-vortex scattering and the order of limits in the thermal Hall response",
+      "titleZh": "热涡旋散射与热霍尔响应中的极限次序",
+      "scoredVersion": "R223 r1",
+      "score": 61.375,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "condensed-matter-theory-and-quantum-many-body-physics",
+          "topological-matter"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r223-thermal-vortex-hall-flight-20261214"
+      ],
+      "sourceRevision": null,
+      "sourceCoverage": null,
+      "scientificLimits": [
+        "The specified chiral spin Hamiltonians, frozen vortex sectors during response and a sufficiently large but finite common vortex penalty.",
+        "The infinite-volume and uniform-gradient limits precede the joint low-temperature, small-positive-rate limit.",
+        "The asymptotic law applies only in the derived propagation window; it does not assume independent repeated collisions.",
+        "The result establishes a nonuniform finite-rate response, not a breakdown of the ordered dc plateau. Sending the rate to zero at fixed positive temperature requires coherent multiple scattering beyond the controlled flight interval. Both the eventual cancellation and the strict dc coefficient remain unresolved."
+      ]
+    },
+    {
+      "id": "TB-W225",
+      "route": "R225",
+      "title": "Magnetic wavelength weighting and baryon freeze-out through the electroweak crossover",
+      "titleZh": "电弱交叉过程中的磁场波长权重与重子冻结",
+      "scoredVersion": "R225 r1 + 数表修订 + r2",
+      "score": 58.025,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "particle-physics-and-quantum-field-theory",
+          "early-universe-fields"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r225-electroweak-helicity-and-baryon-freeze-out-20261214"
+      ],
+      "sourceRevision": null,
+      "sourceCoverage": null,
+      "scientificLimits": [
+        "Weak-field response around an initially conditioned thermal plasma with no independent chiral bias; identical cooling and reaction histories for the two preparations.",
+        "The numerical benchmark uses the stated Standard Model susceptibility and reaction approximations, not a measured total baryon-production efficiency.",
+        "The direct-sector sign criterion additionally requires the stated diffusive magnetic-pair matching; cooling can supply a separate response.",
+        "The absolute sign of the complete Standard Model response remains open. A direct gauge-sector contribution, the conditional response during cooling and the physical collision coefficients must be fixed independently. The derived sign threshold and separated-window correlations provide targeted observables for that task."
+      ]
+    },
+    {
+      "id": "TB-W226",
+      "route": "R226",
+      "title": "Source correlations constrain the number and energy of axions radiated by global strings",
+      "titleZh": "整体宇宙弦的源关联对轴子数目与辐射能量的限制",
+      "scoredVersion": "R226 r1 + 正文修订",
+      "score": 56.85,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "particle-physics-and-quantum-field-theory",
+          "early-universe-fields"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r226-global-string-radiation-and-axion-yield-20261214"
+      ],
+      "sourceRevision": null,
+      "sourceCoverage": null,
+      "scientificLimits": [
+        "The network bounds require uniform geometrical control of the signed core-current covariance and the stated free-wave extraction.",
+        "The two-sided inverse-logarithmic law additionally requires nonzero short-memory spectral moments, or the separately specified persistent loop population.",
+        "These late-time assumptions have not been derived from the original random initial ensemble.",
+        "These are conditional network constraints. They neither select the actual late-time population of a cosmological network nor determine the final axion dark-matter abundance. The required correlation moments, survival law and radial-energy branching remain independent physical inputs."
+      ]
+    },
+    {
+      "id": "TB-W228",
+      "route": "R228",
+      "title": "A soft five-vector with observable spectral weight in a half-filled Landau level",
+      "titleZh": "半满朗道能级中具有可观测谱权重的软五分量模式",
+      "scoredVersion": "R228 r1 + r2",
+      "score": 62.55,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "condensed-matter-theory-and-quantum-many-body-physics",
+          "quantum-magnetism"
+        ],
+        [
+          "condensed-matter-theory-and-quantum-many-body-physics",
+          "topological-matter"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r228-half-filled-landau-level-five-vector-and-phase-selection-20261214"
+      ],
+      "sourceRevision": null,
+      "sourceCoverage": null,
+      "scientificLimits": [
+        "Four flavors at two electrons per orbital, the full projected contact interaction, U0=1 and equal magnetic and Kekule couplings UN=UK=3.",
+        "Square magnetic tori with the stated thermodynamic and spectral-cutoff orderings.",
+        "The complete contact sum is essential: a fixed hard momentum cutoff can break either the required positivity or the exact rotation symmetry.",
+        "A symmetry-restoring tower of an ordered phase and an appropriate gapless liquid both remain possible. Divergent fidelity susceptibility alone does not establish Bragg order, fractionalization or a finite interval of stability under quadratic anisotropy."
+      ]
+    },
+    {
+      "id": "TB-W229",
+      "route": "R229",
+      "title": "Thermal nucleation when a critical bubble is part of a returning collision",
+      "titleZh": "临界泡作为返回碰撞的一部分时的热成核",
+      "scoredVersion": "R229 r1",
+      "score": 57.75,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "statistical-physics-and-complex-systems",
+          "rare-events-and-metastability"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r229-thermal-nucleation-and-kink-recrossing-20261214/source/r1/DERIVATION.md",
+        "share:results/r229-thermal-nucleation-and-kink-recrossing-20261214/source/r1/REPORT.md",
+        "share:results/r229-thermal-nucleation-and-kink-recrossing-20261214/source/r1/SOURCES.md"
+      ],
+      "sourceRevision": null,
+      "sourceCoverage": null,
+      "scientificLimits": [
+        "The exact survival identity applies to the regulated Hamiltonian ensemble and its defined first-exit surface.",
+        "The explicit radiation and return laws use a joint weak-bias, weak-harmonic, low-temperature limit with temperature comparable to the radiative loss.",
+        "The growth marker is reached before propagation around the ring; a stationary decay rate requires additional mixing and reservoir assumptions.",
+        "The first-front asymptotics and small trajectory ensemble do not establish a long-time Poisson law. A familiar turnover coefficient follows only after an extra decorrelation assumption. The exact gap-time relation remains useful without that assumption, including when later returns occur."
+      ]
+    },
+    {
+      "id": "TB-W230",
+      "route": "R230",
+      "title": "Stability and current response of a neutral chiral Spin(10) multiplet",
+      "titleZh": "中性手征 Spin(10) 多重态的稳定性与电流响应",
+      "scoredVersion": "R230 r1、r2",
+      "score": 69.075,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "particle-physics-and-quantum-field-theory",
+          "chiral-fermions"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r230-neutral-spinor-stability-20261214/source/r1/DERIVATION.md",
+        "share:results/r230-neutral-spinor-stability-20261214/source/r1/REPORT.md",
+        "share:results/r230-neutral-spinor-stability-20261214/source/r1/SOURCES.md",
+        "share:results/r230-neutral-spinor-stability-20261214/source/r1-input/R230-clusters.md",
+        "share:results/r230-neutral-spinor-stability-20261214/source/r1-input/R230-flow.md",
+        "share:results/r230-neutral-spinor-stability-20261214/source/r1-input/R230-shells.md",
+        "share:results/r230-neutral-spinor-stability-20261214/source/r1-input/R230-trace.md",
+        "share:results/r230-neutral-spinor-stability-20261214/source/r1-supplement/R230-microscopic.md",
+        "share:results/r230-neutral-spinor-stability-20261214/source/r2/DERIVATION.md",
+        "share:results/r230-neutral-spinor-stability-20261214/source/r2/REPORT.md",
+        "share:results/r230-neutral-spinor-stability-20261214/source/r2/SOURCES.md",
+        "share:results/r230-neutral-spinor-stability-20261214/source/r2-input/R230-hall.md"
+      ],
+      "sourceRevision": null,
+      "sourceCoverage": null,
+      "scientificLimits": [
+        "For each fixed perturbation range, interaction strength lies in a sufficiently small volume-independent neighborhood preserving translations, fermion parity and Spin(10).",
+        "One density parameter is retuned; no conserved common particle number or filtered form is imposed on added interactions.",
+        "The effective cone remains of type I: det V>0 and |V⁻ᵀw|<1. The result concerns global symmetry and external probes.",
+        "The theorem applies to a constructed neutral phase in a sufficiently small neighborhood. It does not provide a measured material realization, a numerical radius of stability, or a complete interacting dynamical chiral gauge theory. Detuning neutrality remains a relevant change."
+      ]
+    },
+    {
+      "id": "TB-W231",
+      "route": "R231",
+      "title": "Macroscopic flavor counts from one ordered passage of two polarized beams",
+      "titleZh": "两束极化粒子一次有序穿越中的宏观味计数",
+      "scoredVersion": "R231 r1、r2（局部修订）",
+      "score": 65.85,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "particle-physics-and-quantum-field-theory",
+          "neutrino-physics"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r231-single-crossing-flavor-counts-20261214/source/r1/DERIVATION.md",
+        "share:results/r231-single-crossing-flavor-counts-20261214/source/r1/PHYSICS.md",
+        "share:results/r231-single-crossing-flavor-counts-20261214/source/r1/REPORT.md",
+        "share:results/r231-single-crossing-flavor-counts-20261214/source/r1/SOURCES.md",
+        "share:results/r231-single-crossing-flavor-counts-20261214/source/r1-input/R231-count.md",
+        "share:results/r231-single-crossing-flavor-counts-20261214/source/r1-input/R231-integral.md",
+        "share:results/r231-single-crossing-flavor-counts-20261214/source/r2/BEAMS.md",
+        "share:results/r231-single-crossing-flavor-counts-20261214/source/r2/CORRECTION.md",
+        "share:results/r231-single-crossing-flavor-counts-20261214/source/r2/DERIVATION.md",
+        "share:results/r231-single-crossing-flavor-counts-20261214/source/r2/REPORT.md",
+        "share:results/r231-single-crossing-flavor-counts-20261214/source/r2/SOURCES.md",
+        "share:results/r231-single-crossing-flavor-counts-20261214/source/r2/YANG_GAUDIN-v2.md",
+        "share:results/r231-single-crossing-flavor-counts-20261214/source/r2-input/R231-beams.md",
+        "share:results/r231-single-crossing-flavor-counts-20261214/source/r2-input/R231-gas.md"
+      ],
+      "sourceRevision": null,
+      "sourceCoverage": null,
+      "scientificLimits": [
+        "Each opposite pair crosses once in grid order with U=exp(−iθP), starting from pure opposite flavors, without resets or a transverse seed.",
+        "The limit is h=tanθ→0, M→∞, Mh²→0 with Mh/log(1/h)→c.",
+        "The three-dimensional neutrino interpretation requires control of orbital dynamics; the exact one-dimensional realization uses repulsive contact scattering in free space.",
+        "For free neutrinos, two fixed-occupation projections of the same incoming state and measured subspace can disagree by an order-one fraction. The gate law alone therefore cannot select the physical three-dimensional prediction. The finite-density Yang–Gaudin scattering example avoids that projection ambiguity."
+      ]
+    },
+    {
+      "id": "TB-W232",
+      "route": "R232",
+      "title": "Pair parity fixes the gravitational response of color-flavor-locked quarks",
+      "titleZh": "配对宇称决定色味锁定夸克的引力响应",
+      "scoredVersion": "R232 r1",
+      "score": 60.9,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "particle-physics-and-quantum-field-theory",
+          "dense-qcd"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r232-locked-quark-parity-and-gravitational-response-20261214/source/r1/DERIVATION.md",
+        "share:results/r232-locked-quark-parity-and-gravitational-response-20261214/source/r1/REPORT.md",
+        "share:results/r232-locked-quark-parity-and-gravitational-response-20261214/source/r1/SOURCES.md",
+        "share:results/r232-locked-quark-parity-and-gravitational-response-20261214/source/r1-input/R232-parity.md",
+        "share:results/r232-locked-quark-parity-and-gravitational-response-20261214/source/r1-input/R232-vacuum.md"
+      ],
+      "sourceRevision": null,
+      "sourceCoverage": null,
+      "scientificLimits": [
+        "Zero-temperature three-color QCD with positive quark masses, vanishing strong theta angle, and no electromagnetic or weak interactions.",
+        "The equal-mass scalar phase uses a weak even baryon-number-two pin removed after the infrared limit.",
+        "The unequal-mass prediction requires ms≪Δ, negligible stress and instantons, and controlled higher angular terms near mu=md≈√b ms.",
+        "The result removes one proposed topological obstruction, not all possible transitions in intermediate-density QCD. The unequal-mass edges depend on the effective-theory hierarchy and matching accuracy; the odd residue of the junction response is more robust than its complete microscopic mode count."
+      ]
+    },
+    {
+      "id": "TB-W233",
+      "route": "R233",
+      "title": "A mass-concentration bound for two weak standing waves in anti-de Sitter space",
+      "titleZh": "反德西特空间中两个弱驻波的质量集中度上界",
+      "scoredVersion": "R233 r1（局部修订）",
+      "score": 60.375,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "gravitation-relativity-and-cosmology",
+          "anti-de-sitter-dynamics"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r233-two-mode-ads-concentration-and-trapping-20261214/source/r1/CORRECTION.md",
+        "share:results/r233-two-mode-ads-concentration-and-trapping-20261214/source/r1/DERIVATION-v2.md",
+        "share:results/r233-two-mode-ads-concentration-and-trapping-20261214/source/r1/REPORT.md",
+        "share:results/r233-two-mode-ads-concentration-and-trapping-20261214/source/r1/SOURCES.md"
+      ],
+      "sourceRevision": null,
+      "sourceCoverage": null,
+      "scientificLimits": [
+        "Real massless scalar with reflecting global AdS boundary, spherical symmetry, unit curvature radius and 4πG=1.",
+        "Time-symmetric initial displacement φ=2a(e0/3+e1/5), with a→0; d=√8a and M=d²/2+O(d⁴).",
+        "For fixed 0<β<2/3, the bound holds through the first B=d⁻β or time T/d², provided T d^(1−3β/2)(1+|log d|)³→0.",
+        "Future trapping for every sufficiently small amplitude is not established. A core carrying a vanishing mass share at much shorter wavelength remains possible. Deciding whether its ingoing flux produces a trapped sphere requires further dynamical control beyond the concentration estimate."
+      ]
+    },
+    {
+      "id": "TB-W234",
+      "route": "R234",
+      "title": "Correlations obstruct regular continuation through a charged de Sitter inner horizon",
+      "titleZh": "关联阻碍带电德西特黑洞内视界上的正则延拓",
+      "scoredVersion": "R234 r1、r2",
+      "score": 66.2,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "gravitation-relativity-and-cosmology",
+          "quantum-fields-in-curved-spacetime"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r234-quantum-covariance-at-charged-de-sitter-inner-horizons-20261214/source/r1/DERIVATION.md",
+        "share:results/r234-quantum-covariance-at-charged-de-sitter-inner-horizons-20261214/source/r1/REPORT.md",
+        "share:results/r234-quantum-covariance-at-charged-de-sitter-inner-horizons-20261214/source/r1/SOURCES.md",
+        "share:results/r234-quantum-covariance-at-charged-de-sitter-inner-horizons-20261214/source/r1-input/R234-joint.md",
+        "share:results/r234-quantum-covariance-at-charged-de-sitter-inner-horizons-20261214/source/r1-input/R234-local.md",
+        "share:results/r234-quantum-covariance-at-charged-de-sitter-inner-horizons-20261214/source/r1-input/R234-scattering.md",
+        "share:results/r234-quantum-covariance-at-charged-de-sitter-inner-horizons-20261214/source/r2/DERIVATION.md",
+        "share:results/r234-quantum-covariance-at-charged-de-sitter-inner-horizons-20261214/source/r2/REPORT.md",
+        "share:results/r234-quantum-covariance-at-charged-de-sitter-inner-horizons-20261214/source/r2/SOURCES.md",
+        "share:results/r234-quantum-covariance-at-charged-de-sitter-inner-horizons-20261214/source/r2-input/R234-weak.md"
+      ],
+      "sourceRevision": null,
+      "sourceCoverage": null,
+      "scientificLimits": [
+        "Three distinct positive horizons, effective mass squared μ²>0, exterior mode stability and a positive decay gap.",
+        "The initial state is Hadamard on the specified physical globally hyperbolic region; it may be mixed, nonstationary and non-Gaussian.",
+        "Geometry is fixed. Continuation refers to a local crossing neighborhood and does not include semiclassical backreaction.",
+        "Positivity and the canonical commutator alone therefore permit more extensions than ordinary local regularity. The result does not determine the backreacted metric, behavior at degenerate horizons, or regularity on the full opposite side. The information rate depends on the chosen measurement and is not an entanglement entropy."
+      ]
+    },
+    {
+      "id": "TB-W235",
+      "route": "R235",
+      "title": "Cross-mode correlations cancel the leading phonon-dephasing logarithm in heat transport",
+      "titleZh": "模间关联抵消热输运中主导的声子退相干对数项",
+      "scoredVersion": "R235 r1",
+      "score": 60.625,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "statistical-physics-and-complex-systems",
+          "relaxation"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r235-beta-chain-grating-and-acoustic-limits-20261214/source/r1/DERIVATION.md",
+        "share:results/r235-beta-chain-grating-and-acoustic-limits-20261214/source/r1/REPORT.md",
+        "share:results/r235-beta-chain-grating-and-acoustic-limits-20261214/source/r1/SOURCES.md"
+      ],
+      "sourceRevision": null,
+      "sourceCoverage": null,
+      "scientificLimits": [
+        "Infinite unpinned chain with U(r)=r²/2+br⁴/4, zero pressure and g=bT→0, after the infinite-volume limit.",
+        "The microscopic expansion applies for g⁻¹log(1/g)≤t≤g⁻²[log(1/g)]⁻³² and fixed nonzero phonon wavenumber.",
+        "The 8/5 heat law and chemical-potential crossovers refer to the linearized four-wave equation, not a proved fixed-coupling asymptotic of the chain.",
+        "The ultimate heat exponent at fixed nonzero coupling remains open. The four-wave Gibbs theory predicts 8/5, while a hydrodynamic sound-pair closure predicts 3/2. A positive chemical potential changes the kinetic energy weight and introduces two distinct crossovers, so it cannot be treated as a harmless infrared regularization."
+      ]
+    },
+    {
+      "id": "TB-W236",
+      "route": "R236",
+      "title": "Recoil and resource bounds for gravitational entanglement between closed interferometers",
+      "titleZh": "闭合干涉仪间引力纠缠的反冲与资源上界",
+      "scoredVersion": "R236 r1、r2、r2-feedback",
+      "score": 64.25,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "gravitation-relativity-and-cosmology",
+          "quantum-gravity-tests"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r236-closed-interferometer-recoil-20261214/source/r1/DERIVATION.md",
+        "share:results/r236-closed-interferometer-recoil-20261214/source/r1/REPORT.md",
+        "share:results/r236-closed-interferometer-recoil-20261214/source/r1/SOURCES.md",
+        "share:results/r236-closed-interferometer-recoil-20261214/source/r1-input/R236-causal.md",
+        "share:results/r236-closed-interferometer-recoil-20261214/source/r2/DERIVATION.md",
+        "share:results/r236-closed-interferometer-recoil-20261214/source/r2/REPORT.md",
+        "share:results/r236-closed-interferometer-recoil-20261214/source/r2/SOURCES.md",
+        "share:results/r236-closed-interferometer-recoil-20261214/source/r2-feedback/FEEDBACK.md",
+        "share:results/r236-closed-interferometer-recoil-20261214/source/r2-input/R236-closure.md",
+        "share:results/r236-closed-interferometer-recoil-20261214/source/r2-input/R236-cone.md",
+        "share:results/r236-closed-interferometer-recoil-20261214/source/r2-input/R236-mass.md",
+        "share:results/r236-closed-interferometer-recoil-20261214/source/r2-input/R236-rate.md"
+      ],
+      "sourceRevision": null,
+      "sourceCoverage": null,
+      "scientificLimits": [
+        "Linearized gravity in its vacuum; additive conserved complete source histories, equal initial branch charges and commuting local controls.",
+        "Each branch obeys the dominant energy condition, with all common apparatus and support mass counted in the budget; separation exceeds the sum of radii.",
+        "Transfer from prescribed sources to quantized apparatuses additionally requires control of branch-dependent internal records and returning packet fluctuations.",
+        "The construction is a controlled source-model result, not a practical apparatus prescription. Returning classical centers does not guarantee erasure of quantum branch records, and tiny additional stresses can spoil specially canceled phase laws. Finite-radius optimal costs and some fragmented timing windows remain unresolved."
+      ]
+    },
+    {
+      "id": "TB-W237",
+      "route": "R237",
+      "title": "Spontaneous loading of every allowed bound sector in a delayed atomic waveguide",
+      "titleZh": "延迟原子波导中全部允许束缚扇区的自发装载",
+      "scoredVersion": "R237 r1、r1-feedback",
+      "score": 57.175,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "quantum-physics-information-and-foundations",
+          "quantum-optics"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r237-delayed-waveguide-storage-20261214/source/r1/DERIVATION.md",
+        "share:results/r237-delayed-waveguide-storage-20261214/source/r1/REPORT.md",
+        "share:results/r237-delayed-waveguide-storage-20261214/source/r1/SOURCES.md",
+        "share:results/r237-delayed-waveguide-storage-20261214/source/r1-feedback/FEEDBACK.md",
+        "share:results/r237-delayed-waveguide-storage-20261214/source/r1-input/R237-escape.md"
+      ],
+      "sourceRevision": null,
+      "sourceCoverage": null,
+      "scientificLimits": [
+        "Finite reciprocal equally spaced Bragg chain, flat coupling, unbounded linear detuning, sharp propagation fronts, vacuum input and no other loss.",
+        "η=γd/vg is strictly positive; γ is total single-atom population decay rate.",
+        "The short-delay expansion is at fixed N. Neither its coefficient growth nor finite-chain full support is uniform in the thermodynamic limit.",
+        "A positive residual fraction for unconditioned decay at fixed delay as N→∞ remains undecided. Finite-time bulk occupation and nonzero finite-chain probabilities do not control that terminal macroscopic weight. The ideal sharp-front model and the order of limits are part of the result."
+      ]
+    },
+    {
+      "id": "TB-W238",
+      "route": "R238",
+      "title": "Electric damping and preparation memory of released photons in de Sitter QED",
+      "titleZh": "德西特 QED 中释放光子的电场阻尼与制备记忆",
+      "scoredVersion": "R238 r1、r1-feedback、式（4）勘误",
+      "score": 62.9,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "gravitation-relativity-and-cosmology",
+          "quantum-fields-in-curved-spacetime"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r238-de-sitter-photon-release-20261214/source/r1/DERIVATION-v2.md",
+        "share:results/r238-de-sitter-photon-release-20261214/source/r1/MAGNETIC.md",
+        "share:results/r238-de-sitter-photon-release-20261214/source/r1/REPORT.md",
+        "share:results/r238-de-sitter-photon-release-20261214/source/r1/SOURCES.md",
+        "share:results/r238-de-sitter-photon-release-20261214/source/r1-feedback/FEEDBACK.md",
+        "share:results/r238-de-sitter-photon-release-20261214/source/r1-input/R238-current.md",
+        "share:results/r238-de-sitter-photon-release-20261214/source/r1-input/R238-magnetic.md",
+        "share:results/r238-de-sitter-photon-release-20261214/source/r1-input/R238-regulator.md"
+      ],
+      "sourceRevision": null,
+      "sourceCoverage": null,
+      "scientificLimits": [
+        "Four-dimensional rigid de Sitter spacetime, one minimally coupled Dirac species with q=m/H>0, and weak electromagnetic response through order e².",
+        "After a finite smooth preparation, fixed nonzero comoving wavenumber has x=k/(aH)≪1; the secular expansion requires γN≪1.",
+        "Arbitrarily late bounds require the separate positive field-strength spectral assumptions; repeated one-loop resummation does not include higher irreducible diagrams.",
+        "The perturbative electric damping law is limited to its time window. General spectral bounds exclude sustained physical growth under their hypotheses, but do not decide whether the full interacting electric tail can eventually decay more slowly than Maxwell. That question needs higher-order polarization data."
+      ]
+    },
+    {
+      "id": "TB-W240",
+      "route": "R240",
+      "title": "Signed Josephson reflection and an intermediate response at the critical impedance",
+      "titleZh": "Josephson 反射的符号与临界阻抗处的中间响应",
+      "scoredVersion": "R240 r1、r2、r2-input",
+      "score": 67.075,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "condensed-matter-theory-and-quantum-many-body-physics",
+          "quantum-circuits"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r240-josephson-port-reflection-20261214/source/r1/DERIVATION.md",
+        "share:results/r240-josephson-port-reflection-20261214/source/r1/REPORT.md",
+        "share:results/r240-josephson-port-reflection-20261214/source/r1/SOURCES.md",
+        "share:results/r240-josephson-port-reflection-20261214/source/r1-input/R240-gas.md",
+        "share:results/r240-josephson-port-reflection-20261214/source/r1-input/R240-port.md",
+        "share:results/r240-josephson-port-reflection-20261214/source/r2/DERIVATION.md",
+        "share:results/r240-josephson-port-reflection-20261214/source/r2/REPORT.md",
+        "share:results/r240-josephson-port-reflection-20261214/source/r2/SOURCES.md",
+        "share:results/r240-josephson-port-reflection-20261214/source/r2-input/R240-circuit.md",
+        "share:results/r240-josephson-port-reflection-20261214/source/r2-input/R240-critical.md",
+        "share:results/r240-josephson-port-reflection-20261214/source/r2-input/R240-parity.md"
+      ],
+      "sourceRevision": null,
+      "sourceCoverage": null,
+      "scientificLimits": [
+        "A single Josephson cosine and finite junction capacitance terminating a lossless one-channel line with fixed finite bandwidth; zero offset and zero temperature.",
+        "Take linear response and infinite line length before lowering carrier frequency, with a fixed fractional packet width and bounded rescaled shape.",
+        "The critical result bounds packet overlap and fluctuation weights; its exact coefficient as a function of junction parameters remains to be determined."
+      ]
+    },
+    {
+      "id": "TB-W241",
+      "route": "R241",
+      "title": "Spatial pairing instability precedes persistent homogeneous BCS oscillations",
+      "titleZh": "空间配对不稳定性先于持续的均匀 BCS 振荡出现",
+      "scoredVersion": "R241 r1-v2",
+      "score": 61.625,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "quantum-physics-information-and-foundations",
+          "ultracold-fermi-gases"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r241-collisionless-pairing-instability-20261214/source/r1-input/R241-edge.md",
+        "share:results/r241-collisionless-pairing-instability-20261214/source/r1-v2/DERIVATION.md",
+        "share:results/r241-collisionless-pairing-instability-20261214/source/r1-v2/REPORT.md",
+        "share:results/r241-collisionless-pairing-instability-20261214/source/r1-v2/SOURCES.md"
+      ],
+      "sourceRevision": null,
+      "sourceCoverage": null,
+      "scientificLimits": [
+        "Clean balanced neutral three-dimensional BCS gas in leading weak coupling and collisionless self-consistent pairing dynamics.",
+        "A rapid uniform step from a ground state, with b=log(Δf/Δi)>0; Δi and Δf are equilibrium gaps.",
+        "Linear growth and early nonlinear feedback apply before saturation and inelastic scattering; the final long-time line after saturation remains open."
+      ]
+    },
+    {
+      "id": "TB-W242",
+      "route": "R242",
+      "title": "Electric-flux correlations identify chirality and additional charged modes",
+      "titleZh": "电通量关联识别手性与额外带电模式",
+      "scoredVersion": "R242 r1",
+      "score": 58.025,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "particle-physics-and-quantum-field-theory",
+          "chiral-gauge-theory"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r242-dynamical-chiral-flux-20261214/source/r1/DERIVATION.md",
+        "share:results/r242-dynamical-chiral-flux-20261214/source/r1/REPORT.md",
+        "share:results/r242-dynamical-chiral-flux-20261214/source/r1/SOURCES.md",
+        "share:results/r242-dynamical-chiral-flux-20261214/source/r1-input/R242-electric.md"
+      ],
+      "sourceRevision": null,
+      "sourceCoverage": null,
+      "scientificLimits": [
+        "The local formulas assume the specified weak infrared Weyl Coulomb phase and uniform separated-point matching, with fixed charge and spatial orientation.",
+        "Complete-cell fluxes, separated supports and equal time are essential; the stated geometry avoids a vanishing shape factor.",
+        "Existence and completeness of the candidate Coulomb phase at fixed nonzero bare coupling remain open; the proved dynamical construction takes weak coupling before large volume."
+      ]
+    },
+    {
+      "id": "TB-W243",
+      "route": "R243",
+      "title": "Permanent glass memory requires a persistent response to early perturbations",
+      "titleZh": "永久玻璃记忆要求对早期扰动保持响应",
+      "scoredVersion": "R243 r1",
+      "score": 55.6,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "statistical-physics-and-complex-systems",
+          "glassy-dynamics"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r243-spherical-glass-quench-memory-20261214/source/r1/DERIVATION.md",
+        "share:results/r243-spherical-glass-quench-memory-20261214/source/r1/REPORT.md",
+        "share:results/r243-spherical-glass-quench-memory-20261214/source/r1/SOURCES.md",
+        "share:results/r243-spherical-glass-quench-memory-20261214/source/r1-input/R243-tail.md"
+      ],
+      "sourceRevision": null,
+      "sourceCoverage": null,
+      "scientificLimits": [
+        "Spherical Gaussian Hamiltonian with covariance Nf(x·y/N), f(q)=(q³+q⁴)/2, and same-disorder equilibrium preparation at Ti>Td.",
+        "Take N→∞ on each fixed time interval before late time; the impulse is applied after the Gibbs sample is drawn.",
+        "The theorem provides response constraints; the sign of permanent memory at the disputed Ti=1.04Td and a separate transition temperature remain to be determined."
+      ]
+    },
+    {
+      "id": "TB-W244",
+      "route": "R244",
+      "title": "Fixed-number vortex braiding survives a shared continuum with a dressed readout",
+      "titleZh": "固定粒子数的涡旋编织在共享连续谱中由修饰读出保留",
+      "scoredVersion": "R244 r1+r2",
+      "score": 60.375,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "condensed-matter-theory-and-quantum-many-body-physics",
+          "topological-matter"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r244-fixed-number-vortex-exchange-20261214/source/r1/DERIVATION.md",
+        "share:results/r244-fixed-number-vortex-exchange-20261214/source/r1/REPORT.md",
+        "share:results/r244-fixed-number-vortex-exchange-20261214/source/r1/SOURCES.md",
+        "share:results/r244-fixed-number-vortex-exchange-20261214/source/r1-input/R244-charge.md",
+        "share:results/r244-fixed-number-vortex-exchange-20261214/source/r2/DERIVATION.md",
+        "share:results/r244-fixed-number-vortex-exchange-20261214/source/r2/REPORT.md",
+        "share:results/r244-fixed-number-vortex-exchange-20261214/source/r2/SOURCES.md"
+      ],
+      "sourceRevision": null,
+      "sourceCoverage": null,
+      "scientificLimits": [
+        "The specified connected constrained lattice family at zero temperature and fixed even atom number, with controlled phase slips and one moving vortex at a time.",
+        "Four local density couplings remain sufficiently small relative to fixed microscopic scales; the acoustic field and excited fermion band are shared.",
+        "At duration T=L⁶ the transport error vanishes; extension to a generic fluid with extensive Doppler coupling requires corresponding transported-parity control."
+      ]
+    },
+    {
+      "id": "TB-W245",
+      "route": "R245",
+      "title": "A finite-time criterion for vacuum conversion driven by cold Hawking emission",
+      "titleZh": "冷霍金辐射驱动真空转化的有限时刻判据",
+      "scoredVersion": "R245 r1+r2",
+      "score": 68.4,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "gravitation-relativity-and-cosmology",
+          "black-hole-physics"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r245-hawking-driven-vacuum-escape-20261214/source/r1/DERIVATION.md",
+        "share:results/r245-hawking-driven-vacuum-escape-20261214/source/r1/EXTERIOR.md",
+        "share:results/r245-hawking-driven-vacuum-escape-20261214/source/r1/QUANTUM.md",
+        "share:results/r245-hawking-driven-vacuum-escape-20261214/source/r1/REPORT.md",
+        "share:results/r245-hawking-driven-vacuum-escape-20261214/source/r1/SOURCES.md",
+        "share:results/r245-hawking-driven-vacuum-escape-20261214/source/r1-input/R245-cone.md",
+        "share:results/r245-hawking-driven-vacuum-escape-20261214/source/r1-input/R245-source.md",
+        "share:results/r245-hawking-driven-vacuum-escape-20261214/source/r1-input/R245-numerics/NOTE.md",
+        "share:results/r245-hawking-driven-vacuum-escape-20261214/source/r2/DERIVATION.md",
+        "share:results/r245-hawking-driven-vacuum-escape-20261214/source/r2/JOINT.md",
+        "share:results/r245-hawking-driven-vacuum-escape-20261214/source/r2/PACKETS.md",
+        "share:results/r245-hawking-driven-vacuum-escape-20261214/source/r2/RADIATION.md",
+        "share:results/r245-hawking-driven-vacuum-escape-20261214/source/r2/REPORT.md",
+        "share:results/r245-hawking-driven-vacuum-escape-20261214/source/r2/SOURCES.md",
+        "share:results/r245-hawking-driven-vacuum-escape-20261214/source/r2-input/R245-bulk.md",
+        "share:results/r245-hawking-driven-vacuum-escape-20261214/source/r2-input/R245-joint.md",
+        "share:results/r245-hawking-driven-vacuum-escape-20261214/source/r2-input/R245-priors.md"
+      ],
+      "sourceRevision": null,
+      "sourceCoverage": null,
+      "scientificLimits": [
+        "The undamped quartic scalar model in 3+1 dimensions, compact finite-energy initial data and a square-integrable late source; the conversion theorem allows nonspherical fields.",
+        "The Hawking construction uses specified vacuum counterterm tuning, weak gravitational backreaction on the scalar wall scale and the stated heavy-fermion coupling hierarchy.",
+        "The cold-source witness is numerical. The probability statement concerns the specified classical emission-packet ensemble; a full quantum Unruh-state matching remains a separate step."
+      ]
+    },
+    {
+      "id": "TB-W246",
+      "route": "R246",
+      "title": "An internal reader can certify a record after coherent erasure",
+      "titleZh": "封闭宇宙中的内部读者可以认证相干擦除前的记录",
+      "scoredVersion": "R246 r1",
+      "score": 59.5,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "gravitation-relativity-and-cosmology",
+          "quantum-gravity"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r246-closed-universe-record-echo-20261214/source/r1/DERIVATION.md",
+        "share:results/r246-closed-universe-record-echo-20261214/source/r1/REPORT.md",
+        "share:results/r246-closed-universe-record-echo-20261214/source/r1/SOURCES.md"
+      ],
+      "sourceRevision": null,
+      "sourceCoverage": null,
+      "scientificLimits": [
+        "Canonical fixed-topology JT gravity with the specified level-four Abelian topological gauge sector, elastic collisions and degenerate memory states.",
+        "Fresh phase settings are independent, the phase generators are trusted, and their classical setting log stays isolated from the terminal decoder.",
+        "The bounds allow imperfect terminal measurement and arbitrary unobserved systems; every experimental run is retained."
+      ]
+    },
+    {
+      "id": "TB-W247",
+      "route": "R247",
+      "title": "Quantum overlap broadens event-by-event half-deposition depths",
+      "titleZh": "量子辐射重叠拓宽逐事件半能沉积深度",
+      "scoredVersion": "R247 r1",
+      "score": 56.875,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "particle-physics-and-quantum-field-theory",
+          "qcd"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r247-gluon-shower-deposition-20261214/source/r1/DERIVATION.md",
+        "share:results/r247-gluon-shower-deposition-20261214/source/r1/REPORT.md",
+        "share:results/r247-gluon-shower-deposition-20261214/source/r1/SOURCES.md"
+      ],
+      "sourceRevision": null,
+      "sourceCoverage": null,
+      "scientificLimits": [
+        "Large-color pure-glue theory in a homogeneous medium, the multiple-soft-scattering approximation, bulk longitudinal rates and perturbative g=CAαs.",
+        "The specified common soft-renormalization and factorization prescription; numerical coefficients inherit the published real-rate interpolation uncertainty.",
+        "The sink represents thermal deposition when subsequent relaxation and displacement are short compared with the stopping length and energy does not return above the sink threshold."
+      ]
+    },
+    {
+      "id": "TB-W249",
+      "route": "R249",
+      "title": "Angular precision and the fraction of perturbed molecules control entropy recovery",
+      "titleZh": "角精度与受扰分子比例共同控制气体熵恢复",
+      "scoredVersion": "R249 r1+r2",
+      "score": 67.3,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "statistical-physics-and-complex-systems",
+          "non-equilibrium-dynamics"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r249-hard-sphere-reversal-and-kinetic-entropy-20261214/source/r1/DERIVATION.md",
+        "share:results/r249-hard-sphere-reversal-and-kinetic-entropy-20261214/source/r1/REPORT.md",
+        "share:results/r249-hard-sphere-reversal-and-kinetic-entropy-20261214/source/r1/SOURCES.md",
+        "share:results/r249-hard-sphere-reversal-and-kinetic-entropy-20261214/source/r1-input/R249-echo.md",
+        "share:results/r249-hard-sphere-reversal-and-kinetic-entropy-20261214/source/r1-input/R249-geometry.md",
+        "share:results/r249-hard-sphere-reversal-and-kinetic-entropy-20261214/source/r2/CROSSOVER.md",
+        "share:results/r249-hard-sphere-reversal-and-kinetic-entropy-20261214/source/r2/DERIVATION.md",
+        "share:results/r249-hard-sphere-reversal-and-kinetic-entropy-20261214/source/r2/LOG_SHIFT.md",
+        "share:results/r249-hard-sphere-reversal-and-kinetic-entropy-20261214/source/r2/MICROSCOPIC.md",
+        "share:results/r249-hard-sphere-reversal-and-kinetic-entropy-20261214/source/r2/REPORT.md",
+        "share:results/r249-hard-sphere-reversal-and-kinetic-entropy-20261214/source/r2/SOURCES.md",
+        "share:results/r249-hard-sphere-reversal-and-kinetic-entropy-20261214/source/r2-input/R249-challenge-final.md",
+        "share:results/r249-hard-sphere-reversal-and-kinetic-entropy-20261214/source/r2-input/R249-geometry-audit.md",
+        "share:results/r249-hard-sphere-reversal-and-kinetic-entropy-20261214/source/r2-input/R249-rates-review.md"
+      ],
+      "sourceRevision": null,
+      "sourceCoverage": null,
+      "scientificLimits": [
+        "Equal hard spheres in three dimensions with the stated Boltzmann–Grad density and mean-free-path normalization; isotropic independent direction errors preserve each molecular speed.",
+        "For the long-time theorem, the initial anisotropy scales as √3 bN/√N with bN diverging slowly. The kinetic limit is taken for each fixed duration before the long-duration limit.",
+        "The precision threshold is resolved through its logarithmic term; the residual crossover within one collision-depth layer remains open."
+      ]
+    },
+    {
+      "id": "TB-W250",
+      "route": "R250",
+      "title": "Finite-interval spin release tests Gaussian transfer in the XXX chain",
+      "titleZh": "有限区间自旋释放检验 XXX 链的高斯输运分布",
+      "scoredVersion": "R250 r1 c1",
+      "score": 57.175,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "condensed-matter-theory-and-quantum-many-body-physics",
+          "quantum-dynamics"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r250-xxx-finite-interval-spin-release-20261214/source/r1-c1/DERIVATION.md",
+        "share:results/r250-xxx-finite-interval-spin-release-20261214/source/r1-c1/REPORT.md",
+        "share:results/r250-xxx-finite-interval-spin-release-20261214/source/r1-c1/SOURCES.md",
+        "share:results/r250-xxx-finite-interval-spin-release-20261214/source/r1-input/R250-micro.md"
+      ],
+      "sourceRevision": null,
+      "sourceCoverage": null,
+      "scientificLimits": [
+        "Continuous-time spin-1/2 XXX dynamics, the thermodynamic limit of an open chain and two-projective-measurement counting of right-half magnetization.",
+        "Set τ=|J|t, h=A0τ⁻¹ᐟ³ and W=⌊kτh⌋; take τ→∞ at fixed A0, then A0→∞.",
+        "The Gaussian-to-zero-release implication is microscopic. The positive release value is an Euler generalized-hydrodynamics result; applying it to the exact quantum chain requires the corresponding dynamical matching."
+      ]
+    },
+    {
+      "id": "TB-W252",
+      "route": "R252",
+      "title": "Arbitrarily weak imposed flux forces flavor polarization in two-flavor QED",
+      "titleZh": "任意弱的外加通量迫使双味 QED 产生味极化",
+      "scoredVersion": "R252 r1",
+      "score": 58.375,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "particle-physics-and-quantum-field-theory",
+          "gauge-theory"
+        ]
+      ],
+      "sourcePaths": [
+        "share:results/r252-two-flavor-qed3-monopole-order-20261214/source/r1/DERIVATION.md",
+        "share:results/r252-two-flavor-qed3-monopole-order-20261214/source/r1/REPORT.md",
+        "share:results/r252-two-flavor-qed3-monopole-order-20261214/source/r1/SOURCES.md",
+        "share:results/r252-two-flavor-qed3-monopole-order-20261214/source/r1/VACUUM_AND_STRESS.md",
+        "share:results/r252-two-flavor-qed3-monopole-order-20261214/source/r1-input/R252-uncertainty.md"
+      ],
+      "sourceRevision": null,
+      "sourceCoverage": null,
+      "scientificLimits": [
+        "Massless charge-one two-component Dirac fermions with two flavors, Maxwell dynamics, zero Chern–Simons coupling, no magnetic events and no additional interactions.",
+        "The flavor selector is removed at fixed area for the multiplet theorem; spontaneous polarization at imposed field uses the stated thermodynamic order of limits.",
+        "The zero-imposed-field vacuum phase remains to be determined. The current and rotor relations are tests of its possible infrared descriptions."
+      ]
+    },
+    {
+      "id": "TB-W254",
+      "route": "R254",
+      "title": "Finite-time preparation preserves the pion-range CP-odd force",
+      "titleZh": "有限时间制备保留 π 介子程的 CP 奇力",
+      "scoredVersion": "R254 r1",
+      "score": 64.0,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "particle-physics-and-quantum-field-theory",
+          "qcd"
+        ]
+      ],
+      "sourcePaths": [
+        "share:scores/materials/R254/r1/DERIVATION.md",
+        "share:scores/materials/R254/r1/REPORT.md",
+        "share:scores/materials/R254/r1/SOURCES.md"
+      ],
+      "sourceRevision": null,
+      "sourceCoverage": null,
+      "scientificLimits": [
+        "Four-dimensional three-color QCD at zero temperature, two equal positive quark masses, zero bare gluonic angle, and mass convention −q̄R M qL+h.c. with M=m exp(iα/2).",
+        "The force relation uses ordinary two-flavor chiral counting, no extra soft singlet and nonzero chiral-limit isovector scalar charge; isolate the pion pole at positive mass before taking m→0.",
+        "Equality with the static ground state uses the stated gapped adiabatic conditions or weaker finite-window information bounds. Singular infinite-volume state selection is constrained quantitatively rather than assumed absent."
+      ]
+    },
+    {
+      "id": "TB-W255",
+      "route": "R255",
+      "title": "Population inversion and a locality bound on Fermi-gas echoes",
+      "titleZh": "费米气体回波中的布居反转与局域性上限",
+      "scoredVersion": "R255 r1+r2",
+      "score": 63.85,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "condensed-matter-theory-and-quantum-many-body-physics",
+          "quantum-dynamics"
+        ]
+      ],
+      "sourcePaths": [
+        "share:scores/materials/R255/r1/AUDIT.md",
+        "share:scores/materials/R255/r1/BOUNDS.md",
+        "share:scores/materials/R255/r1/DERIVATION.md",
+        "share:scores/materials/R255/r1/RANGE.md",
+        "share:scores/materials/R255/r1/READOUT.md",
+        "share:scores/materials/R255/r1/REPORT.md",
+        "share:scores/materials/R255/r1/SOURCES.md",
+        "share:scores/materials/R255/r2/BOUNDS.md",
+        "share:scores/materials/R255/r2/DERIVATION.md",
+        "share:scores/materials/R255/r2/FRONT.md",
+        "share:scores/materials/R255/r2/IDENTIFICATION.md",
+        "share:scores/materials/R255/r2/LOCALITY.md",
+        "share:scores/materials/R255/r2/REPORT.md",
+        "share:scores/materials/R255/r2/SOURCES.md"
+      ],
+      "sourceRevision": null,
+      "sourceCoverage": null,
+      "scientificLimits": [
+        "The specified four-flavor cubic-lattice conversion Hamiltonian, infinite-temperature linear response and the thermodynamic limit through even periodic boxes.",
+        "The kinetic results take g→0 with t=τ/g² at each fixed τ, followed by large τ. Locality bounds also apply at finite coupling.",
+        "The full peak can match microscopic dynamics only while exp(λτ) is small compared with the reachable volume; the sufficient uniform kinetic window and crossover remain to be determined."
+      ]
+    },
+    {
+      "id": "TB-W256",
+      "route": "R256",
+      "title": "Vacuum echoes constrain the angular drift and focusing of light rays",
+      "titleZh": "真空回响约束光线的角漂移与聚焦",
+      "scoredVersion": "R256 r1",
+      "score": 59.025,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "gravitation-relativity-and-cosmology",
+          "general-relativity"
+        ]
+      ],
+      "sourcePaths": [
+        "share:scores/materials/R256/r1/DERIVATION.md",
+        "share:scores/materials/R256/r1/REPORT.md",
+        "share:scores/materials/R256/r1/SOURCES.md"
+      ],
+      "sourceRevision": null,
+      "sourceCoverage": null,
+      "scientificLimits": [
+        "Four-dimensional vacuum gravity with exact discrete homothety Φ*g=q²g, 0<q<1, after the threshold limit.",
+        "Smooth regular spherical cuts of the contracting past cone and the stated spacelike interior filling; the accumulation vertex itself may be singular.",
+        "The optical theorem constrains candidate echoes. Existence, stability and selection of one such limiting geometry by a particular initial-data family remain open."
+      ]
+    },
+    {
+      "id": "TB-W258",
+      "route": "R258",
+      "title": "Which low-energy kagome spins can a density probe see?",
+      "titleZh": "kagome 自旋探针能看见哪些低能模式？",
+      "scoredVersion": "R258 r1",
+      "score": 58.4,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "condensed-matter-theory-and-quantum-many-body-physics",
+          "quantum-magnetism"
+        ]
+      ],
+      "sourcePaths": [
+        "share:scores/materials/R258/r1/REPORT.md",
+        "share:scores/materials/R258/r1/DERIVATION.md",
+        "share:scores/materials/R258/r1/SUPPLEMENT.md",
+        "share:scores/materials/R258/r1/SOURCES.md"
+      ],
+      "sourceRevision": "r1",
+      "sourceCoverage": null,
+      "scientificLimits": [
+        "Spin-1/2 nearest-neighbor antiferromagnetic Heisenberg kagome model, with no field, twist or further couplings; symmetric infinite-plane state, actual site positions and per-site normalization.",
+        "The thermodynamic limit precedes k→0. The positive-frequency spectrum excludes elastic zero-frequency weight; the stated density-gap implication assumes no connected zero-frequency weight in a neighborhood of zero momentum.",
+        "The absorption identity assumes a locally finite scaling limit of k⁻²dSₖ in ω/k, including the origin. The four-spin identity additionally requires a relativistic fixed point, the stated leading E₂ triplet and a unique conserved vector in its antisymmetric product.",
+        "The available finite-size maps do not determine the limiting coefficient A or settle the original Hamiltonian’s uniform spin gap."
+      ]
+    },
+    {
+      "id": "TB-W259",
+      "route": "R259",
+      "title": "A resonant pause controls coherent Ising defect pairs",
+      "titleZh": "在共振处暂停扫场，控制伊辛缺陷的相干配对",
+      "scoredVersion": "R259 r1+r2",
+      "score": 61.0,
+      "verification": "unverified",
+      "taxonomy": [
+        [
+          "condensed-matter-theory-and-quantum-many-body-physics",
+          "quantum-dynamics"
+        ]
+      ],
+      "sourcePaths": [
+        "share:scores/materials/R259/r1/REPORT.md",
+        "share:scores/materials/R259/r1/DERIVATION.md",
+        "share:scores/materials/R259/r1/REANALYSIS.md",
+        "share:scores/materials/R259/r1/SOURCES.md",
+        "share:scores/materials/R259/r2/REPORT.md",
+        "share:scores/materials/R259/r2/DERIVATION.md",
+        "share:scores/materials/R259/r2/SOURCES.md"
+      ],
+      "sourceRevision": "r1+r2",
+      "sourceCoverage": null,
+      "scientificLimits": [
+        "The infinite spin-1/2 chain has H=−Σⱼ(ZⱼZⱼ₊₁+ZⱼZⱼ₊₂+gXⱼ), starts in its paramagnetic ground state and follows the stated sine ramp to g=0.5. Exchange couplings and ℏ are one; the thermodynamic limit precedes T→∞.",
+        "The quoted 1.186 and 1.406 are rounded asymptotic predictions from low-density matching at the true two-kink resonance; the original incoming and outgoing ramps are retained. Resonance tuning must sharpen with increasing T.",
+        "The amplitude is the early bound-line semiamplitude of transverse magnetization per spin; the pair density counts real bound pairs at formation, including all center momenta.",
+        "The long-wait gas functions additionally assume regular three-body matching to the free Bose limit and negligible prior trimer population. To read those functions at the final field, the specified accelerated exit is used. Finite spin rings test the separate single-pair passage."
+      ]
+    }
+  ]
+}

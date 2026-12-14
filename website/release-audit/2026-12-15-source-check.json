@@ -1,0 +1,83 @@
+{
+  "snapshotDate": "2026-12-15",
+  "expectedCount": 74,
+  "recordCount": 74,
+  "auditCount": 74,
+  "scoreAndVersionErrors": [],
+  "lateSourceReceiptCount": 219,
+  "lateSourceByteErrors": [],
+  "suppliedPackageRoutes": 12,
+  "suppliedRoundDirectories": 16,
+  "scoreSource": "share:scores/ROUTE_SCORES.csv",
+  "suppliedPackages": [
+    {
+      "route": "R130",
+      "round": "r2"
+    },
+    {
+      "route": "R132",
+      "round": "r2"
+    },
+    {
+      "route": "R133",
+      "round": "r2"
+    },
+    {
+      "route": "R136",
+      "round": "r2"
+    },
+    {
+      "route": "R145",
+      "round": "r2"
+    },
+    {
+      "route": "R155",
+      "round": "r1"
+    },
+    {
+      "route": "R155",
+      "round": "r2"
+    },
+    {
+      "route": "R159",
+      "round": "r1"
+    },
+    {
+      "route": "R159",
+      "round": "r2"
+    },
+    {
+      "route": "R254",
+      "round": "r1"
+    },
+    {
+      "route": "R255",
+      "round": "r1"
+    },
+    {
+      "route": "R255",
+      "round": "r2"
+    },
+    {
+      "route": "R256",
+      "round": "r1"
+    },
+    {
+      "route": "R258",
+      "round": "r1"
+    },
+    {
+      "route": "R259",
+      "round": "r1"
+    },
+    {
+      "route": "R259",
+      "round": "r2"
+    }
+  ],
+  "corrections": [
+    "R216 r1-c1",
+    "R217 r1-c1; exact four-moment quadrature nodes and weights"
+  ],
+  "scope": "Score and source-version correspondence check for the 74 new public records."
+}

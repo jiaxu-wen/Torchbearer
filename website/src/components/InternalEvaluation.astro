@@ -4,24 +4,28 @@ const {lang}=Astro.props;
 const t=(en,zh)=>tr(lang,en,zh);
 const anchors=[
  {score:'45',label:t('Median-level theoretical results in the American Physical Society’s Physical Review journal series','美国物理学会 Physical Review 系列期刊理论成果的中位水平')},
- {score:'65',label:t('Theoretical results slightly stronger than typical work published in Physical Review X and Nature Physics','略强于《Physical Review X》与《Nature Physics》中的典型理论成果')},
+ {score:'65',label:t('Typical theoretical results published in Physical Review X and Nature Physics','《Physical Review X》与《Nature Physics》中的典型理论成果')},
  {score:'85',label:t('Feynman’s path-integral formulation of quantum mechanics','费曼的量子力学路径积分表述')},
  {score:'100',label:t('A verified grand unified theory','经验证的大统一理论'),note:t('Hypothetical reference','假想参照')}
 ];
 // Use the exact, unrounded totals of the currently listed works.
 const scores=works.map(work=>work.internalEvaluation?.total).filter(Number.isFinite);
-const edges=Array.from({length:11},(_,i)=>40+3*i);
-const counts=edges.slice(0,-1).map((lo,i)=>scores.filter(score=>score>=lo && (i===9?score<=edges[i+1]:score<edges[i+1])).length);
+const binCount=8;
+const edges=Array.from({length:binCount+1},(_,i)=>40+5*i);
+const counts=edges.slice(0,-1).map((lo,i)=>scores.filter(score=>score>=lo && (i===binCount-1?score<=edges[i+1]:score<edges[i+1])).length);
 const included=counts.reduce((sum,n)=>sum+n,0);
 const pending=works.length-scores.length;
 const colors=['#8395b3','#719eaa','#699bb5','#458f87','#c5a04e','#c77b51','#9b779e','#7296a6','#566d99','#a8aab5'];
-const yMax=Math.max(15,Math.ceil(Math.max(...counts)/3)*3);
-const ticks=Array.from({length:yMax/3+1},(_,i)=>3*i);
-const x=i=>49+i*48.5;
+const maxCount=Math.max(...counts);
+const tickStep=maxCount<=15 ? 3 : maxCount<=30 ? 5 : 10;
+const yMax=Math.max(15,Math.ceil(maxCount/tickStep)*tickStep);
+const ticks=Array.from({length:yMax/tickStep+1},(_,i)=>tickStep*i);
+const binWidth=485/binCount;
+const x=i=>49+i*binWidth;
 const y=n=>252-210*n/yMax;
 const chartDescription=t(
- 'Number of scored works in three-point bins from 40 to 70: ',
- '40 至 70 分、每 3 分一档的已评分成果数量：'
+ 'Number of scored works in five-point bins from 40 to 80: ',
+ '40 至 80 分、每 5 分一档的已评分成果数量：'
 )+counts.map((n,i)=>edges[i]+'–'+edges[i+1]+': '+n).join('; ');
 ---
 <section class="evaluation-scale" id="internal-evaluation" aria-labelledby="evaluation-title">
@@ -43,7 +47,7 @@ const chartDescription=t(
    </dl>
    <p class="calibration-note">{t('The internal scoring criteria have been calibrated by scoring representative theoretical papers from the respective journals.','内部评价评分细则已经过各期刊典型理论论文的评分校准。')}</p>
    <p class="nonlinear">{t('Scores have a nonlinear relationship with academic contribution and impact.','分数与学术贡献或影响并非线性关系。')}</p>
-   <p class="inclusion-note">{t('This website includes only works with an internal evaluation score of at least 45.','本网站仅收录内部评价 ≥ 45 分者。')} {pending>0 && t(`${pending} ${pending===1?'work remains':'works remain'} pending evaluation.`,`另有 ${pending} 项成果待评。`)}</p>
+   <p class="inclusion-note">{t('This website includes only works with an internal evaluation score of at least 50.','本网站仅收录内部评价 ≥ 50 分者。')} {pending>0 && t(`${pending} ${pending===1?'work remains':'works remain'} pending evaluation.`,`另有 ${pending} 项成果待评。`)}</p>
   </div>
   <figure class="score-distribution">
    <figcaption>
@@ -58,10 +62,10 @@ const chartDescription=t(
      <text x="39" y={y(n)+4} text-anchor="end" class="chart-tick">{n}</text>
     </g>)}
     {counts.map((n,i)=><g>
-     <rect x={x(i)+2.5} y={y(n)} width="43.5" height={252-y(n)} fill={colors[i]}>
+     <rect x={x(i)+2.5} y={y(n)} width={binWidth-5} height={252-y(n)} fill={colors[i%colors.length]}>
       <title>{edges[i]}–{edges[i+1]}: {n}</title>
      </rect>
-     {n>0 && <text x={x(i)+24.25} y={y(n)-9} text-anchor="middle" class="bar-count">{n}</text>}
+     {n>0 && <text x={x(i)+binWidth/2} y={y(n)-9} text-anchor="middle" class="bar-count">{n}</text>}
     </g>)}
     <path d="M49 32 V252 H534" fill="none" class="chart-axis"/>
     {edges.map((edge,i)=><g>

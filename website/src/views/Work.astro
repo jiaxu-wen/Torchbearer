@@ -39,7 +39,7 @@ const secondaryFigure = work.additionalFigureSrc && href(work.additionalFigureSr
  <div class="shell document work-document">
   <Crumbs {lang} trails={trailsFor(work)} />
   <header class="doc-head">
-   <div class="meta"><span class="id">{t('Work','研究编号')} {work.id}</span><span class:list={['status',{reviewed:verified(work)}]}>{status(work,lang)}</span><InternalScore {work} {lang}/></div>
+   <div class="meta"><span class="id">{t('Work','研究编号')} {work.id}</span>{verified(work) && <span class="status reviewed">{status(work,lang)}</span>}<InternalScore {work} {lang}/></div>
    <h1><WorkTitle {work} {lang}/></h1>
   </header>
   <div class="doc-grid">
@@ -52,11 +52,11 @@ const secondaryFigure = work.additionalFigureSrc && href(work.additionalFigureSr
     {work.summary && <section id="abstract"><h2>{labels.abstract}</h2><p>{work.summary}</p></section>}
     {introduction.length > 0 && <section id="question"><h2>{labels.introduction}</h2>{introduction.map(text => <p><CitedText {text} {lang}/></p>)}</section>}
     {(methods.length > 0 || assumptions.length > 0) && <section id="scope"><h2>{labels.methods}</h2>
-     {methods.map(text => <p>{text}</p>)}
+     {methods.map(text => <p><CitedText {text} {lang}/></p>)}
      {assumptions.length > 0 && <ul>{assumptions.map(condition => <li>{condition}</li>)}</ul>}
     </section>}
     {sections.some(section => section.id === 'findings') && <section id="findings">
-     <h2>{labels.results}</h2>{paragraphs(work.result).map(text => <p>{text}</p>)}
+     <h2>{labels.results}</h2>{paragraphs(work.result).map(text => <p><CitedText {text} {lang}/></p>)}
      <Formula expression={work.equation}/>
      {work.symbols && <p class="math-symbols">{work.symbols}</p>}
      {work.benchmark && <BenchmarkTable benchmark={work.benchmark}/>}

@@ -1,6 +1,8 @@
 # Research catalogue
 
-This directory builds the static catalogue at `/Torchbearer/`. The six studies in `src/data/records.json` come from section 5 of the Torchbearer manuscript. Their vector illustrations in `public/figures/` are panels from its Figure 3. Additional work is recorded in `src/data/showcase.json` and in the other work collections imported by `src/lib/catalogue.js`, including the acoustics and optics studies in `src/data/acoustic-works.json`.
+This directory builds the static catalogue at `/Torchbearer/`. The retained studies in `src/data/records.json` come from section 5 of the Torchbearer manuscript. Their vector illustrations in `public/figures/` are panels from its Figure 3. Additional work is recorded in the collections imported by `src/lib/catalogue.js`, including the acoustics and optics studies in `src/data/acoustic-works.json` and the December 15 release in `src/data/recent-works.json`.
+
+The catalogue contains 108 works: 34 retained from the original 44, plus all 74 eligible recent results. The website threshold is 50; the recent batch uses the supplied V2.1 scores of at least 55, compared without rounding. `release-audit/2026-12-15-release.json` records exact scores, scored versions, scientific source paths and the eight five-point bins from 40 to 80. Retired score entries remain in the evaluation history.
 
 ## Develop and preview
 
@@ -8,6 +10,7 @@ From this directory with Node 24 and npm, run:
 
 ```sh
 npm ci
+node scripts/validate-catalogue.mjs
 npm run build
 npm run preview
 ```
@@ -22,7 +25,7 @@ Store English text in each record and the Chinese equivalents in its `zh` object
 
 `src/data/taxonomy.json` groups works by research field and by research area within each field. Each area lists the IDs of its works. A work may appear in two areas, and each field counts it once. English and Chinese category labels show these totals in parentheses. The catalogue lists fields and research areas in descending order of work count and builds an index page for each. Retired category addresses in `src/data/legacy-archives.json` point to their current destinations.
 
-`verification` is `unverified` or `human_verified`. The catalogue uses `human_verified` only for an explicitly assessed scientific revision. `conditions` states the model assumptions and `references` links to relevant literature. `equation` takes LaTeX and `symbols` explains the notation. Use public-facing text in every record collection; the website is built entirely from these records.
+`verification` is `unverified` or `human_verified`. The catalogue uses `human_verified` only for an explicitly assessed scientific revision and displays it as “Human-reviewed” / “有人类审阅”. Other works have no status badge. `conditions` states the model assumptions and `references` links to relevant literature. `equation` takes LaTeX and `symbols` explains the notation. Use public-facing text in every record collection; the website is built entirely from these records.
 
 ## Collaboration and publication
 

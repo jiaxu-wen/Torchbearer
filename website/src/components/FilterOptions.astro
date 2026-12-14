@@ -21,10 +21,9 @@ const directions = groups.flatMap(({topic, directions}) =>
   </select>
 </div>
 <div class="field">
-  <label for="status-filter">{t('Human verification','人工核验')}</label>
+  <label for="status-filter">{t('Human review','人类审阅')}</label>
   <select id="status-filter">
     <option value="">{t('All','全部')}</option>
-    <option value="human_verified">{t('Human-verified','已被人类核验')}</option>
-    <option value="unverified">{t('Unverified','未核验')}</option>
+    <option value="human_verified">{t('Human-reviewed','有人类审阅')}</option>
   </select>
 </div>
