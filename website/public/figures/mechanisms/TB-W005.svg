@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="TB-W005: Velocity-Space Angular Spread &amp; Fast Flavor Conversion">
+  <defs>
+    <style>
+      .t-title { font-family: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif; font-size: 24px; font-weight: 700; fill: #0f172a; }
+      .t-sub { font-family: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif; font-size: 15px; font-weight: 400; fill: #475569; }
+      .t-panel { font-family: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif; font-size: 16px; font-weight: 700; fill: #0f172a; }
+      .t-label { font-family: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 600; fill: #0f172a; }
+      .t-note { font-family: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif; font-size: 13px; font-weight: 400; fill: #475569; }
+      .t-axis { font-family: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif; font-size: 13px; font-weight: 600; fill: #334155; }
+      .t-tick { font-family: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif; font-size: 11px; font-weight: 400; fill: #475569; }
+      .t-eq { font-family: "STIX Two Text", "Times New Roman", serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+      .t-badge { font-family: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif; font-size: 12px; font-weight: 700; fill: #0f766e; letter-spacing: 0.05em; }
+    </style>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c2410c"/>
+    </marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="800" fill="#ffffff"/>
+  <rect x="28" y="24" width="1144" height="752" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <text x="56" y="64" class="t-badge">TB-W005 · MECHANISM &amp; REGIME SCHEMATIC</text>
+  <text x="56" y="96" class="t-title">Velocity-Space Angular Spread &amp; Fast Flavor Conversion</text>
+  <text x="56" y="122" class="t-sub">Transverse cone occupancy sets the unstable mode count and finite-time conversion bound</text>
+  <line x1="56" y1="140" x2="1144" y2="140" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <rect x="56" y="160" width="520" height="540" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="76" y="190" class="t-panel">a   Opposed Velocity Cones in v-Space</text>
+<text x="76" y="210" class="t-note">Transverse velocity spread determines active unstable modes</text>
+<polygon points="316,430 116,310 116,550" fill="#ccfbf1" opacity="0.65" stroke="#0f766e" stroke-width="2"/><ellipse cx="116" cy="430" rx="22" ry="120" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/><polygon points="316,430 516,310 516,550" fill="#ccfbf1" opacity="0.65" stroke="#0f766e" stroke-width="2"/><ellipse cx="516" cy="430" rx="22" ry="120" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/><circle cx="316" cy="430" r="6" fill="#0f172a"/><text x="316" y="456" text-anchor="middle" class="t-label">Origin (v = 0)</text><circle cx="116" cy="360" r="5.5" fill="#c2410c" stroke="#fff" stroke-width="1.2"/><circle cx="111" cy="410" r="5.5" fill="#c2410c" stroke="#fff" stroke-width="1.2"/><circle cx="121" cy="465" r="5.5" fill="#c2410c" stroke="#fff" stroke-width="1.2"/><circle cx="114" cy="512" r="5.5" fill="#c2410c" stroke="#fff" stroke-width="1.2"/><circle cx="516" cy="355" r="5.5" fill="#c2410c" stroke="#fff" stroke-width="1.2"/><circle cx="521" cy="415" r="5.5" fill="#c2410c" stroke="#fff" stroke-width="1.2"/><circle cx="511" cy="470" r="5.5" fill="#c2410c" stroke="#fff" stroke-width="1.2"/><circle cx="518" cy="508" r="5.5" fill="#c2410c" stroke="#fff" stroke-width="1.2"/><text x="116" y="280" text-anchor="middle" class="t-label" fill="#c2410c">Occupied v_⊥</text><text x="516" y="280" text-anchor="middle" class="t-label" fill="#c2410c">Occupied v_⊥</text><path d="M 380 430 A 64 64 0 0 0 368 398" fill="none" stroke="#c2410c" stroke-width="2"/><text x="400" y="405" class="t-eq">θ_⊥</text><rect x="604" y="160" width="540" height="540" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="624" y="190" class="t-panel">b   Finite-Time Flavor Conversion Bound</text>
+<text x="624" y="210" class="t-note">Mode count N_unstable(θ_⊥) scales the quantum-seeded growth envelope</text>
+<line x1="674" y1="590" x2="1094" y2="590" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arr-ink)"/><line x1="674" y1="590" x2="674" y2="270" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arr-ink)"/><text x="884.0" y="626" text-anchor="middle" class="t-axis">Evolution Time t / t_fast</text><text x="630" y="430.0" text-anchor="middle" transform="rotate(-90 630 430.0)" class="t-axis">Converted Flavor Fraction</text><polyline points="674.0,587.8 683.8,587.4 693.5,586.9 703.2,586.3 713.0,585.6 722.8,584.8 732.5,583.8 742.2,582.6 752.0,581.3 761.8,579.7 771.5,577.8 781.2,575.6 791.0,573.0 800.8,570.0 810.5,566.5 820.2,562.5 830.0,557.9 839.8,552.6 849.5,546.7 859.2,540.0 869.0,532.5 878.8,524.3 888.5,515.4 898.2,505.7 908.0,495.5 917.8,484.7 927.5,473.6 937.2,462.3 947.0,450.9 956.8,439.7 966.5,428.8 976.2,418.3 986.0,408.4 995.8,399.2 1005.5,390.6 1015.2,382.9 1025.0,375.9 1034.8,369.7 1044.5,364.1 1054.2,359.3 1064.0,355.0" fill="none" stroke="#0f766e" stroke-width="2.8"/><polyline points="674.0,581.3 683.8,579.7 693.5,577.8 703.2,575.6 713.0,573.0 722.8,570.0 732.5,566.5 742.2,562.5 752.0,557.9 761.8,552.6 771.5,546.7 781.2,540.0 791.0,532.5 800.8,524.3 810.5,515.4 820.2,505.7 830.0,495.5 839.8,484.7 849.5,473.6 859.2,462.3 869.0,450.9 878.8,439.7 888.5,428.8 898.2,418.3 908.0,408.4 917.8,399.2 927.5,390.6 937.2,382.9 947.0,375.9 956.8,369.7 966.5,364.1 976.2,359.3 986.0,355.0 995.8,351.3 1005.5,348.1 1015.2,345.4 1025.0,343.1 1034.8,341.0 1044.5,339.3 1054.2,337.9 1064.0,336.7" fill="none" stroke="#c2410c" stroke-width="2.8"/><text x="864" y="380" class="t-label" fill="#c2410c">Larger θ_⊥ (more modes)</text><text x="934" y="495" class="t-label" fill="#0f766e">Narrower θ_⊥</text>
+
+  <line x1="56" y1="726" x2="1144" y2="726" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="56" y="752" class="t-note">Schematic velocity-space geometry (a) and corresponding finite-time flavor conversion envelope (b).</text>
+</svg>

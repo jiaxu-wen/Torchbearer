@@ -78,8 +78,8 @@
     }
   },
   "TB-W004": {
-    "highlightFigure": "figures/mechanisms/TB-W004.webp",
-    "thumbnailFigure": "figures/mechanisms/TB-W004-thumb.webp",
+    "highlightFigure": "figures/mechanisms/TB-W004.svg",
+    "thumbnailFigure": "figures/mechanisms/TB-W004.svg",
     "figureWidth": 1200,
     "figureHeight": 800,
     "figureKey": [
@@ -104,8 +104,8 @@
     }
   },
   "TB-W005": {
-    "highlightFigure": "figures/mechanisms/TB-W005.webp",
-    "thumbnailFigure": "figures/mechanisms/TB-W005-thumb.webp",
+    "highlightFigure": "figures/mechanisms/TB-W005.svg",
+    "thumbnailFigure": "figures/mechanisms/TB-W005.svg",
     "figureWidth": 1200,
     "figureHeight": 800,
     "figureKey": [
@@ -406,8 +406,8 @@
       "figureAlt": "弥散的相干轴子源产生多组配对辐射波包，其中一支输出模式以青色突出。",
       "figureCaption": "扩展相干轴子源产生的配对关联分布在多个输出模式中。突出显示的波包表示选定的归一化模式；总配对辐射增加，并不意味着该模式的压缩必然增强。"
     },
-    "highlightFigure": "figures/mechanisms/TB-W018.webp",
-    "thumbnailFigure": "figures/mechanisms/TB-W018-thumb.webp",
+    "highlightFigure": "figures/mechanisms/TB-W018.svg",
+    "thumbnailFigure": "figures/mechanisms/TB-W018.svg",
     "figureWidth": 1200,
     "figureHeight": 800
   },
@@ -432,8 +432,8 @@
       "figureAlt": "三个宇宙学演化阶段示意标量场与度规响应的耦合，以及物质扰动随历史的变化。",
       "figureCaption": "半透明切片示意同一宇宙学历史中的不同阶段。标量与度规扰动相互耦合，有限波长物质模式保留跨越整个区间的演化信息；稳定性界限约束这段历史中的最大准静态响应。"
     },
-    "highlightFigure": "figures/mechanisms/TB-W019.webp",
-    "thumbnailFigure": "figures/mechanisms/TB-W019-thumb.webp",
+    "highlightFigure": "figures/mechanisms/TB-W019.svg",
+    "thumbnailFigure": "figures/mechanisms/TB-W019.svg",
     "figureWidth": 1200,
     "figureHeight": 800
   },
@@ -484,8 +484,8 @@
       "figureAlt": "受层间偏置作用的莫尔双层连接到定性动量空间图景，部分占据区域取样不同符号的贝里曲率分布。",
       "figureCaption": "层间偏置使贝里曲率在莫尔能带之间重新分布。覆盖的占据区域决定其中哪些部分参与输运，因此整带陈数转移本身不能确定部分填充时的霍尔符号。"
     },
-    "highlightFigure": "figures/mechanisms/TB-W021.webp",
-    "thumbnailFigure": "figures/mechanisms/TB-W021-thumb.webp",
+    "highlightFigure": "figures/mechanisms/TB-W021.svg",
+    "thumbnailFigure": "figures/mechanisms/TB-W021.svg",
     "figureWidth": 1200,
     "figureHeight": 800
   },
@@ -536,8 +536,8 @@
       "figureAlt": "两个笼目晶格示意分别表示镜面奇复合通道，以及保留一条镜面的主磁序。",
       "figureCaption": "两幅笼目晶格造型对比集体复合涨落与主磁序。在所研究的基准参数处，非线性自由能比较表明，保留一个镜面的主磁晶体先于复合模式失稳出现。"
     },
-    "highlightFigure": "figures/mechanisms/TB-W023.webp",
-    "thumbnailFigure": "figures/mechanisms/TB-W023-thumb.webp",
+    "highlightFigure": "figures/mechanisms/TB-W023.svg",
+    "thumbnailFigure": "figures/mechanisms/TB-W023.svg",
     "figureWidth": 1200,
     "figureHeight": 800
   },
@@ -568,8 +568,8 @@
     "figureHeight": 800
   },
   "TB-W025": {
-    "highlightFigure": "figures/mechanisms/TB-W025.webp",
-    "thumbnailFigure": "figures/mechanisms/TB-W025-thumb.webp",
+    "highlightFigure": "figures/mechanisms/TB-W025.svg",
+    "thumbnailFigure": "figures/mechanisms/TB-W025.svg",
     "figureWidth": 1200,
     "figureHeight": 800,
     "figureKey": [
@@ -708,8 +708,8 @@
     }
   },
   "TB-W033": {
-    "highlightFigure": "figures/mechanisms/TB-W033.webp",
-    "thumbnailFigure": "figures/mechanisms/TB-W033-thumb.webp",
+    "highlightFigure": "figures/mechanisms/TB-W033.svg",
+    "thumbnailFigure": "figures/mechanisms/TB-W033.svg",
     "figureWidth": 1200,
     "figureHeight": 800,
     "figureKey": [

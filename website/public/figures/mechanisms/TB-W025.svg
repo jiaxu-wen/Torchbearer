@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="TB-W025: Connected Six-Site Ring Exchange in a 2×3 Spin Cluster">
+  <defs>
+    <style>
+      .t-title { font-family: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif; font-size: 24px; font-weight: 700; fill: #0f172a; }
+      .t-sub { font-family: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif; font-size: 15px; font-weight: 400; fill: #475569; }
+      .t-panel { font-family: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif; font-size: 16px; font-weight: 700; fill: #0f172a; }
+      .t-label { font-family: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 600; fill: #0f172a; }
+      .t-note { font-family: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif; font-size: 13px; font-weight: 400; fill: #475569; }
+      .t-axis { font-family: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif; font-size: 13px; font-weight: 600; fill: #334155; }
+      .t-tick { font-family: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif; font-size: 11px; font-weight: 400; fill: #475569; }
+      .t-eq { font-family: "STIX Two Text", "Times New Roman", serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+      .t-badge { font-family: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif; font-size: 12px; font-weight: 700; fill: #0f766e; letter-spacing: 0.05em; }
+    </style>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c2410c"/>
+    </marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="800" fill="#ffffff"/>
+  <rect x="28" y="24" width="1144" height="752" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <text x="56" y="64" class="t-badge">TB-W025 · MECHANISM &amp; REGIME SCHEMATIC</text>
+  <text x="56" y="96" class="t-title">Connected Six-Site Ring Exchange in a 2×3 Spin Cluster</text>
+  <text x="56" y="122" class="t-sub">Perimeter six-spin interactions extend beyond single-bond and single-plaquette couplings</text>
+  <line x1="56" y1="140" x2="1144" y2="140" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <rect x="56" y="160" width="520" height="540" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="76" y="190" class="t-panel">a   2×3 Spin Cluster &amp; Six-Site Loop</text>
+<text x="76" y="210" class="t-note">Connected six-site perimeter exchange beyond two- and four-spin terms</text>
+<rect x="196" y="350" width="240" height="140" rx="12" fill="#ccfbf1" opacity="0.45" stroke="#0f766e" stroke-width="3.2"/><line x1="316" y1="350" x2="316" y2="490" stroke="#475569" stroke-width="2.2" stroke-dasharray="5,4"/><text x="316" y="328" text-anchor="middle" class="t-label" fill="#0f766e">Six-Site Perimeter Exchange Loop</text><text x="342" y="425" class="t-note">Shared inner bond</text><circle cx="196" cy="350" r="12" fill="#c2410c" stroke="#fff" stroke-width="2"/><circle cx="196" cy="490" r="12" fill="#c2410c" stroke="#fff" stroke-width="2"/><circle cx="316" cy="350" r="12" fill="#c2410c" stroke="#fff" stroke-width="2"/><circle cx="316" cy="490" r="12" fill="#c2410c" stroke="#fff" stroke-width="2"/><circle cx="436" cy="350" r="12" fill="#c2410c" stroke="#fff" stroke-width="2"/><circle cx="436" cy="490" r="12" fill="#c2410c" stroke="#fff" stroke-width="2"/><rect x="604" y="160" width="540" height="540" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="624" y="190" class="t-panel">b   Effective Coupling Hierarchy</text>
+<text x="624" y="210" class="t-note">Multi-spin ring exchange competes with pairwise and plaquette terms</text>
+<line x1="674" y1="590" x2="1094" y2="590" stroke="#0f172a" stroke-width="1.6"/><line x1="674" y1="590" x2="674" y2="270" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arr-ink)"/><text x="630" y="430.0" text-anchor="middle" transform="rotate(-90 630 430.0)" class="t-axis">Relative Weight |J_eff / J₂|</text><rect x="729" y="340" width="64" height="250" rx="6" fill="#475569" opacity="0.85"/><text x="761" y="616" text-anchor="middle" class="t-label">2-Site (J₂)</text><rect x="849" y="435" width="64" height="155" rx="6" fill="#c2410c" opacity="0.85"/><text x="881" y="616" text-anchor="middle" class="t-label">4-Site (J₄)</text><rect x="969" y="495" width="64" height="95" rx="6" fill="#0f766e" opacity="0.85"/><text x="1001" y="616" text-anchor="middle" class="t-label">6-Site (J₆)</text>
+
+  <line x1="56" y1="726" x2="1144" y2="726" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="56" y="752" class="t-note">2×3 cluster geometry with shared inner bond (a) and effective exchange hierarchy (b).</text>
+</svg>

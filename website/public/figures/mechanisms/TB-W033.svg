@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="TB-W033: Coupled Ising Chains &amp; Nonlocal Charged-Loop Scaling">
+  <defs>
+    <style>
+      .t-title { font-family: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif; font-size: 24px; font-weight: 700; fill: #0f172a; }
+      .t-sub { font-family: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif; font-size: 15px; font-weight: 400; fill: #475569; }
+      .t-panel { font-family: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif; font-size: 16px; font-weight: 700; fill: #0f172a; }
+      .t-label { font-family: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 600; fill: #0f172a; }
+      .t-note { font-family: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif; font-size: 13px; font-weight: 400; fill: #475569; }
+      .t-axis { font-family: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif; font-size: 13px; font-weight: 600; fill: #334155; }
+      .t-tick { font-family: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif; font-size: 11px; font-weight: 400; fill: #475569; }
+      .t-eq { font-family: "STIX Two Text", "Times New Roman", serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+      .t-badge { font-family: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif; font-size: 12px; font-weight: 700; fill: #0f766e; letter-spacing: 0.05em; }
+    </style>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c2410c"/>
+    </marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="800" fill="#ffffff"/>
+  <rect x="28" y="24" width="1144" height="752" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <text x="56" y="64" class="t-badge">TB-W033 · MECHANISM &amp; REGIME SCHEMATIC</text>
+  <text x="56" y="96" class="t-title">Coupled Ising Chains &amp; Nonlocal Charged-Loop Scaling</text>
+  <text x="56" y="122" class="t-sub">Collective energy response grows strongly at scales where the loop remains near decoupled criticality</text>
+  <line x1="56" y1="140" x2="1144" y2="140" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <rect x="56" y="160" width="520" height="540" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="76" y="190" class="t-panel">a   Coupled Perpendicular Ising Chains</text>
+<text x="76" y="210" class="t-note">Intersecting 1D chains with nonlocal charged-loop probe</text>
+<line x1="126" y1="280" x2="506" y2="280" stroke="#334155" stroke-width="1.8"/><line x1="126" y1="380" x2="506" y2="380" stroke="#334155" stroke-width="1.8"/><line x1="126" y1="480" x2="506" y2="480" stroke="#334155" stroke-width="1.8"/><line x1="126" y1="580" x2="506" y2="580" stroke="#334155" stroke-width="1.8"/><line x1="166" y1="240" x2="166" y2="620" stroke="#334155" stroke-width="1.8"/><line x1="266" y1="240" x2="266" y2="620" stroke="#334155" stroke-width="1.8"/><line x1="366" y1="240" x2="366" y2="620" stroke="#334155" stroke-width="1.8"/><line x1="466" y1="240" x2="466" y2="620" stroke="#334155" stroke-width="1.8"/><circle cx="166" cy="280" r="5.5" fill="#c2410c"/><circle cx="166" cy="380" r="5.5" fill="#c2410c"/><circle cx="166" cy="480" r="5.5" fill="#c2410c"/><circle cx="166" cy="580" r="5.5" fill="#c2410c"/><circle cx="266" cy="280" r="5.5" fill="#c2410c"/><circle cx="266" cy="380" r="5.5" fill="#c2410c"/><circle cx="266" cy="480" r="5.5" fill="#c2410c"/><circle cx="266" cy="580" r="5.5" fill="#c2410c"/><circle cx="366" cy="280" r="5.5" fill="#c2410c"/><circle cx="366" cy="380" r="5.5" fill="#c2410c"/><circle cx="366" cy="480" r="5.5" fill="#c2410c"/><circle cx="366" cy="580" r="5.5" fill="#c2410c"/><circle cx="466" cy="280" r="5.5" fill="#c2410c"/><circle cx="466" cy="380" r="5.5" fill="#c2410c"/><circle cx="466" cy="480" r="5.5" fill="#c2410c"/><circle cx="466" cy="580" r="5.5" fill="#c2410c"/><rect x="216" y="330" width="200" height="200" fill="none" stroke="#0f766e" stroke-width="3.5"/><text x="316" y="316" text-anchor="middle" class="t-label" fill="#0f766e">Charged Square Loop Probe</text><rect x="604" y="160" width="540" height="540" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="624" y="190" class="t-panel">b   Scale Separation: Energy vs. Loop Probe</text>
+<text x="624" y="210" class="t-note">Collective energy response grows while loop stays near decoupled scaling</text>
+<line x1="674" y1="590" x2="1094" y2="590" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arr-ink)"/><line x1="674" y1="590" x2="674" y2="270" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arr-ink)"/><text x="884.0" y="626" text-anchor="middle" class="t-axis">System Scale / Coupling λL</text><text x="630" y="430.0" text-anchor="middle" transform="rotate(-90 630 430.0)" class="t-axis">Normalized Deviation from 1D</text><polyline points="674.0,590.0 683.5,587.9 693.0,584.9 702.5,581.4 712.0,577.5 721.5,573.3 731.0,568.8 740.5,564.1 750.0,559.1 759.5,554.0 769.0,548.8 778.5,543.3 788.0,537.7 797.5,532.0 807.0,526.1 816.5,520.1 826.0,514.0 835.5,507.8 845.0,501.5 854.5,495.0 864.0,488.5 873.5,481.8 883.0,475.1 892.5,468.2 902.0,461.3 911.5,454.3 921.0,447.2 930.5,440.0 940.0,432.8 949.5,425.4 959.0,418.0 968.5,410.5 978.0,403.0 987.5,395.3 997.0,387.6 1006.5,379.8 1016.0,372.0 1025.5,364.1 1035.0,356.1 1044.5,348.1 1054.0,340.0" fill="none" stroke="#c2410c" stroke-width="3"/><polyline points="674.0,590.0 683.5,590.0 693.0,589.9 702.5,589.7 712.0,589.5 721.5,589.2 731.0,588.8 740.5,588.4 750.0,587.8 759.5,587.2 769.0,586.4 778.5,585.6 788.0,584.7 797.5,583.7 807.0,582.6 816.5,581.3 826.0,580.0 835.5,578.6 845.0,577.1 854.5,575.4 864.0,573.7 873.5,571.8 883.0,569.9 892.5,567.8 902.0,565.6 911.5,563.3 921.0,560.9 930.5,558.4 940.0,555.8 949.5,553.0 959.0,550.2 968.5,547.2 978.0,544.1 987.5,540.9 997.0,537.5 1006.5,534.1 1016.0,530.5 1025.5,526.8 1035.0,523.0 1044.5,519.1 1054.0,515.0" fill="none" stroke="#0f766e" stroke-width="3"/><text x="904" y="375" class="t-label" fill="#c2410c">Collective Energy Response</text><text x="909" y="535" class="t-label" fill="#0f766e">Charged Loop Probe</text>
+
+  <line x1="56" y1="726" x2="1144" y2="726" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="56" y="752" class="t-note">Intersecting Ising-chain network (a) and scale-dependent deviation between energy and loop probes (b).</text>
+</svg>

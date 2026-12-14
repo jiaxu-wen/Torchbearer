@@ -1,81 +1,54 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="t d">
-<title id="t">Inequivalent charge &amp; Hall transport</title>
-<desc id="d">Identical Fermi surface &amp; Γ_sp, 4.5×10⁴× difference in Γ_Jx</desc>
+<title id="t">Inequivalent transport at identical Γ_sp</title>
+<desc id="d">Forward vs large-angle scattering around identical Fermi surfaces.</desc>
 <defs>
-  <linearGradient id="g-teal" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0%" stop-color="#2b7a78" stop-opacity="0.28"/>
-    <stop offset="100%" stop-color="#2b7a78" stop-opacity="0.02"/>
-  </linearGradient>
-  <linearGradient id="g-orange" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0%" stop-color="#c25934" stop-opacity="0.28"/>
-    <stop offset="100%" stop-color="#c25934" stop-opacity="0.02"/>
-  </linearGradient>
-  <linearGradient id="g-slate" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0%" stop-color="#64748b" stop-opacity="0.20"/>
-    <stop offset="100%" stop-color="#64748b" stop-opacity="0.02"/>
-  </linearGradient>
-  <radialGradient id="g-glow-o" cx="50%" cy="50%" r="50%">
-    <stop offset="0%" stop-color="#c25934" stop-opacity="0.32"/>
-    <stop offset="100%" stop-color="#c25934" stop-opacity="0"/>
-  </radialGradient>
-  <radialGradient id="g-glow-t" cx="50%" cy="50%" r="50%">
-    <stop offset="0%" stop-color="#2b7a78" stop-opacity="0.28"/>
-    <stop offset="100%" stop-color="#2b7a78" stop-opacity="0"/>
-  </radialGradient>
-  <marker id="a-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M0 1.5 L9 5 L0 8.5 z" fill="#15263b"/>
-  </marker>
-  <marker id="a-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M0 1.5 L9 5 L0 8.5 z" fill="#2b7a78"/>
-  </marker>
-  <marker id="a-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M0 1.5 L9 5 L0 8.5 z" fill="#c25934"/>
-  </marker>
-  <marker id="a-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M0 1.5 L9 5 L0 8.5 z" fill="#64748b"/>
-  </marker>
+  <linearGradient id="gt" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0f766e" stop-opacity="0.24"/><stop offset="100%" stop-color="#0f766e" stop-opacity="0.02"/></linearGradient>
+  <linearGradient id="go" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#c2410c" stop-opacity="0.24"/><stop offset="100%" stop-color="#c2410c" stop-opacity="0.02"/></linearGradient>
+  <linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1d4ed8" stop-opacity="0.20"/><stop offset="100%" stop-color="#1d4ed8" stop-opacity="0.02"/></linearGradient>
+  <linearGradient id="gs" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#64748b" stop-opacity="0.18"/><stop offset="100%" stop-color="#64748b" stop-opacity="0.02"/></linearGradient>
+  <radialGradient id="rt" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#0f766e" stop-opacity="0.26"/><stop offset="100%" stop-color="#0f766e" stop-opacity="0"/></radialGradient>
+  <radialGradient id="ro" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#c2410c" stop-opacity="0.26"/><stop offset="100%" stop-color="#c2410c" stop-opacity="0"/></radialGradient>
+  <marker id="ai" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0 1.5 L9 5 L0 8.5 z" fill="#0f172a"/></marker>
+  <marker id="at" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0 1.5 L9 5 L0 8.5 z" fill="#0f766e"/></marker>
+  <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0 1.5 L9 5 L0 8.5 z" fill="#c2410c"/></marker>
+  <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0 1.5 L9 5 L0 8.5 z" fill="#1d4ed8"/></marker>
+  
 </defs>
 <rect width="1200" height="800" fill="#ffffff"/>
-<line x1="600" y1="44" x2="600" y2="756" stroke="#e2e8f0" stroke-width="1.5"/>
-<circle cx="55" cy="58" r="16" fill="#15263b"/><text x="55" y="64" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">a</text><text x="83" y="65" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="22" font-weight="650" fill="#15263b" text-anchor="start">Forward-peaked vs. large-angle scattering</text>
-<circle cx="210" cy="370" r="105" fill="url(#g-teal)" stroke="#64748b" stroke-width="2.5"/>
-<circle cx="315" cy="370" r="7" fill="#c25934"/>
-<path d="M 312 358 Q 325 315 295 292" fill="none" stroke="#2b7a78" stroke-width="3" marker-end="url(#a-teal)"/>
-<path d="M 312 382 Q 325 425 295 448" fill="none" stroke="#2b7a78" stroke-width="3" marker-end="url(#a-teal)"/>
-<text x="210" y="515" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="18" font-weight="650" fill="#2b7a78" text-anchor="middle" >Model 1: Forward</text>
-<circle cx="445" cy="370" r="105" fill="url(#g-orange)" stroke="#64748b" stroke-width="2.5"/>
-<circle cx="550" cy="370" r="7" fill="#c25934"/>
-<path d="M 542 370 Q 445 305 348 362" fill="none" stroke="#c25934" stroke-width="3" marker-end="url(#a-orange)"/>
-<path d="M 542 370 Q 445 435 348 378" fill="none" stroke="#c25934" stroke-width="3" marker-end="url(#a-orange)"/>
-<text x="445" y="515" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="18" font-weight="650" fill="#c25934" text-anchor="middle" >Model 2: Large-angle</text>
-<circle cx="650" cy="58" r="16" fill="#15263b"/><text x="650" y="64" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">b</text><text x="678" y="65" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="22" font-weight="650" fill="#15263b" text-anchor="start">Current relaxation rate ratio</text>
-<rect x="700" y="130" width="440" height="500" fill="#fcfdfe" stroke="#334155" stroke-width="1.6"/>
-<line x1="700.0" y1="130" x2="700.0" y2="630" stroke="#e8eef4" stroke-width="1"/>
-<line x1="700.0" y1="630" x2="700.0" y2="624" stroke="#334155" stroke-width="1.4"/>
-<line x1="700.0" y1="130" x2="700.0" y2="136" stroke="#334155" stroke-width="1.4"/>
-<text x="700.0" y="654" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="middle" >1</text>
-<line x1="920.0" y1="130" x2="920.0" y2="630" stroke="#e8eef4" stroke-width="1"/>
-<line x1="920.0" y1="630" x2="920.0" y2="624" stroke="#334155" stroke-width="1.4"/>
-<line x1="920.0" y1="130" x2="920.0" y2="136" stroke="#334155" stroke-width="1.4"/>
-<line x1="1140.0" y1="130" x2="1140.0" y2="630" stroke="#e8eef4" stroke-width="1"/>
-<line x1="1140.0" y1="630" x2="1140.0" y2="624" stroke="#334155" stroke-width="1.4"/>
-<line x1="1140.0" y1="130" x2="1140.0" y2="136" stroke="#334155" stroke-width="1.4"/>
-<text x="1140.0" y="654" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="middle" >10⁵</text>
-<line x1="700" y1="630.0" x2="1140" y2="630.0" stroke="#e8eef4" stroke-width="1"/>
-<line x1="700" y1="630.0" x2="706" y2="630.0" stroke="#334155" stroke-width="1.4"/>
-<line x1="1140" y1="630.0" x2="1134" y2="630.0" stroke="#334155" stroke-width="1.4"/>
-<text x="688" y="636.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="end" >0</text>
-<line x1="700" y1="380.0" x2="1140" y2="380.0" stroke="#e8eef4" stroke-width="1"/>
-<line x1="700" y1="380.0" x2="706" y2="380.0" stroke="#334155" stroke-width="1.4"/>
-<line x1="1140" y1="380.0" x2="1134" y2="380.0" stroke="#334155" stroke-width="1.4"/>
-<text x="688" y="386.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="end" >0.5</text>
-<line x1="700" y1="130.0" x2="1140" y2="130.0" stroke="#e8eef4" stroke-width="1"/>
-<line x1="700" y1="130.0" x2="706" y2="130.0" stroke="#334155" stroke-width="1.4"/>
-<line x1="1140" y1="130.0" x2="1134" y2="130.0" stroke="#334155" stroke-width="1.4"/>
-<text x="688" y="136.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="17" font-weight="400" fill="#4f6072" text-anchor="end" >1.0</text>
-<text x="920.0" y="684" font-family='"STIX Two Text Variable", Georgia, serif' font-size="20" font-weight="600" fill="#15263b" text-anchor="middle" >Log relaxation rate</text>
-<text x="648" y="380.0" font-family='"STIX Two Text Variable", Georgia, serif' font-size="20" font-weight="600" fill="#15263b" text-anchor="middle" transform="rotate(-90 648 380.0)">Normalized response</text>
-<polygon points="700.0,630.0 700.0,555.0 703.1,552.4 706.3,549.9 709.4,547.3 712.6,544.7 715.7,542.1 718.9,539.6 722.0,537.0 725.1,534.4 728.3,531.9 731.4,529.3 734.6,526.7 737.7,524.1 740.9,521.6 744.0,519.0 747.1,516.4 750.3,513.9 753.4,511.3 756.6,508.7 759.7,506.1 762.9,503.6 766.0,501.0 769.1,498.4 772.3,495.9 775.4,493.3 778.6,490.7 781.7,488.1 784.9,485.6 788.0,483.0 791.1,480.4 794.3,477.9 797.4,475.3 800.6,472.7 803.7,470.1 806.9,467.6 810.0,465.0 813.1,462.4 816.3,459.9 819.4,457.3 822.6,454.7 825.7,452.1 828.9,449.6 832.0,447.0 835.1,444.4 838.3,441.9 841.4,439.3 844.6,436.7 847.7,434.1 850.9,431.6 854.0,429.0 857.1,426.4 860.3,423.9 863.4,421.3 866.6,418.7 869.7,416.1 872.9,413.6 876.0,411.0 879.1,408.4 882.3,405.9 885.4,403.3 888.6,400.7 891.7,398.1 894.9,395.6 898.0,393.0 901.1,390.4 904.3,387.9 907.4,385.3 910.6,382.7 913.7,380.1 916.9,377.6 920.0,375.0 923.1,372.4 926.3,369.9 929.4,367.3 932.6,364.7 935.7,362.1 938.9,359.6 942.0,357.0 945.1,354.4 948.3,351.9 951.4,349.3 954.6,346.7 957.7,344.1 960.9,341.6 964.0,339.0 967.1,336.4 970.3,333.9 973.4,331.3 976.6,328.7 979.7,326.1 982.9,323.6 986.0,321.0 989.1,318.4 992.3,315.9 995.4,313.3 998.6,310.7 1001.7,308.1 1004.9,305.6 1008.0,303.0 1011.1,300.4 1014.3,297.9 1017.4,295.3 1020.6,292.7 1023.7,290.1 1026.9,287.6 1030.0,285.0 1033.1,282.4 1036.3,279.9 1039.4,277.3 1042.6,274.7 1045.7,272.1 1048.9,269.6 1052.0,267.0 1055.1,264.4 1058.3,261.9 1061.4,259.3 1064.6,256.7 1067.7,254.1 1070.9,251.6 1074.0,249.0 1077.1,246.4 1080.3,243.9 1083.4,241.3 1086.6,238.7 1089.7,236.1 1092.9,233.6 1096.0,231.0 1099.1,228.4 1102.3,225.9 1105.4,223.3 1108.6,220.7 1111.7,218.1 1114.9,215.6 1118.0,213.0 1121.1,210.4 1124.3,207.9 1127.4,205.3 1130.6,202.7 1133.7,200.1 1136.9,197.6 1140.0,195.0 1140.0,630.0" fill="url(#g-teal)"/>
-<polyline points="700.0,555.0 703.1,552.4 706.3,549.9 709.4,547.3 712.6,544.7 715.7,542.1 718.9,539.6 722.0,537.0 725.1,534.4 728.3,531.9 731.4,529.3 734.6,526.7 737.7,524.1 740.9,521.6 744.0,519.0 747.1,516.4 750.3,513.9 753.4,511.3 756.6,508.7 759.7,506.1 762.9,503.6 766.0,501.0 769.1,498.4 772.3,495.9 775.4,493.3 778.6,490.7 781.7,488.1 784.9,485.6 788.0,483.0 791.1,480.4 794.3,477.9 797.4,475.3 800.6,472.7 803.7,470.1 806.9,467.6 810.0,465.0 813.1,462.4 816.3,459.9 819.4,457.3 822.6,454.7 825.7,452.1 828.9,449.6 832.0,447.0 835.1,444.4 838.3,441.9 841.4,439.3 844.6,436.7 847.7,434.1 850.9,431.6 854.0,429.0 857.1,426.4 860.3,423.9 863.4,421.3 866.6,418.7 869.7,416.1 872.9,413.6 876.0,411.0 879.1,408.4 882.3,405.9 885.4,403.3 888.6,400.7 891.7,398.1 894.9,395.6 898.0,393.0 901.1,390.4 904.3,387.9 907.4,385.3 910.6,382.7 913.7,380.1 916.9,377.6 920.0,375.0 923.1,372.4 926.3,369.9 929.4,367.3 932.6,364.7 935.7,362.1 938.9,359.6 942.0,357.0 945.1,354.4 948.3,351.9 951.4,349.3 954.6,346.7 957.7,344.1 960.9,341.6 964.0,339.0 967.1,336.4 970.3,333.9 973.4,331.3 976.6,328.7 979.7,326.1 982.9,323.6 986.0,321.0 989.1,318.4 992.3,315.9 995.4,313.3 998.6,310.7 1001.7,308.1 1004.9,305.6 1008.0,303.0 1011.1,300.4 1014.3,297.9 1017.4,295.3 1020.6,292.7 1023.7,290.1 1026.9,287.6 1030.0,285.0 1033.1,282.4 1036.3,279.9 1039.4,277.3 1042.6,274.7 1045.7,272.1 1048.9,269.6 1052.0,267.0 1055.1,264.4 1058.3,261.9 1061.4,259.3 1064.6,256.7 1067.7,254.1 1070.9,251.6 1074.0,249.0 1077.1,246.4 1080.3,243.9 1083.4,241.3 1086.6,238.7 1089.7,236.1 1092.9,233.6 1096.0,231.0 1099.1,228.4 1102.3,225.9 1105.4,223.3 1108.6,220.7 1111.7,218.1 1114.9,215.6 1118.0,213.0 1121.1,210.4 1124.3,207.9 1127.4,205.3 1130.6,202.7 1133.7,200.1 1136.9,197.6 1140.0,195.0" fill="none" stroke="#2b7a78" stroke-width="4"/>
-<text x="920" y="175" font-family='"STIX Two Text Variable", Georgia, serif' font-size="19" font-weight="650" fill="#1d4ed8" text-anchor="middle" >Γ_Jx^(2) / Γ_Jx^(1) ≈ 4.5 × 10⁴</text>
+<line x1="585" y1="36" x2="585" y2="764" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="38" y="38" width="28" height="28" rx="6" fill="#0f172a"/><text x="52" y="58" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="16" font-weight="700" fill="#fff" text-anchor="middle">a</text><text x="76" y="59" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="20" font-weight="650" fill="#0f172a" text-anchor="start">Identical Fermi surfaces &amp;amp; total escape rate Γ_sp</text>
+<circle cx="290" cy="245" r="108" fill="url(#rt)" stroke="#64748b" stroke-width="2.2"/>
+<circle cx="398" cy="245" r="7" fill="#c2410c"/>
+<path d="M 393 238 Q 412 205 375 182" fill="none" stroke="#0f766e" stroke-width="2.8" marker-end="url(#at)"/>
+<path d="M 393 252 Q 412 285 375 308" fill="none" stroke="#0f766e" stroke-width="2.8" marker-end="url(#at)"/>
+<text x="135" y="245" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="16" font-weight="650" fill="#0f766e" text-anchor="end" >Forward
+(slow Γ_Jx)</text>
+<circle cx="290" cy="525" r="108" fill="url(#ro)" stroke="#64748b" stroke-width="2.2"/>
+<circle cx="398" cy="525" r="7" fill="#c2410c"/>
+<path d="M 390 525 Q 290 455 190 518" fill="none" stroke="#c2410c" stroke-width="2.8" marker-end="url(#ao)"/>
+<path d="M 390 525 Q 290 595 190 532" fill="none" stroke="#c2410c" stroke-width="2.8" marker-end="url(#ao)"/>
+<text x="135" y="525" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="16" font-weight="650" fill="#c2410c" text-anchor="end" >Large-angle
+(fast Γ_Jx)</text>
+<rect x="616" y="38" width="28" height="28" rx="6" fill="#0f172a"/><text x="630" y="58" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="16" font-weight="700" fill="#fff" text-anchor="middle">b</text><text x="654" y="59" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="20" font-weight="650" fill="#0f172a" text-anchor="start">Current relaxation rate separation</text>
+<rect x="695" y="125" width="445" height="520" fill="#fff" stroke="#334155" stroke-width="1.6"/>
+<line x1="695.0" y1="125" x2="695.0" y2="645" stroke="#e2e8f0"/>
+<line x1="695.0" y1="645" x2="695.0" y2="639" stroke="#334155" stroke-width="1.3"/>
+<text x="695.0" y="668" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="15" font-weight="400" fill="#475569" text-anchor="middle" >Forward</text>
+<line x1="1140.0" y1="125" x2="1140.0" y2="645" stroke="#e2e8f0"/>
+<line x1="1140.0" y1="645" x2="1140.0" y2="639" stroke="#334155" stroke-width="1.3"/>
+<text x="1140.0" y="668" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="15" font-weight="400" fill="#475569" text-anchor="middle" >Backscatter</text>
+<line x1="695" y1="645.0" x2="1140" y2="645.0" stroke="#e2e8f0"/>
+<line x1="695" y1="645.0" x2="701" y2="645.0" stroke="#334155" stroke-width="1.3"/>
+<text x="685" y="650.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="15" font-weight="400" fill="#475569" text-anchor="end" >10⁰</text>
+<line x1="695" y1="385.0" x2="1140" y2="385.0" stroke="#e2e8f0"/>
+<line x1="695" y1="385.0" x2="701" y2="385.0" stroke="#334155" stroke-width="1.3"/>
+<text x="685" y="390.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="15" font-weight="400" fill="#475569" text-anchor="end" >10²</text>
+<line x1="695" y1="125.0" x2="1140" y2="125.0" stroke="#e2e8f0"/>
+<line x1="695" y1="125.0" x2="701" y2="125.0" stroke="#334155" stroke-width="1.3"/>
+<text x="685" y="130.0" font-family='"Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif' font-size="15" font-weight="400" fill="#475569" text-anchor="end" >10⁵</text>
+<text x="917.5" y="699" font-family='"STIX Two Text Variable", Georgia, serif' font-size="18" font-weight="600" fill="#0f172a" text-anchor="middle" >Scattering anisotropy</text>
+<text x="645" y="385.0" font-family='"STIX Two Text Variable", Georgia, serif' font-size="18" font-weight="600" fill="#0f172a" text-anchor="middle" transform="rotate(-90 645 385.0)">Rate ratio Γ_Jx^(2) / Γ_Jx^(1)</text>
+<polygon points="695.0,645.0 695.0,582.6 697.5,580.3 699.9,578.0 702.4,575.7 704.9,573.4 707.4,571.0 709.8,568.7 712.3,566.4 714.8,564.1 717.2,561.8 719.7,559.5 722.2,557.2 724.7,554.9 727.1,552.6 729.6,550.2 732.1,547.9 734.6,545.6 737.0,543.3 739.5,541.0 742.0,538.7 744.4,536.4 746.9,534.1 749.4,531.8 751.9,529.4 754.3,527.1 756.8,524.8 759.3,522.5 761.8,520.2 764.2,517.9 766.7,515.6 769.2,513.3 771.6,511.0 774.1,508.6 776.6,506.3 779.1,504.0 781.5,501.7 784.0,499.4 786.5,497.1 788.9,494.8 791.4,492.5 793.9,490.2 796.4,487.8 798.8,485.5 801.3,483.2 803.8,480.9 806.2,478.6 808.7,476.3 811.2,474.0 813.7,471.7 816.1,469.4 818.6,467.0 821.1,464.7 823.6,462.4 826.0,460.1 828.5,457.8 831.0,455.5 833.4,453.2 835.9,450.9 838.4,448.6 840.9,446.2 843.3,443.9 845.8,441.6 848.3,439.3 850.8,437.0 853.2,434.7 855.7,432.4 858.2,430.1 860.6,427.8 863.1,425.4 865.6,423.1 868.1,420.8 870.5,418.5 873.0,416.2 875.5,413.9 877.9,411.6 880.4,409.3 882.9,407.0 885.4,404.6 887.8,402.3 890.3,400.0 892.8,397.7 895.2,395.4 897.7,393.1 900.2,390.8 902.7,388.5 905.1,386.2 907.6,383.8 910.1,381.5 912.6,379.2 915.0,376.9 917.5,374.6 920.0,372.3 922.4,370.0 924.9,367.7 927.4,365.4 929.9,363.0 932.3,360.7 934.8,358.4 937.3,356.1 939.8,353.8 942.2,351.5 944.7,349.2 947.2,346.9 949.6,344.6 952.1,342.2 954.6,339.9 957.1,337.6 959.5,335.3 962.0,333.0 964.5,330.7 966.9,328.4 969.4,326.1 971.9,323.8 974.4,321.4 976.8,319.1 979.3,316.8 981.8,314.5 984.2,312.2 986.7,309.9 989.2,307.6 991.7,305.3 994.1,303.0 996.6,300.6 999.1,298.3 1001.6,296.0 1004.0,293.7 1006.5,291.4 1009.0,289.1 1011.4,286.8 1013.9,284.5 1016.4,282.2 1018.9,279.8 1021.3,277.5 1023.8,275.2 1026.3,272.9 1028.8,270.6 1031.2,268.3 1033.7,266.0 1036.2,263.7 1038.6,261.4 1041.1,259.0 1043.6,256.7 1046.1,254.4 1048.5,252.1 1051.0,249.8 1053.5,247.5 1055.9,245.2 1058.4,242.9 1060.9,240.6 1063.4,238.2 1065.8,235.9 1068.3,233.6 1070.8,231.3 1073.2,229.0 1075.7,226.7 1078.2,224.4 1080.7,222.1 1083.1,219.8 1085.6,217.4 1088.1,215.1 1090.6,212.8 1093.0,210.5 1095.5,208.2 1098.0,205.9 1100.4,203.6 1102.9,201.3 1105.4,199.0 1107.9,196.6 1110.3,194.3 1112.8,192.0 1115.3,189.7 1117.8,187.4 1120.2,185.1 1122.7,182.8 1125.2,180.5 1127.6,178.2 1130.1,175.8 1132.6,173.5 1135.1,171.2 1137.5,168.9 1140.0,166.6 1140.0,645.0" fill="url(#go)"/>
+<polyline points="695.0,582.6 697.5,580.3 699.9,578.0 702.4,575.7 704.9,573.4 707.4,571.0 709.8,568.7 712.3,566.4 714.8,564.1 717.2,561.8 719.7,559.5 722.2,557.2 724.7,554.9 727.1,552.6 729.6,550.2 732.1,547.9 734.6,545.6 737.0,543.3 739.5,541.0 742.0,538.7 744.4,536.4 746.9,534.1 749.4,531.8 751.9,529.4 754.3,527.1 756.8,524.8 759.3,522.5 761.8,520.2 764.2,517.9 766.7,515.6 769.2,513.3 771.6,511.0 774.1,508.6 776.6,506.3 779.1,504.0 781.5,501.7 784.0,499.4 786.5,497.1 788.9,494.8 791.4,492.5 793.9,490.2 796.4,487.8 798.8,485.5 801.3,483.2 803.8,480.9 806.2,478.6 808.7,476.3 811.2,474.0 813.7,471.7 816.1,469.4 818.6,467.0 821.1,464.7 823.6,462.4 826.0,460.1 828.5,457.8 831.0,455.5 833.4,453.2 835.9,450.9 838.4,448.6 840.9,446.2 843.3,443.9 845.8,441.6 848.3,439.3 850.8,437.0 853.2,434.7 855.7,432.4 858.2,430.1 860.6,427.8 863.1,425.4 865.6,423.1 868.1,420.8 870.5,418.5 873.0,416.2 875.5,413.9 877.9,411.6 880.4,409.3 882.9,407.0 885.4,404.6 887.8,402.3 890.3,400.0 892.8,397.7 895.2,395.4 897.7,393.1 900.2,390.8 902.7,388.5 905.1,386.2 907.6,383.8 910.1,381.5 912.6,379.2 915.0,376.9 917.5,374.6 920.0,372.3 922.4,370.0 924.9,367.7 927.4,365.4 929.9,363.0 932.3,360.7 934.8,358.4 937.3,356.1 939.8,353.8 942.2,351.5 944.7,349.2 947.2,346.9 949.6,344.6 952.1,342.2 954.6,339.9 957.1,337.6 959.5,335.3 962.0,333.0 964.5,330.7 966.9,328.4 969.4,326.1 971.9,323.8 974.4,321.4 976.8,319.1 979.3,316.8 981.8,314.5 984.2,312.2 986.7,309.9 989.2,307.6 991.7,305.3 994.1,303.0 996.6,300.6 999.1,298.3 1001.6,296.0 1004.0,293.7 1006.5,291.4 1009.0,289.1 1011.4,286.8 1013.9,284.5 1016.4,282.2 1018.9,279.8 1021.3,277.5 1023.8,275.2 1026.3,272.9 1028.8,270.6 1031.2,268.3 1033.7,266.0 1036.2,263.7 1038.6,261.4 1041.1,259.0 1043.6,256.7 1046.1,254.4 1048.5,252.1 1051.0,249.8 1053.5,247.5 1055.9,245.2 1058.4,242.9 1060.9,240.6 1063.4,238.2 1065.8,235.9 1068.3,233.6 1070.8,231.3 1073.2,229.0 1075.7,226.7 1078.2,224.4 1080.7,222.1 1083.1,219.8 1085.6,217.4 1088.1,215.1 1090.6,212.8 1093.0,210.5 1095.5,208.2 1098.0,205.9 1100.4,203.6 1102.9,201.3 1105.4,199.0 1107.9,196.6 1110.3,194.3 1112.8,192.0 1115.3,189.7 1117.8,187.4 1120.2,185.1 1122.7,182.8 1125.2,180.5 1127.6,178.2 1130.1,175.8 1132.6,173.5 1135.1,171.2 1137.5,168.9 1140.0,166.6" fill="none" stroke="#c2410c" stroke-width="3.8"/>
+<text x="915" y="210" font-family='"STIX Two Text Variable", Georgia, serif' font-size="22" font-weight="700" fill="#c2410c" text-anchor="middle" >Γ_Jx^(2) / Γ_Jx^(1) ≈ 4.5 × 10⁴</text>
 </svg>

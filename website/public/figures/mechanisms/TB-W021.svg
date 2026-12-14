@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="TB-W021: Layer-Biased Moiré Bands &amp; Partial-Filling Hall Sign">
+  <defs>
+    <style>
+      .t-title { font-family: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif; font-size: 24px; font-weight: 700; fill: #0f172a; }
+      .t-sub { font-family: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif; font-size: 15px; font-weight: 400; fill: #475569; }
+      .t-panel { font-family: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif; font-size: 16px; font-weight: 700; fill: #0f172a; }
+      .t-label { font-family: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 600; fill: #0f172a; }
+      .t-note { font-family: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif; font-size: 13px; font-weight: 400; fill: #475569; }
+      .t-axis { font-family: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif; font-size: 13px; font-weight: 600; fill: #334155; }
+      .t-tick { font-family: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif; font-size: 11px; font-weight: 400; fill: #475569; }
+      .t-eq { font-family: "STIX Two Text", "Times New Roman", serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+      .t-badge { font-family: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif; font-size: 12px; font-weight: 700; fill: #0f766e; letter-spacing: 0.05em; }
+    </style>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c2410c"/>
+    </marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="800" fill="#ffffff"/>
+  <rect x="28" y="24" width="1144" height="752" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <text x="56" y="64" class="t-badge">TB-W021 · MECHANISM &amp; REGIME SCHEMATIC</text>
+  <text x="56" y="96" class="t-title">Layer-Biased Moiré Bands &amp; Partial-Filling Hall Sign</text>
+  <text x="56" y="122" class="t-sub">Occupied Berry-curvature patches govern transport beyond full-band Chern transfer</text>
+  <line x1="56" y1="140" x2="1144" y2="140" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <rect x="56" y="160" width="520" height="540" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="76" y="190" class="t-panel">a   Layer-Biased Moiré Bilayer</text>
+<text x="76" y="210" class="t-note">Electric displacement field D redistributes Berry curvature</text>
+<rect x="126" y="330" width="380" height="54" rx="8" fill="#f8fafc" stroke="#c2410c" stroke-width="2.2"/><circle cx="150" cy="357" r="6" fill="#c2410c"/><circle cx="188" cy="357" r="6" fill="#c2410c"/><circle cx="226" cy="357" r="6" fill="#c2410c"/><circle cx="264" cy="357" r="6" fill="#c2410c"/><circle cx="302" cy="357" r="6" fill="#c2410c"/><circle cx="340" cy="357" r="6" fill="#c2410c"/><circle cx="378" cy="357" r="6" fill="#c2410c"/><circle cx="416" cy="357" r="6" fill="#c2410c"/><circle cx="454" cy="357" r="6" fill="#c2410c"/><text x="316" y="318" text-anchor="middle" class="t-label" fill="#c2410c">Top Layer (+V_bias / 2)</text><rect x="126" y="470" width="380" height="54" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="2.2"/><circle cx="150" cy="497" r="6" fill="#334155"/><circle cx="188" cy="497" r="6" fill="#334155"/><circle cx="226" cy="497" r="6" fill="#334155"/><circle cx="264" cy="497" r="6" fill="#334155"/><circle cx="302" cy="497" r="6" fill="#334155"/><circle cx="340" cy="497" r="6" fill="#334155"/><circle cx="378" cy="497" r="6" fill="#334155"/><circle cx="416" cy="497" r="6" fill="#334155"/><circle cx="454" cy="497" r="6" fill="#334155"/><text x="316" y="458" text-anchor="middle" class="t-label" fill="#334155">Bottom Layer (−V_bias / 2)</text><line x1="316" y1="458" x2="316" y2="394" stroke="#c2410c" stroke-width="2.4" marker-end="url(#arr-orange)"/><text x="342" y="432" class="t-label" fill="#c2410c">Layer Bias D</text><rect x="604" y="160" width="540" height="540" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="624" y="190" class="t-panel">b   Momentum-Space Berry Curvature Ω(k)</text>
+<text x="624" y="210" class="t-note">Partial filling samples opposed-sign curvature patches</text>
+<polygon points="1019.0,420.0 946.5,545.6 801.5,545.6 729.0,420.0 801.5,294.4 946.5,294.4" fill="#fff" stroke="#334155" stroke-width="2"/><circle cx="826" cy="400" r="42" fill="#ffedd5" stroke="#c2410c" stroke-width="1.8"/><text x="826" y="405" text-anchor="middle" class="t-label" fill="#c2410c">Ω &gt; 0</text><circle cx="926" cy="445" r="42" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.8"/><text x="926" y="450" text-anchor="middle" class="t-label" fill="#0f766e">Ω &lt; 0</text><ellipse cx="886" cy="428" rx="86" ry="56" fill="none" stroke="#0f172a" stroke-width="2.2" stroke-dasharray="6,4"/><text x="874" y="605" text-anchor="middle" class="t-note">Dashed contour: partially occupied Fermi sea (net Hall sign depends on filling)</text>
+
+  <line x1="56" y1="726" x2="1144" y2="726" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="56" y="752" class="t-note">Biased moiré bilayer schematic (a) and momentum-space Berry-curvature sampling (b).</text>
+</svg>

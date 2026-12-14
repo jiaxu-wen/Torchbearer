@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="TB-W023: Kagome Composite Fluctuations vs. Primary Magnetic Order">
+  <defs>
+    <style>
+      .t-title { font-family: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif; font-size: 24px; font-weight: 700; fill: #0f172a; }
+      .t-sub { font-family: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif; font-size: 15px; font-weight: 400; fill: #475569; }
+      .t-panel { font-family: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif; font-size: 16px; font-weight: 700; fill: #0f172a; }
+      .t-label { font-family: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 600; fill: #0f172a; }
+      .t-note { font-family: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif; font-size: 13px; font-weight: 400; fill: #475569; }
+      .t-axis { font-family: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif; font-size: 13px; font-weight: 600; fill: #334155; }
+      .t-tick { font-family: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif; font-size: 11px; font-weight: 400; fill: #475569; }
+      .t-eq { font-family: "STIX Two Text", "Times New Roman", serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+      .t-badge { font-family: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif; font-size: 12px; font-weight: 700; fill: #0f766e; letter-spacing: 0.05em; }
+    </style>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c2410c"/>
+    </marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="800" fill="#ffffff"/>
+  <rect x="28" y="24" width="1144" height="752" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <text x="56" y="64" class="t-badge">TB-W023 · MECHANISM &amp; REGIME SCHEMATIC</text>
+  <text x="56" y="96" class="t-title">Kagome Composite Fluctuations vs. Primary Magnetic Order</text>
+  <text x="56" y="122" class="t-sub">Nonlinear free-energy hierarchy favors a mirror-preserving primary crystal</text>
+  <line x1="56" y1="140" x2="1144" y2="140" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <rect x="56" y="160" width="520" height="540" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="76" y="190" class="t-panel">a   Kagome Composite vs. Primary Order</text>
+<text x="76" y="210" class="t-note">Mirror-odd collective channel vs. mirror-preserving primary spin order</text>
+<polygon points="210,350 145,465 275,465" fill="none" stroke="#334155" stroke-width="2"/><circle cx="210" cy="350" r="10" fill="#0f766e" stroke="#fff" stroke-width="1.5"/><circle cx="145" cy="465" r="10" fill="#0f766e" stroke="#fff" stroke-width="1.5"/><circle cx="275" cy="465" r="10" fill="#0f766e" stroke="#fff" stroke-width="1.5"/><line x1="210" y1="325" x2="210" y2="495" stroke="#0f766e" stroke-dasharray="5,4" stroke-width="1.8"/><text x="210" y="525" text-anchor="middle" class="t-label" fill="#0f766e">Composite (Mirror-Odd)</text><polygon points="420,350 355,465 485,465" fill="none" stroke="#334155" stroke-width="2"/><circle cx="420" cy="350" r="10" fill="#c2410c" stroke="#fff" stroke-width="1.5"/><circle cx="355" cy="465" r="10" fill="#c2410c" stroke="#fff" stroke-width="1.5"/><circle cx="485" cy="465" r="10" fill="#c2410c" stroke="#fff" stroke-width="1.5"/><line x1="420" y1="325" x2="420" y2="495" stroke="#c2410c" stroke-dasharray="5,4" stroke-width="1.8"/><text x="420" y="525" text-anchor="middle" class="t-label" fill="#c2410c">Primary Crystal (Mirror-Even)</text><rect x="604" y="160" width="540" height="540" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="624" y="190" class="t-panel">b   Nonlinear Free-Energy Comparison</text>
+<text x="624" y="210" class="t-note">Primary crystal instability precedes composite-channel condensation</text>
+<line x1="674" y1="450" x2="1094" y2="450" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arr-ink)"/><line x1="674" y1="590" x2="674" y2="270" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arr-ink)"/><text x="884.0" y="626" text-anchor="middle" class="t-axis">Control Parameter / Temperature T</text><text x="630" y="430.0" text-anchor="middle" transform="rotate(-90 630 430.0)" class="t-axis">Free Energy ΔF</text><polyline points="674.0,534.0 683.5,531.0 693.0,528.0 702.5,525.0 712.0,522.0 721.5,519.0 731.0,516.0 740.5,513.0 750.0,510.0 759.5,507.0 769.0,504.0 778.5,501.0 788.0,498.0 797.5,495.0 807.0,492.0 816.5,489.0 826.0,486.0 835.5,483.0 845.0,480.0 854.5,477.0 864.0,474.0 873.5,471.0 883.0,468.0 892.5,465.0 902.0,462.0 911.5,459.0 921.0,456.0 930.5,453.0 940.0,450.0 949.5,450.0 959.0,450.0 968.5,450.0 978.0,450.0 987.5,450.0 997.0,450.0 1006.5,450.0 1016.0,450.0 1025.5,450.0 1035.0,450.0 1044.5,450.0 1054.0,450.0" fill="none" stroke="#c2410c" stroke-width="2.8"/><polyline points="674.0,492.8 683.5,490.4 693.0,488.0 702.5,485.6 712.0,483.2 721.5,480.9 731.0,478.5 740.5,476.1 750.0,473.8 759.5,471.4 769.0,469.0 778.5,466.6 788.0,464.2 797.5,461.9 807.0,459.5 816.5,457.1 826.0,454.8 835.5,452.4 845.0,450.0 854.5,450.0 864.0,450.0 873.5,450.0 883.0,450.0 892.5,450.0 902.0,450.0 911.5,450.0 921.0,450.0 930.5,450.0 940.0,450.0 949.5,450.0 959.0,450.0 968.5,450.0 978.0,450.0 987.5,450.0 997.0,450.0 1006.5,450.0 1016.0,450.0 1025.5,450.0 1035.0,450.0 1044.5,450.0 1054.0,450.0" fill="none" stroke="#0f766e" stroke-width="2.8"/><text x="774" y="550" class="t-label" fill="#c2410c">Primary Order (Lower ΔF)</text><text x="704" y="485" class="t-label" fill="#0f766e">Composite Mode</text>
+
+  <line x1="56" y1="726" x2="1144" y2="726" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="56" y="752" class="t-note">Kagome symmetry channels (a) and free-energy comparison across the benchmark (b).</text>
+</svg>

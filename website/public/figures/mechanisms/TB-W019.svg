@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="TB-W019: Coupled Scalar-Metric Evolution &amp; Stability Bound">
+  <defs>
+    <style>
+      .t-title { font-family: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif; font-size: 24px; font-weight: 700; fill: #0f172a; }
+      .t-sub { font-family: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif; font-size: 15px; font-weight: 400; fill: #475569; }
+      .t-panel { font-family: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif; font-size: 16px; font-weight: 700; fill: #0f172a; }
+      .t-label { font-family: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 600; fill: #0f172a; }
+      .t-note { font-family: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif; font-size: 13px; font-weight: 400; fill: #475569; }
+      .t-axis { font-family: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif; font-size: 13px; font-weight: 600; fill: #334155; }
+      .t-tick { font-family: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif; font-size: 11px; font-weight: 400; fill: #475569; }
+      .t-eq { font-family: "STIX Two Text", "Times New Roman", serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+      .t-badge { font-family: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, sans-serif; font-size: 12px; font-weight: 700; fill: #0f766e; letter-spacing: 0.05em; }
+    </style>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c2410c"/>
+    </marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="800" fill="#ffffff"/>
+  <rect x="28" y="24" width="1144" height="752" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <text x="56" y="64" class="t-badge">TB-W019 · MECHANISM &amp; REGIME SCHEMATIC</text>
+  <text x="56" y="96" class="t-title">Coupled Scalar-Metric Evolution &amp; Stability Bound</text>
+  <text x="56" y="122" class="t-sub">Finite-wavelength matter modes constrain maximum quasistatic response across cosmic history</text>
+  <line x1="56" y1="140" x2="1144" y2="140" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <rect x="56" y="160" width="520" height="540" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="76" y="190" class="t-panel">a   Cosmological History Slices (z₁ → z₃)</text>
+<text x="76" y="210" class="t-note">Coupled scalar-metric response around evolving matter perturbations</text>
+<polygon points="130,480 260,420 260,590 130,650" fill="#ccfbf1" opacity="0.45" stroke="#0f766e" stroke-width="1.8"/><circle cx="195" cy="535" r="16" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/><text x="195" y="464" text-anchor="middle" class="t-label">z₁ (Early)</text><polygon points="255,420 385,360 385,530 255,590" fill="#ccfbf1" opacity="0.45" stroke="#0f766e" stroke-width="1.8"/><circle cx="320" cy="475" r="23" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/><text x="320" y="404" text-anchor="middle" class="t-label">z₂ (Mid)</text><polygon points="380,360 510,300 510,470 380,530" fill="#ccfbf1" opacity="0.45" stroke="#0f766e" stroke-width="1.8"/><circle cx="445" cy="415" r="30" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/><text x="445" y="344" text-anchor="middle" class="t-label">z₃ (Late)</text><line x1="150" y1="620" x2="480" y2="500" stroke="#0f172a" stroke-width="2" marker-end="url(#arr-ink)"/><text x="330" y="595" text-anchor="middle" class="t-axis">Cosmic Time t / Scale Factor a(t)</text><rect x="604" y="160" width="540" height="540" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="624" y="190" class="t-panel">b   Quasistatic Response &amp; Stability Bound</text>
+<text x="624" y="210" class="t-note">Stability conditions bound peak scalar-metric amplification over history</text>
+<line x1="674" y1="590" x2="1094" y2="590" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arr-ink)"/><line x1="674" y1="590" x2="674" y2="270" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arr-ink)"/><text x="884.0" y="626" text-anchor="middle" class="t-axis">Scale Factor a / a₀</text><text x="630" y="430.0" text-anchor="middle" transform="rotate(-90 630 430.0)" class="t-axis">Effective Coupling μ(k, a)</text><rect x="674" y="310" width="400" height="55" fill="#ffedd5" opacity="0.6"/><line x1="674" y1="365" x2="1074" y2="365" stroke="#c2410c" stroke-dasharray="6,4" stroke-width="2"/><text x="884" y="344" text-anchor="middle" class="t-label" fill="#c2410c">Stability Upper Bound</text><polyline points="674.0,519.8 683.5,519.6 693.0,519.4 702.5,519.0 712.0,518.5 721.5,517.7 731.0,516.6 740.5,515.0 750.0,512.9 759.5,510.0 769.0,506.2 778.5,501.4 788.0,495.5 797.5,488.3 807.0,479.9 816.5,470.4 826.0,459.7 835.5,448.4 845.0,436.6 854.5,424.9 864.0,413.8 873.5,403.9 883.0,395.6 892.5,389.5 902.0,385.9 911.5,385.1 921.0,387.0 930.5,391.6 940.0,398.7 949.5,407.7 959.0,418.1 968.5,429.5 978.0,441.3 987.5,453.0 997.0,464.1 1006.5,474.3 1016.0,483.5 1025.5,491.4 1035.0,498.0 1044.5,503.5 1054.0,507.8" fill="none" stroke="#0f766e" stroke-width="3"/><text x="934" y="475" class="t-label" fill="#0f766e">Realized Response</text>
+
+  <line x1="56" y1="726" x2="1144" y2="726" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="56" y="752" class="t-note">Translucent evolution slices (a) and bounded quasistatic coupling trajectory (b).</text>
+</svg>
