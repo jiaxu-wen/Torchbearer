@@ -5,8 +5,9 @@ import FigureImage from '../components/FigureImage.astro';
 import FilterOptions from '../components/FilterOptions.astro';
 import InternalEvaluation from '../components/InternalEvaluation.astro';
 import InternalScore from '../components/InternalScore.astro';
+import ReviewBadge from '../components/ReviewBadge.astro';
 import WorkSort from '../components/WorkSort.astro';
-import {works,localWork,uniqueNodes,filterTrail,taxonomyPath,workUrl,tr,url,categoryLabel,verified,status} from '../lib/catalogue.js';
+import {works,localWork,uniqueNodes,filterTrail,taxonomyPath,workUrl,tr,url,categoryLabel} from '../lib/catalogue.js';
 import {searchDocument} from '../lib/search-document.js';
 const {lang,path}=Astro.props;
 const t=(en,zh)=>tr(lang,en,zh);
@@ -33,7 +34,7 @@ const indexJSON=JSON.stringify(listed.map(searchDocument)).replace(/</g,'\\u003c
    </div>
    {featured && <figure class="featured-result">
     <div class="figure-meta">
-     <span class:list={['status', verified(featured) ? 'reviewed' : 'pending']}>{status(featured,lang)}</span>
+     <ReviewBadge work={featured} {lang}/>
      <InternalScore work={featured} {lang}/>
      <span class="figure-source"><bdi>{featured.id}</bdi> · {t('Featured result','代表成果')}</span>
     </div>

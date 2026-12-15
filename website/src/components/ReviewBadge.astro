@@ -1,0 +1,5 @@
+---
+import { tr, verified } from '../lib/catalogue.js';
+const { work, lang } = Astro.props;
+---
+{verified(work) && <span class="status reviewed">{tr(lang, 'Human-reviewed', '有人类审阅')}</span>}

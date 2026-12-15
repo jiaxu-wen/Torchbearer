@@ -2,7 +2,8 @@
 import Formula from './Formula.astro';
 import WorkTitle from './WorkTitle.astro';
 import InternalScore from './InternalScore.astro';
-import {workUrl,verified,status,figureSrc,href,localWork,trailsFor,tr} from '../lib/catalogue.js';
+import ReviewBadge from './ReviewBadge.astro';
+import {workUrl,figureSrc,href,localWork,trailsFor,tr} from '../lib/catalogue.js';
 const {record,lang}=Astro.props;
 const work=localWork(record,lang);
 const trails=trailsFor(record);
@@ -12,7 +13,7 @@ const primaryField=trails[0]?.[0];
  <div class="work-copy">
   <div class="meta">
    <span class="id">{work.id}</span>
-   <span class:list={['status', verified(work) ? 'reviewed' : 'pending']}>{status(work,lang)}</span>
+   <ReviewBadge {work} {lang}/>
    <InternalScore {work} {lang}/>
    {primaryField && <span class="field-pill">{tr(lang, primaryField.en, primaryField.zh)}</span>}
   </div>

@@ -34,7 +34,7 @@ Each work is a self-contained bilingual record (`en` at top level, `zh` inside `
 | `equation`, `symbols` | LaTeX display equation (rendered via KaTeX) and notation guide |
 | `publicDetails` | Optional `{ heading, text }` blocks for specific result discussions |
 | `references` | Shared bibliography list (`https://` URLs, retaining original publication titles) |
-| `verification` | `human_verified` (displayed as *Human-reviewed* / *有人类审阅*) or `unverified` (*AI-derived · Pending review* / *AI 推导 · 待独立核验*) |
+| `verification` | `human_verified` (displayed as *Human-reviewed* / *有人类审阅*) or `unverified` (no badge) |
 
 - **Figures**: Keep English labels inside SVG files so one figure serves both languages; translate `figureAlt` and `figureCaption` inside `work.zh` (or `src/data/mechanism-figures.json`).
 - **Taxonomy**: `src/data/taxonomy.json` groups works by **Field** and **Research area** (sorted by descending count). Works in two areas resolve to the same canonical `/work/TB-Wxxx/` URL. Legacy routes are preserved in `src/data/legacy-work-links.json` and `src/data/legacy-archives.json`.

@@ -7,7 +7,8 @@ import Page from '../layouts/Page.astro';
 import Crumbs from '../components/Crumbs.astro';
 import PaperFigure from '../components/PaperFigure.astro';
 import InternalScore from '../components/InternalScore.astro';
-import { href, url, tr, verified, status, trailsFor, taxonomyPath } from '../lib/catalogue.js';
+import ReviewBadge from '../components/ReviewBadge.astro';
+import { href, url, tr, trailsFor, taxonomyPath } from '../lib/catalogue.js';
 
 const { lang, path, work } = Astro.props;
 const t = (en, zh) => tr(lang, en, zh);
@@ -44,7 +45,7 @@ const secondaryFigure = work.additionalFigureSrc && href(work.additionalFigureSr
   <header class="doc-head">
    <div class="meta">
     <span class="id">{t('Work','研究编号')} {work.id}</span>
-    <span class:list={['status', verified(work) ? 'reviewed' : 'pending']}>{status(work,lang)}</span>
+    <ReviewBadge {work} {lang}/>
     <InternalScore {work} {lang}/>
     {references.length > 0 && <span class="ref-count">{t(`${references.length} references`, `${references.length} 篇参考文献`)}</span>}
    </div>
