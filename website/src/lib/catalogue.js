@@ -18,6 +18,7 @@ export const tr = (lang, en, zh) => lang === 'zh' ? zh : en;
 export const repository = 'https://github.com/liuxian201812/Torchbearer';
 export const paperTitle = 'An autonomous theoretical research system with persistent scientific memory';
 export const contactEmail = import.meta.env.PUBLIC_COLLABORATION_EMAIL?.trim() || 'wenjiaxu@mail.ustc.edu.cn';
+export const web3formsAccessKey = import.meta.env.PUBLIC_WEB3FORMS_ACCESS_KEY?.trim() || '357a8a07-c171-4966-ad69-369a9f9be103';
 export const verified = work => work.verification === 'human_verified';
 export const status = (work, lang) =>
   verified(work)
