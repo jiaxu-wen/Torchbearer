@@ -340,15 +340,16 @@ const outlookUrl = `https://outlook.live.com/mail/0/deeplink/compose?to=${encode
       const workInput = form?.querySelector('#cf-work-id');
       const subjectInput = form?.querySelector('#contact-form-subject');
 
-      document.querySelectorAll('[data-open-contact-modal]').forEach(btn => {
-        btn.addEventListener('click', () => {
-          contact.open = false;
-          const wid = btn.getAttribute('data-work-id');
-          if (wid && workInput) workInput.value = wid;
-          if (statusEl) { statusEl.textContent = ''; statusEl.removeAttribute('data-state'); }
-          if (typeof modal.showModal === 'function') modal.showModal();
-          else modal.setAttribute('open', '');
-        });
+      // The About page renders its contact button after this inline header script.
+      document.addEventListener('click', (event) => {
+        const btn = event.target.closest('[data-open-contact-modal]');
+        if (!btn) return;
+        contact.open = false;
+        const wid = btn.getAttribute('data-work-id');
+        if (wid && workInput) workInput.value = wid;
+        if (statusEl) { statusEl.textContent = ''; statusEl.removeAttribute('data-state'); }
+        if (typeof modal.showModal === 'function') modal.showModal();
+        else modal.setAttribute('open', '');
       });
 
       modal.querySelector('[data-close-contact-modal]')?.addEventListener('click', () => {
