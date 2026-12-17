@@ -1,8 +1,70 @@
 ---
-import {tr,contactEmail} from '../lib/catalogue.js';
-const {lang,workId}=Astro.props;
-const t=(en,zh)=>tr(lang,en,zh);
-const subject=workId ? 'Torchbearer · '+workId : 'Torchbearer';
-const mailto='mailto:'+contactEmail+'?subject='+encodeURIComponent(subject);
+import {tr, contactEmail} from '../lib/catalogue.js';
+const {lang, workId} = Astro.props;
+const t = (en, zh) => tr(lang, en, zh);
+const subject = workId ? `Torchbearer · ${workId}` : 'Torchbearer · Collaboration Inquiry';
+const templateBody = workId
+  ? t(
+      `Hello,\n\nI am writing regarding Torchbearer work ${workId}. I would like to request the manuscript / additional data or discuss potential collaboration.\n\nName & Affiliation:\nProposed collaboration / request:\n`,
+      `您好：\n\n我对 Torchbearer 项目中的工作 ${workId} 很感兴趣，希望索取相关手稿/数据或探讨合作。\n\n姓名与单位：\n合作意向或说明：\n`
+    )
+  : t(
+      `Hello,\n\nI am writing regarding the Torchbearer project and would like to discuss potential collaboration or request research materials.\n\nName & Affiliation:\nWork ID (if applicable):\nProposed collaboration / request:\n`,
+      `您好：\n\n我对 Torchbearer 项目很感兴趣，希望索取研究手稿/数据或探讨合作。\n\n姓名与单位：\n关注的工作编号（选填）：\n合作意向或说明：\n`
+    );
+const mailto = `mailto:${contactEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(templateBody)}`;
+const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(contactEmail)}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(templateBody)}`;
+const outlookUrl = `https://outlook.live.com/mail/0/deeplink/compose?to=${encodeURIComponent(contactEmail)}&subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(templateBody)}`;
 ---
-<p class="collaboration-note">{t('If you are interested in collaborating, email the project contact to request a manuscript or additional data for a particular study. Please introduce yourself or your team and describe the collaboration you have in mind.','如有合作意向，可发邮件向项目联络人索取具体研究的手稿或其他数据。请在邮件中简要介绍您或您的团队，并说明希望开展的合作。')} <a href={mailto}>{t('Email the project contact','给项目联络人发邮件')}</a></p>
+<p class="collaboration-note">
+  {t(
+    'If you are interested in collaborating, message the project contact directly below or via email to request a manuscript or additional data for a particular study. Please introduce yourself or your team and describe the collaboration you have in mind.',
+    '如有合作意向，可直接在站内向项目联络人留言，或通过邮件索取具体研究的手稿与数据。请简要介绍您或您的团队，并说明希望开展的合作。'
+  )}
+</p>
+<div class="collab-actions">
+  <button type="button" class="collab-btn-primary" data-open-contact-modal data-work-id={workId || ''}>
+    {t('Send message online', '在线给项目联络人留言')}
+  </button>
+  <a class="collab-btn-link" href={gmailUrl} target="_blank" rel="noopener noreferrer">Gmail</a>
+  <a class="collab-btn-link" href={outlookUrl} target="_blank" rel="noopener noreferrer">Outlook</a>
+  <a class="collab-btn-link" href={mailto}>{t('Mail app', '本地邮箱')}</a>
+</div>
+<style>
+  .collab-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .45rem;
+    margin-top: .65rem;
+  }
+  .collab-btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: .45rem .85rem;
+    min-height: 2.25rem;
+    border: 1px solid var(--blue);
+    border-radius: 5px;
+    background: var(--blue);
+    color: var(--on-accent);
+    font: 600 .92rem/1.3 var(--sans);
+    cursor: pointer;
+    transition: background-color .15s ease;
+  }
+  .collab-btn-primary:hover { background: var(--blue-hover); }
+  .collab-btn-link {
+    display: inline-flex;
+    align-items: center;
+    padding: .38rem .65rem;
+    min-height: 2.1rem;
+    border: 1px solid var(--control-border, var(--line));
+    border-radius: 5px;
+    background: var(--page);
+    color: var(--ink);
+    font: 560 .86rem/1.3 var(--sans);
+    text-decoration: none;
+    transition: border-color .15s ease, color .15s ease;
+  }
+  .collab-btn-link:hover { border-color: var(--blue); color: var(--blue); text-decoration: none; }
+</style>

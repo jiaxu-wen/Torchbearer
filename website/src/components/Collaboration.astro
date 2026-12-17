@@ -1,11 +1,24 @@
 ---
 import CollaborationNote from './CollaborationNote.astro';
-import { contactEmail, tr } from '../lib/catalogue.js';
+import { contactEmail, web3formsAccessKey, tr } from '../lib/catalogue.js';
 const { lang, workId } = Astro.props;
 const t = (en, zh) => tr(lang, en, zh);
+const defaultSubject = workId ? `Torchbearer · ${workId}` : 'Torchbearer · Collaboration Inquiry';
+const templateText = workId
+  ? t(
+      `To: ${contactEmail}\nSubject: ${defaultSubject}\n\nHello,\n\nI am writing regarding Torchbearer work ${workId}. I would like to request the manuscript / additional data or discuss potential collaboration.\n\nName & Affiliation:\nProposed collaboration / request:\n`,
+      `收件人：${contactEmail}\n主题：${defaultSubject}\n\n您好：\n\n我对 Torchbearer 项目中的工作 ${workId} 很感兴趣，希望索取相关手稿/数据或探讨合作。\n\n姓名与单位：\n合作意向或说明：\n`
+    )
+  : t(
+      `To: ${contactEmail}\nSubject: ${defaultSubject}\n\nHello,\n\nI am writing regarding the Torchbearer project and would like to discuss potential collaboration or request research materials.\n\nName & Affiliation:\nWork ID (if applicable):\nProposed collaboration / request:\n`,
+      `收件人：${contactEmail}\n主题：${defaultSubject}\n\n您好：\n\n我对 Torchbearer 项目很感兴趣，希望索取研究手稿/数据或探讨合作。\n\n姓名与单位：\n关注的工作编号（选填）：\n合作意向或说明：\n`
+    );
+const mailtoUrl = `mailto:${contactEmail}?subject=${encodeURIComponent(defaultSubject)}`;
+const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(contactEmail)}&su=${encodeURIComponent(defaultSubject)}`;
+const outlookUrl = `https://outlook.live.com/mail/0/deeplink/compose?to=${encodeURIComponent(contactEmail)}&subject=${encodeURIComponent(defaultSubject)}`;
 ---
 <details class="contact-menu" id="project-contact">
-  <summary aria-label={t('Project email and copy options', '查看并复制项目邮箱')} title={t('Project email', '项目邮箱')}>
+  <summary aria-label={t('Project email and contact options', '查看项目邮箱并在线联络')} title={t('Contact project', '联络项目')}>
     <svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
       <rect x="2.75" y="5.25" width="18.5" height="13.5" rx="2.3"/><path d="m4 7 8 6 8-6"/>
     </svg>
@@ -16,45 +29,295 @@ const t = (en, zh) => tr(lang, en, zh);
     <input id="project-email" type="text" readonly dir="ltr" value={contactEmail} spellcheck="false"/>
     {workId && <p class="contact-work-note">{t('Work reference', '当前工作编号')} <bdi>{workId}</bdi></p>}
     <CollaborationNote {lang} {workId}/>
-    <button type="button" class="copy-email" data-copy-email hidden
-      data-success={t('Email address copied.', '已复制邮箱地址。')}
-      data-failure={t('Address selected. Use your keyboard or touch menu to copy it.', '已选中地址，可用键盘或长按菜单复制。')}>
-      <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6">
-        <rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h3"/>
-      </svg>
-      {t('Copy email', '复制邮箱')}
-    </button>
+    <div class="contact-copy-row">
+      <button type="button" class="copy-email" data-copy-email hidden
+        data-success={t('Email address copied.', '已复制邮箱地址。')}
+        data-failure={t('Address selected. Use your keyboard or touch menu to copy it.', '已选中地址，可用键盘或长按菜单复制。')}>
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6">
+          <rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h3"/>
+        </svg>
+        {t('Copy email', '复制邮箱')}
+      </button>
+      <button type="button" class="copy-template" data-copy-template={templateText}
+        data-success={t('Email template copied.', '已复制邮件模板。')}
+        data-failure={t('Copy failed. Please use the online form.', '复制失败，请直接使用在线表单。')}>
+        {t('Copy template', '复制模板')}
+      </button>
+    </div>
     <p class="contact-feedback" role="status" aria-live="polite"></p>
   </div>
 </details>
+
+<dialog class="contact-modal" id="contact-modal" aria-labelledby="contact-modal-title">
+  <div class="contact-modal-inner">
+    <div class="contact-modal-head">
+      <div>
+        <h2 id="contact-modal-title">{t('Contact the Torchbearer Project', '联络 Torchbearer 项目')}</h2>
+        <p class="contact-modal-sub">{t('Your message will be delivered directly to the project contact inbox.', '消息将直接发送至项目联络人邮箱，无需配置本地邮件客户端。')}</p>
+      </div>
+      <button type="button" class="contact-modal-close" data-close-contact-modal aria-label={t('Close', '关闭')}>&times;</button>
+    </div>
+
+    <form class="contact-form" id="torchbearer-contact-form" action="https://api.web3forms.com/submit" method="POST"
+      data-sending={t('Sending...', '发送中...')}
+      data-submit-label={t('Send message', '发送消息')}
+      data-success={t('Message sent! Thank you—we will reply to your email address.', '发送成功！感谢联系，我们会尽快回复到您的邮箱。')}
+      data-error={t('Could not send right now. Please try Gmail/Outlook or copy the email below.', '暂时无法发送，请稍后重试，或使用下方网页邮箱 / 复制模板。')}>
+      <input type="hidden" name="access_key" value={web3formsAccessKey} />
+      <input type="hidden" name="from_name" value="Torchbearer Website" />
+      <input type="hidden" name="subject" id="contact-form-subject" value={defaultSubject} />
+      <input type="checkbox" name="botcheck" class="contact-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+      <div class="contact-form-grid">
+        <div class="contact-field">
+          <label for="cf-name">{t('Your name *', '您的姓名 *')}</label>
+          <input id="cf-name" name="name" type="text" required placeholder={t('e.g. Jane Doe', '例如：张明')} />
+        </div>
+        <div class="contact-field">
+          <label for="cf-email">{t('Your email *', '您的邮箱 *')}</label>
+          <input id="cf-email" name="email" type="email" required placeholder="name@institution.edu" />
+        </div>
+      </div>
+
+      <div class="contact-form-grid">
+        <div class="contact-field">
+          <label for="cf-affiliation">{t('Affiliation / Group', '所属单位 / 课题组')}</label>
+          <input id="cf-affiliation" name="affiliation" type="text" placeholder={t('University, lab, or independent', '高校、研究所或个人')} />
+        </div>
+        <div class="contact-field">
+          <label for="cf-work-id">{t('Work ID (optional)', '关联成果编号（选填）')}</label>
+          <input id="cf-work-id" name="work_id" type="text" value={workId || ''} placeholder="TB-W214" />
+        </div>
+      </div>
+
+      <div class="contact-field">
+        <label for="cf-message">{t('Message / Collaboration inquiry *', '留言或合作说明 *')}</label>
+        <textarea id="cf-message" name="message" rows="4" required placeholder={t('Tell us which study or materials you are interested in and how you would like to collaborate.', '请说明您感兴趣的研究、需要索取的手稿/数据，或希望探讨的合作方向。')}></textarea>
+      </div>
+
+      <div class="contact-form-footer">
+        <button type="submit" class="contact-submit-btn">{t('Send message', '发送消息')}</button>
+        <p class="contact-form-status" role="status" aria-live="polite"></p>
+      </div>
+    </form>
+
+    <div class="contact-modal-alt">
+      <span>{t('Or email directly:', '或通过邮箱直接联系：')}</span>
+      <a href={gmailUrl} target="_blank" rel="noopener noreferrer">Gmail</a>
+      <a href={outlookUrl} target="_blank" rel="noopener noreferrer">Outlook</a>
+      <a href={mailtoUrl}>{t('Mail app', '本地邮箱')}</a>
+      <button type="button" class="contact-alt-copy" data-copy-address={contactEmail}
+        data-copied={t('Copied!', '已复制！')}>{t('Copy address', '复制邮箱')}</button>
+      <button type="button" class="contact-alt-copy" data-copy-template={templateText}
+        data-copied={t('Template copied!', '模板已复制！')}>{t('Copy template', '复制模板')}</button>
+    </div>
+  </div>
+</dialog>
+
+<style>
+  .contact-copy-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .45rem;
+    margin-top: .6rem;
+  }
+  .contact-popover .copy-template {
+    display: inline-flex;
+    align-items: center;
+    padding: .42rem .65rem;
+    min-height: 2.25rem;
+    border: 1px solid var(--control-border, var(--line));
+    border-radius: .25rem;
+    background: var(--page);
+    color: var(--ink);
+    font-size: .9rem;
+    cursor: pointer;
+  }
+  .contact-popover .copy-template:hover { border-color: var(--blue); color: var(--blue); }
+
+  .contact-modal {
+    width: min(36rem, calc(100vw - 1.5rem));
+    max-height: calc(100dvh - 2rem);
+    padding: 0;
+    border: 1px solid var(--control-border, var(--line));
+    border-radius: 10px;
+    background: var(--page);
+    color: var(--body);
+    box-shadow: 0 20px 50px rgba(8, 20, 34, .32);
+    margin: auto;
+  }
+  .contact-modal::backdrop {
+    background: rgba(12, 20, 32, .62);
+    backdrop-filter: blur(3px);
+  }
+  .contact-modal-inner { padding: 1.35rem 1.45rem 1.3rem; }
+  .contact-modal-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-bottom: .85rem;
+    border-bottom: 1px solid var(--line);
+  }
+  .contact-modal-head h2 {
+    margin: 0;
+    font: 650 1.32rem/1.3 var(--serif);
+    color: var(--ink);
+  }
+  .contact-modal-sub {
+    margin: .28rem 0 0;
+    font-size: .92rem;
+    color: var(--muted);
+    line-height: 1.45;
+  }
+  .contact-modal-close {
+    flex: none;
+    width: 2rem;
+    height: 2rem;
+    border: 1px solid var(--line);
+    border-radius: 5px;
+    background: var(--soft);
+    color: var(--ink);
+    font-size: 1.25rem;
+    line-height: 1;
+    cursor: pointer;
+  }
+  .contact-modal-close:hover { border-color: var(--blue); color: var(--blue); }
+
+  .contact-form { margin-top: 1rem; display: grid; gap: .8rem; }
+  .contact-honeypot { display: none !important; }
+  .contact-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .75rem;
+  }
+  @media (max-width: 34rem) {
+    .contact-form-grid { grid-template-columns: 1fr; }
+  }
+  .contact-field label {
+    display: block;
+    font: 600 .88rem/1.35 var(--sans);
+    color: var(--ink);
+    margin-bottom: .3rem;
+  }
+  .contact-field input,
+  .contact-field textarea {
+    width: 100%;
+    padding: .5rem .65rem;
+    border: 1px solid var(--control-border, var(--line));
+    border-radius: 5px;
+    background: var(--soft);
+    color: var(--ink);
+    font: 400 .96rem/1.45 var(--sans);
+  }
+  .contact-field input:focus,
+  .contact-field textarea:focus {
+    outline: 2px solid var(--blue);
+    outline-offset: 1px;
+    background: var(--page);
+  }
+  .contact-form-footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .8rem;
+    margin-top: .15rem;
+  }
+  .contact-submit-btn {
+    padding: .55rem 1.2rem;
+    min-height: 2.45rem;
+    border: 1px solid var(--blue);
+    border-radius: 5px;
+    background: var(--blue);
+    color: var(--on-accent);
+    font: 620 .96rem/1.3 var(--sans);
+    cursor: pointer;
+    transition: background-color .15s ease;
+  }
+  .contact-submit-btn:hover { background: var(--blue-hover); }
+  .contact-submit-btn:disabled { opacity: .65; cursor: wait; }
+  .contact-form-status {
+    margin: 0;
+    font-size: .92rem;
+    line-height: 1.4;
+    color: var(--blue);
+  }
+  .contact-form-status[data-state="error"] { color: #b91c1c; }
+  .contact-form-status[data-state="success"] { color: #0f766e; font-weight: 600; }
+
+  .contact-modal-alt {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .5rem .75rem;
+    margin-top: 1.05rem;
+    padding-top: .85rem;
+    border-top: 1px solid var(--line);
+    font-size: .86rem;
+    color: var(--muted);
+  }
+  .contact-modal-alt a,
+  .contact-alt-copy {
+    color: var(--blue);
+    background: none;
+    border: 0;
+    padding: 0;
+    font: 560 .86rem/1.3 var(--sans);
+    text-decoration: underline;
+    cursor: pointer;
+  }
+</style>
+
 <script is:inline>
   (() => {
     const contact = document.querySelector('#project-contact');
+    const modal = document.querySelector('#contact-modal');
+    if (!contact) return;
+
     const trigger = contact.querySelector('summary');
-    const button = contact.querySelector('[data-copy-email]');
-    const address = contact.querySelector('input');
+    const copyBtn = contact.querySelector('[data-copy-email]');
+    const copyTplBtn = contact.querySelector('[data-copy-template]');
+    const address = contact.querySelector('input#project-email');
     const feedback = contact.querySelector('[role="status"]');
-    button.hidden = false;
-    address.addEventListener('focus', () => address.select());
-    button.addEventListener('click', async () => {
-      let copied = false;
+
+    const copyText = async (text) => {
       if (navigator.clipboard?.writeText) {
         try {
-          await navigator.clipboard.writeText(address.value);
-          copied = true;
+          await navigator.clipboard.writeText(text);
+          return true;
         } catch {}
       }
-      if (!copied) {
-        address.focus();
-        address.select();
-        address.setSelectionRange(0, address.value.length);
-        try { copied = document.execCommand('copy'); } catch {}
-        if (copied) button.focus();
-      }
-      feedback.textContent = copied ? button.dataset.success : button.dataset.failure;
-    });
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      let ok = false;
+      try { ok = document.execCommand('copy'); } catch {}
+      document.body.removeChild(ta);
+      return ok;
+    };
+
+    if (copyBtn && address) {
+      copyBtn.hidden = false;
+      address.addEventListener('focus', () => address.select());
+      copyBtn.addEventListener('click', async () => {
+        const ok = await copyText(address.value);
+        if (!ok) { address.focus(); address.select(); }
+        feedback.textContent = ok ? copyBtn.dataset.success : copyBtn.dataset.failure;
+      });
+    }
+
+    if (copyTplBtn) {
+      copyTplBtn.addEventListener('click', async () => {
+        const ok = await copyText(copyTplBtn.dataset.copyTemplate || '');
+        feedback.textContent = ok ? copyTplBtn.dataset.success : copyTplBtn.dataset.failure;
+      });
+    }
+
     contact.addEventListener('toggle', () => {
-      if (!contact.open) feedback.textContent = '';
+      if (!contact.open && feedback) feedback.textContent = '';
     });
     contact.addEventListener('keydown', event => {
       if (event.key === 'Escape' && contact.open) {
@@ -68,5 +331,85 @@ const t = (en, zh) => tr(lang, en, zh);
     document.addEventListener('focusin', event => {
       if (contact.open && !contact.contains(event.target)) contact.open = false;
     });
+
+    // Modal open/close & Web3Forms async submit
+    if (modal) {
+      const form = modal.querySelector('#torchbearer-contact-form');
+      const statusEl = form?.querySelector('.contact-form-status');
+      const submitBtn = form?.querySelector('.contact-submit-btn');
+      const workInput = form?.querySelector('#cf-work-id');
+      const subjectInput = form?.querySelector('#contact-form-subject');
+
+      document.querySelectorAll('[data-open-contact-modal]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          contact.open = false;
+          const wid = btn.getAttribute('data-work-id');
+          if (wid && workInput) workInput.value = wid;
+          if (statusEl) { statusEl.textContent = ''; statusEl.removeAttribute('data-state'); }
+          if (typeof modal.showModal === 'function') modal.showModal();
+          else modal.setAttribute('open', '');
+        });
+      });
+
+      modal.querySelector('[data-close-contact-modal]')?.addEventListener('click', () => {
+        if (typeof modal.close === 'function') modal.close();
+        else modal.removeAttribute('open');
+      });
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal && typeof modal.close === 'function') modal.close();
+      });
+
+      modal.querySelectorAll('.contact-alt-copy').forEach(btn => {
+        const origLabel = btn.textContent;
+        btn.addEventListener('click', async () => {
+          const text = btn.getAttribute('data-copy-address') || btn.getAttribute('data-copy-template') || '';
+          const ok = await copyText(text);
+          if (ok) {
+            btn.textContent = btn.dataset.copied || 'Copied!';
+            setTimeout(() => { btn.textContent = origLabel; }, 2200);
+          }
+        });
+      });
+
+      if (form && statusEl && submitBtn) {
+        form.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const widVal = (workInput?.value || '').trim();
+          if (subjectInput) {
+            subjectInput.value = widVal ? `Torchbearer Collaboration · ${widVal}` : 'Torchbearer Collaboration Inquiry';
+          }
+          submitBtn.disabled = true;
+          submitBtn.textContent = form.dataset.sending || 'Sending...';
+          statusEl.textContent = '';
+          statusEl.removeAttribute('data-state');
+
+          try {
+            const fd = new FormData(form);
+            const emailVal = (fd.get('email') || '').toString().trim();
+            if (emailVal) fd.set('replyto', emailVal);
+            const res = await fetch('https://api.web3forms.com/submit', {
+              method: 'POST',
+              headers: { 'Accept': 'application/json' },
+              body: fd
+            });
+            const data = await res.json();
+            if (res.ok && data.success) {
+              statusEl.dataset.state = 'success';
+              statusEl.textContent = form.dataset.success;
+              form.reset();
+              if (widVal && workInput) workInput.value = widVal;
+            } else {
+              throw new Error(data.message || 'Submission failed');
+            }
+          } catch {
+            statusEl.dataset.state = 'error';
+            statusEl.textContent = form.dataset.error;
+          } finally {
+            submitBtn.disabled = false;
+            submitBtn.textContent = form.dataset.submitLabel || 'Send message';
+          }
+        });
+      }
+    }
   })();
 </script>

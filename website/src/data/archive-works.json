@@ -21,7 +21,7 @@
     "figureCaption": "The shared angular modes are marked by rings. In both stable phases they have zero coherent one-fermion weight. The weight at the critical point is about 0.583.",
     "zh": {
       "title": "集体屏蔽相之间临界点处的单费米子相干性",
-      "summary": "正常金属中的杂质可以有两种不同的屏蔽相。在两相共有的电子模式中，单个费米子都无法相干散射。把系统调到两相之间的边界临界点，相干散射却重新出现。",
+      "summary": "正常金属杂质可在两种不同屏蔽相中抑制单费米子的相干散射；当系统调至两相边界临界点时，同一散射通道的相干性却会部分恢复。",
       "question": "在金属中，通常可以用单个费米子描述低能载流子。杂质附近的相互作用也可能使若干费米子组成的激发保持相干。两种依靠不同集体激发屏蔽杂质的相彼此竞争时，单个费米子的散射会发生什么变化？",
       "conditions": [
         "正常金属中五个不同角动量的电子模式与一个局域二重态耦合。讨论限于保护这两种屏蔽相的对称性。",
@@ -129,7 +129,7 @@
     "figureCaption": "The two time windows represent different receiver resources. In the finite two-qubit example, collecting light for a duration comparable to the oscillation lifetime can retain contrast that falls in a fixed short window.",
     "zh": {
       "title": "有限维量子辐射源中持续振荡的光学读出",
-      "summary": "即使光子通量保持不变，振荡寿命越长，接收者在固定时段内也可能越难区分光源最初的相位。判断相位是否可读，还需要给出收光时间和光源可用的自由度。",
+      "summary": "即便光子通量不变，光源振荡寿命越长，反而可能越难从出射光场中读出；其可读性取决于接收端的采光时长及光源可扩展的资源。",
       "question": "用不同初相位制备同一个光源，再让它独自演化。只收集一段出射光，接收者能否分辨两种制备？光子总数和光源自身的振荡寿命能提供哪些信息？",
       "conditions": [
         "固定维数的结果适用于马尔可夫光源。演化具有共同的常返子空间，其上存在满秩稳态。真空输出端口固定，哈密顿量和耦合算符均收敛。",
@@ -185,7 +185,7 @@
     "figureCaption": "Each rung represents a pair with a uniformly random Bell label when examined alone. Neighboring labels are correlated. The two arrows represent alternative uses of the same equilibrium source.",
     "zh": {
       "title": "协同平衡态源的量子通信与密钥生成",
-      "summary": "在一个热平衡的梯形系统中，单看任何一对量子比特，得到的都是完全混合态。相邻量子比特对的贝尔态标签却相互关联，接收者可以利用这种关联制备量子信道，也可以用另一套测量提取密钥。",
+      "summary": "平衡态梯形系统中任意孤立量子比特对均处于最大混合态；但借助相邻对之间的贝尔态关联，接收者仍可制备量子信道或提取私密经典密钥。",
       "question": "许多单独看来都没有提供纠缠的粒子对聚在一起，能带来多大的通信能力？要衡量相互作用的作用，需要同温度、同量子比特数，并在相同相互作用预算下与独立的热平衡粒子对比较。",
       "conditions": [
         "无外场梯形晶格中的四体相互作用偏好相邻粒子对取相同的贝尔态标签。单独检查一对时，四种标签等概率出现。",
