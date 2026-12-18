@@ -1,4 +1,4 @@
-# Torchbearer manuscript review rubric
+# Torchbearer manuscript review rubric — v2
 
 Score one completed theoretical physics work using the final manuscript, its appendices and supporting materials from the same version. Assign an integer from **0 to 4** to each of five dimensions. Weight them equally and add the scores for a **total out of 20**. A score of **2** denotes a substantive contribution on that dimension, **3** a strong one and **4** an exceptional one. Select the highest level whose defining condition the evidence supports.
 
@@ -7,7 +7,7 @@ Score one completed theoretical physics work using the final manuscript, its app
 What step does the manuscript take beyond the closest prior result, once assumptions and claimed precision are matched?
 
 | Score | Criterion |
-|---:|---|
+| ---: | --- |
 | 0 | Prior work already establishes the central result, or the result follows directly from it under the same conditions. |
 | 1 | The work adds a local refinement to a known result. The physical inference and the reasoning needed to obtain it remain essentially the same. |
 | 2 | The result requires an identifiable new physical or mathematical step. The reviewer can locate that step and explain why the closest precedent does not supply it. |
@@ -19,7 +19,7 @@ What step does the manuscript take beyond the closest prior result, once assumpt
 Within the problem's own field, what can a physicist now infer, distinguish or rule out?
 
 | Score | Criterion |
-|---:|---|
+| ---: | --- |
 | 0 | The central result has no identifiable consequence for a physical question posed in the manuscript or the relevant literature. |
 | 1 | The result sharpens a detail of an existing answer. The physical judgment at stake changes little. |
 | 2 | The result answers a defined physical question and changes a specific inference, prediction or choice. |
@@ -28,24 +28,24 @@ Within the problem's own field, what can a physicist now infer, distinguish or r
 
 ## 3. Scientific Soundness
 
-How strongly do the reasoning and evidence already in the record support the central claim at its stated scope and precision?
+What error could change the central inference, and what **completed evidence** rules it out? Identify the weakest indispensable step and the strongest credible failure mode. Assess support at the claimed scope and precision.
 
 | Score | Criterion |
-|---:|---|
-| 0 | A decisive error or contradiction defeats the central claim, or the submitted work supplies no argument or evidence bearing on it. Record which finding applies. |
-| 1 | Part of the reasoning holds, but an unsupported assumption, inference or uncontrolled error could change the central conclusion. |
-| 2 | The argument or calculation supports the qualitative conclusion under identifiable conditions. A remaining uncertainty limits its claimed precision or a stronger part of the result. |
-| 3 | The derivation or evidence supports the central claim at its stated precision. The work justifies the decisive assumptions and controls the approximations or uncertainties that could affect the inference. |
-| 4 | The full chain of reasoning supports the strongest central claim. A complete proof or comparably decisive evidence resolves the credible challenges to the inference, and an independent reader can verify the critical steps. |
+| ---: | --- |
+| 0 | A contradiction defeats the claim, or there is no relevant evidence. Specify which. |
+| 1 | An unresolved gap could reverse the central conclusion. |
+| 2 | Evidence supports the direction or a narrower result, but leaves a material precision or scope claim uncontrolled. |
+| 3 | The chain supports the stated inference and controls the main errors. Identify what remains short of a decisive proof or cross-check. |
+| 4 | A complete checkable proof closes the critical steps, or independent evidence with different failure modes decisively excludes the credible alternatives at the claimed precision. Name the decisive step and the failure it excludes. |
 
-For calculations that use fitted inputs, identify which quantities were fixed by calibration and which outcomes provide independent evidence. A rigorous analytical result can earn full credit on the strength of its proof.
+Separate calibration from held-out outcomes. Reusing a fitted input, repeating the same computation, or naming a verifier is not independent evidence. Credit actual checks, not proposed checks. Neither simplicity nor complexity changes the bar.
 
 ## 4. Generality
 
 Across what physically meaningful range does the same conclusion hold, and what establishes that range?
 
 | Score | Criterion |
-|---:|---|
+| ---: | --- |
 | 0 | The result is established only for one fully specified case. Its extension under a meaningful change of conditions is undetermined. |
 | 1 | The conclusion survives a limited variation within the original setting. Its reach beyond that neighborhood is open. |
 | 2 | A derivation or systematic comparison establishes the result for a physically defined class. The conditions for membership are explicit. |
@@ -56,40 +56,40 @@ Judge breadth by which physical assumptions can change. When a general law and a
 
 ## 5. Testability
 
-Under the claim's own conditions, what independent check could expose a failure, and how would a researcher recognize that outcome?
+Set aside whether the result has already been verified. Can an independent investigator identify a **decisive failure**? State the admissible inputs, observable or proposition, and adverse outcome before considering the reported success.
 
 | Score | Criterion |
-|---:|---|
-| 0 | The claim as stated leaves no identifiable outcome that would count against it. |
-| 1 | The work identifies a quantity or statement to examine. The conditions of the check or the meaning of an adverse outcome remain vague. |
-| 2 | A researcher can identify the target, the applicable conditions and a plausible way to check the claim. A consequential choice about how to perform the check or interpret the outcome remains open. |
-| 3 | The claim specifies enough for an independent researcher to perform the check with stated inputs and determine which outcome would conflict with it. |
-| 4 | The check can decisively expose a failure of the central claim at the stated precision. The conditions and decision rule distinguish a genuine contradiction from a violation of assumptions or, where relevant, inadequate resolution. An independent researcher can apply the rule without discretionary choices that could reverse the verdict. |
+| ---: | --- |
+| 0 | No observable outcome or mathematical counterexample could count against the claim as stated. |
+| 1 | A target is named, but the conditions or meaning of failure are undefined. |
+| 2 | A plausible procedure exists, but an unresolved input, convention or threshold can change the verdict. |
+| 3 | An independent investigator can perform a specified check and recognize disagreement. Identify what still prevents distinguishing genuine failure from an out-of-scope case or insufficient resolution. |
+| 4 | The check specifies a decisive adverse outcome for the central claim and a way to exclude spurious disagreement. For a theorem, give checkable hypotheses and an exact violating property; for quantitative work give the comparison, uncertainty or convergence rule, and rejection criterion. No consequential choice is left to the investigator. |
 
-Analytical, numerical and empirical checks are equally eligible. For a formal claim, specify the hypotheses and the property whose violation would constitute a counterexample. For a quantitative prediction, specify the comparison quantity and the resolution needed to distinguish disagreement. Score the design of the check under **Testability** and any completed result that supports or challenges the claim under **Scientific Soundness**.
+A successful calculation or proof alone earns no testability points. A check can be fully specified even if never performed. Mathematical, numerical and empirical checks are equally eligible. Use the same claim as in dimension 3; score independently, with no requirement that scores differ.
 
 ## Review procedure
 
 1. **State the claim.** Give the physical object, assumptions, target quantity or proposition, and strongest conclusion in one or two sentences. Locate the decisive equation, theorem, figure or passage. Evaluate this same contribution across all five dimensions.
-2. **Compare the selected reference papers.** Before review, prepare the four-part literature contribution cards for the key reference papers relevant to each manuscript. Supply these cards with the manuscript and its supporting materials. Each card records (i) the source and the passage, equation or figure that supplies the evidence, (ii) the physical question, model and obstacle, (iii) the result established and the assumptions that give it value, and (iv) its relation to the current work, including inherited results and the proposed advance. Match the closest precedent to the manuscript in assumptions, observable and precision. Record the new step for **Originality** and the physical judgment it changes for **Physical Significance**. Ground the other three scores in the manuscript's derivations, supported scope and proposed or completed checks. Link the source card to the relevant claim while retaining its external paper identifier. [Torchbearer literature contribution cards](https://github.com/liuxian201812/Torchbearer/blob/main/docs/contribution-cards.md)
+2. **Compare the selected reference papers.** Before review, prepare the four-part literature contribution cards for the key reference papers relevant to each manuscript. Supply these cards with the manuscript and its supporting materials. Each card records (i) the source and the passage, equation or figure that supplies the evidence, (ii) the physical question, model and obstacle, (iii) the result established and the assumptions that give it value, and (iv) its relation to the current work, including inherited results and the proposed advance. Match the closest precedent to the manuscript in assumptions, observable and precision. Record the new step for **Originality** and the physical judgment it changes for **Physical Significance**. Ground the other three scores in the manuscript's derivations, supported scope and proposed or completed checks. Link the source card to the relevant claim while retaining its external paper identifier. [Torchbearer literature contribution cards](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fliuxian201812%2FTorchbearer%2Fblob%2Fmain%2Fdocs%2Fcontribution-cards.md)
 3. **Justify each score.** Give one decisive reason and a source location for each dimension. When a necessary document is inaccessible, enter *Pending* and identify it. Use 0 when the available record supports the zero criterion. Report the total only when all five scores are assigned. Flag a refuted central claim beside the total and cite the contradiction.
 4. **Score with group assignments concealed.** The control group uses a workflow without the Scientific Memory Graph, independent verifiers or direction auditors. The experimental group uses the full Torchbearer workflow with all three components. Freeze the rubric and eligible manuscript versions before scoring, and give the reviewer the same access to scientific materials for both groups. Keep each manuscript's group assignment from the reviewer throughout scoring. Retain independent judgments and the grounds for resolving disagreements. After the reviewer has recorded all scores, the author holding the group assignments matches each score record to its manuscript and group, then calculates the group means.
 
 ## Review record
 
-**Manuscript and version** —  
-**Central claim and conditions** —  
-**Closest precedent, source location and new step** —  
+**Manuscript and version** —\
+**Central claim and conditions** —\
+**Closest precedent, source location and new step** —
 
 | Dimension | Score (0–4) | Decisive reason and source location |
-|---|---:|---|
-| Originality | | |
-| Physical Significance | | |
-| Scientific Soundness | | |
-| Generality | | |
-| Testability | | |
+| --- | ---: | --- |
+| Originality |  |  |
+| Physical Significance |  |  |
+| Scientific Soundness |  |  |
+| Generality |  |  |
+| Testability |  |  |
 
-**Total** — ___ / 20  
-**Central claim status or pending material, if applicable** —  
+**Total** — \__\_ / 20\
+**Central claim status or pending material, if applicable** —
 
-The five dimensions and scoring levels are specific to this project. The precedent comparison draws on claim extraction and full-text comparison with related work. [Afzal et al., EACL 2026](https://aclanthology.org/2026.eacl-long.121/) · [Zhang et al., OpenNovelty](https://arxiv.org/abs/2601.01576)
+The five dimensions and scoring levels are specific to this project. The precedent comparison draws on claim extraction and full-text comparison with related work. [Afzal et al., EACL 2026](https://www.google.com/search?q=https%3A%2F%2Faclanthology.org%2F2026.eacl-long.121%2F) · [Zhang et al., OpenNovelty](https://www.google.com/search?q=https%3A%2F%2Farxiv.org%2Fabs%2F2601.01576)
