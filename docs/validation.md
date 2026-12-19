@@ -19,7 +19,7 @@ advertised search range and strict input types.
 ### Earlier CI and client checks
 
 Before the review fixes, the
-[isolated GitHub Actions workflow](https://github.com/liuxian201812/Torchbearer/actions/workflows/isolated-e2e.yml)
+[isolated GitHub Actions workflow](https://github.com/jiaxu-wen/Torchbearer/actions/workflows/isolated-e2e.yml)
 passed its initial 41 tests and installed CLI/MCP smoke test on 26 November 2026
 (UTC+8), using Python 3.12.16 and MCP 1.30.0. A fresh hosted Linux runner built the
 wheel, installed it non-editably in a separate virtual environment, and ran from
@@ -38,7 +38,7 @@ confirmed:
 These process-local checks covered Skill and MCP discovery without model
 inference. Claude Code client execution remains untested in this review.
 Subsequent CI runs appear in the
-[workflow history](https://github.com/liuxian201812/Torchbearer/actions/workflows/isolated-e2e.yml).
+[workflow history](https://github.com/jiaxu-wen/Torchbearer/actions/workflows/isolated-e2e.yml).
 
 ## Test coverage
 

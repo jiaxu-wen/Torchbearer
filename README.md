@@ -5,14 +5,14 @@
 **An autonomous theoretical research system with persistent scientific memory.**  
 *自主理论研究系统与持久化科学记忆图谱*
 
-[![Explore the Research Catalogue](https://img.shields.io/badge/Research%20Catalogue-108%20Works%20(EN)-204e99?style=flat-square)](https://liuxian201812.github.io/Torchbearer/)
-[![浏览中文成果目录](https://img.shields.io/badge/成果目录-108%20项研究%20(中文)-3d7a74?style=flat-square)](https://liuxian201812.github.io/Torchbearer/zh/)
+[![Explore the Research Catalogue](https://img.shields.io/badge/Research%20Catalogue-108%20Works%20(EN)-204e99?style=flat-square)](https://jiaxu-wen.github.io/Torchbearer/)
+[![浏览中文成果目录](https://img.shields.io/badge/成果目录-108%20项研究%20(中文)-3d7a74?style=flat-square)](https://jiaxu-wen.github.io/Torchbearer/zh/)
 
 [Research Cycle](#research-cycle) · [Quick Start](#quick-start) · [Repository Layout](#repository-layout) · [Documentation](#documentation)
 
 </div>
 
-**Torchbearer** coordinates AI researchers, independent verifiers, and direction auditors around a **Scientific Memory Graph** that tracks claims, assumptions, evidence, and revisions. The public [research catalogue](https://liuxian201812.github.io/Torchbearer/) ([中文版](https://liuxian201812.github.io/Torchbearer/zh/)) showcases **108 theoretical physics works** across condensed matter, quantum many-body physics, quantum optics, quantum information, statistical physics, particle physics, and gravitation.
+**Torchbearer** coordinates AI researchers, independent verifiers, and direction auditors around a **Scientific Memory Graph** that tracks claims, assumptions, evidence, and revisions. The public [research catalogue](https://jiaxu-wen.github.io/Torchbearer/) ([中文版](https://jiaxu-wen.github.io/Torchbearer/zh/)) showcases **108 theoretical physics works** across condensed matter, quantum many-body physics, quantum optics, quantum information, statistical physics, particle physics, and gravitation.
 
 ---
 
@@ -35,6 +35,8 @@
 Requires **Python 3.11+**. The built-in arithmetic demo runs locally with synthetic agents and **needs no API key**.
 
 ```bash
+git clone https://github.com/jiaxu-wen/Torchbearer.git
+cd Torchbearer
 python -m venv .venv
 source .venv/bin/activate          # Windows PowerShell: .venv\Scripts\Activate.ps1
 python -m pip install .
@@ -82,7 +84,7 @@ See [MCP & Agent Setup](mcp/README.md) to register the stdio server with per-rol
 ## Scientific memory & validation
 
 - **Memory scale (Nov 24, 2026 snapshot)**: **7,924 claim identifiers**, **473 topic views**, and **12,530 claim–topic memberships** linking revisions, assumptions, and evidence.
-- **Automated validation**: [Isolated end-to-end CI](https://github.com/liuxian201812/Torchbearer/actions/workflows/isolated-e2e.yml) builds a clean wheel and tests the CLI, restart recovery, external workers, and MCP stdio. Details are in the [validation report](docs/validation.md).
+- **Automated validation**: [Isolated end-to-end CI](https://github.com/jiaxu-wen/Torchbearer/actions/workflows/isolated-e2e.yml) builds a clean wheel and tests the CLI, restart recovery, external workers, and MCP stdio. Details are in the [validation report](docs/validation.md).
 
 ---
 
@@ -92,7 +94,7 @@ See [MCP & Agent Setup](mcp/README.md) to register the stdio server with per-rol
 | :--- | :--- |
 | System & runtime | [Architecture](docs/architecture.md) · [Operations & recovery](docs/operations.md) · [Command workers](docs/command-backend.md) |
 | Research & review | [Independent verification](docs/verification.md) · [Direction audit](docs/direction-audit.md) · [Human review](docs/human-review.md) |
-| Knowledge & attribution | [Scientific memory](docs/scientific-memory.md) · [Contribution cards](docs/contribution-cards.md) · [Manuscript rubric](docs/manuscript-review-rubric.md) |
+| Knowledge & attribution | [Scientific memory](docs/scientific-memory.md) · [Contribution cards](docs/contribution-cards.md) · [Manuscript review rubric v2](docs/manuscript-review-rubric.md) |
 | Integration & website | [Skills & MCP setup](mcp/README.md) · [Pages catalogue guide](website/README.md) · [Validation report](docs/validation.md) |
 
 ---

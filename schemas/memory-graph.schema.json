@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/liuxian201812/Torchbearer/schemas/memory-graph.schema.json",
+  "$id": "https://github.com/jiaxu-wen/Torchbearer/schemas/memory-graph.schema.json",
   "type": "object",
   "required": [
     "schema_version",
