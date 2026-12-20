@@ -94,7 +94,7 @@ See [MCP & Agent Setup](mcp/README.md) to register the stdio server with per-rol
 | :--- | :--- |
 | System & runtime | [Architecture](docs/architecture.md) · [Operations & recovery](docs/operations.md) · [Command workers](docs/command-backend.md) |
 | Research & review | [Independent verification](docs/verification.md) · [Direction audit](docs/direction-audit.md) · [Human review](docs/human-review.md) |
-| Knowledge & attribution | [Scientific memory](docs/scientific-memory.md) · [Contribution cards](docs/contribution-cards.md) · [Manuscript review rubric v2](docs/manuscript-review-rubric.md) |
+| Knowledge & attribution | [Scientific memory](docs/scientific-memory.md) · [Contribution cards](docs/contribution-cards.md) · [Manuscript review rubric](docs/manuscript-review-rubric.md) |
 | Integration & website | [Skills & MCP setup](mcp/README.md) · [Pages catalogue guide](website/README.md) · [Validation report](docs/validation.md) |
 
 ---

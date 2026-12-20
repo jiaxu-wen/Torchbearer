@@ -1,6 +1,6 @@
-# Torchbearer manuscript review rubric — v2
+# Torchbearer manuscript review rubric
 
-Score one completed theoretical physics work using the final manuscript, its appendices and supporting materials from the same version. Assign an integer from **0 to 4** to each of five dimensions. Weight them equally and add the scores for a **total out of 20**. A score of **2** denotes a substantive contribution on that dimension, **3** a strong one and **4** an exceptional one. Select the highest level whose defining condition the evidence supports.
+Score one completed theoretical-physics work using the final manuscript, its appendices and supporting materials from the same version. Assign an integer from **0 to 4** to each of five dimensions. Weight them equally and add the scores for a **total out of 20**. A score of **2** denotes a substantive contribution on that dimension, **3** a strong one and **4** an exceptional one. Select the highest level whose defining condition the evidence supports.
 
 ## 1. Originality
 
@@ -14,19 +14,19 @@ What step does the manuscript take beyond the closest prior result, once assumpt
 | 3 | A new idea overcomes a specific obstacle in prior work and yields a conclusion that the previous approach could not reach. |
 | 4 | The work establishes a new principle or method, or settles an open question through a decisive conceptual advance. Comparison with the strongest relevant precedent establishes where the advance lies. |
 
-## 2. Physical Significance
+## 2. Physical significance
 
 Within the problem's own field, what can a physicist now infer, distinguish or rule out?
 
 | Score | Criterion |
 | ---: | --- |
 | 0 | The central result has no identifiable consequence for a physical question posed in the manuscript or the relevant literature. |
-| 1 | The result sharpens a detail of an existing answer. The physical judgment at stake changes little. |
+| 1 | The result sharpens a detail of an existing answer. The physical judgement at stake changes little. |
 | 2 | The result answers a defined physical question and changes a specific inference, prediction or choice. |
-| 3 | The answer resolves a documented ambiguity or removes a consequential limitation. The manuscript shows which physical judgment this changes and why that change matters. |
+| 3 | The answer resolves a documented ambiguity or removes a consequential limitation. The manuscript shows which physical judgement this changes and why that change matters. |
 | 4 | The answer revises a central understanding of the problem or establishes a previously unsettled limit on what is physically possible or observable. Its consequences follow from the result and its stated conditions. |
 
-## 3. Scientific Soundness
+## 3. Scientific soundness
 
 What error could change the central inference, and what **completed evidence** rules it out? Identify the weakest indispensable step and the strongest credible failure mode. Assess support at the claimed scope and precision.
 
@@ -47,7 +47,7 @@ Across what physically meaningful range does the same conclusion hold, and what 
 | Score | Criterion |
 | ---: | --- |
 | 0 | The result is established only for one fully specified case. Its extension under a meaningful change of conditions is undetermined. |
-| 1 | The conclusion survives a limited variation within the original setting. Its reach beyond that neighborhood is open. |
+| 1 | The conclusion survives a limited variation within the original setting. Its reach beyond that neighbourhood is open. |
 | 2 | A derivation or systematic comparison establishes the result for a physically defined class. The conditions for membership are explicit. |
 | 3 | The same conclusion holds across materially different regimes, or a proof covers a broad class. The work identifies the assumptions that delimit this reach. |
 | 4 | The work identifies a common structure that explains why the result transfers across distinct physical settings or theoretical frameworks. It derives or independently verifies the transfer and characterizes its limits. |
@@ -64,16 +64,16 @@ Set aside whether the result has already been verified. Can an independent inves
 | 1 | A target is named, but the conditions or meaning of failure are undefined. |
 | 2 | A plausible procedure exists, but an unresolved input, convention or threshold can change the verdict. |
 | 3 | An independent investigator can perform a specified check and recognize disagreement. Identify what still prevents distinguishing genuine failure from an out-of-scope case or insufficient resolution. |
-| 4 | The check specifies a decisive adverse outcome for the central claim and a way to exclude spurious disagreement. For a theorem, give checkable hypotheses and an exact violating property; for quantitative work give the comparison, uncertainty or convergence rule, and rejection criterion. No consequential choice is left to the investigator. |
+| 4 | The check specifies a decisive adverse outcome for the central claim and a way to exclude spurious disagreement. For a theorem, give checkable hypotheses and an exact violating property; for quantitative work, give the comparison, uncertainty or convergence rule, and rejection criterion. No consequential choice is left to the investigator. |
 
 A successful calculation or proof alone earns no testability points. A check can be fully specified even if never performed. Mathematical, numerical and empirical checks are equally eligible. Use the same claim as in dimension 3; score independently, with no requirement that scores differ.
 
 ## Review procedure
 
 1. **State the claim.** Give the physical object, assumptions, target quantity or proposition, and strongest conclusion in one or two sentences. Locate the decisive equation, theorem, figure or passage. Evaluate this same contribution across all five dimensions.
-2. **Compare the selected reference papers.** Before review, prepare the four-part literature contribution cards for the key reference papers relevant to each manuscript. Supply these cards with the manuscript and its supporting materials. Each card records (i) the source and the passage, equation or figure that supplies the evidence, (ii) the physical question, model and obstacle, (iii) the result established and the assumptions that give it value, and (iv) its relation to the current work, including inherited results and the proposed advance. Match the closest precedent to the manuscript in assumptions, observable and precision. Record the new step for **Originality** and the physical judgment it changes for **Physical Significance**. Ground the other three scores in the manuscript's derivations, supported scope and proposed or completed checks. Link the source card to the relevant claim while retaining its external paper identifier. [Torchbearer literature contribution cards](contribution-cards.md)
+2. **Compare the selected reference papers.** Before review, prepare the four-part literature contribution cards for the key reference papers relevant to each manuscript. Supply these cards with the manuscript and its supporting materials. Each card records (i) the source and the passage, equation or figure that supplies the evidence, (ii) the physical question, model and obstacle, (iii) the result established and the assumptions that give it value, and (iv) its relation to the current work, including inherited results and the proposed advance. Match the closest precedent to the manuscript in assumptions, observable and precision. Record the new step for **Originality** and the physical judgement it changes for **Physical significance**. Ground the other three scores in the manuscript's derivations, supported scope and proposed or completed checks. Link the source card to the relevant claim while retaining its external paper identifier.
 3. **Justify each score.** Give one decisive reason and a source location for each dimension. When a necessary document is inaccessible, enter *Pending* and identify it. Use 0 when the available record supports the zero criterion. Report the total only when all five scores are assigned. Flag a refuted central claim beside the total and cite the contradiction.
-4. **Score with group assignments concealed.** The control group uses a workflow without the Scientific Memory Graph, independent verifiers or direction auditors. The experimental group uses the full Torchbearer workflow with all three components. Freeze the rubric and eligible manuscript versions before scoring, and give the reviewer the same access to scientific materials for both groups. Keep each manuscript's group assignment from the reviewer throughout scoring. Retain independent judgments and the grounds for resolving disagreements. After the reviewer has recorded all scores, the author holding the group assignments matches each score record to its manuscript and group, then calculates the group means.
+4. **Score with group assignments concealed.** The baseline (control) group uses a workflow without the Scientific Memory Graph, independent verifiers or direction auditors. The full-system (experimental) group uses the full Torchbearer workflow with all three components. Freeze the rubric and eligible manuscript versions before scoring, and give the reviewer the same access to scientific materials for both groups. Keep each manuscript's group assignment from the reviewer throughout scoring. Retain independent judgements and the grounds for resolving disagreements. After the reviewer has recorded all scores, the author holding the group assignments matches each score record to its manuscript and group, then calculates the group means.
 
 ## Review record
 
@@ -84,12 +84,12 @@ A successful calculation or proof alone earns no testability points. A check can
 | Dimension | Score (0–4) | Decisive reason and source location |
 | --- | ---: | --- |
 | Originality |  |  |
-| Physical Significance |  |  |
-| Scientific Soundness |  |  |
+| Physical significance |  |  |
+| Scientific soundness |  |  |
 | Generality |  |  |
 | Testability |  |  |
 
 **Total** — \__\_ / 20\
 **Central claim status or pending material, if applicable** —
 
-The five dimensions and scoring levels are specific to this project. The precedent comparison draws on claim extraction and full-text comparison with related work. [Afzal et al., EACL 2026](https://www.google.com/search?q=https%3A%2F%2Faclanthology.org%2F2026.eacl-long.121%2F) · [Zhang et al., OpenNovelty](https://www.google.com/search?q=https%3A%2F%2Farxiv.org%2Fabs%2F2601.01576)
+The five dimensions and scoring levels are specific to this project. The precedent comparison draws on claim extraction and full-text comparison with related work: [Afzal et al., EACL 2026](https://aclanthology.org/2026.eacl-long.121/) · [Zhang et al., OpenNovelty (arXiv:2601.01576)](https://www.google.com/search?q=https%3A%2F%2Farxiv.org%2Fabs%2F2601.01576).
