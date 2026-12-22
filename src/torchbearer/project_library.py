@@ -127,9 +127,11 @@ def bundle(project, root, line, manuscript, files):
                 review = project.db.execute('SELECT * FROM cases WHERE id=?', (case,)).fetchone()
                 reviews[case] = {'researcher': review['researcher'], 'verifier': review['verifier'],
                                  'comparison': json.loads(review['comparison']), 'original': review['original'],
-                                 'account': review['frozen_artifact'], 'brief': json.loads(review['brief'])}
+                                 'account': review['frozen_artifact'], 'brief': json.loads(review['brief']),
+                                 'derivation_task': review['derivation_task'], 'comparison_task': review['comparison_task'],
+                                 'timeline': []}
                 todo.extend([review['original'], review['frozen_artifact'], *json.loads(review['brief']),
-                             review['comparison_task'] + ':result'])
+                             review['derivation_task'] + ':result', review['comparison_task'] + ':result'])
             continue
         aid = todo.pop()
         if aid in artifacts:
@@ -148,6 +150,14 @@ def bundle(project, root, line, manuscript, files):
             todo.extend(outputs)
             todo.extend(source['spec']['artifact_ids'])
             todo.extend(dep + ':result' for dep in source['spec']['depends_on'])
+    # Only milestones for cases actually referenced by these exact revisions.
+    # Use event sequence, not wall time, to establish the disclosure order.
+    if reviews:
+        for event in project.db.execute("""SELECT seq,time,kind,json_extract(body,'$.case_id') AS review_id
+                                           FROM events WHERE kind LIKE 'verification.%' ORDER BY seq"""):
+            case = event['review_id']
+            if case in reviews:
+                reviews[case]['timeline'].append({k: event[k] for k in ('seq', 'time', 'kind')})
     retained = {row[0]: 'evidence/' + row[0].split(':', 1)[1] + '/' + artifacts[row[0]]['content']['filename']
                 for row in project.db.execute('SELECT artifact FROM retained_files') if row[0] in artifacts}
     package = {'manuscript_job': manuscript, 'manuscript_claims': list(basis),

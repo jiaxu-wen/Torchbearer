@@ -452,7 +452,10 @@ class Project:
             raise ValueError('Use a page of 1 to 100 events')
         rows = self.db.execute('''SELECT e.seq,e.time,e.kind,e.body FROM events e
             LEFT JOIN work w ON w.id=coalesce(json_extract(e.body,'$.job'),json_extract(e.body,'$.task_id'))
-            WHERE (? IS NULL OR e.seq<?) AND (json_extract(e.body,'$.line')=? OR w.line=?)
-            ORDER BY e.seq DESC LIMIT ?''', (before, before, line, line, limit + 1)).fetchall()
+            LEFT JOIN findings v ON e.kind LIKE 'verification.%' AND v.review=json_extract(e.body,'$.case_id')
+            LEFT JOIN findings m ON e.kind='memory.revision' AND m.claim=json_extract(e.body,'$.claim_id')
+                AND m.revision=json_extract(e.body,'$.revision')
+            WHERE (? IS NULL OR e.seq<?) AND coalesce(json_extract(e.body,'$.line'), w.line, v.line, m.line)=?
+            ORDER BY e.seq DESC LIMIT ?''', (before, before, line, limit + 1)).fetchall()
         events = [{**dict(r), 'body': json.loads(r['body'])} for r in rows[:limit]]
         return {'events': events, 'next_before': events[-1]['seq'] if len(rows) > limit else None}

@@ -33,6 +33,16 @@ has already seen the originating argument performs a direct or nonblinded
 review, recorded under that identity. Contributions made while jointly building
 an argument are also recorded separately from independent verification.
 
+## Inspect the handoff
+
+In the project MCP, use `line_history` to inspect a case by `case_id`. Read
+its milestones in ascending event sequence: `verification.opened`,
+`verification.frozen`, `verification.disclosed`, `verification.completed`.
+`memory.revision` identifies the claim version that retained the comparison.
+A withdrawn case can end before disclosure. In a private `package_line` ZIP,
+`research.json` records the ordered `timeline` and both task IDs under each
+referenced `verification` entry. The IDs link to `work` for host receipts.
+
 ## Reference implementation
 
 `Coordinator.begin_verification` checks role and model identities, brief
