@@ -5,7 +5,8 @@ from pathlib import Path
 
 from .audit import scorecard
 from .project import Project
-from .project_library import bundle, private_dir, search
+from .project_files import handoff, private_dir, response_result, restore_file, retain_file
+from .project_library import bundle, search
 from .store import Store
 
 
@@ -61,11 +62,33 @@ def create_server(root: Path):
         return call(Project.take, job, context)
 
     @server.tool()
+    def retain_evidence(line: str, file_id: str, filename: str, provenance: str) -> dict:
+        """Retain an approved file from .torchbearer/inbox/LINE/ as file:ID. Use a new ID per version."""
+        return call(retain_file, root, line, file_id, filename, provenance)
+
+    @server.tool()
+    def restore_evidence(artifact: str) -> dict:
+        """Write one file:ID to a new private directory in this coordinator project for local reading."""
+        return call(restore_file, root, artifact)
+
+    @server.tool()
+    def export_assignment(job: str, attempt: int, context: str) -> dict:
+        """Make a scoped ZIP for an existing running reservation, including only its explicitly granted files."""
+        return call(handoff, root, job, context, attempt)
+
+    @server.tool()
     def report_work(job: str, attempt: int, context: str, receipt: str, status: str,
-                    result: dict | None = None, resolves: list[int] | None = None) -> dict:
+                    result: dict | None = None, resolves: list[int] | None = None,
+                    files: list[str] | None = None, response_file: str | None = None) -> dict:
         """Record running, held (unknown), failed (terminal), not_executed (confirmed) or completed. Result fields: TORCHBEARER.md.
+        Supply result OR the assignment response_file in the line inbox. Files are retained output IDs.
         A completed derivation freezes its account before unlocking comparison in the same context."""
-        return call(Project.receive, job, attempt, context, receipt, status, result, resolves or [])
+        def receive(project):
+            if response_file is not None and (result is not None or status != 'completed'):
+                raise ValueError('Use response_file only instead of a completed result')
+            body = response_result(project, root, job, attempt, response_file) if response_file is not None else result
+            return project.receive(job, attempt, context, receipt, status, body, resolves or [], files or [])
+        return call(receive)
 
     @server.tool()
     def withdraw_work(job: str, reason: str) -> dict:
@@ -76,11 +99,12 @@ def create_server(root: Path):
     def record_finding(source: str, claim_id: str, revision: int, statement: str, assumptions: list[str],
                        topics: list[str], premises: list[dict] | None = None, evidence: list[str] | None = None,
                        outcome: str = 'unresolved', failure_reason: str | None = None,
-                       verifier: dict | None = None, brief: str | None = None) -> dict:
+                       verifier: dict | None = None, brief: str | None = None,
+                       brief_files: list[str] | None = None) -> dict:
         """Append a finding from completed research with pinned premises [{id,revision}] and evidence artifact IDs.
-        Supply a distinct verifier (id/provider/model/parameter_id) and clean brief for a two-stage check."""
+        Supply a distinct verifier (id/provider/model/parameter_id) and clean brief. Only brief_files go to blind derivation; evidence files follow after freeze."""
         return call(Project.finding, source, claim_id, revision, statement, assumptions, topics, premises or [],
-                    evidence or [], outcome, failure_reason, verifier, brief)
+                    evidence or [], outcome, failure_reason, verifier, brief, brief_files or [])
 
     @server.tool()
     def find_memory(query: str, limit: int = 10) -> list[dict]:
@@ -90,7 +114,13 @@ def create_server(root: Path):
     @server.tool()
     def read_artifact(artifact: str) -> dict:
         """Read one project artifact, including a job:result or claim:ID:revision, for coordinator use."""
-        return call(lambda project: project.store.get_artifact(artifact))
+        def read(project):
+            item = project.store.get_artifact(artifact)
+            if artifact == str(item['origin']) + ':result':
+                item['files'] = [r[0] for r in project.db.execute(
+                    'SELECT artifact FROM work_files WHERE job=?', (item['origin'],))]
+            return item
+        return call(read)
 
     @server.tool()
     def direction_scorecard(trace: dict) -> dict:

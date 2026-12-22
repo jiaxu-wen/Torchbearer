@@ -65,6 +65,30 @@ scheduling when unattended continuation is desired. For isolated verification
 provide a different model and a context that cannot access the coordinator's
 workspace or tools. With one model, keep provisional findings and open checks.
 
+## Sending an assignment outside the project
+
+Ask the coordinator to retain the needed files, reserve the job and use
+`export_assignment`. For a blind check, authorize only the scientific brief
+and reviewed `brief_files` at this step. Keep the proof and other evidence for
+comparison. Review document contents and metadata before transferring them.
+
+1. Move **only the assignment ZIP** to the designated isolated environment.
+   Extract into a fresh directory outside the coordinator workspace. Do not
+   run `torchbearer init` there. Use a host without inherited project tools,
+   files or conversation history and the declared distinct verifier model.
+2. Open the directory and ask: “Follow AGENTS.md. Read packet.json and return
+   response.json using response.template.json.” Keep this session for comparison.
+3. Put the response in the coordinator's `.torchbearer/inbox/LINE/`. Ask the
+   coordinator to record the actual execution receipt with `report_work` and
+   `response_file`. A response from a different assignment or retry is rejected.
+4. After the account is retained, the coordinator can export the comparison.
+   Open those newly supplied files in the same isolated verifier session,
+   preserving the original response. Return the new response as above.
+
+The host can automate these transfers if it enforces the same boundaries.
+A separate directory alone does not enforce isolation. A `package_line` ZIP
+is the coordinator's private research archive; never use it as an assignment.
+
 ## Two different MCP servers
 
 The installed **project server** can read all local project records and write

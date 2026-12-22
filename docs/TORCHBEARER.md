@@ -45,6 +45,7 @@ archives live under `.torchbearer/`. There is no separate background agent.
   use the returned attempt and same context. Record concrete host references,
   not credentials. `running` records a submitted job or observed progress;
   `held` records unknown execution. Query the original handle, not a new one.
+  A live receipt returns that same attempt to `running`; do not redispatch.
   Only a confirmed `not_executed` permits replay of this job (three attempts).
   `failed` needs evidence of terminal failure; `withdraw_work(job, reason)`
   retires failed or unsent work. Replace dependent jobs explicitly. `completed`
@@ -56,6 +57,31 @@ archives live under `.torchbearer/`. There is no separate background agent.
   dependent steps. Pause just the affected line when nothing else can advance.
   To change direction, retain the old evidence, withdraw obsolete unsent work,
   and record why the new question supersedes it. Do not silently enlarge limits.
+
+## Files and isolated assignments
+
+- Put an authorized source, program, input deck, figure or raw output under
+  `.torchbearer/inbox/LINE/`. Use `retain_evidence(line, file_id, filename,
+  provenance)` with its relative filename, source version or job receipt. It
+  stores the bytes in SQLite as `file:ID` (up to 256 MiB per file). Keep stable
+  versions. For larger datasets retain a retrieval manifest. Use `find_memory`
+  and `restore_evidence(artifact)` to recover a private copy later.
+- In `report_work`, list retained output IDs in `files`. `read_artifact` on
+  that result lists its files. To grant bytes to another task, explicitly add
+  each file ID to `queue_work.materials`. Sharing a result alone grants only
+  the report. Include the retained file IDs supporting a claim in its `evidence`.
+- For external contexts or tasks with files, after `take_work` call
+  `export_assignment(job, attempt, context)`. Forward the returned ZIP only.
+  The worker opens the extracted directory, reads `AGENTS.md` and `packet.json`,
+  and completes `response.json` from the template. Transfer it back to the
+  line inbox. In `report_work`, set `response_file` to its relative path instead
+  of passing `result`. The ticket ties it to one reservation. Record the real
+  host execution receipt separately. An export does not establish delivery.
+- Before independent verification, check the content and embedded metadata of
+  every proposed `brief_files` attachment for proof or identity leakage. Only
+  those initial files are sent under neutral names. Evidence files are released
+  to the verifier with the comparison, after freezing. For each stage, use its
+  own assignment ZIP and response ticket in the same isolated host context.
 
 ## Result contracts
 
@@ -89,7 +115,7 @@ submission, not the result. Attach reusable files at delivery.
 ## Claims, verification and feedback
 
 `record_finding(source, claim_id, revision, statement, assumptions, topics,
-premises?, evidence?, outcome?, failure_reason?, verifier?, brief?)` takes a
+premises?, evidence?, outcome?, failure_reason?, verifier?, brief?, brief_files?)` takes a
 completed research job as `source`. Start at revision 1. Pin premises as
 `[{"id":"prior","revision":2}]`, evidence as artifact IDs. Include the exact
 literature and compute outputs used. Findings become `claim:ID:REVISION`.
@@ -146,6 +172,7 @@ Use the advice to decide the next scientific step.
 - Put selected code, figures, data and optional TeX/PDF in
   `.torchbearer/inbox/LINE/`. Call `package_line(line, manuscript?, files?)`
   with the manuscript job ID and explicit relative filenames. Report the private
-  ZIP path, open questions and next action. The archive includes working history,
+  ZIP path, open questions and next action. The archive collects retained file
+  inputs and outputs from included tasks and claims. It includes working history,
   linked evidence and other lines' prerequisites. Keep it private. Share only
   specifically authorized outputs; reviewed export has its own approval process.

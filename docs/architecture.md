@@ -24,6 +24,15 @@ The coordinator manages the shared goal, dependency-aware work queue, material g
 | **Verifier** | Independently derive and then compare selected claims | Receive a scoped brief and staged disclosure; return the frozen account and comparison |
 | **Direction auditor (optional)** | Assess progress, exploration breadth, and continuation or scope changes | Receive a trace and supporting sources; return evidence-linked recommendations |
 
+### File and context boundary
+
+The project server can retain versioned file bytes from the project inbox.
+A task receives only files explicitly granted by artifact ID. Assignments
+carry one request and response template; the coordinator records the host
+receipt against the reservation. A [two-stage file handoff](codex.md#sending-an-assignment-outside-the-project)
+keeps initial evidence separate from the original argument. Private handovers
+collect retained files, claim versions and linked work across dependencies.
+
 ### Continuous research & verification loop
 
 - **Ongoing investigation**: The lead researcher exchanges material requests, intermediate findings, and next steps with the coordinator, refining questions as sources and computations arrive.

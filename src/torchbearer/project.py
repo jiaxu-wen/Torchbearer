@@ -2,12 +2,12 @@
 
 from dataclasses import asdict
 import json
-import re
 
 from .contracts import Agent, ModelIdentity, Task
 from .coordinator import Coordinator
 from .graph import resolve_dependencies
 from .memory import record_claim
+from .project_files import FILE_SCHEMA, FIELDS, file_ids, identifier, packet_materials
 from .research import COMPARE, DERIVE, text, validate
 from .store import canonical, now
 
@@ -29,12 +29,6 @@ CREATE TABLE IF NOT EXISTS notices (
 """
 
 
-def identifier(value):
-    if not text(value) or not re.fullmatch('[A-Za-z0-9_-]{1,96}', value):
-        raise ValueError('Use a stable ID (letters, numbers, underscore or hyphen, up to 96 characters)')
-    return value
-
-
 def require(data, *fields):
     if not isinstance(data, dict) or not all(text(data.get(k)) for k in fields):
         raise ValueError('Supply nonempty text fields: ' + ', '.join(fields))
@@ -43,15 +37,8 @@ def require(data, *fields):
 def accept(kind, result):
     if kind in ('comparison', 'blind_derivation', 'audit'):
         validate(kind, result)
-    elif kind == 'literature':
-        require(result, 'source_id', 'title', 'version', 'provenance', 'full_text_location',
-                'passage_location', 'problem', 'contribution', 'relation')
-    elif kind == 'compute':
-        require(result, 'method', 'inputs', 'environment', 'job_id', 'outputs', 'checks', 'interpretation')
-    elif kind == 'manuscript':
-        require(result, 'title', 'manuscript', 'attribution', 'limitations', 'reproduction')
-    elif kind == 'research':
-        require(result, 'understanding', 'argument', 'alternatives', 'next_action')
+    elif kind in FIELDS:
+        require(result, *FIELDS[kind])
     else:
         raise ValueError('Unknown work kind')
 
@@ -68,7 +55,7 @@ class Project:
                        for table in ('tasks', 'agents', 'artifacts', 'claims', 'cases')):
                     raise ValueError('Existing state belongs to a different workflow')
                 self.db.execute("INSERT INTO controls VALUES('host_project','1')")
-            for statement in SCHEMA.strip().split(';'):
+            for statement in (SCHEMA + FILE_SCHEMA).split(';'):
                 if statement.strip():
                     self.db.execute(statement)
 
@@ -132,6 +119,8 @@ class Project:
     def queue(self, line, job, kind, goal, worker, materials, after):
         self.line(line, active=True)
         identifier(job)
+        if job in ('claim', 'file'):
+            raise ValueError('Use a job ID outside the reserved claim and file namespaces')
         if kind not in ('research', 'literature', 'compute', 'audit', 'manuscript') or not text(goal):
             raise ValueError('Specify the requested scientific work')
         agent = self.register(worker, 'auditor' if kind == 'audit' else 'researcher')
@@ -173,7 +162,7 @@ class Project:
         self.db.execute("UPDATE tasks SET state='running',attempts=?,updated_at=? WHERE id=?", (attempt, now(), job))
         self.db.execute('UPDATE work SET context_id=?,receipt=NULL WHERE id=?', (context, job))
         self.store.event('work.reserved', job=job, attempt=attempt, context=context)
-        packet = {'goal': task.goal, 'materials': [m['content'] for m in materials]}
+        packet = {'goal': task.goal, 'materials': packet_materials(self, materials, task.kind == 'blind_derivation')}
         if not task.case_id:
             line = self.line(w['line'])
             packet.update(question=line['question'], constraints=line['constraints'], decision=line['decision'],
@@ -181,7 +170,7 @@ class Project:
         self.store.put_artifact(f'{job}:dispatch:{attempt}', packet, visibility='restricted', origin=job)
         return {'job': job, 'attempt': attempt, 'worker': asdict(self.coordinator.agent(task.agent_id)), 'packet': packet}
 
-    def receive(self, job, attempt, context, receipt, status, result=None, resolves=()):
+    def receive(self, job, attempt, context, receipt, status, result=None, resolves=(), files=()):
         w = self.work(job)
         if (not text(receipt) or w['state'] not in ('running', 'held') or w['attempts'] != attempt
                 or not text(context) or context != w['context_id']):
@@ -189,14 +178,16 @@ class Project:
         task = Task(**w['spec'])
         if status == 'completed':
             accept(task.kind, result)
+            for aid in file_ids(self, files):
+                self.db.execute('INSERT INTO work_files VALUES(?,?)', (job, aid))
             self.store.put_artifact(job + ':result', result, visibility='restricted', origin=job)
         elif status == 'not_executed':
             status = 'pending' if attempt < task.max_attempts else 'failed'
             if task.kind == 'blind_derivation':
                 self.db.execute('UPDATE work SET context_id=NULL WHERE id=?', (job,))
-        elif status not in ('running', 'held', 'failed') or (status == 'running' and w['state'] == 'held'):
+        elif status not in ('running', 'held', 'failed'):
             raise ValueError('Use running, held, failed, completed or confirmed not_executed')
-        if status != 'completed' and (result is not None or resolves):
+        if status != 'completed' and (result is not None or resolves or files):
             raise ValueError('Only completed work delivers a result or resolves feedback')
         self.db.execute('UPDATE tasks SET state=?,result=?,updated_at=? WHERE id=?',
                         (status, canonical(result) if result is not None else None, now(), job))
@@ -215,7 +206,10 @@ class Project:
         if task.kind == 'blind_derivation':
             self.coordinator.freeze(task.case_id, job)
             key = task.case_id + ':compare'
-            self.coordinator.comparison_task(task.case_id, key, goal=COMPARE)
+            target = self.db.execute('SELECT body FROM findings WHERE review=?', (task.case_id,)).fetchone()
+            released = [aid for aid in json.loads(target[0])['evidence_ids'] if aid.startswith('file:')
+                        and self.db.execute('SELECT 1 FROM retained_files WHERE artifact=?', (aid,)).fetchone()]
+            self.coordinator.comparison_task(task.case_id, key, goal=COMPARE, released_ids=released)
             self.db.execute('INSERT INTO work(id,line,context_id) VALUES(?,?,?)', (key, w['line'], context))
             response['comparison'] = key
         elif task.kind == 'comparison':
@@ -249,7 +243,7 @@ class Project:
         return {'cancelled': job}
 
     def finding(self, source, claim_id, revision, statement, assumptions, topics, premises,
-                evidence, outcome, failure_reason, verifier, brief):
+                evidence, outcome, failure_reason, verifier, brief, brief_files=()):
         w = self.work(source)
         self.line(w['line'], active=True)
         if w['spec']['kind'] != 'research' or w['state'] != 'completed':
@@ -293,12 +287,13 @@ class Project:
                 'argument': w['result'],
                 'evidence': [self.store.get_artifact(key)['content'] for key in evidence_ids[1:]],
             }, visibility='restricted', origin=source)
-            self.coordinator.begin_verification(case, researcher.id, agent.id, [aid], argument, target_claim=claim)
+            initial = [aid, *file_ids(self, brief_files)]
+            self.coordinator.begin_verification(case, researcher.id, agent.id, initial, argument, target_claim=claim)
             job = case + ':derive'
-            self.coordinator.submit(Task(job, agent.id, 'blind_derivation', DERIVE, (aid,), case_id=case))
+            self.coordinator.submit(Task(job, agent.id, 'blind_derivation', DERIVE, tuple(initial), case_id=case))
             self.db.execute('INSERT INTO work(id,line) VALUES(?,?)', (job, w['line']))
         else:
-            if brief or outcome not in ('unresolved', 'conditional', 'failed_attempt', 'counterexample'):
+            if brief or brief_files or outcome not in ('unresolved', 'conditional', 'failed_attempt', 'counterexample'):
                 raise ValueError('Use a provisional or negative outcome, or assign a verifier')
             if outcome == 'failed_attempt':
                 if not text(failure_reason):

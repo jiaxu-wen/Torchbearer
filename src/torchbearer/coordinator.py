@@ -136,7 +136,8 @@ class Coordinator:
             self.store.event("verification.frozen", case_id=case_id, artifact_id=artifact_id, sha256=sha)
         return artifact_id
 
-    def comparison_task(self, case_id: str, task_id: str, *, goal: str | None = None) -> Task:
+    def comparison_task(self, case_id: str, task_id: str, *, goal: str | None = None,
+                        released_ids: list[str] | None = None) -> Task:
         """Atomically disclose the original and enqueue the comparison task."""
         case = self.store.db.execute("SELECT * FROM cases WHERE id=?", (case_id,)).fetchone()
         if not case or case["state"] != "frozen":
@@ -144,10 +145,17 @@ class Coordinator:
         frozen = self.store.get_artifact(case["frozen_artifact"])
         if frozen["sha256"] != case["frozen_hash"]:
             raise ValueError("Frozen account integrity check failed")
+        released = released_ids or []
+        target = json.loads(case["target_claim"] or '{}')
+        if not set(released).issubset(target.get('evidence_ids', [])):
+            raise ValueError('Comparison attachments must belong to the exact verification target')
+        materials = [*json.loads(case["brief"]), case["frozen_artifact"], case["original"], *released]
         task = Task(task_id, case["verifier"], "comparison",
                     goal or "Compare the retained independent account with the originating argument; record agreement, discrepancies and scope.",
-                    tuple(json.loads(case["brief"]) + [case["frozen_artifact"], case["original"]]), case_id=case_id)
+                    tuple(dict.fromkeys(materials)), case_id=case_id)
         with self.store.transaction():
+            for aid in released:
+                self.store.grant(aid, case["verifier"])
             self.store.grant(case["original"], case["verifier"])
             self.store.db.execute("UPDATE cases SET state='comparing',comparison_task=? WHERE id=?", (task_id, case_id))
             self.store.event("verification.disclosed", case_id=case_id, original_id=case["original"])

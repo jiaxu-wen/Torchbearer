@@ -7,7 +7,7 @@ import tempfile
 import zipfile
 
 from .graph import claim_at
-from .project import identifier
+from .project_files import identifier, inbox_file, private_dir, write_file
 from .store import now
 
 
@@ -17,37 +17,33 @@ def search(project, query, limit):
     terms = set(re.findall(r'\w+', query.casefold()))
     stale = {(v['id'], v['revision']) for v in project.stale()}
     matches = []
-    rows = project.db.execute('''SELECT a.id,a.body,w.line,json_extract(t.spec,'$.kind') kind
-        FROM artifacts a LEFT JOIN work w ON w.id=a.origin LEFT JOIN tasks t ON t.id=w.id
-        WHERE a.id LIKE 'claim:%' OR (a.id LIKE '%:result' AND t.state='completed'
-        AND json_extract(t.spec,'$.kind') IN ('literature','compute','research','manuscript'))
+    rows = project.db.execute('''WITH latest AS (SELECT id,MAX(revision) rev FROM claims GROUP BY id),
+        entries(aid,line,kind) AS (
+            SELECT 'claim:' || f.claim || ':' || f.revision, f.line, 'claim' FROM findings f
+            JOIN latest l ON l.id=f.claim AND l.rev=f.revision
+            UNION ALL SELECT artifact,line,'file' FROM retained_files
+            UNION ALL SELECT w.id || ':result',w.line,json_extract(t.spec,'$.kind') FROM work w
+            JOIN tasks t ON t.id=w.id WHERE t.state='completed'
+                AND json_extract(t.spec,'$.kind') IN ('literature','compute','research','manuscript'))
+        SELECT a.id,a.body,e.line,e.kind FROM entries e JOIN artifacts a ON a.id=e.aid
         ORDER BY a.rowid DESC''')
     for row in rows:
         body = json.loads(row['body'])
-        is_claim = row['id'].startswith('claim:')
-        match = {'artifact': row['id'], 'kind': 'claim' if is_claim else row['kind'], 'line': row['line']}
-        if is_claim:
+        match = {'artifact': row['id'], 'kind': row['kind'], 'line': row['line']}
+        if row['kind'] == 'claim':
             cid, rev = body['id'], body['revision']
-            if claim_at(project.store, cid)['revision'] != rev:
-                continue
             match.update(id=cid, revision=rev, outcome=body['outcome'], needs_recheck=(cid, rev) in stale,
-                         line=project.db.execute('SELECT line FROM findings WHERE claim=? AND revision=?', (cid, rev)).fetchone()[0])
-        summary = next((body[key] for key in ('statement', 'title', 'interpretation', 'understanding') if body.get(key)), '')
+                         topics=body['topic_ids'], verification=body['verification']['agent'])
+        elif row['kind'] == 'literature':
+            match.update(source_id=body['source_id'], version=body['version'])
+        summary = next((body[key] for key in ('statement', 'title', 'interpretation', 'understanding', 'filename') if body.get(key)), '')
         summary = str(summary)
         match['summary'] = summary[:500]
-        content = row['body'].casefold()
+        content = (row['id'] + ' ' + row['body']).casefold()
         score = sum((term in content) + 2 * (term in summary.casefold()) for term in terms)
         if not terms or score:
             matches.append((score, match))
     return [m for _, m in sorted(matches, key=lambda pair: -pair[0])[:limit]]
-
-
-def private_dir(root, name):
-    directory = root / '.torchbearer' / name
-    if directory.is_symlink() or directory.parent.is_symlink():
-        raise ValueError('Use a private project directory, not a symbolic link')
-    directory.mkdir(parents=True, exist_ok=True, mode=0o700)
-    return directory
 
 
 def bundle(project, root, line, manuscript, files):
@@ -85,33 +81,26 @@ def bundle(project, root, line, manuscript, files):
         if aid in artifacts:
             continue
         item = artifacts[aid] = project.store.get_artifact(aid)
-        if aid.startswith('claim:'):
+        if aid.startswith('claim:') and aid.count(':') == 2:
             pending.append((item['content']['id'], item['content']['revision']))
         job = item['origin']
-        if job not in receipts and project.db.execute('SELECT 1 FROM work WHERE id=?', (job,)).fetchone():
+        if job and aid == job + ':result' and job not in receipts:
             source = project.work(job)
             receipts[job] = {k: source[k] for k in ('line', 'spec', 'attempts', 'receipt', 'updated_at')}
             receipts[job]['agent'] = json.loads(project.db.execute('SELECT spec FROM agents WHERE id=?',
                                                     (source['spec']['agent_id'],)).fetchone()[0])
+            outputs = [r[0] for r in project.db.execute('SELECT artifact FROM work_files WHERE job=?', (job,))]
+            receipts[job]['files'] = outputs
+            todo.extend(outputs)
             todo.extend(source['spec']['artifact_ids'])
             todo.extend(dep + ':result' for dep in source['spec']['depends_on'])
-    package = {'created_at': now(), 'status': status, 'claims': records, 'evidence': artifacts,
+    retained = {row[0]: 'evidence/' + row[0].split(':', 1)[1] + '/' + artifacts[row[0]]['content']['filename']
+                for row in project.db.execute('SELECT artifact FROM retained_files') if row[0] in artifacts}
+    package = {'retained_files': retained, 'created_at': now(), 'status': status, 'claims': records, 'evidence': artifacts,
                'verification': reviews, 'work': receipts, 'files': files,
                'feedback_history': [dict(r) for r in project.db.execute('SELECT * FROM notices WHERE line=?', (line,))]}
     output = private_dir(root, 'deliveries')
-    inbox = private_dir(root, 'inbox') / line
-    if inbox.is_symlink():
-        raise ValueError('Use a real inbox directory')
-    inputs = {}
-    for name in files:
-        path = Path(name)
-        if (not name or path.is_absolute() or '\\' in name or ':' in name or '..' in path.parts
-                or path.as_posix() != name or any(part.startswith('.') for part in path.parts)):
-            raise ValueError('Use explicit relative filenames below the line inbox')
-        src = inbox / path
-        if not src.is_file() or src.resolve() != src or src.stat().st_nlink != 1:
-            raise ValueError('Only regular, unlinked line attachments are accepted: ' + name)
-        inputs[name] = src
+    inputs = {name: inbox_file(root, line, name) for name in files}
     with tempfile.NamedTemporaryFile(dir=output, prefix=line + '-', suffix='.tmp', delete=False) as temp:
         target = Path(temp.name)
     try:
@@ -123,11 +112,13 @@ def bundle(project, root, line, manuscript, files):
             if w:
                 z.writestr('manuscript.md', w['result']['manuscript'])
                 z.writestr('reproduction.md', w['result']['reproduction'])
+            for aid, name in retained.items():
+                write_file(project, z, aid, name)
             for name, src in inputs.items():
                 z.write(src, 'attachments/' + name)
         final = target.with_suffix('.zip')
         target.replace(final)
     finally:
         target.unlink(missing_ok=True)
-    return {'private_archive': str(final.relative_to(root)), 'claims': len(records), 'files': list(inputs),
+    return {'private_archive': str(final.relative_to(root)), 'claims': len(records), 'files': list(inputs), 'retained_files': retained,
             'pending_feedback': status['feedback'], 'stale_dependencies': status['stale_dependencies']}

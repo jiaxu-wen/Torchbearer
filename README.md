@@ -51,7 +51,9 @@ in Codex and ask, for example:
 
 Codex runs the agents and tools. Torchbearer retains research lines, resource
 requests, receipts, claims, independent comparisons and downstream corrections.
-The project MCP is for the coordinator only. Independent checks require a
+Retain papers, code and computation outputs once; send [scoped assignment
+packets](docs/codex.md#sending-an-assignment-outside-the-project) to workers
+and collect evidence in a private research archive. The project MCP is for the coordinator only. Independent checks require a
 separate isolated context with different model parameters.
 
 [Windows / Linux setup and resumption](docs/codex.md) · [Research protocol](docs/TORCHBEARER.md)
