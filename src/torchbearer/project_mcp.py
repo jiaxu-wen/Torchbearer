@@ -7,7 +7,7 @@ from .audit import scorecard
 from .materials import decide as decide_material
 from .project import Project
 from .project_files import handoff, private_dir, response_result, restore_file, retain_file
-from .project_library import bundle, search
+from .project_library import bundle, search, topics as list_topics, trace
 from .store import Store
 
 
@@ -60,7 +60,7 @@ def create_server(root: Path):
                    materials: list[str] | None = None, after: list[str] | None = None,
                    fulfills: str | None = None, feedback: list[int] | None = None) -> dict:
         """Queue research, literature, compute, audit or manuscript. Worker: id, provider, model, parameter_id.
-        Grant materials (artifact IDs) and after (prerequisite jobs whose results are shared) explicitly.
+        Grant materials and after (prerequisite jobs whose results are shared) explicitly. Manuscripts need claim:ID:REVISION materials.
         Set fulfills to an open request ID. Use feedback sequence numbers to grant reports and changed premises to a researcher."""
         return call(Project.queue, line, job, kind, goal, worker, materials or [], after or [], fulfills, feedback or [])
 
@@ -120,9 +120,20 @@ def create_server(root: Path):
                     evidence or [], outcome, failure_reason, verifier, brief, brief_files or [])
 
     @server.tool()
-    def find_memory(query: str, limit: int = 10) -> list[dict]:
-        """Find latest claims, failures, literature cards, computations and research across this project."""
-        return call(search, query, limit)
+    def find_memory(query: str, limit: int = 10, topics: list[str] | None = None) -> list[dict]:
+        """Find project records. Supply topics for claims common to all listed topics; an empty query removes text filtering."""
+        return call(search, query, limit, topics or [])
+
+    @server.tool()
+    def browse_topics(query: str = '', limit: int = 50, offset: int = 0) -> dict:
+        """Browse shared topics by name, with counts of current claims and originating lines."""
+        return call(list_topics, query, limit, offset)
+
+    @server.tool()
+    def trace_claim(claim_id: str, revision: int | None = None, view: str = 'evidence',
+                    depth: int = 4, limit: int = 50) -> dict:
+        """Trace evidence and verification, or use view=impact with a revision to find downstream dependencies."""
+        return call(trace, claim_id, revision, view, depth, limit)
 
     @server.tool()
     def read_artifact(artifact: str) -> dict:

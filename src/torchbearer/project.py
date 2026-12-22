@@ -9,6 +9,7 @@ from .coordinator import Coordinator
 from .graph import resolve_dependencies
 from .memory import record_claim
 from .project_files import FILE_SCHEMA, FIELDS, file_ids, identifier, packet_materials
+from .project_library import manuscript_basis
 from .research import COMPARE, DERIVE, text, validate
 from .store import canonical, now
 
@@ -140,6 +141,8 @@ class Project:
             raise ValueError('Use a job ID outside the reserved claim, file and request namespaces')
         if kind not in ('research', 'literature', 'compute', 'audit', 'manuscript') or not text(goal):
             raise ValueError('Specify the requested scientific work')
+        if kind == 'manuscript':
+            manuscript_basis(self, materials)
         agent = self.register(worker, 'auditor' if kind == 'audit' else 'researcher')
         if any(self.work(k)['state'] == 'cancelled' for k in after):
             raise ValueError('Replace cancelled prerequisites')
@@ -184,6 +187,8 @@ class Project:
                 raise ValueError('Continue the frozen verifier context')
         elif self.db.execute("SELECT 1 FROM work JOIN tasks USING(id) WHERE context_id=? AND json_extract(spec,'$.case_id') IS NOT NULL", (context,)).fetchone():
             raise ValueError('Verifier contexts are reserved for their assigned case')
+        if task.kind == 'manuscript':
+            manuscript_basis(self, task.artifact_ids)
         materials = self.coordinator.materials(task)
         # A completed dependency authorizes its response, never its entire input scope.
         for prior in task.depends_on:
@@ -408,6 +413,8 @@ class Project:
             self.line(line)
         lines = [dict(r) for r in self.db.execute('SELECT * FROM lines WHERE ? IS NULL OR id=?', (line, line))]
         jobs = []
+        changes = self.stale()
+        stale = {(r['id'], r['revision']) for r in changes}
         rows = self.db.execute('''SELECT t.id,t.state,t.spec,t.attempts,t.updated_at,w.context_id,w.receipt,w.line
             FROM work w JOIN tasks t USING(id) WHERE (? IS NULL OR w.line=?)
             AND (?=0 OR t.state NOT IN ('completed','cancelled')) ORDER BY w.rowid''', (line, line, compact))
@@ -419,6 +426,11 @@ class Project:
                 entry['fulfills'] = spec['context'].get('fulfills')
                 entry['feedback'] = [item['seq'] for item in spec['context'].get('feedback', [])]
             entry['ready'] = self.ready({'state': row['state'], 'line': row['line'], 'spec': spec})
+            if spec['kind'] == 'manuscript' and row['state'] != 'cancelled':
+                try:
+                    entry['claim_artifacts'] = list(manuscript_basis(self, spec['artifact_ids'], stale))
+                except ValueError as exc:
+                    entry.update(ready=False, revision_issue=str(exc))
             if row['state'] == 'pending' and not entry['ready']:
                 entry['waiting_on'] = {d: s for d in spec['depends_on']
                                        if (s := self.db.execute('SELECT state FROM tasks WHERE id=?', (d,)).fetchone()[0]) != 'completed'}
@@ -431,7 +443,7 @@ class Project:
                 'latest_guidance': {'time': guide['time'], **json.loads(guide['body'])} if guide else None,
                 'material_requests': supplies.requests(self, line, active_only=compact),
                 'lines': lines, 'jobs': jobs, 'feedback': notices, 'checkpoints': self.checkpoints(line),
-                'stale_dependencies': [r for r in self.stale() if not line or r['line'] == line]}
+                'stale_dependencies': [r for r in changes if not line or r['line'] == line]}
 
     def history(self, line, before, limit):
         """Read past line decisions, dispatches and actual receipt history without other lines' data."""

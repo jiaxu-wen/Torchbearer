@@ -21,7 +21,10 @@ archives live under `.torchbearer/`. There is no separate background agent.
    spending, time, computation, source and disclosure limits in `constraints`;
    enforce them in the harness. Use only authorized resources. Without extra
    authorization, use available local resources and permitted public sources.
-3. Search `find_memory` by topic, mechanism, observable and nearest precedent.
+3. Browse `browse_topics` and use `find_memory` by mechanism, observable or
+   nearest precedent. To intersect topics use an empty query and `topics`.
+   Use `trace_claim` for evidence or `view="impact"` with an exact revision
+   for downstream consumers. Follow any truncated paths separately.
    Read relevant hits, including failures, using `read_artifact`. Check the
    assumptions and the exact version. Resolve `needs_recheck` before relying
    on a result. Distinguish inherited results from new contributions.
@@ -198,8 +201,8 @@ Use the advice to decide the next scientific step.
   `completed`: resolve feedback, account for the evidence answering the question
   and close all work. State the outcome for each branch separately.
 - For a paper follow `.agents/skills/torchbearer-research/references/manuscript.md`.
-  Queue `manuscript` with the exact claim revisions, comparisons,
-  source cards and computations. Write the question, closest prior work, precise
+  Queue `manuscript` with exact `claim:ID:REVISION` artifacts in `materials`,
+  plus comparisons, source cards and computations. Write the question, closest prior work, precise
   addition, assumptions, argument, negative results, limitations, reproducibility
   details and references. Cross-check each headline statement against its evidence.
   For contribution scoring use the 100-point rubric and calibration table in
@@ -208,7 +211,10 @@ Use the advice to decide the next scientific step.
 - Put selected code, figures, data and optional TeX/PDF in
   `.torchbearer/inbox/LINE/`. Call `package_line(line, manuscript?, files?)`
   with the manuscript job ID and explicit relative filenames. Report the private
-  ZIP path, open questions and next action. The archive collects retained file
-  inputs and outputs from included tasks and claims. It includes working history,
+  ZIP path, open questions and next action. If an assigned claim or a premise
+  changed, check `revision_issue` in full status. Keep the old draft in history;
+  revise the findings and queue a new manuscript against current versions.
+  The selected draft's claim map is in `manuscript-evidence.json`.
+  The archive collects retained inputs and outputs from included tasks and claims. It includes working history,
   linked evidence and other lines' prerequisites. Keep it private. Share only
   specifically authorized outputs; reviewed export has its own approval process.

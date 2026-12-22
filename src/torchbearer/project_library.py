@@ -6,12 +6,12 @@ import re
 import tempfile
 import zipfile
 
-from .graph import claim_at
+from .graph import ScientificMemoryGraph, claim_at
 from .project_files import identifier, inbox_file, private_dir, write_file
 from .store import now
 
 
-def search(project, query, limit):
+def search(project, query, limit, topics=()):
     if not 1 <= limit <= 50:
         raise ValueError('Choose a limit between 1 and 50')
     terms = set(re.findall(r'\w+', query.casefold()))
@@ -29,6 +29,8 @@ def search(project, query, limit):
         ORDER BY a.rowid DESC''')
     for row in rows:
         body = json.loads(row['body'])
+        if topics and (row['kind'] != 'claim' or not set(topics).issubset(body['topic_ids'])):
+            continue
         match = {'artifact': row['id'], 'kind': row['kind'], 'line': row['line']}
         if row['kind'] == 'claim':
             cid, rev = body['id'], body['revision']
@@ -46,14 +48,61 @@ def search(project, query, limit):
     return [m for _, m in sorted(matches, key=lambda pair: -pair[0])[:limit]]
 
 
+def topics(project, query, limit, offset):
+    if not 1 <= limit <= 100 or offset < 0:
+        raise ValueError('Use a page of 1 to 100 topics at a nonnegative offset')
+    rows = project.db.execute('''WITH latest AS (SELECT id, MAX(revision) revision FROM claims GROUP BY id)
+        SELECT t.value topic, COUNT(*) claims, COUNT(DISTINCT f.line) lines FROM claims c
+        JOIN latest l USING(id,revision) JOIN findings f ON f.claim=c.id AND f.revision=c.revision,
+        json_each(c.body,'$.topic_ids') t WHERE instr(lower(t.value), lower(?))>0
+        GROUP BY t.value ORDER BY t.value LIMIT ? OFFSET ?''', (query, limit + 1, offset)).fetchall()
+    return {'topics': [dict(r) for r in rows[:limit]], 'next_offset': offset + limit if len(rows) > limit else None}
+
+
+def trace(project, claim_id, revision, view, depth, limit):
+    if not 1 <= limit <= 200:
+        raise ValueError('Use a node limit from 1 to 200')
+    graph = ScientificMemoryGraph(project.store)
+    if view == 'evidence':
+        return graph.evidence_trace(claim_id, revision, max_depth=depth, max_nodes=limit)
+    if view == 'impact' and revision is not None:
+        return graph.affected_by(claim_id, revision, max_depth=depth, max_nodes=limit)
+    raise ValueError('Choose evidence or impact; impact requires an exact revision')
+
+
+def manuscript_basis(project, materials, stale=None):
+    """Derive the main claim set only from revisions explicitly sent to the author."""
+    selected = [key for key in materials if key.startswith('claim:') and key.count(':') == 2]
+    if not selected:
+        raise ValueError('Provide exact claim:ID:REVISION artifacts to the manuscript author')
+    if stale is None:
+        stale = {(r['id'], r['revision']) for r in project.stale()}
+    basis = {}
+    issues = []
+    for key in selected:
+        _, cid, revision = key.split(':')
+        current = claim_at(project.store, cid)
+        if str(current['revision']) != revision:
+            issues.append(f"{key} superseded by revision {current['revision']}")
+        elif (cid, current['revision']) in stale:
+            issues.append(f'{key} depends on a superseded premise')
+        else:
+            basis[key] = current
+    if issues:
+        raise ValueError('Update the manuscript with current evidence: ' + '; '.join(issues))
+    return basis
+
+
 def bundle(project, root, line, manuscript, files):
     identifier(line)
     status = project.status(line)
     status.pop('latest_guidance', None)  # Operator messages stay with the coordinator.
+    basis = {}
     if manuscript:
         w = project.work(manuscript)
         if w['line'] != line or w['state'] != 'completed' or w['spec']['kind'] != 'manuscript':
             raise ValueError('Select a completed manuscript task from this line')
+        basis = manuscript_basis(project, w['spec']['artifact_ids'])
     else:
         w = None
     records, artifacts, reviews, receipts = {}, {}, {}, {}
@@ -101,7 +150,8 @@ def bundle(project, root, line, manuscript, files):
             todo.extend(dep + ':result' for dep in source['spec']['depends_on'])
     retained = {row[0]: 'evidence/' + row[0].split(':', 1)[1] + '/' + artifacts[row[0]]['content']['filename']
                 for row in project.db.execute('SELECT artifact FROM retained_files') if row[0] in artifacts}
-    package = {'retained_files': retained, 'created_at': now(), 'status': status, 'claims': records, 'evidence': artifacts,
+    package = {'manuscript_job': manuscript, 'manuscript_claims': list(basis),
+               'retained_files': retained, 'created_at': now(), 'status': status, 'claims': records, 'evidence': artifacts,
                'verification': reviews, 'work': receipts, 'files': files,
                'feedback_history': [dict(r) for r in project.db.execute('SELECT * FROM notices WHERE line=?', (line,))]}
     output = private_dir(root, 'deliveries')
@@ -115,6 +165,7 @@ def bundle(project, root, line, manuscript, files):
                        status['lines'][0]['decision'] + '\n\nPrivate working archive. See research.json for exact '
                        'versions, receipts, open work, feedback, failures and independent comparisons.\n')
             if w:
+                z.writestr('manuscript-evidence.json', json.dumps(basis, ensure_ascii=False, indent=2))
                 z.writestr('manuscript.md', w['result']['manuscript'])
                 z.writestr('reproduction.md', w['result']['reproduction'])
             for aid, name in retained.items():
@@ -125,5 +176,6 @@ def bundle(project, root, line, manuscript, files):
         target.replace(final)
     finally:
         target.unlink(missing_ok=True)
-    return {'private_archive': str(final.relative_to(root)), 'claims': len(records), 'files': list(inputs), 'retained_files': retained,
+    return {'private_archive': str(final.relative_to(root)), 'manuscript_claims': list(basis),
+            'claims': len(records), 'files': list(inputs), 'retained_files': retained,
             'pending_feedback': status['feedback'], 'stale_dependencies': status['stale_dependencies']}

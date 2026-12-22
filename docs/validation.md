@@ -1,5 +1,14 @@
 # Reference implementation validation
 
+## Scope of the recorded evidence
+
+The historical client checks below exercised the **read-only knowledge server**
+and repository Skills. The existing isolated CI workflow builds the package
+and exercises the original runner and scoped knowledge contracts. It does not
+exercise `torchbearer init`, the writable project MCP, material requests,
+assignment archives or a real Codex research session. Those paths require
+separate evidence before reporting an end-to-end host deployment.
+
 ## Recorded evidence
 
 The review fixes were tested on 26 November 2026 (UTC+8) using a newly built

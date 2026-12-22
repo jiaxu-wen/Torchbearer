@@ -53,6 +53,24 @@ links, preserving the basis of downstream arguments.
 
 ## Read the graph
 
+In an initialized project the coordinator can use MCP directly:
+
+- `browse_topics(query, limit, offset)` lists topic names and counts of current
+  claims and originating research lines. Follow `next_offset` for more.
+- `find_memory(query="", topics=["transport", "symmetry"])` intersects the
+  two topic sets and returns the latest revisions with verification and
+  recheck status. Omit `topics` to include papers, calculations and files.
+- `trace_claim(claim_id, revision)` follows evidence and verification;
+  `view="impact"` follows dependent claims in reverse. Inspect `truncated`
+  before assuming the returned subgraph covers the question.
+
+Drafting jobs receive exact claim artifacts through `queue_work.materials`.
+A change in a claim or a transitive premise prevents selecting that draft as
+`manuscript.md` until the author updates it against current evidence. The
+private archive retains earlier results and includes `manuscript-evidence.json`
+for the selected draft. The link is between the assignment and the supplied
+claims; the author checks how each statement is used in the text.
+
 `ScientificMemoryGraph` provides:
 
 - `evidence_trace`: follow prerequisites, supporting evidence and checks from a
