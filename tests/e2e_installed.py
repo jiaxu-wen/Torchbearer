@@ -61,7 +61,9 @@ def main():
     with tempfile.TemporaryDirectory() as directory:
         cwd = Path(directory)
         first = cli("demo", "--state", "demo.sqlite", cwd=cwd)
-        assert first["agents"] == 5 and len(first["tasks"]) == 4
+        # Two researchers and two verifiers; the demo runs without a direction auditor.
+        assert first["agents"] == 4, first["agents"]
+        assert len(first["tasks"]) == 4
         assert all(t["state"] == "completed" for t in first["tasks"])
         assert first["claim_revisions"] == 2
         assert first["verification_cases"][0]["state"] == "complete"
