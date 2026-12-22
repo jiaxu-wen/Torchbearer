@@ -8,10 +8,5 @@
     "provider": "your-provider",
     "model": "your-verification-model",
     "parameter_id": "different-verification-checkpoint-id"
-  },
-  "auditor": {
-    "provider": "your-provider",
-    "model": "your-auditor-model",
-    "parameter_id": "auditor-checkpoint-id"
   }
 }

@@ -136,7 +136,7 @@ class Coordinator:
             self.store.event("verification.frozen", case_id=case_id, artifact_id=artifact_id, sha256=sha)
         return artifact_id
 
-    def comparison_task(self, case_id: str, task_id: str) -> Task:
+    def comparison_task(self, case_id: str, task_id: str, *, goal: str | None = None) -> Task:
         """Atomically disclose the original and enqueue the comparison task."""
         case = self.store.db.execute("SELECT * FROM cases WHERE id=?", (case_id,)).fetchone()
         if not case or case["state"] != "frozen":
@@ -145,7 +145,7 @@ class Coordinator:
         if frozen["sha256"] != case["frozen_hash"]:
             raise ValueError("Frozen account integrity check failed")
         task = Task(task_id, case["verifier"], "comparison",
-                    "Compare the retained independent account with the originating argument; record agreement, discrepancies and scope.",
+                    goal or "Compare the retained independent account with the originating argument; record agreement, discrepancies and scope.",
                     tuple(json.loads(case["brief"]) + [case["frozen_artifact"], case["original"]]), case_id=case_id)
         with self.store.transaction():
             self.store.grant(case["original"], case["verifier"])

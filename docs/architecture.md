@@ -8,7 +8,7 @@ Torchbearer extends an existing agent environment through three connected layers
 | **MCP knowledge service** | Scoped read-only access to scientific records and source material | `mcp/` |
 | **Workflow contracts** | Task identity, memory graph, verification, and crash recovery | `docs/`, `schemas/` |
 
-The reference runtime supplies task, memory, and verification interfaces. Host adapters supply model inference, computation, and external source acquisition. Agents are identified by role, task context, and model deployment.
+The [research runner](reproducibility.md) coordinates model calls, materials, verification and scientific memory. It can use HTTP inference or host commands. The host supplies the model deployments, approved sources and any external computation workers. Agents are identified by role, task context, and model deployment.
 
 ---
 

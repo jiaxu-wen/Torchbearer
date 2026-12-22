@@ -2,6 +2,7 @@
 
 import argparse
 import json
+import sys
 from .audit import AuditPolicy, scorecard
 from .backends import DemonstrationBackend
 from .command_backend import CommandBackend
@@ -85,7 +86,10 @@ def demo(store: Store) -> dict:
 
 
 def main():
-    parser = argparse.ArgumentParser(description=__doc__)
+    if sys.argv[1:2] == ["research"]:
+        from .research_cli import main as research
+        return research(sys.argv[2:])
+    parser = argparse.ArgumentParser(description=__doc__, epilog="For model-driven investigations: torchbearer research --help")
     parser.add_argument("command", choices=["demo", "run", "status", "events", "audit", "graph", "trace", "impact", "release-status", "export-reviewed"])
     parser.add_argument("--state")
     parser.add_argument("--trace", help="JSON trace used by the audit command")
@@ -134,6 +138,8 @@ def main():
         elif args.command == "run":
             if store.is_demo:
                 parser.error("Use a project database for run")
+            if store.db.execute("SELECT 1 FROM controls WHERE key='research_runner'").fetchone():
+                parser.error("Continue this investigation with research --plan, not generic run")
             if not args.backend_config or args.max_steps < 1:
                 parser.error("run requires --backend-config and positive --max-steps")
             backend = CommandBackend.from_file(args.backend_config)

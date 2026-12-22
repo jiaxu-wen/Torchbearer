@@ -1,6 +1,6 @@
 # Persistent operation and backend integration
 
-The coordinator routes tasks and materials across researchers, verifiers, and optional direction auditors through a SQLite-backed runtime. If you use [the example configuration](../config/agents.example.json), omit the `auditor` entry unless you plan to assign [direction reviews](direction-audit.md).
+The coordinator routes tasks and materials across researchers, verifiers, and optional direction auditors through a SQLite-backed runtime. The [example configuration](../config/agents.example.json) enables research and verification. To add [direction reviews](direction-audit.md), configure an `auditor` as described in [the research guide](reproducibility.md).
 
 SQLite persists agent identities, material grants, verification state, claim revisions, and an append-only event log—so completed work remains intact across restarts.
 

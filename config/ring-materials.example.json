@@ -1,0 +1,5 @@
+{
+  "agents": {
+    "materials": {"argv": ["python", "-I", "examples/ring_worker.py"], "cwd": "..", "timeout_seconds": 30}
+  }
+}

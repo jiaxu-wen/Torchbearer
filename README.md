@@ -47,6 +47,17 @@ torchbearer status --state .torchbearer/demo.sqlite
 
 The demo runs two research tasks and a two-stage verification, retaining a supported claim and a failed attempt. Re-running reuses completed work. Use a fresh path for the first demo after upgrading: unmarked databases are treated as project data. See [`examples/graph_demo.py`](examples/graph_demo.py) for evidence tracing and revision impact.
 
+### Run a model-driven investigation
+
+Configure two distinct models using the [deployment guide](docs/reproducibility.md), then run:
+
+```bash
+torchbearer research --plan examples/diffusion.json --agents .torchbearer/agents.json \
+  --state .torchbearer/research.sqlite --rounds 1 --max-steps 5
+```
+
+The coordinator sends the question to a researcher and a separate verifier. It freezes the independent derivation before revealing the researcher's argument for comparison. Increase `--rounds` to feed the findings back into the next revision. The same command resumes interrupted work from SQLite. [Material requests, optional audits and recovery](docs/reproducibility.md#materials-and-direction).
+
 ### Use with Codex or Claude Code
 
 - **Codex**: Open this repository in Codex; it automatically discovers all five Skills in `.agents/skills/` (`$torchbearer-coordinate`, `$torchbearer-research`, `$torchbearer-paper-research`, `$torchbearer-verify`, `$torchbearer-audit`).
@@ -92,7 +103,7 @@ See [MCP & Agent Setup](mcp/README.md) to register the stdio server with per-rol
 
 | Topic | Guides |
 | :--- | :--- |
-| System & runtime | [Architecture](docs/architecture.md) · [Operations & recovery](docs/operations.md) · [Command workers](docs/command-backend.md) |
+| System & runtime | [Run a study](docs/reproducibility.md) · [Architecture](docs/architecture.md) · [Operations & recovery](docs/operations.md) · [Command workers](docs/command-backend.md) |
 | Research & review | [Independent verification](docs/verification.md) · [Optional direction audit](docs/direction-audit.md) · [Human review](docs/human-review.md) |
 | Knowledge & attribution | [Scientific memory](docs/scientific-memory.md) · [Contribution cards](docs/contribution-cards.md) |
 | System paper experiment | [30-point manuscript rubric](docs/manuscript-review-rubric.md) · Originality, physical significance and reliability (10 points each) |

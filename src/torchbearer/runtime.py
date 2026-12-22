@@ -8,13 +8,15 @@ from .store import canonical, now
 
 
 class Runtime:
-    def __init__(self, coordinator: Coordinator, backend: AgentBackend):
+    def __init__(self, coordinator: Coordinator, backend: AgentBackend | None):
         if coordinator.store.is_demo != isinstance(backend, DemonstrationBackend):
             raise ValueError("Synthetic and project dispatch require separate databases")
         self.coordinator, self.store, self.backend = coordinator, coordinator.store, backend
 
     def tick(self, *, task_id: str | None = None) -> str | None:
         """Dispatch one eligible task. Each call is a recoverable control boundary."""
+        if self.backend is None:
+            raise ValueError("Recovery only: configure a backend for dispatch")
         with self.store.transaction():
             pause = self.store.db.execute("SELECT value FROM controls WHERE key='paused'").fetchone()
             if pause and pause["value"] == "true":
