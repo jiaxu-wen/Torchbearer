@@ -1,6 +1,7 @@
 """Bounded dispatch, durable checkpoints and explicit recovery."""
 
 import json
+from .backends import DemonstrationBackend
 from .contracts import AgentBackend, Result, Task
 from .coordinator import Coordinator
 from .store import canonical, now
@@ -8,6 +9,8 @@ from .store import canonical, now
 
 class Runtime:
     def __init__(self, coordinator: Coordinator, backend: AgentBackend):
+        if coordinator.store.is_demo != isinstance(backend, DemonstrationBackend):
+            raise ValueError("Synthetic and project dispatch require separate databases")
         self.coordinator, self.store, self.backend = coordinator, coordinator.store, backend
 
     def tick(self) -> str | None:

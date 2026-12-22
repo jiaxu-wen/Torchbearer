@@ -45,7 +45,7 @@ torchbearer demo --state .torchbearer/demo.sqlite
 torchbearer status --state .torchbearer/demo.sqlite
 ```
 
-The demo runs two research tasks and a two-stage verification, retaining a supported claim and a failed attempt. Re-running reuses completed work. See [`examples/graph_demo.py`](examples/graph_demo.py) for evidence tracing and revision impact.
+The demo runs two research tasks and a two-stage verification, retaining a supported claim and a failed attempt. Re-running reuses completed work. Use a fresh path for the first demo after upgrading: unmarked databases are treated as project data. See [`examples/graph_demo.py`](examples/graph_demo.py) for evidence tracing and revision impact.
 
 ### Use with Codex or Claude Code
 

@@ -25,6 +25,8 @@ def summary(store: Store) -> dict:
 
 
 def demo(store: Store) -> dict:
+    if not store.is_demo:
+        raise ValueError("Use a dedicated demo database")
     c = Coordinator(store)
     for name, role, parameter in [
         ("research-a", "researcher", "demo-weights-a"),
@@ -84,7 +86,7 @@ def demo(store: Store) -> dict:
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("command", choices=["demo", "run", "status", "events", "audit", "graph", "trace", "impact", "release-status", "export-reviewed"])
-    parser.add_argument("--state", default=".torchbearer/demo.sqlite")
+    parser.add_argument("--state")
     parser.add_argument("--trace", help="JSON trace used by the audit command")
     parser.add_argument("--policy", help="Optional audit policy JSON")
     parser.add_argument("--backend-config", help="Host-owned JSON agent-to-command mapping for run")
@@ -103,7 +105,11 @@ def main():
         with open(args.trace, encoding="utf-8") as f:
             print(json.dumps(scorecard(json.load(f), policy), indent=2))
         return
-    store = Store(args.state)
+    path = args.state or (".torchbearer/project.sqlite" if args.command == "run" else ".torchbearer/demo.sqlite")
+    try:
+        store = Store(path, demo=args.command == "demo")
+    except ValueError as exc:
+        parser.error(str(exc))
     try:
         if args.command in {"graph", "trace", "impact", "release-status", "export-reviewed"}:
             graph = ScientificMemoryGraph(store)
@@ -125,6 +131,8 @@ def main():
                 except PermissionError as exc:
                     parser.error(str(exc))
         elif args.command == "run":
+            if store.is_demo:
+                parser.error("Use a project database for run")
             if not args.backend_config or args.max_steps < 1:
                 parser.error("run requires --backend-config and positive --max-steps")
             backend = CommandBackend.from_file(args.backend_config)

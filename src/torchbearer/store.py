@@ -22,12 +22,27 @@ def now() -> str:
 
 
 class Store:
-    def __init__(self, path: str | Path):
+    def __init__(self, path: str | Path, *, demo: bool = False):
         self.path = str(path)
         if self.path != ":memory:":
             Path(path).parent.mkdir(parents=True, exist_ok=True)
         self.db = sqlite3.connect(self.path, isolation_level=None, timeout=10)
         self.db.row_factory = sqlite3.Row
+        # Reserve an empty database before creating any project tables. Never
+        # infer demo ownership from a filename, a task count or a toy claim.
+        try:
+            with self.transaction():
+                if not self.db.execute("SELECT 1 FROM sqlite_master LIMIT 1").fetchone():
+                    self.db.execute("CREATE TABLE torchbearer_mode (mode TEXT NOT NULL)")
+                    self.db.execute("INSERT INTO torchbearer_mode VALUES(?)", ("demo" if demo else "project",))
+                marked = self.db.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='torchbearer_mode'").fetchone()
+                self.is_demo = bool(marked and self.db.execute(
+                    "SELECT 1 FROM torchbearer_mode WHERE mode='demo'").fetchone())
+                if demo and not self.is_demo:
+                    raise ValueError("Demo requires a new or marked demo database; choose a fresh --state path")
+        except BaseException:
+            self.db.close()
+            raise
         self.db.execute("PRAGMA foreign_keys=ON")
         self.db.execute("PRAGMA journal_mode=WAL")
         self.db.executescript("""
