@@ -33,10 +33,10 @@ archives live under `.torchbearer/`. There is no separate background agent.
 
 ## Dispatch through the host
 
-- `queue_work(line, job, kind, goal, worker, materials?, after?)`: declare the
+- `queue_work(line, job, kind, goal, worker, materials?, after?, fulfills?, feedback?)`: declare the
   actual worker as `{ "id": "...", "provider": "...", "model": "...",
   "parameter_id": "..." }`. Use the deployed model identity, not a role alias.
-  Reserve `file` and `claim` for artifact namespaces, not job names.
+  Reserve `file`, `claim` and `request` for artifact namespaces, not job names.
   List allowed artifact IDs in `materials`. `after` lists prerequisite job IDs
   **and grants their results**. Grant only what this recipient needs. A source
   or compute job may run alongside research; gate only the dependent follow-up.
@@ -62,6 +62,36 @@ archives live under `.torchbearer/`. There is no separate background agent.
   dependent steps. Pause just the affected line when nothing else can advance.
   To change direction, retain the old evidence, withdraw obsolete unsent work,
   and record why the new question supersedes it. Do not silently enlarge limits.
+
+## Material requests and researcher feedback
+
+1. When research needs a specific article, supplement or computation, include
+   `material_requests` in its result. Use the fields in
+   `.agents/skills/torchbearer-research/references/material-requests.md`.
+   `report_work` returns `request:JOB:ID` for each entry. `project_status`
+   tracks the requester, source or observable, purpose and acquisition status.
+2. Search `find_memory` first. If a previous report answers the same question,
+   check version, inputs, controls and access, then call `resolve_request` with
+   action `reuse`, the completed `supplier` job ID and the scientific reason.
+   Reuse grants the report, not its attached files. Otherwise set `fulfills`
+   to the request ID on one `literature` or `compute` job on this line. The
+   worker receives the request, not the entire originating research discussion.
+3. Confirm the actual version and content before accepting a literature job.
+   Return the requested `source_id`, and `parent_id` for a supplement. For
+   computation, return the requested `observable` and `inputs` exactly, plus
+   execution details. In both cases supply the ordinary result fields below.
+   If work failed, record its terminal receipt and `withdraw_work` to reopen
+   the request. After checking acquisition options, use `resolve_request`
+   with `awaiting_user` and the observed obstacle to ask for help. Reassign
+   when the file or access is available. Use `withdrawn` with a scientific
+   reason when the evidence is no longer needed. Never repeat an uncertain job.
+4. A completed acquisition produces feedback. Set `queue_work.feedback` to
+   the relevant sequence numbers for the next `research` task. This grants the
+   corresponding reports or changed claim revisions. Authorize any required
+   binary files separately via `materials`. Record the addressed numbers in
+   `report_work.resolves` only after the researcher interprets the evidence.
+   The same mechanism routes verification, premise changes and audit feedback.
+   Continue independent work while other requests remain open.
 
 ## Files and isolated assignments
 
@@ -110,7 +140,7 @@ comparison. If inaccessible, record the missing version and requested action
 in the receipt; keep metadata-only leads out of the full-text cards. Reuse the
 same source ID across lines; record each project's specific addition separately.
 
-**Computation.** State the discriminating observable, units, range, precision,
+**Computation.** Follow `.agents/skills/torchbearer-research/references/computation.md`. State the discriminating observable, units, range, precision,
 resource ceiling and acceptance checks before execution. Use a host-approved
 local tool or scheduler. Retain script, input, software versions, stdout and
 raw outputs. Check completion, units, convergence, limits and an independent
@@ -167,7 +197,8 @@ Use the advice to decide the next scientific step.
   `retired`: record the obstruction and preserve useful intermediate results.
   `completed`: resolve feedback, account for the evidence answering the question
   and close all work. State the outcome for each branch separately.
-- For a paper, queue `manuscript` with the exact claim revisions, comparisons,
+- For a paper follow `.agents/skills/torchbearer-research/references/manuscript.md`.
+  Queue `manuscript` with the exact claim revisions, comparisons,
   source cards and computations. Write the question, closest prior work, precise
   addition, assumptions, argument, negative results, limitations, reproducibility
   details and references. Cross-check each headline statement against its evidence.

@@ -29,7 +29,13 @@ def assets():
         guides = package.parents[1] / 'docs'
     for name in ('coordinate', 'research', 'verify', 'audit', 'paper-research'):
         folder = skills / ('torchbearer-' + name)
-        for item in [folder / 'SKILL.md', folder / 'agents/openai.yaml', *folder.glob('references/*.md'), *folder.glob('references/*.json')]:
+        references = {
+            'research': ('contribution-cards.md', 'material-requests.md', 'computation.md', 'manuscript.md'),
+            'paper-research': ('contribution-cards.md',),
+            'audit': ('audit-trace.schema.json', 'audit_trace.json'),
+        }.get(name, ())
+        for item in [folder / 'SKILL.md', folder / 'agents/openai.yaml',
+                     *(folder / 'references' / ref for ref in references)]:
             yield Path('.agents/skills') / item.relative_to(skills), item
     yield (Path('.agents/skills/torchbearer-coordinate/references/contribution-cards.md'),
            skills / 'torchbearer-research/references/contribution-cards.md')

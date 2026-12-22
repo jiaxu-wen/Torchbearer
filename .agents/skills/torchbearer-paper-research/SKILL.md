@@ -27,7 +27,10 @@ the paper's stable card identity when adding a new comparison.
 
 Send the coordinator the source identity, publication version, provenance,
 evidence passages or locations, and the scientific question they address.
-Preserve separate identities for supplementary material and related papers.
+For a requested source, return its canonical `source_id` and the exact version
+read. A supplementary item has its own `source_id` and its article's `parent_id`.
+Keep the receipt and precise locator for each. Report version or identity
+mismatches before closing a request.
 
 If a required source remains unavailable, send the coordinator a concrete
 material request with its identity and scientific purpose. Continue work whose

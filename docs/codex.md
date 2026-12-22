@@ -65,6 +65,17 @@ scheduling when unattended continuation is desired. For isolated verification
 provide a different model and a context that cannot access the coordinator's
 workspace or tools. With one model, keep provisional findings and open checks.
 
+## Missing inputs
+
+Ask the coordinator “Which papers, supplements or calculations are still
+needed, and what decisions depend on them?” It can list open requests and
+ones awaiting your help. If a source is missing, provide an authorized copy
+and its version. The coordinator can route it to the pending request, retain
+the exact evidence and send it back for interpretation. Follow the same
+[request workflow](TORCHBEARER.md#material-requests-and-researcher-feedback)
+for external computation. A delivered report stays in the feedback list until
+research addresses it.
+
 ## Pause the whole project or recover it later
 
 After the first project MCP operation, the operator can suspend reservations

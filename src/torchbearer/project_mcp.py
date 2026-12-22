@@ -4,6 +4,7 @@ import argparse
 from pathlib import Path
 
 from .audit import scorecard
+from .materials import decide as decide_material
 from .project import Project
 from .project_files import handoff, private_dir, response_result, restore_file, retain_file
 from .project_library import bundle, search
@@ -56,10 +57,17 @@ def create_server(root: Path):
 
     @server.tool()
     def queue_work(line: str, job: str, kind: str, goal: str, worker: dict,
-                   materials: list[str] | None = None, after: list[str] | None = None) -> dict:
+                   materials: list[str] | None = None, after: list[str] | None = None,
+                   fulfills: str | None = None, feedback: list[int] | None = None) -> dict:
         """Queue research, literature, compute, audit or manuscript. Worker: id, provider, model, parameter_id.
-        Grant materials (artifact IDs) and after (prerequisite jobs whose results are shared) explicitly."""
-        return call(Project.queue, line, job, kind, goal, worker, materials or [], after or [])
+        Grant materials (artifact IDs) and after (prerequisite jobs whose results are shared) explicitly.
+        Set fulfills to an open request ID. Use feedback sequence numbers to grant reports and changed premises to a researcher."""
+        return call(Project.queue, line, job, kind, goal, worker, materials or [], after or [], fulfills, feedback or [])
+
+    @server.tool()
+    def resolve_request(request: str, action: str, reason: str, supplier: str | None = None) -> dict:
+        """Reuse a completed supplier job (reuse), record missing access (awaiting_user) or retire an open request (withdrawn)."""
+        return call(decide_material, request, action, reason, supplier)
 
     @server.tool()
     def take_work(job: str, context: str) -> dict:

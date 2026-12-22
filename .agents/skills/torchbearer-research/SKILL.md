@@ -13,7 +13,11 @@ autonomously within these constraints and the available resources.
 Select an approach based on its relevance to the question and its expected
 information value. Use literature, derivation and computation as the problem
 requires. Ask the coordinator for missing sources or resources by explicit
-identity and scientific purpose.
+identity and scientific purpose. Include [material requests](references/material-requests.md)
+in the research result so a missing input survives a change of session.
+
+For an assigned calculation, follow the [computation handoff](references/computation.md).
+For paper drafting, use the [manuscript delivery procedure](references/manuscript.md).
 
 Use [contribution cards](references/contribution-cards.md) when selecting a
 direction or interpreting a result that changes the research plan. Compare the

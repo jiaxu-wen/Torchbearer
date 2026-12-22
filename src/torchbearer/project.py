@@ -3,6 +3,7 @@
 from dataclasses import asdict
 import json
 
+from . import materials as supplies
 from .contracts import Agent, ModelIdentity, Task
 from .coordinator import Coordinator
 from .graph import resolve_dependencies
@@ -55,7 +56,7 @@ class Project:
                        for table in ('tasks', 'agents', 'artifacts', 'claims', 'cases')):
                     raise ValueError('Existing state belongs to a different workflow')
                 self.db.execute("INSERT INTO controls VALUES('host_project','1')")
-            for statement in (SCHEMA + FILE_SCHEMA).split(';'):
+            for statement in (SCHEMA + FILE_SCHEMA + supplies.SCHEMA).split(';'):
                 if statement.strip():
                     self.db.execute(statement)
 
@@ -73,8 +74,9 @@ class Project:
         return {**dict(row), 'spec': json.loads(row['spec']), 'result': json.loads(row['result'] or 'null')}
 
     def notice(self, line, kind, body):
-        self.db.execute('INSERT INTO notices(line,kind,body) VALUES(?,?,?)', (line, kind, canonical(body)))
-        self.store.event('line.' + kind, line=line, detail=body)
+        seq = self.db.execute('INSERT INTO notices(line,kind,body) VALUES(?,?,?)', (line, kind, canonical(body))).lastrowid
+        self.store.event('line.' + kind, line=line, detail=body, notice=seq)
+        return seq
 
     def start(self, line, question, constraints, parent=None):
         identifier(line)
@@ -98,6 +100,8 @@ class Project:
             if any(ref['line'] == line for ref in self.stale()):
                 raise ValueError('Reassess and revise findings with changed premises before completion')
         if state in ('retired', 'completed'):
+            if self.db.execute("SELECT 1 FROM material_requests WHERE line=? AND state IN ('open','awaiting_user')", (line,)).fetchone():
+                raise ValueError('Address outstanding requests or record why they are no longer needed')
             outstanding = self.db.execute("SELECT id FROM work JOIN tasks USING(id) WHERE line=? AND state NOT IN ('completed','cancelled')", (line,)).fetchall()
             if outstanding:
                 raise ValueError('Resolve outstanding work first: ' + ', '.join(r[0] for r in outstanding))
@@ -116,21 +120,46 @@ class Project:
         self.coordinator.register(agent)
         return agent
 
-    def queue(self, line, job, kind, goal, worker, materials, after):
+    def feedback(self, line, seq):
+        row = self.db.execute('SELECT * FROM notices WHERE seq=? AND line=? AND resolved_by IS NULL',
+                              (seq, line)).fetchone()
+        if not row:
+            raise ValueError('Unknown or resolved line feedback')
+        body = json.loads(row['body'])
+        refs = [body['artifact']] if 'artifact' in body else []
+        if row['kind'] == 'recheck':
+            refs = [f"claim:{body['id']}:{body['revision']}",
+                    f"claim:{body['premise']}:{body['pinned']}",
+                    f"claim:{body['premise']}:{body['current']}"]
+        return {'seq': seq, 'kind': row['kind'], 'detail': body, 'materials': refs}
+
+    def queue(self, line, job, kind, goal, worker, materials, after, fulfills=None, feedback=()):
         self.line(line, active=True)
         identifier(job)
-        if job in ('claim', 'file'):
-            raise ValueError('Use a job ID outside the reserved claim and file namespaces')
+        if job in ('claim', 'file', 'request'):
+            raise ValueError('Use a job ID outside the reserved claim, file and request namespaces')
         if kind not in ('research', 'literature', 'compute', 'audit', 'manuscript') or not text(goal):
             raise ValueError('Specify the requested scientific work')
         agent = self.register(worker, 'auditor' if kind == 'audit' else 'researcher')
         if any(self.work(k)['state'] == 'cancelled' for k in after):
             raise ValueError('Replace cancelled prerequisites')
+        if fulfills is not None and fulfills not in materials:
+            materials = [*materials, fulfills]
+        context = {}
+        if feedback:
+            if kind != 'research' or len(set(feedback)) != len(feedback):
+                raise ValueError('Select distinct feedback items for a research job')
+            context['feedback'] = [self.feedback(line, seq) for seq in feedback]
+            materials = list(dict.fromkeys([*materials, *(a for item in context['feedback'] for a in item['materials'])]))
+        if fulfills is not None:
+            context['fulfills'] = fulfills
         for artifact in materials:
             self.coordinator.share(artifact, [agent.id])
-        task = Task(job, agent.id, kind, goal, tuple(materials), tuple(after))
+        task = Task(job, agent.id, kind, goal, tuple(materials), tuple(after), context=context)
         self.coordinator.submit(task)
         self.db.execute('INSERT INTO work(id,line) VALUES(?,?)', (job, line))
+        if fulfills is not None:
+            supplies.assign(self, fulfills, line, job, kind)
         return {'queued': job}
 
     def paused(self):
@@ -169,6 +198,7 @@ class Project:
         packet = {'goal': task.goal, 'materials': packet_materials(self, materials, task.kind == 'blind_derivation')}
         if not task.case_id:
             line = self.line(w['line'])
+            packet.update(task.context)
             packet.update(question=line['question'], constraints=line['constraints'], decision=line['decision'],
                           material_ids=[m['id'] for m in materials])
         self.store.put_artifact(f'{job}:dispatch:{attempt}', packet, visibility='restricted', origin=job)
@@ -201,9 +231,20 @@ class Project:
         if status != 'completed':
             return response
         response['artifact'] = job + ':result'
+        if task.kind == 'research' and 'material_requests' in result:
+            response['requests'] = supplies.register(self, w['line'], job, result['material_requests'])
+        if task.kind in ('compute', 'literature'):
+            delivery = supplies.finish(self, job)
+            if delivery:
+                response['delivery'] = delivery
         if resolves and task.kind != 'research':
             raise ValueError('Route feedback to a research response')
         for seq in resolves:
+            item = self.feedback(w['line'], seq)
+            supplied = set(task.artifact_ids) | {dep + ':result' for dep in task.depends_on}
+            if not set(item['materials']).issubset(supplied) or (
+                    not item['materials'] and item not in task.context.get('feedback', [])):
+                raise ValueError('Deliver the feedback to the research task before acknowledging it')
             if self.db.execute('UPDATE notices SET resolved_by=? WHERE seq=? AND line=? AND resolved_by IS NULL',
                                (job, seq, w['line'])).rowcount != 1:
                 raise ValueError('Unknown or resolved line feedback')
@@ -243,6 +284,7 @@ class Project:
             self.retain(finding)
             self.notice(row['line'], 'withdrawn', {'case': case, 'reason': reason})
         self.db.execute("UPDATE tasks SET state='cancelled',updated_at=? WHERE id=?", (now(), job))
+        supplies.unassign(self, job, reason)
         self.store.event('work.cancelled', job=job, reason=reason)
         return {'cancelled': job}
 
@@ -373,6 +415,9 @@ class Project:
             entry = dict(row)
             spec = json.loads(entry.pop('spec'))
             entry.update({k: spec[k] for k in ('kind', 'goal', 'agent_id', 'depends_on')})
+            if spec.get('context'):
+                entry['fulfills'] = spec['context'].get('fulfills')
+                entry['feedback'] = [item['seq'] for item in spec['context'].get('feedback', [])]
             entry['ready'] = self.ready({'state': row['state'], 'line': row['line'], 'spec': spec})
             if row['state'] == 'pending' and not entry['ready']:
                 entry['waiting_on'] = {d: s for d in spec['depends_on']
@@ -384,6 +429,7 @@ class Project:
         guide = self.db.execute("SELECT time,body FROM events WHERE kind='human.guidance' ORDER BY seq DESC LIMIT 1").fetchone() if paused else None
         return {'paused': paused,
                 'latest_guidance': {'time': guide['time'], **json.loads(guide['body'])} if guide else None,
+                'material_requests': supplies.requests(self, line, active_only=compact),
                 'lines': lines, 'jobs': jobs, 'feedback': notices, 'checkpoints': self.checkpoints(line),
                 'stale_dependencies': [r for r in self.stale() if not line or r['line'] == line]}
 

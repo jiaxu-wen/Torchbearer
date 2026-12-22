@@ -60,6 +60,10 @@ def bundle(project, root, line, manuscript, files):
     pending = [(r[0], r[1]) for r in project.db.execute('''SELECT f.claim,f.revision FROM findings f
         JOIN claims c ON c.id=f.claim AND c.revision=f.revision WHERE f.line=?''', (line,))]
     todo = [j['id'] + ':result' for j in status['jobs'] if j['state'] == 'completed']
+    for request in status['material_requests']:
+        todo.append(request['id'])
+        if request['state'] in ('delivered', 'acknowledged'):
+            todo.append(request['supplier'] + ':result')
     while pending or todo:
         if pending:
             cid, rev = pending.pop()

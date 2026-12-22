@@ -22,8 +22,10 @@ Assign each task to an identified agent with the required role and resources.
 Route exchanges through named task and artifact identities so that collaborators
 can reuse shared material while restricted contexts remain separate.
 
-For a material request, identify the needed source or computation, assign its
-preparation, retain provenance and distribute it to the authorized recipients.
+Check open material requests in `project_status`. Reuse a matching result or
+assign its acquisition with `queue_work.fulfills`. Give the returned feedback
+sequence to the follow-up research job and record its response. A completed
+retrieval is distinct from the researcher interpreting it.
 For independent verification, select a different model parameter identity,
 prepare the common scientific brief and preserve its access scope until the
 independent account is retained. Release the originating argument only for the

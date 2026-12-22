@@ -36,7 +36,7 @@ collect retained files, claim versions and linked work across dependencies.
 ### Continuous research & verification loop
 
 - **Ongoing investigation**: The lead researcher exchanges material requests, intermediate findings, and next steps with the coordinator, refining questions as sources and computations arrive.
-- **Material requests**: Missing sources, computation dependencies, and shared artifacts are tracked as first-class coordination tasks with recorded provenance.
+- **Material requests**: [Source and computation requests](TORCHBEARER.md#material-requests-and-researcher-feedback) are retained with their originating research response. The coordinator assigns acquisition or reuses a completed report. The researcher receives feedback and records how it affects the question. Open requests do not block unrelated tasks.
 - **Contribution cards**: Researchers use [contribution cards](contribution-cards.md) to compare precedent questions, evidence, and scientific advances with their own work.
 - **Independent verification**: When an important question or mature claim is selected, the verifier derives an independent account in a separate context while the researcher continues investigating. Discrepancies, corrections, and follow-up questions return through the coordinator and are linked in the Scientific Memory Graph.
 
