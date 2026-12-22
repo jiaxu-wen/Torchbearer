@@ -75,7 +75,7 @@ be measured for any empirical claim about improved verification accuracy.
 
 ## Human scientific review
 
-Human researchers assess the final argument and its physical interpretation
+For a reviewed export, human researchers assess the final argument and its physical interpretation
 using the independent comparison, then record an exact-version assessment and
 disclosure decision through the host gateway. See
 [human-review.md](human-review.md).

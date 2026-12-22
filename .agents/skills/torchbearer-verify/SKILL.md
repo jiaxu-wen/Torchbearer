@@ -26,6 +26,5 @@ coordinator for research feedback. Record additional scientific contributions
 separately from checks of the originating result.
 
 Attach the independent account and comparison to the checked claim revision
-in the Scientific Memory Graph. Send the checked statements, assumptions and
-remaining issues through the coordinator to the human reviewer for scientific
-assessment and publication approval.
+in the Scientific Memory Graph. If human review is requested, send the checked statements,
+assumptions and remaining issues through the coordinator.

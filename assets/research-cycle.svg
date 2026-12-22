@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1160" viewBox="0 0 1440 1160" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
   <title id="title">Torchbearer: a continuous scientific research cycle</title>
-  <desc id="desc">A coordinator exchanges resources and findings with a researcher throughout investigation. Selected important questions enter independent derivation, frozen reporting and comparison by the same verifier. Corrections return to research. An optional direction auditor reviews progress and exploration. Scientific memory supports reuse, and human assessment precedes release.</desc>
+  <desc id="desc">A coordinator exchanges resources and findings with a researcher throughout investigation. Selected important questions enter independent derivation, frozen reporting and comparison by the same verifier. Corrections return to research. An optional direction auditor reviews progress and exploration. Scientific memory supports reuse and optional export of reviewed claims.</desc>
   <defs>
     <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#647c94"/></marker>
     <marker id="teal-arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#167d72"/></marker>
@@ -104,14 +104,14 @@
   <path d="M560 970 H55 V366 H90" class="memory-flow"/>
   <text x="295" y="958" text-anchor="middle" font-size="17" fill="#a46d1f">Reuse evidence · revisit dependencies</text>
 
-  <!-- Scientific release follows assessment of exact claim revisions. -->
+  <!-- Optional reviewed export. -->
   <path d="M780 995 V1030" class="flow"/>
   <rect x="560" y="1030" width="440" height="90" rx="13" fill="#f1eafa" stroke="#74569e" stroke-width="1.7"/>
-  <text x="780" y="1065" text-anchor="middle" font-size="23" font-weight="700" fill="#172b43">Human scientific assessment</text>
+  <text x="780" y="1065" text-anchor="middle" font-size="23" font-weight="700" fill="#172b43">Optional human assessment</text>
   <text x="780" y="1096" text-anchor="middle" font-size="17" fill="#52667c">Correctness · interpretation · disclosure</text>
   <path d="M1000 1075 H1060" class="flow"/>
   <rect x="1060" y="1030" width="320" height="90" rx="13" fill="#f1eafa" stroke="#74569e" stroke-width="1.7"/>
-  <text x="1220" y="1065" text-anchor="middle" font-size="23" font-weight="700" fill="#172b43">Scientific release</text>
+  <text x="1220" y="1065" text-anchor="middle" font-size="23" font-weight="700" fill="#172b43">Reviewed export</text>
   <text x="1220" y="1096" text-anchor="middle" font-size="17" fill="#52667c">Approved claim revisions</text>
   <text x="90" y="1064" font-size="17" font-weight="700" fill="#376ca5">RESEARCH SKILLS</text>
   <text x="90" y="1091" font-size="17" font-weight="700" fill="#376ca5">SCOPED MCP · PERSISTENT EXECUTION</text>

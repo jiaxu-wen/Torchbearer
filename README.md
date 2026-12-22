@@ -26,7 +26,7 @@
 2. **Researchers (`torchbearer-research`)** — Formulate questions, derive models, run computations, and request source material or supporting checks.
 3. **Independent Verifiers (`torchbearer-verify`)** — Derive an independent account in an isolated context using only the approved scientific brief, freeze it, and then compare it against the original argument.
 4. **Direction Auditors (optional, `torchbearer-audit`)** — Review progress, exploration breadth, and continuation criteria, returning evidence-linked recommendations.
-5. **Scientific Memory Graph** — Connects claim revisions, assumptions, verification reports, and failed attempts so downstream conclusions are reassessed whenever a premise changes. Human scientists perform final review before public release.
+5. **Scientific Memory Graph** — Connects claim revisions, assumptions, verification reports, and failed attempts to identify downstream conclusions that need reassessment when a premise changes.
 
 ---
 
@@ -96,7 +96,7 @@ See [MCP & Agent Setup](mcp/README.md) to register the stdio server with per-rol
 | Research & review | [Independent verification](docs/verification.md) · [Optional direction audit](docs/direction-audit.md) · [Human review](docs/human-review.md) |
 | Knowledge & attribution | [Scientific memory](docs/scientific-memory.md) · [Contribution cards](docs/contribution-cards.md) |
 | System paper experiment | [30-point manuscript rubric](docs/manuscript-review-rubric.md) · Originality, physical significance and reliability (10 points each) |
-| Research catalogue | [100-point contribution rubric (V2.1)](docs/theory-scoring-rubric.md) · [百分制评分细则](docs/theory-scoring-rubric.zh.md) · Originality, physical value, transferability and external testability |
+| Research catalogue | [100-point contribution rubric (V2.1)](docs/theory-scoring-rubric.md) · [百分制评分细则](docs/theory-scoring-rubric.zh.md) · [31-paper calibration table](docs/theory-calibration-20261217-bands.md) · Originality, physical value, transferability and external testability |
 | Integration & website | [Skills & MCP setup](mcp/README.md) · [Pages catalogue guide](website/README.md) · [Validation report](docs/validation.md) |
 
 ---

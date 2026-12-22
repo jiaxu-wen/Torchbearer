@@ -45,7 +45,7 @@ const chartDescription=t(
      <dd>{anchor.label}{anchor.note && <small>{anchor.note}</small>}</dd>
     </div>)}
    </dl>
-   <p class="calibration-note">{t('The internal scoring criteria have been calibrated by scoring representative theoretical papers from the respective journals.','内部评价细则已通过对各期刊代表性理论论文进行试评分完成校准。')}</p>
+   <p class="calibration-note">{t('Journal and historical examples are project reference points. Compare the four scoring dimensions in the','期刊与经典成果是项目的总分参照。四维分档及判据见')} <a href={`${repository}/blob/main/docs/theory-calibration-20261217-bands.md`}>{t('31-paper calibration table (Chinese)','31 篇外部论文校准表')}</a>{t('.','。')}</p>
    <p class="nonlinear">{t('Scores have a nonlinear relationship with academic contribution and impact.','分值与学术贡献或影响力呈非线性关系。')}</p>
    <p class="inclusion-note">{t('This website includes only works with an internal evaluation score of at least 50.','本网站仅收录内部评价 ≥ 50 分者。')} {pending>0 && t(`${pending} ${pending===1?'work remains':'works remain'} pending evaluation.`,`另有 ${pending} 项成果待评。`)}</p>
   </div>

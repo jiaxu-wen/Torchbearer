@@ -44,8 +44,7 @@ Shared research contexts and independent verification contexts maintain strict s
 ## Direction constraints, intervention, and human assessment
 
 - **Steering & pausing**: Humans provide direction constraints or corrections through the coordinator at any stage. A human can also pause dispatch (`Runtime` checks pause state before each dispatch; active backend cancellation is handled by the host interface).
-- **Final scientific assessment**: Human scientists examine mathematical correctness, judge physical meaning, and authorize which exact claim revisions may be disclosed.
-- **Publication gateway**: AI derivations remain internal until human assessment is recorded. The gateway checks the selected claim revision and all prerequisites; every new revision requires its own approval (see [human-review.md](human-review.md)).
+- **Reviewed export**: The optional `export-reviewed` command checks human approval for each selected claim revision and its prerequisites. See [human review](human-review.md).
 
 ---
 

@@ -32,7 +32,7 @@ Return updated task identities, material requests, recipient scopes and the
 next dispatch decision. Route scientific disagreements to the responsible
 researcher or verifier and retain the attribution of each conclusion.
 
-Before scientific release, assemble the current claim revisions, prerequisite
+For a requested human-reviewed export, assemble the current claim revisions, prerequisite
 versions, evidence and independent comparisons for human assessment. Request
 a human judgement of correctness, physical significance and disclosure scope.
 Accept release approval from an authenticated human reviewer through the

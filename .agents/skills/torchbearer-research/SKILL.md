@@ -38,6 +38,4 @@ the coordinator.
 
 Connect reusable claims to their exact prerequisite revisions, evidence and
 topics in the Scientific Memory Graph. Preserve failed attempts and superseded
-statements. Prepare the argument, assumptions and evidence for human verification
-and physical interpretation before publication; keep internal exploration open
-while that review is pending.
+statements. When human review is requested, supply the argument, assumptions and evidence.

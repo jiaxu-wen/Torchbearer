@@ -80,10 +80,10 @@ filtered by that scope. The host must keep original arguments and linked
 verification evidence outside a blinded verifier's node allowlist. The trusted
 host owns human-review and graph state.
 
-## Scientific release
+## Reviewed export
 
 Agent checks and human assessments are separate node types. Claims remain
-available for internal investigation before human review. Public-result export
+available for internal investigation before human review. The `export-reviewed` command
 requires a human assessment of correctness, physical meaning and disclosure for
 the exact claim revision and its prerequisite closure. See
 [human-review.md](human-review.md). The formats are described in

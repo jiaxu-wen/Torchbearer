@@ -4,6 +4,8 @@
 
 The catalogue reports the contribution of each study on a 100-point scale. The system paper's experiment compares anonymized manuscripts on the same problem using a separate [30-point rubric](manuscript-review-rubric.md). The two scores measure different things and have no conversion rule.
 
+The [31-paper calibration table](theory-calibration-20261217-bands.md) ([CSV](theory-calibration-20261217-bands.csv)) gives dimension-specific bands and reasoning for selected external papers. These examples calibrate judgments about contributions; they do not estimate journal-wide score distributions.
+
 ## Calculation
 
 Assign four integer scores to the **same central contribution**. Weight external testability by the fraction of available physical-value points earned.
