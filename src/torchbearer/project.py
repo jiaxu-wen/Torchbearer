@@ -133,9 +133,13 @@ class Project:
         self.db.execute('INSERT INTO work(id,line) VALUES(?,?)', (job, line))
         return {'queued': job}
 
+    def paused(self):
+        return bool(self.db.execute("SELECT 1 FROM controls WHERE key='paused' AND value='true'").fetchone())
+
     def ready(self, work):
-        return work['state'] == 'pending' and self.line(work['line'])['state'] == 'active' and all(
-            self.work(d)['state'] == 'completed' for d in work['spec']['depends_on'])
+        return work['state'] == 'pending' and not self.paused() and self.line(work['line'])['state'] == 'active' and all(
+            self.db.execute("SELECT 1 FROM tasks WHERE id=? AND state='completed'", (d,)).fetchone()
+            for d in work['spec']['depends_on'])
 
     def take(self, job, context):
         w = self.work(job)
@@ -336,17 +340,61 @@ class Project:
           JOIN findings f ON f.claim=a.id AND f.revision=a.revision''')
         return [dict(row) for row in rows]
 
-    def status(self, line=None):
-        if line:
+    def checkpoints(self, line):
+        """Last scientific state and recent completed work, ordered by receipt, not dispatch."""
+        rows = self.db.execute('''WITH ranked AS (
+            SELECT w.line,t.id,t.updated_at,json_extract(t.spec,'$.kind') kind,
+                   row_number() OVER (PARTITION BY w.line,json_extract(t.spec,'$.kind')
+                                      ORDER BY t.updated_at DESC,t.rowid DESC) position
+            FROM tasks t JOIN work w USING(id)
+            WHERE t.state='completed' AND (? IS NULL OR w.line=?))
+            SELECT r.line,r.id,r.kind,r.updated_at,
+                CASE WHEN r.kind='research' THEN t.result END research
+            FROM ranked r JOIN tasks t ON t.id=r.id WHERE r.position=1''', (line, line))
+        summaries = {}
+        for row in rows:
+            item = {'artifact': row['id'] + ':result', 'received': row['updated_at']}
+            if row['research']:
+                result = json.loads(row['research'])
+                for key in ('understanding', 'alternatives', 'next_action'):
+                    item[key] = result[key][:1000]
+            summaries.setdefault(row['line'], {})[row['kind']] = item
+        return summaries
+
+    def status(self, line=None, compact=False):
+        if line is not None:
             self.line(line)
         lines = [dict(r) for r in self.db.execute('SELECT * FROM lines WHERE ? IS NULL OR id=?', (line, line))]
         jobs = []
-        for row in self.db.execute('SELECT id FROM work WHERE ? IS NULL OR line=? ORDER BY rowid', (line, line)):
-            w = self.work(row['id'])
-            spec = w['spec']
-            jobs.append({**{k: w[k] for k in ('id', 'line', 'state', 'attempts', 'context_id', 'receipt', 'updated_at')},
-                         **{k: spec[k] for k in ('kind', 'goal', 'agent_id', 'depends_on')}, 'ready': self.ready(w)})
+        rows = self.db.execute('''SELECT t.id,t.state,t.spec,t.attempts,t.updated_at,w.context_id,w.receipt,w.line
+            FROM work w JOIN tasks t USING(id) WHERE (? IS NULL OR w.line=?)
+            AND (?=0 OR t.state NOT IN ('completed','cancelled')) ORDER BY w.rowid''', (line, line, compact))
+        for row in rows:
+            entry = dict(row)
+            spec = json.loads(entry.pop('spec'))
+            entry.update({k: spec[k] for k in ('kind', 'goal', 'agent_id', 'depends_on')})
+            entry['ready'] = self.ready({'state': row['state'], 'line': row['line'], 'spec': spec})
+            if row['state'] == 'pending' and not entry['ready']:
+                entry['waiting_on'] = {d: s for d in spec['depends_on']
+                                       if (s := self.db.execute('SELECT state FROM tasks WHERE id=?', (d,)).fetchone()[0]) != 'completed'}
+            jobs.append(entry)
         notices = [{**dict(r), 'body': json.loads(r['body'])} for r in self.db.execute(
             'SELECT * FROM notices WHERE resolved_by IS NULL AND (? IS NULL OR line=?)', (line, line))]
-        return {'lines': lines, 'jobs': jobs, 'feedback': notices,
+        paused = self.paused()
+        guide = self.db.execute("SELECT time,body FROM events WHERE kind='human.guidance' ORDER BY seq DESC LIMIT 1").fetchone() if paused else None
+        return {'paused': paused,
+                'latest_guidance': {'time': guide['time'], **json.loads(guide['body'])} if guide else None,
+                'lines': lines, 'jobs': jobs, 'feedback': notices, 'checkpoints': self.checkpoints(line),
                 'stale_dependencies': [r for r in self.stale() if not line or r['line'] == line]}
+
+    def history(self, line, before, limit):
+        """Read past line decisions, dispatches and actual receipt history without other lines' data."""
+        self.line(line)
+        if not 1 <= limit <= 100:
+            raise ValueError('Use a page of 1 to 100 events')
+        rows = self.db.execute('''SELECT e.seq,e.time,e.kind,e.body FROM events e
+            LEFT JOIN work w ON w.id=coalesce(json_extract(e.body,'$.job'),json_extract(e.body,'$.task_id'))
+            WHERE (? IS NULL OR e.seq<?) AND (json_extract(e.body,'$.line')=? OR w.line=?)
+            ORDER BY e.seq DESC LIMIT ?''', (before, before, line, line, limit + 1)).fetchall()
+        events = [{**dict(r), 'body': json.loads(r['body'])} for r in rows[:limit]]
+        return {'events': events, 'next_before': events[-1]['seq'] if len(rows) > limit else None}

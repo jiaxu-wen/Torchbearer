@@ -8,10 +8,14 @@ archives live under `.torchbearer/`. There is no separate background agent.
 
 ## Start or resume
 
-1. Call `project_status` before dispatch. For an existing question, recover the
-   line and reconcile running or held jobs first. Read the latest research result
-   with `read_artifact("JOB:result")`. Honor pauses, operator guidance, resource
-   limits and unfinished feedback. Never infer failure from elapsed time.
+1. Call `project_status(compact=true)` before dispatch. A project-wide pause
+   blocks new handoffs on all lines. Wait for the operator to lift it; keep taking
+   receipts from active jobs. For an existing line, check `checkpoints` for the
+   most recent understanding, alternatives and next step, then read that full
+   `JOB:result` via `read_artifact`. Recover earlier decisions and receipt history
+   with `line_history(line, before?, limit?)`. Reconcile running or held jobs
+   first. Honor line pauses, guidance, resource limits and unfinished feedback.
+   Never infer failure from elapsed time.
 2. For a new question, `start_line(line, question, constraints, parent?)` returns
    related memory. Use stable ASCII IDs (letters, digits, `_`, `-`). Record
    spending, time, computation, source and disclosure limits in `constraints`;
@@ -32,6 +36,7 @@ archives live under `.torchbearer/`. There is no separate background agent.
 - `queue_work(line, job, kind, goal, worker, materials?, after?)`: declare the
   actual worker as `{ "id": "...", "provider": "...", "model": "...",
   "parameter_id": "..." }`. Use the deployed model identity, not a role alias.
+  Reserve `file` and `claim` for artifact namespaces, not job names.
   List allowed artifact IDs in `materials`. `after` lists prerequisite job IDs
   **and grants their results**. Grant only what this recipient needs. A source
   or compute job may run alongside research; gate only the dependent follow-up.

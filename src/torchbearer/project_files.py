@@ -170,6 +170,8 @@ def handoff(project, root, job, context, attempt):
     w = project.work(job)
     if w['state'] != 'running' or context != w['context_id'] or attempt != w['attempts']:
         raise ValueError('Export only the current running reservation in its assigned context')
+    if project.paused():
+        raise ValueError('Dispatch is paused for the entire project')
     project.line(w['line'], active=True)
     spec = w['spec']
     packet = project.store.get_artifact(f'{job}:dispatch:{attempt}')['content']

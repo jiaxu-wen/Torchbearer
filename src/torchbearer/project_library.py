@@ -49,6 +49,7 @@ def search(project, query, limit):
 def bundle(project, root, line, manuscript, files):
     identifier(line)
     status = project.status(line)
+    status.pop('latest_guidance', None)  # Operator messages stay with the coordinator.
     if manuscript:
         w = project.work(manuscript)
         if w['line'] != line or w['state'] != 'completed' or w['spec']['kind'] != 'manuscript':

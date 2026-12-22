@@ -33,9 +33,14 @@ def create_server(root: Path):
             store.close()
 
     @server.tool()
-    def project_status(line: str | None = None) -> dict:
+    def project_status(line: str | None = None, compact: bool = False) -> dict:
         """Resume from persisted lines, ready jobs, running/held receipts, feedback and dependency changes."""
-        return call(Project.status, line)
+        return call(Project.status, line, compact)
+
+    @server.tool()
+    def line_history(line: str, before: int | None = None, limit: int = 25) -> dict:
+        """Read decisions and receipts newest first. Page backward with next_before; do not replay unknown work."""
+        return call(Project.history, line, before, limit)
 
     @server.tool()
     def start_line(line: str, question: str, constraints: str, parent: str | None = None) -> dict:

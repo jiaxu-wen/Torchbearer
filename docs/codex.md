@@ -65,6 +65,27 @@ scheduling when unattended continuation is desired. For isolated verification
 provide a different model and a context that cannot access the coordinator's
 workspace or tools. With one model, keep provisional findings and open checks.
 
+## Pause the whole project or recover it later
+
+After the first project MCP operation, the operator can suspend reservations
+and assignment exports on every branch. From the project root, run:
+
+```bash
+.torchbearer/venv/bin/torchbearer control --pause "Wait for revised compute limits"
+# Once the new limits have been communicated and applied:
+.torchbearer/venv/bin/torchbearer control --resume
+```
+
+On Windows use `.\.torchbearer\venv\Scripts\torchbearer.exe` instead. The command
+lists active or uncertain jobs. Monitor or cancel those through the host;
+existing assignments are not recalled. Resuming enables dispatch without
+launching jobs or overriding individual line pauses.
+
+In a fresh session ask the coordinator for `project_status(compact=true)`.
+It shows unfinished tasks, dependency blockers, feedback and the latest
+scientific choices per line. Ask for `line_history` to recover a previous
+receipt or decision; the full status also lists finished jobs.
+
 ## Sending an assignment outside the project
 
 Ask the coordinator to retain the needed files, reserve the job and use

@@ -54,7 +54,7 @@ Shared research contexts and independent verification contexts maintain strict s
 
 ## Direction constraints, intervention, and human assessment
 
-- **Steering & pausing**: Humans provide direction constraints or corrections through the coordinator at any stage. A human can also pause dispatch (`Runtime` checks pause state before each dispatch; active backend cancellation is handled by the host interface).
+- **Steering & pausing**: Humans provide direction constraints or corrections through the coordinator at any stage. [Project-wide pause](codex.md#pause-the-whole-project-or-recover-it-later) suspends new task reservations and assignment exports while allowing receipts. The host handles active job cancellation.
 - **Reviewed export**: The optional `export-reviewed` command checks human approval for each selected claim revision and its prerequisites. See [human review](human-review.md).
 
 ---

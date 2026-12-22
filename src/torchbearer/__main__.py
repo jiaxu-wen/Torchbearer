@@ -3,6 +3,8 @@
 import argparse
 import json
 import sys
+import sqlite3
+from pathlib import Path
 from .audit import AuditPolicy, scorecard
 from .backends import DemonstrationBackend
 from .command_backend import CommandBackend
@@ -85,14 +87,52 @@ def demo(store: Store) -> dict:
     return {"example_type": "synthetic_protocol_example", **summary(store)}
 
 
+def control(argv):
+    parser = argparse.ArgumentParser(prog='torchbearer control',
+                                     description='Pause or resume dispatch across all local project lines.')
+    parser.add_argument('--state', type=Path, default=Path('.torchbearer/project.sqlite'))
+    action = parser.add_mutually_exclusive_group(required=True)
+    action.add_argument('--pause', metavar='REASON')
+    action.add_argument('--resume', action='store_true')
+    args = parser.parse_args(argv)
+    if not args.state.is_file() or args.state.is_symlink() or args.state.parent.is_symlink():
+        parser.error('Select an initialized host project database')
+    reader = sqlite3.connect(args.state.resolve().as_uri() + '?mode=ro', uri=True)
+    try:
+        if not reader.execute("SELECT 1 FROM controls WHERE key='host_project'").fetchone():
+            parser.error('Use control only with a host-managed project')
+    except sqlite3.Error as exc:
+        parser.error(str(exc))
+    finally:
+        reader.close()
+    if args.pause is not None and not args.pause.strip():
+        parser.error('Record why the project is being paused')
+    store = Store(args.state)
+    try:
+        if not store.db.execute("SELECT 1 FROM controls WHERE key='host_project'").fetchone():
+            parser.error('Use control only with a host-managed project')
+        coordinator = Coordinator(store)
+        with store.transaction():
+            if args.resume:
+                coordinator.resume()
+            else:
+                coordinator.guide(args.pause, pause=True)
+            running = [r[0] for r in store.db.execute("SELECT id FROM tasks WHERE state IN ('running','held')")]
+        print(json.dumps({'paused': not args.resume, 'reconcile_in_host': running}, ensure_ascii=False))
+    finally:
+        store.close()
+
+
 def main():
+    if sys.argv[1:2] == ['control']:
+        return control(sys.argv[2:])
     if sys.argv[1:2] == ["init"]:
         from .install import main as install
         return install(sys.argv[2:])
     if sys.argv[1:2] == ["research"]:
         from .research_cli import main as research
         return research(sys.argv[2:])
-    parser = argparse.ArgumentParser(description=__doc__, epilog="Set up a Codex project: torchbearer init --help. For model-driven investigations: torchbearer research --help")
+    parser = argparse.ArgumentParser(description=__doc__, epilog="Project setup and pause: torchbearer init --help, torchbearer control --help. For model-driven investigations: torchbearer research --help")
     parser.add_argument("command", choices=["demo", "run", "status", "events", "audit", "graph", "trace", "impact", "release-status", "export-reviewed"])
     parser.add_argument("--state")
     parser.add_argument("--trace", help="JSON trace used by the audit command")
