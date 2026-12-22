@@ -1,4 +1,6 @@
-# Running a model-driven study
+# Running a bounded model-driven study
+
+For Codex CLI or desktop, use the [project installer](codex.md) instead.
 
 The `research` command runs a bounded investigation. The [coordinator](../src/torchbearer/research.py) schedules the work, [workers](../src/torchbearer/inference.py) supply scientific arguments, and SQLite holds the task history, independent accounts and claim revisions. The arithmetic `demo` uses synthetic results in a separate database.
 

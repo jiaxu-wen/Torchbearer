@@ -1,4 +1,8 @@
-# Scoped Knowledge Service (MCP)
+# Torchbearer MCP servers
+
+**Working in your own Codex project?** [Install the project server, Skills and root guides](../docs/codex.md) with `torchbearer init`. It provides the trusted coordinator with project state, memory, task handoffs and packaging over stdio. Never expose this server to blind verifiers.
+
+## Separate read-only knowledge server
 
 The Torchbearer MCP server exposes two read-only tools over a prepared corpus:
 
@@ -18,7 +22,7 @@ This implementation uses the official Python MCP SDK v1 (`mcp<2`; see [SDK docs]
 
 ---
 
-## Codex setup (recommended)
+## Codex setup for a standalone read-only corpus
 
 Codex automatically discovers all five Skills in `.agents/skills/` (`$torchbearer-coordinate`, `$torchbearer-research`, `$torchbearer-paper-research`, `$torchbearer-verify`, `$torchbearer-audit`).
 
@@ -29,7 +33,7 @@ python -m venv .venv
 source .venv/bin/activate
 python -m pip install '.[mcp]'
 
-codex mcp add torchbearer -- "$PWD/.venv/bin/python" -m torchbearer.mcp_server \
+codex mcp add torchbearer-knowledge -- "$PWD/.venv/bin/python" -m torchbearer.mcp_server \
   --corpus "$PWD/examples/corpus.json" \
   --scope "$PWD/examples/verifier_scope.json"
 codex mcp list
@@ -69,7 +73,7 @@ The example files (`examples/corpus.json`, `examples/verifier_scope.json`) are *
 
 1. Start a **separate scoped server and context** for each independent verifier, limited to the coordinator's approved brief.
 2. Freeze the verifier's independent account before releasing the original argument.
-3. Deliver the comparison packet to the **same verifier context** by updating its scoped server.
+3. Deliver the comparison packet to the **same verifier context** by restarting its scoped server with the approved comparison records.
 
 **Smoke check**: Confirm the server exposes exactly `search_records` and `read_record`, reads `toy:brief` and `toy:reference`, and blocks `toy:original`. See `tests/test_framework.py` for automated stdio tests.
 

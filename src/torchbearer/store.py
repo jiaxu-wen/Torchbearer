@@ -88,6 +88,18 @@ class Store:
 
     @contextmanager
     def transaction(self):
+        # A coordinator receipt can close a task, open a case and append memory
+        # together. Keep inner API transactions within the same write boundary.
+        if self.db.in_transaction:
+            self.db.execute("SAVEPOINT nested_write")
+            try:
+                yield
+            except BaseException:
+                self.db.execute("ROLLBACK TO nested_write")
+                raise
+            finally:
+                self.db.execute("RELEASE nested_write")
+            return
         self.db.execute("BEGIN IMMEDIATE")
         try:
             yield

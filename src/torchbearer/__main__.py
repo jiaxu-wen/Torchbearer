@@ -86,10 +86,13 @@ def demo(store: Store) -> dict:
 
 
 def main():
+    if sys.argv[1:2] == ["init"]:
+        from .install import main as install
+        return install(sys.argv[2:])
     if sys.argv[1:2] == ["research"]:
         from .research_cli import main as research
         return research(sys.argv[2:])
-    parser = argparse.ArgumentParser(description=__doc__, epilog="For model-driven investigations: torchbearer research --help")
+    parser = argparse.ArgumentParser(description=__doc__, epilog="Set up a Codex project: torchbearer init --help. For model-driven investigations: torchbearer research --help")
     parser.add_argument("command", choices=["demo", "run", "status", "events", "audit", "graph", "trace", "impact", "release-status", "export-reviewed"])
     parser.add_argument("--state")
     parser.add_argument("--trace", help="JSON trace used by the audit command")
@@ -138,6 +141,8 @@ def main():
         elif args.command == "run":
             if store.is_demo:
                 parser.error("Use a project database for run")
+            if store.db.execute("SELECT 1 FROM controls WHERE key='host_project'").fetchone():
+                parser.error('Resume this project with the project MCP in your host')
             if store.db.execute("SELECT 1 FROM controls WHERE key='research_runner'").fetchone():
                 parser.error("Continue this investigation with research --plan, not generic run")
             if not args.backend_config or args.max_steps < 1:

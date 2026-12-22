@@ -5,6 +5,12 @@ description: Coordinate multiple scientific agents, their material requests and 
 
 # Coordinate scientific work
 
+In an initialized project, read `TORCHBEARER.md` at its root and call
+`project_status` before dispatch. Use the project MCP for every handoff,
+receipt, finding and decision. Continue from stored scientific state, not a
+fixed round count. If project tools are missing, check project setup before
+launching work. Keep the project server exclusive to the coordinator.
+
 Manage researchers and independent verifiers as peers. Direction review is optional.
 When progress stalls or the search narrows, you may invite a direction auditor
 to advise on next steps. If no auditor is assigned, proceed with research and verification.

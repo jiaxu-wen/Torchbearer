@@ -5,10 +5,12 @@ Torchbearer extends an existing agent environment through three connected layers
 | Layer | Responsibility | Public entry |
 | :--- | :--- | :--- |
 | **Skills** | Research procedures, role behavior, and expected evidence | `.agents/skills/` |
-| **MCP knowledge service** | Scoped read-only access to scientific records and source material | `mcp/` |
+| **MCP services** | Project state and decisions for the coordinator; separately scoped, read-only knowledge for workers | [Project](codex.md) · [Knowledge](../mcp/README.md) |
 | **Workflow contracts** | Task identity, memory graph, verification, and crash recovery | `docs/`, `schemas/` |
 
-The [research runner](reproducibility.md) coordinates model calls, materials, verification and scientific memory. It can use HTTP inference or host commands. The host supplies the model deployments, approved sources and any external computation workers. Agents are identified by role, task context, and model deployment.
+In the [host-driven workflow](TORCHBEARER.md), the local harness chooses and executes work. The project MCP records branches, task reservations, receipts, evidence, exact claim dependencies, recheck notices and private handovers. Each reservation and each receipt is a separate SQLite transaction. The host can run ready work in parallel in separate contexts. It enforces tool permissions and the identity and isolation of the actual models.
+
+The optional bounded [research runner](reproducibility.md) coordinates model calls, materials, verification and scientific memory. It can use HTTP inference or host commands. The host supplies the model deployments, approved sources and any external computation workers. Agents are identified by role, task context, and model deployment.
 
 ---
 

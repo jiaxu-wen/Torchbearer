@@ -25,6 +25,6 @@ Return findings, evidence locations and the actual verification scope to the
 coordinator for research feedback. Record additional scientific contributions
 separately from checks of the originating result.
 
-Attach the independent account and comparison to the checked claim revision
-in the Scientific Memory Graph. If human review is requested, send the checked statements,
+Return both records to the coordinator for attachment to the exact claim revision.
+Never open the coordinator project or its MCP to retrieve or write records. If human review is requested, send the checked statements,
 assumptions and remaining issues through the coordinator.

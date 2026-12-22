@@ -64,6 +64,8 @@ def main(argv):
         parser.error('Select an existing project database')
     store = Store(args.state)
     try:
+        if store.db.execute("SELECT 1 FROM controls WHERE key='host_project'").fetchone():
+            parser.error('Resume this project with the project MCP in your host')
         if store.is_demo:
             parser.error('Research requires project state, not a demo database')
         if args.recover_stopped or args.receipt:

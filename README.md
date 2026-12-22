@@ -32,7 +32,33 @@
 
 ## Quick start
 
-Requires **Python 3.11+**. The built-in arithmetic demo runs locally with synthetic agents and **needs no API key**.
+### Use your existing Codex CLI or desktop app
+
+In **your own research project**, with Python 3.11+ and Git:
+
+```bash
+python3 -m venv .torchbearer/venv
+.torchbearer/venv/bin/python -m pip install 'torchbearer-framework[mcp] @ git+https://github.com/jiaxu-wen/Torchbearer.git@main'
+.torchbearer/venv/bin/torchbearer init
+```
+
+`init` registers a **project MCP server**, installs **five Skills**, and adds
+**AGENTS.md + TORCHBEARER.md** to the project root. Reopen the trusted project
+in Codex and ask, for example:
+
+> $torchbearer-coordinate Investigate the diffusion spectrum on a finite ring.
+> Use local tools, compare the closest precedents and deliver a research package.
+
+Codex runs the agents and tools. Torchbearer retains research lines, resource
+requests, receipts, claims, independent comparisons and downstream corrections.
+The project MCP is for the coordinator only. Independent checks require a
+separate isolated context with different model parameters.
+
+[Windows / Linux setup and resumption](docs/codex.md) · [Research protocol](docs/TORCHBEARER.md)
+
+### Try the arithmetic demo
+
+The built-in arithmetic demo runs locally with synthetic agents and **needs no API key**.
 
 ```bash
 git clone https://github.com/jiaxu-wen/Torchbearer.git
@@ -47,7 +73,7 @@ torchbearer status --state .torchbearer/demo.sqlite
 
 The demo runs two research tasks and a two-stage verification, retaining a supported claim and a failed attempt. Re-running reuses completed work. Use a fresh path for the first demo after upgrading: unmarked databases are treated as project data. See [`examples/graph_demo.py`](examples/graph_demo.py) for evidence tracing and revision impact.
 
-### Run a model-driven investigation
+### Alternative: run a bounded investigation with configured endpoints
 
 Configure two distinct models using the [deployment guide](docs/reproducibility.md), then run:
 
@@ -58,7 +84,7 @@ torchbearer research --plan examples/diffusion.json --agents .torchbearer/agents
 
 The coordinator sends the question to a researcher and a separate verifier. It freezes the independent derivation before revealing the researcher's argument for comparison. Increase `--rounds` to feed the findings back into the next revision. The same command resumes interrupted work from SQLite. [Material requests, optional audits and recovery](docs/reproducibility.md#materials-and-direction).
 
-### Use with Codex or Claude Code
+### Use individual Skills
 
 - **Codex**: Open this repository in Codex; it automatically discovers all five Skills in `.agents/skills/` (`$torchbearer-coordinate`, `$torchbearer-research`, `$torchbearer-paper-research`, `$torchbearer-verify`, `$torchbearer-audit`).
 - **Claude Code**: Copy `.agents/skills/torchbearer-*` into `.claude/skills/` and invoke them via slash commands (e.g., `/torchbearer-research`).
@@ -103,7 +129,7 @@ See [MCP & Agent Setup](mcp/README.md) to register the stdio server with per-rol
 
 | Topic | Guides |
 | :--- | :--- |
-| System & runtime | [Run a study](docs/reproducibility.md) · [Architecture](docs/architecture.md) · [Operations & recovery](docs/operations.md) · [Command workers](docs/command-backend.md) |
+| System & runtime | [Codex setup](docs/codex.md) · [Local protocol](docs/TORCHBEARER.md) · [Bounded runner](docs/reproducibility.md) · [Architecture](docs/architecture.md) · [Operations & recovery](docs/operations.md) · [Command workers](docs/command-backend.md) |
 | Research & review | [Independent verification](docs/verification.md) · [Optional direction audit](docs/direction-audit.md) · [Human review](docs/human-review.md) |
 | Knowledge & attribution | [Scientific memory](docs/scientific-memory.md) · [Contribution cards](docs/contribution-cards.md) |
 | System paper experiment | [30-point manuscript rubric](docs/manuscript-review-rubric.md) · Originality, physical significance and reliability (10 points each) |

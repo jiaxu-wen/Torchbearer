@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "torchbearer-framework"
-version = "0.3.2"
+version = "0.4.0"
 description = "A reference framework for autonomous, coordinated scientific agents"
 requires-python = ">=3.11"
 dependencies = []
@@ -16,5 +16,10 @@ mcp = ["mcp>=1.12,<2"]
 torchbearer = "torchbearer.__main__:main"
 torchbearer-mcp = "torchbearer.mcp_server:main"
 
-[tool.setuptools.packages.find]
-where = ["src"]
+[tool.setuptools]
+packages = ["torchbearer", "torchbearer.skills", "torchbearer.guides"]
+package-dir = {torchbearer = "src/torchbearer", "torchbearer.skills" = ".agents/skills", "torchbearer.guides" = "docs"}
+
+[tool.setuptools.package-data]
+"torchbearer.skills" = ["*/SKILL.md", "*/agents/*.yaml", "*/references/*.md", "*/references/*.json"]
+"torchbearer.guides" = ["TORCHBEARER.md", "theory-scoring-rubric*.md", "theory-calibration-*-bands.md", "theory-calibration-*-bands.csv", "direction-audit.md", "manuscript-review-rubric.md"]
