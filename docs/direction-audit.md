@@ -1,6 +1,6 @@
-# Research direction review
+# Optional research direction review
 
-Direction auditors are peers of researchers and verifiers under one coordinator.
+The coordinator may request a direction review when deciding whether to continue, narrow or redirect an investigation. Direction auditors work as peers of researchers and verifiers.
 They support research by examining **premature research closure** and
 **search-path contraction**. The scorecard calculates observations from a
 referenced trace; the auditor sends recommendations to the coordinator, which

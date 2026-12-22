@@ -1,6 +1,6 @@
 # Independent derivation and comparison
 
-Verifiers are peers of researchers and direction auditors under one coordinator.
+Verifiers and researchers work as peers under one coordinator. Independent verification can proceed without a direction audit.
 They support ongoing research by checking important questions and mature claims
 selected for scientific memory. The coordinator assigns a verifier whose
 declared model parameter identity differs from that of the researcher.

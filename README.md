@@ -12,7 +12,7 @@
 
 </div>
 
-**Torchbearer** coordinates AI researchers, independent verifiers, and direction auditors around a **Scientific Memory Graph** that tracks claims, assumptions, evidence, and revisions. The public [research catalogue](https://jiaxu-wen.github.io/Torchbearer/) ([中文版](https://jiaxu-wen.github.io/Torchbearer/zh/)) showcases **108 theoretical physics works** across condensed matter, quantum many-body physics, quantum optics, quantum information, statistical physics, particle physics, and gravitation.
+**Torchbearer** coordinates AI researchers, independent verifiers, and optional direction auditors around a **Scientific Memory Graph** that tracks claims, assumptions, evidence, and revisions. The public [research catalogue](https://jiaxu-wen.github.io/Torchbearer/) ([中文版](https://jiaxu-wen.github.io/Torchbearer/zh/)) showcases **108 theoretical physics works** across condensed matter, quantum many-body physics, quantum optics, quantum information, statistical physics, particle physics, and gravitation.
 
 ---
 
@@ -25,7 +25,7 @@
 1. **Coordinator (`torchbearer-coordinate`)** — Manages the shared goal, dependency-aware task queue, material grants, and access boundaries across all roles.
 2. **Researchers (`torchbearer-research`)** — Formulate questions, derive models, run computations, and request source material or supporting checks.
 3. **Independent Verifiers (`torchbearer-verify`)** — Derive an independent account in an isolated context using only the approved scientific brief, freeze it, and then compare it against the original argument.
-4. **Direction Auditors (`torchbearer-audit`)** — Review progress, exploration breadth, and continuation criteria, returning evidence-linked recommendations.
+4. **Direction Auditors (optional, `torchbearer-audit`)** — Review progress, exploration breadth, and continuation criteria, returning evidence-linked recommendations.
 5. **Scientific Memory Graph** — Connects claim revisions, assumptions, verification reports, and failed attempts so downstream conclusions are reassessed whenever a premise changes. Human scientists perform final review before public release.
 
 ---
@@ -93,7 +93,7 @@ See [MCP & Agent Setup](mcp/README.md) to register the stdio server with per-rol
 | Topic | Guides |
 | :--- | :--- |
 | System & runtime | [Architecture](docs/architecture.md) · [Operations & recovery](docs/operations.md) · [Command workers](docs/command-backend.md) |
-| Research & review | [Independent verification](docs/verification.md) · [Direction audit](docs/direction-audit.md) · [Human review](docs/human-review.md) |
+| Research & review | [Independent verification](docs/verification.md) · [Optional direction audit](docs/direction-audit.md) · [Human review](docs/human-review.md) |
 | Knowledge & attribution | [Scientific memory](docs/scientific-memory.md) · [Contribution cards](docs/contribution-cards.md) · [Manuscript review rubric](docs/manuscript-review-rubric.md) |
 | Integration & website | [Skills & MCP setup](mcp/README.md) · [Pages catalogue guide](website/README.md) · [Validation report](docs/validation.md) |
 

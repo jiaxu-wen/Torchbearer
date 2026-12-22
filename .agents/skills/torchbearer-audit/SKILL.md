@@ -1,6 +1,6 @@
 ---
 name: torchbearer-audit
-description: Review research direction using a referenced trace and semi-quantitative scorecard. Use when evaluating proposed termination, contraction of exploration, prolonged concentration on one method or a change in the scientific objective.
+description: Review research direction using a referenced trace and semi-quantitative scorecard. Use for optional direction reviews of proposed termination, contraction of exploration, prolonged concentration on one method or a change in the scientific objective.
 ---
 
 # Review the research direction

@@ -20,7 +20,7 @@ task. It writes a configuration with absolute worker paths. The CLI dispatches
 the task to a separate process, stores its result and preserves completion on
 restart. The example worker produces a deterministic response that echoes
 permitted material identities. The Python API supports the same process backend
-for multiple researchers, verifiers and auditors.
+for multiple researchers, verifiers and optional direction auditors.
 
 ## Host configuration
 

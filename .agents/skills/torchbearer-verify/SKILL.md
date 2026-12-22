@@ -5,8 +5,7 @@ description: Independently verify an important scientific claim under the Torchb
 
 # Independently derive and compare
 
-Work under the coordinator's management as a peer of researchers and direction
-auditors. Carry out selected checks to support the researcher's investigation.
+Work under the coordinator's management as a peer of researchers. Carry out selected checks to support the researcher's investigation.
 
 Use the assigned model, definitions, assumptions, proposition or problem, and
 approved initial evidence. Construct an independent argument in the assigned

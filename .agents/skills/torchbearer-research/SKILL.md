@@ -5,8 +5,7 @@ description: Conduct a sustained scientific investigation with an existing agent
 
 # Develop scientific evidence
 
-Work under the coordinator's management as a peer of verifiers and direction
-auditors.
+Work under the coordinator's management as a peer of verifiers.
 
 Read the scientific objective, direction constraints, available evidence and
 current research state. Select questions and subsequent research actions

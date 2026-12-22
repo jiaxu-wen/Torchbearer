@@ -31,7 +31,6 @@ def demo(store: Store) -> dict:
         ("research-b", "researcher", "demo-weights-b"),
         ("verify-a", "verifier", "demo-weights-c"),
         ("verify-b", "verifier", "demo-weights-d"),
-        ("direction-a", "auditor", "demo-weights-e"),
     ]:
         c.register(Agent(name, role, ModelIdentity("synthetic", name, parameter)))
     store.put_artifact("toy:brief", {"problem": "Derive the sum of the first n positive odd integers.",

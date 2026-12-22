@@ -5,8 +5,9 @@ description: Coordinate multiple scientific agents, their material requests and 
 
 # Coordinate scientific work
 
-Manage researchers, verifiers and direction auditors as peer scientific roles.
-Assign verification and direction review to support continuing research.
+Manage researchers and independent verifiers as peers. Direction review is optional.
+When progress stalls or the search narrows, you may invite a direction auditor
+to advise on next steps. If no auditor is assigned, proceed with research and verification.
 
 Maintain the shared scientific objective, direction constraints, current tasks
 and dependency state. Dispatch eligible tasks autonomously within those

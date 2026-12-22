@@ -12,15 +12,15 @@ The reference runtime supplies task, memory, and verification interfaces. Host a
 
 ---
 
-## One coordinator, three peer agent roles
+## Scientific roles under one coordinator
 
-One coordinator supervises three peer roles—**researchers**, **verifiers**, and **direction auditors**—maintaining the shared goal, dependency-aware work queue, material grants, and access boundaries.
+The coordinator manages the shared goal, dependency-aware work queue, material grants, and access boundaries. Researchers and verifiers can work without a direction auditor. When requested, the auditor advises the coordinator as a peer of both roles.
 
 | Role | Scientific responsibility | Coordinator interaction |
 | :--- | :--- | :--- |
 | **Researcher** | Select questions and methods, derive or compute, interpret evidence, and choose next steps | Request resources, share findings, submit claims and verification requests |
 | **Verifier** | Independently derive and then compare selected claims | Receive a scoped brief and staged disclosure; return the frozen account and comparison |
-| **Direction auditor** | Assess progress, exploration breadth, and continuation or scope changes | Receive a trace and supporting sources; return evidence-linked recommendations |
+| **Direction auditor (optional)** | Assess progress, exploration breadth, and continuation or scope changes | Receive a trace and supporting sources; return evidence-linked recommendations |
 
 ### Continuous research & verification loop
 
