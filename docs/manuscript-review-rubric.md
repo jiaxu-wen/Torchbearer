@@ -1,95 +1,52 @@
-# Torchbearer manuscript review rubric
+# Scoring rubric for theoretical physics manuscripts
 
-Score one completed theoretical-physics work using the final manuscript, its appendices and supporting materials from the same version. Assign an integer from **0 to 4** to each of five dimensions. Weight them equally and add the scores for a **total out of 20**. A score of **2** denotes a substantive contribution on that dimension, **3** a strong one and **4** an exceptional one. Select the highest level whose defining condition the evidence supports.
+## Assessment and scoring
 
-## 1. Originality
+Score originality, physical significance and reliability from 0 to 10 in steps of 0.5. Sum the three scores for a maximum of 30.
 
-What step does the manuscript take beyond the closest prior result, once assumptions and claimed precision are matched?
+The same reviewer reads all anonymized manuscripts for a problem. Identify the physical alternatives specified by the question and the observable, assumptions, quantifiers, precision and order of limits needed to distinguish them. Record each manuscript's stated answer and the answer its evidence supports, including their respective conditions.
 
-| Score | Criterion |
-| ---: | --- |
-| 0 | Prior work already establishes the central result, or the result follows directly from it under the same conditions. |
-| 1 | The work adds a local refinement to a known result. The physical inference and the reasoning needed to obtain it remain essentially the same. |
-| 2 | The result requires an identifiable new physical or mathematical step. The reviewer can locate that step and explain why the closest precedent does not supply it. |
-| 3 | A new idea overcomes a specific obstacle in prior work and yields a conclusion that the previous approach could not reach. |
-| 4 | The work establishes a new principle or method, or settles an open question through a decisive conceptual advance. Comparison with the strongest relevant precedent establishes where the advance lies. |
+Originality concerns the new reasoning, physical significance the physical facts established, and reliability the support for the claims. Score each manuscript against the reference points, then compare scores within the problem and cite the decisive passages. Identical answers can differ in derivation and evidentiary support.
 
-## 2. Physical significance
+Assign 0 below the threshold and 0.5 when it is just met. Choose integer or half-point scores between the reference points. A half point denotes a specific, traceable scientific difference of limited consequence.
 
-Within the problem's own field, what can a physicist now infer, distinguish or rule out?
+Assess multiple findings through what they establish together. A finding makes a distinct contribution if removing it reopens a physical possibility. Equivalent formulations, direct special cases, steps of the same proof and results outside the question receive no separate credit. Scores are independent of rank and score distribution.
 
-| Score | Criterion |
-| ---: | --- |
-| 0 | The central result has no identifiable consequence for a physical question posed in the manuscript or the relevant literature. |
-| 1 | The result sharpens a detail of an existing answer. The physical judgement at stake changes little. |
-| 2 | The result answers a defined physical question and changes a specific inference, prediction or choice. |
-| 3 | The answer resolves a documented ambiguity or removes a consequential limitation. The manuscript shows which physical judgement this changes and why that change matters. |
-| 4 | The answer revises a central understanding of the problem or establishes a previously unsettled limit on what is physically possible or observable. Its consequences follow from the result and its stated conditions. |
+## Originality
 
-## 3. Scientific soundness
+Identify the closest public precedent at a common cutoff date. Determine where applying it unchanged would fail and which inference the manuscript changes. For combinations of existing tools, assess the new connection that makes them work together. Provenance, citation counts and length carry no points.
 
-What error could change the central inference, and what **completed evidence** rules it out? Identify the weakest indispensable step and the strongest credible failure mode. Assess support at the claimed scope and precision.
+| Score | Reference point |
+|---:|---|
+| 0.5 | A key step requires a new construction beyond direct substitution into a known relation. The remaining argument follows the established approach. |
+| 5 | A new mechanism, variable or representation removes a central obstruction and changes the derivation. |
+| 8 | A new connection derives a crucial relation previously assumed independently or explains two behaviors the earlier approach could not distinguish. |
+| 10 | A new principle explains when previous approaches succeed or fail and yields a crucial conclusion inaccessible to those approaches. |
 
-| Score | Criterion |
-| ---: | --- |
-| 0 | A contradiction defeats the claim, or there is no relevant evidence. Specify which. |
-| 1 | An unresolved gap could reverse the central conclusion. |
-| 2 | Evidence supports the direction or a narrower result, but leaves a material precision or scope claim uncontrolled. |
-| 3 | The chain supports the stated inference and controls the main errors. Identify what remains short of a decisive proof or cross-check. |
-| 4 | A complete checkable proof closes the critical steps, or independent evidence with different failure modes decisively excludes the credible alternatives at the claimed precision. Name the decisive step and the failure it excludes. |
+## Physical significance
 
-Separate calibration from held-out outcomes. Reusing a fitted input, repeating the same computation, or naming a verifier is not independent evidence. Credit actual checks, not proposed checks. Neither simplicity nor complexity changes the bar.
+Compare the physical answers compatible with the evidence before and after the argument. Assess a criterion by the cases it resolves and a mechanism by the constraints it places on observables or subsequent evolution. Use the precision needed to decide the stated question.
 
-## 4. Generality
+| Score | Reference point |
+|---:|---|
+| 0.5 | The work isolates a concrete physical condition that determines the answer but leaves its validity open. |
+| 3 | The work determines behavior in a relevant restricted case or tightens a bound on the target quantity while all leading explanations remain viable. |
+| 6 | A consequential competing explanation or major pathway is excluded while the final verdict remains open. |
+| 7 | The work further establishes a quantitative requirement on the remaining explanations that discriminates between viable evolutions or predictions. |
+| 8 | The original proposition is proved or refuted with all required quantifiers, precision and limits. |
+| 10 | The solution also explains the mechanism determining the answer and yields a separate prediction that discriminates between competing explanations. |
 
-Across what physically meaningful range does the same conclusion hold, and what establishes that range?
+Resolving a separate secondary ambiguity without changing the main verdict can warrant 0.5 within the same level. When findings jointly settle the question, score the solution directly. One admissible counterexample settles a universal proposition. An unresolved problem scores at most 7.5.
 
-| Score | Criterion |
-| ---: | --- |
-| 0 | The result is established only for one fully specified case. Its extension under a meaningful change of conditions is undetermined. |
-| 1 | The conclusion survives a limited variation within the original setting. Its reach beyond that neighbourhood is open. |
-| 2 | A derivation or systematic comparison establishes the result for a physically defined class. The conditions for membership are explicit. |
-| 3 | The same conclusion holds across materially different regimes, or a proof covers a broad class. The work identifies the assumptions that delimit this reach. |
-| 4 | The work identifies a common structure that explains why the result transfers across distinct physical settings or theoretical frameworks. It derives or independently verifies the transfer and characterizes its limits. |
+## Reliability
 
-Judge breadth by which physical assumptions can change. When a general law and a particular realization appear together, identify which is the central contribution and report the supported scope of each.
+Challenge the most vulnerable essential inference with a calculation, bound or counterexample. Determine whether a gap threatens the central answer, affects only the reported precision or is independent of the central argument. Give equal evidentiary standing to the main text, appendices and verifiable references. Check the assumptions and errors of each result used. A clearly delimited partial result can earn full marks.
 
-## 5. Testability
+| Score | Reference point |
+|---:|---|
+| 0.5 | A decisive gap needs substantial repair. The reviewer can supply a complete argument from existing premises that preserves the central conclusion. |
+| 5 | The established error bound secures the central verdict, but a new estimate is needed to justify an additional precision claim. |
+| 8 | Both the central verdict and the reported precision follow from established premises. The reviewer can supply a short argument for the missing step. |
+| 10 | The evidence covers all decisive cases, with sufficient control of relevant assumptions, boundaries, errors and limiting steps. |
 
-Set aside whether the result has already been verified. Can an independent investigator identify a **decisive failure**? State the admissible inputs, observable or proposition, and adverse outcome before considering the reported success.
-
-| Score | Criterion |
-| ---: | --- |
-| 0 | No observable outcome or mathematical counterexample could count against the claim as stated. |
-| 1 | A target is named, but the conditions or meaning of failure are undefined. |
-| 2 | A plausible procedure exists, but an unresolved input, convention or threshold can change the verdict. |
-| 3 | An independent investigator can perform a specified check and recognize disagreement. Identify what still prevents distinguishing genuine failure from an out-of-scope case or insufficient resolution. |
-| 4 | The check specifies a decisive adverse outcome for the central claim and a way to exclude spurious disagreement. For a theorem, give checkable hypotheses and an exact violating property; for quantitative work, give the comparison, uncertainty or convergence rule, and rejection criterion. No consequential choice is left to the investigator. |
-
-A successful calculation or proof alone earns no testability points. A check can be fully specified even if never performed. Mathematical, numerical and empirical checks are equally eligible. Use the same claim as in dimension 3; score independently, with no requirement that scores differ.
-
-## Review procedure
-
-1. **State the claim.** Give the physical object, assumptions, target quantity or proposition, and strongest conclusion in one or two sentences. Locate the decisive equation, theorem, figure or passage. Evaluate this same contribution across all five dimensions.
-2. **Compare the selected reference papers.** Before review, prepare the four-part literature contribution cards for the key reference papers relevant to each manuscript. Supply these cards with the manuscript and its supporting materials. Each card records (i) the source and the passage, equation or figure that supplies the evidence, (ii) the physical question, model and obstacle, (iii) the result established and the assumptions that give it value, and (iv) its relation to the current work, including inherited results and the proposed advance. Match the closest precedent to the manuscript in assumptions, observable and precision. Record the new step for **Originality** and the physical judgement it changes for **Physical significance**. Ground the other three scores in the manuscript's derivations, supported scope and proposed or completed checks. Link the source card to the relevant claim while retaining its external paper identifier.
-3. **Justify each score.** Give one decisive reason and a source location for each dimension. When a necessary document is inaccessible, enter *Pending* and identify it. Use 0 when the available record supports the zero criterion. Report the total only when all five scores are assigned. Flag a refuted central claim beside the total and cite the contradiction.
-4. **Score with group assignments concealed.** The baseline (control) group uses a workflow without the Scientific Memory Graph, independent verifiers or direction auditors. The full-system (experimental) group uses the full Torchbearer workflow with all three components. Freeze the rubric and eligible manuscript versions before scoring, and give the reviewer the same access to scientific materials for both groups. Keep each manuscript's group assignment from the reviewer throughout scoring. Retain independent judgements and the grounds for resolving disagreements. After the reviewer has recorded all scores, the author holding the group assignments matches each score record to its manuscript and group, then calculates the group means.
-
-## Review record
-
-**Manuscript and version** —\
-**Central claim and conditions** —\
-**Closest precedent, source location and new step** —
-
-| Dimension | Score (0–4) | Decisive reason and source location |
-| --- | ---: | --- |
-| Originality |  |  |
-| Physical significance |  |  |
-| Scientific soundness |  |  |
-| Generality |  |  |
-| Testability |  |  |
-
-**Total** — \__\_ / 20\
-**Central claim status or pending material, if applicable** —
-
-The five dimensions and scoring levels are specific to this project. The precedent comparison draws on claim extraction and full-text comparison with related work: [Afzal et al., EACL 2026](https://aclanthology.org/2026.eacl-long.121/) · [Zhang et al., OpenNovelty (arXiv:2601.01576)](https://www.google.com/search?q=https%3A%2F%2Farxiv.org%2Fabs%2F2601.01576).
+Assign 0 when the evidence permits the opposite central verdict and excluding it requires a new premise or essential result. A precision shortfall affects physical significance only if it impedes resolution of the original question. Routine cross-checks across sections, direct substitutions and errors in remarks independent of the central argument do not reduce reliability.
