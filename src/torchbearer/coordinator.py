@@ -2,6 +2,7 @@
 
 import json
 from dataclasses import asdict
+from . import __version__
 from .contracts import Agent, ModelIdentity, Task, verification_target
 from .graph import resolve_dependencies
 from .store import Store, canonical, now
@@ -75,8 +76,8 @@ class Coordinator:
         for case in active:
             if task.case_id != case["id"] or task.kind != "blind_derivation":
                 raise PermissionError("Reserve the verifier context for its active independent derivation")
-            if not set(task.artifact_ids).issubset(json.loads(case["brief"])):
-                raise PermissionError("The independent stage only accepts the approved brief")
+            if list(task.artifact_ids) != json.loads(case["brief"]):
+                raise PermissionError("The independent stage requires the complete approved brief in order")
             if task.context:
                 raise PermissionError("Additional context must enter through the approved brief")
 
@@ -96,7 +97,9 @@ class Coordinator:
             raise ValueError("Assign a researcher and a verifier to the case")
         if r.model.parameter_id == v.model.parameter_id:
             raise ValueError("Use different model parameter identities for research and verification")
-        if original_id in brief_ids or not brief_ids:
+        if (r.model.provider, r.model.model) == (v.model.provider, v.model.model):
+            raise ValueError('Use distinct deployments for verification')
+        if original_id in brief_ids or not brief_ids or len(set(brief_ids)) != len(brief_ids):
             raise ValueError("The brief must be complete and exclude the originating argument")
         self.store.get_artifact(original_id)
         if self.store.authorized(original_id, verifier):
@@ -105,7 +108,8 @@ class Coordinator:
             raise ValueError("This verifier already has an active independent derivation")
         with self.store.transaction():
             for artifact_id in brief_ids:
-                self.store.get_artifact(artifact_id)
+                if not self.store.authorized(artifact_id, researcher):
+                    raise ValueError('Blind inputs must have been granted to the researcher')
                 self.store.grant(artifact_id, verifier)
             target = None
             if target_claim is not None:
@@ -113,7 +117,7 @@ class Coordinator:
                     dependencies=resolve_dependencies(self.store, target_claim.get("depends_on", []))))
             self.store.db.execute("INSERT INTO cases(id,researcher,verifier,brief,original,state,target_claim) VALUES(?,?,?,?,?,'deriving',?)",
                                   (case_id, researcher, verifier, canonical(brief_ids), original_id, target))
-            self.store.event("verification.opened", case_id=case_id, researcher=researcher,
+            self.store.event("verification.opened", software_version=__version__, case_id=case_id, researcher=researcher,
                              verifier=verifier, researcher_parameters=r.model.parameter_id,
                              verifier_parameters=v.model.parameter_id, brief_ids=brief_ids)
 
@@ -133,7 +137,7 @@ class Coordinator:
             self.store.grant(artifact_id, case["verifier"])
             self.store.db.execute("UPDATE cases SET state='frozen',frozen_artifact=?,frozen_hash=? WHERE id=?",
                                   (artifact_id, sha, case_id))
-            self.store.event("verification.frozen", case_id=case_id, artifact_id=artifact_id, sha256=sha)
+            self.store.event("verification.frozen", software_version=__version__, case_id=case_id, artifact_id=artifact_id, sha256=sha)
         return artifact_id
 
     def comparison_task(self, case_id: str, task_id: str, *, goal: str | None = None,
@@ -158,7 +162,7 @@ class Coordinator:
                 self.store.grant(aid, case["verifier"])
             self.store.grant(case["original"], case["verifier"])
             self.store.db.execute("UPDATE cases SET state='comparing',comparison_task=? WHERE id=?", (task_id, case_id))
-            self.store.event("verification.disclosed", case_id=case_id, original_id=case["original"])
+            self.store.event("verification.disclosed", software_version=__version__, case_id=case_id, original_id=case["original"])
             self._submit(task)
         return task
 
@@ -172,7 +176,7 @@ class Coordinator:
                 or spec["agent_id"] != case["verifier"] or spec["kind"] != "comparison"):
             raise ValueError("Comparison task identity mismatch")
         self.store.db.execute("UPDATE cases SET state='complete',comparison=? WHERE id=?", (task["result"], case_id))
-        self.store.event("verification.completed", case_id=case_id, task_id=task_id)
+        self.store.event("verification.completed", software_version=__version__, case_id=case_id, task_id=task_id)
 
     def guide(self, message: str, *, task_ids: list[str] | None = None, pause: bool = False):
         """Human guidance enters control state, then is translated into scoped tasks."""

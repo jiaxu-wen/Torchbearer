@@ -1,5 +1,10 @@
 # Human assessment and reviewed exports
 
+Human scientists set the research boundaries, assess physical meaning and
+verify derivations before journal publication. They take responsibility for
+published claims. A Lean proof can support the mathematical steps; the
+physical model and its interpretation still need scientific assessment.
+
 `export-reviewed` builds a packet of claims with documented human assessments. The research catalogue is published separately and marks individual reviewed versions with a **Human-reviewed** badge.
 
 ## Assessment record

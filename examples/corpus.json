@@ -3,12 +3,15 @@
   "records": [
     {
       "id": "toy:brief",
+      "revision": 1,
       "kind": "scientific_brief",
       "title": "Toy sequence task",
       "text": "Derive the sum of the first n positive odd integers, for nonnegative integer n."
     },
     {
       "id": "toy:reference",
+      "source_id": "synthetic:arithmetic-progression",
+      "revision": 1,
       "kind": "source_card",
       "title": "Arithmetic progression identity",
       "text": "A finite arithmetic progression has sum equal to its number of terms multiplied by the mean of its endpoints.",
@@ -32,6 +35,7 @@
     },
     {
       "id": "toy:original",
+      "revision": 1,
       "kind": "originating_argument",
       "title": "Original toy argument",
       "text": "For n odd integers the endpoints average to n, giving n squared."

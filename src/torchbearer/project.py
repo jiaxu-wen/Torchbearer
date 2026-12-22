@@ -3,7 +3,7 @@
 from dataclasses import asdict
 import json
 
-from . import materials as supplies
+from . import __version__, materials as supplies
 from .contracts import Agent, ModelIdentity, Task
 from .coordinator import Coordinator
 from .graph import resolve_dependencies
@@ -134,7 +134,8 @@ class Project:
                     f"claim:{body['premise']}:{body['current']}"]
         return {'seq': seq, 'kind': row['kind'], 'detail': body, 'materials': refs}
 
-    def queue(self, line, job, kind, goal, worker, materials, after, fulfills=None, feedback=()):
+    def queue(self, line, job, kind, goal, worker, materials, after, fulfills=None, feedback=(),
+              starting_conditions=None, initial_files=()):
         self.line(line, active=True)
         identifier(job)
         if job in ('claim', 'file', 'request'):
@@ -149,6 +150,21 @@ class Project:
         if fulfills is not None and fulfills not in materials:
             materials = [*materials, fulfills]
         context = {}
+        if starting_conditions is not None or initial_files:
+            if kind != 'research':
+                raise ValueError('Only research jobs establish shared starting conditions')
+            require(starting_conditions, 'problem', 'definitions')
+            assumptions = starting_conditions.get('assumptions')
+            if (set(starting_conditions) != {'problem', 'definitions', 'assumptions'}
+                    or not isinstance(assumptions, list) or not all(map(text, assumptions))
+                    or len(set(assumptions)) != len(assumptions)):
+                raise ValueError('Supply only problem, definitions and an array of distinct assumptions')
+            # Pin the common inputs before the author runs. Other grants (including
+            # prior results and feedback) can never enter this set by inheritance.
+            shared = [job + ':start', *file_ids(self, initial_files)]
+            self.store.put_artifact(shared[0], starting_conditions, visibility='restricted', origin=job)
+            context['initial_materials'] = shared
+            materials = list(dict.fromkeys([*shared, *materials]))
         if feedback:
             if kind != 'research' or len(set(feedback)) != len(feedback):
                 raise ValueError('Select distinct feedback items for a research job')
@@ -199,7 +215,7 @@ class Project:
         attempt = w['attempts'] + 1
         self.db.execute("UPDATE tasks SET state='running',attempts=?,updated_at=? WHERE id=?", (attempt, now(), job))
         self.db.execute('UPDATE work SET context_id=?,receipt=NULL WHERE id=?', (context, job))
-        self.store.event('work.reserved', job=job, attempt=attempt, context=context)
+        self.store.event('work.reserved', job=job, attempt=attempt, context=context, software_version=__version__)
         packet = {'goal': task.goal, 'materials': packet_materials(self, materials, task.kind == 'blind_derivation')}
         if not task.case_id:
             line = self.line(w['line'])
@@ -231,7 +247,8 @@ class Project:
         self.db.execute('UPDATE tasks SET state=?,result=?,updated_at=? WHERE id=?',
                         (status, canonical(result) if result is not None else None, now(), job))
         self.db.execute('UPDATE work SET receipt=? WHERE id=?', (receipt, job))
-        self.store.event('work.receipt', job=job, attempt=attempt, context=context, receipt=receipt, state=status)
+        self.store.event('work.receipt', job=job, attempt=attempt, context=context, receipt=receipt, state=status,
+                         software_version=__version__)
         response = {'job': job, 'state': status}
         if status != 'completed':
             return response
@@ -294,7 +311,7 @@ class Project:
         return {'cancelled': job}
 
     def finding(self, source, claim_id, revision, statement, assumptions, topics, premises,
-                evidence, outcome, failure_reason, verifier, brief, brief_files=()):
+                evidence, outcome, failure_reason, verifier, domain_of_validity):
         w = self.work(source)
         self.line(w['line'], active=True)
         if w['spec']['kind'] != 'research' or w['state'] != 'completed':
@@ -306,6 +323,8 @@ class Project:
         latest = self.db.execute('SELECT MAX(revision) FROM claims WHERE id=?', (claim_id,)).fetchone()[0] or 0
         if revision != latest + 1 or (prior['rev'] or 0) != latest:
             raise ValueError('Use the next revision and finish any open verification first')
+        if not text(domain_of_validity):
+            raise ValueError('State the domain of validity for this revision')
         if not text(statement) or not topics or any(not text(v) for v in topics + assumptions):
             raise ValueError('Supply the statement, assumptions and at least one topic')
         if len(set(topics)) != len(topics) or len(set(assumptions)) != len(assumptions):
@@ -314,37 +333,39 @@ class Project:
             raise ValueError('Pin other claims by ID and revision')
         dependencies = resolve_dependencies(self.store, premises)
         original = source + ':result'
-        evidence_ids = list(dict.fromkeys([original, *evidence]))
+        initial = w['spec']['context'].get('initial_materials', [])
+        evidence_ids = list(dict.fromkeys([original, *initial, *evidence]))
         for aid in evidence_ids:
             self.store.get_artifact(aid)
         case = f'check:{claim_id}:{revision}' if verifier is not None else None
         claim = {'id': claim_id, 'revision': revision, 'statement': statement, 'assumptions': assumptions,
+                 'domain_of_validity': domain_of_validity, 'software_version': __version__,
                  'topic_ids': topics, 'depends_on': dependencies, 'evidence_ids': evidence_ids,
                  'outcome': outcome, 'verification': {'agent': case, 'human': None}}
         if case:
-            if not text(brief) or outcome != 'unresolved' or failure_reason:
-                raise ValueError('Submit an unresolved target and a separately prepared blind brief')
+            if outcome != 'unresolved' or failure_reason:
+                raise ValueError('Submit an unresolved verification target')
+            if not initial:
+                raise ValueError('First dispatch research with shared starting_conditions; no retrospective briefs')
+            start = self.store.get_artifact(initial[0])['content']
+            if set(start['assumptions']) != set(assumptions):
+                raise ValueError('Changed assumptions require a new research assignment with revised starting conditions')
             agent = self.register(verifier, 'verifier')
             researcher = self.coordinator.agent(w['spec']['agent_id'])
-            if (researcher.model.provider, researcher.model.model) == (agent.model.provider, agent.model.model):
-                raise ValueError('Use distinct deployments for verification')
             if self.db.execute('SELECT 1 FROM cases WHERE verifier=?', (agent.id,)).fetchone():
                 raise ValueError('Assign a fresh verifier ID for each check')
-            aid = case + ':brief'
-            self.store.put_artifact(aid, {'brief': brief}, visibility='restricted', origin='coordinator')
             argument = case + ':argument'
             self.store.put_artifact(argument, {
                 'statement': statement, 'assumptions': assumptions, 'premises': dependencies,
-                'argument': w['result'],
+                'domain_of_validity': domain_of_validity, 'argument': w['result'],
                 'evidence': [self.store.get_artifact(key)['content'] for key in evidence_ids[1:]],
             }, visibility='restricted', origin=source)
-            initial = [aid, *file_ids(self, brief_files)]
             self.coordinator.begin_verification(case, researcher.id, agent.id, initial, argument, target_claim=claim)
             job = case + ':derive'
             self.coordinator.submit(Task(job, agent.id, 'blind_derivation', DERIVE, tuple(initial), case_id=case))
             self.db.execute('INSERT INTO work(id,line) VALUES(?,?)', (job, w['line']))
         else:
-            if brief or brief_files or outcome not in ('unresolved', 'conditional', 'failed_attempt', 'counterexample'):
+            if outcome not in ('unresolved', 'conditional', 'failed_attempt', 'counterexample'):
                 raise ValueError('Use a provisional or negative outcome, or assign a verifier')
             if outcome == 'failed_attempt':
                 if not text(failure_reason):

@@ -76,6 +76,14 @@
           "type": "string",
           "minLength": 1
         },
+        "domain_of_validity": {
+          "type": "string",
+          "minLength": 1
+        },
+        "software_version": {
+          "type": "string",
+          "minLength": 1
+        },
         "assumptions": {
           "type": "array",
           "items": {
@@ -198,6 +206,13 @@
             ]
           }
         }
+      ]
+    },
+    "project_finding": {
+      "description": "A claim registered by the project MCP from version 0.6 onward.",
+      "allOf": [
+        { "$ref": "#/$defs/claim" },
+        { "required": ["domain_of_validity", "software_version"] }
       ]
     },
     "task": {

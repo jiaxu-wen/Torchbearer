@@ -81,6 +81,13 @@ The example files (`examples/corpus.json`, `examples/verifier_scope.json`) are *
 
 ## Data contract
 
-Each record includes an `id`, `kind`, `title`, and `text`, plus optional `provenance` and `conditions`. The server only reads the local corpus; source acquisition and corpus updates are handled by the host coordinator workflow.
+Give each edition a unique immutable `id`, a stable `source_id`, an exact
+`revision`, `kind`, `title` and `text`. For example, `paper-42-v2` and
+`paper-42-v3` can share a DOI while granting access only to `paper-42-v2`.
+For a single edition the source defaults to `id`; `version` is accepted as
+an alias for `revision`. Unversioned scoped records must be updated before
+use. Both tools return the normalized source ID and revision. Capture stderr
+in the trusted host for timestamped access records without queries or body
+text. The host prepares the corpus and enforces filesystem isolation.
 
 **References**: [Codex Skills](https://developers.openai.com/codex/skills) · [Codex MCP](https://developers.openai.com/codex/mcp) · [Agent Skills Spec](https://agentskills.io/specification) · [Claude Code Skills](https://code.claude.com/docs/en/skills) · [Claude Code MCP](https://code.claude.com/docs/en/mcp)

@@ -26,10 +26,11 @@ Check open material requests in `project_status`. Reuse a matching result or
 assign its acquisition with `queue_work.fulfills`. Give the returned feedback
 sequence to the follow-up research job and record its response. A completed
 retrieval is distinct from the researcher interpreting it.
-For independent verification, select a different model parameter identity,
-prepare the common scientific brief and preserve its access scope until the
-independent account is retained. Release the originating argument only for the
-comparison stage.
+Before research, pin the question, definitions, assumptions and approved initial
+evidence in `queue_work` as described in `TORCHBEARER.md`. For important
+questions and mature claims, assign a fresh verifier with different weights.
+Send the shared starting conditions in isolation. After freezing, release
+the original argument to the same context and route discrepancies back.
 
 Record completed work and the next actionable state. Recover uncertain
 invocations from their receipts before another dispatch. Translate new human

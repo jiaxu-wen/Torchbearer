@@ -7,7 +7,7 @@ from .audit import scorecard
 from .materials import decide as decide_material
 from .project import Project
 from .project_files import handoff, private_dir, response_result, restore_file, retain_file
-from .project_library import bundle, search, topics as list_topics, trace
+from .project_library import bundle, contribution_card, search, topics as list_topics, trace
 from .store import Store
 
 
@@ -58,11 +58,15 @@ def create_server(root: Path):
     @server.tool()
     def queue_work(line: str, job: str, kind: str, goal: str, worker: dict,
                    materials: list[str] | None = None, after: list[str] | None = None,
-                   fulfills: str | None = None, feedback: list[int] | None = None) -> dict:
+                   fulfills: str | None = None, feedback: list[int] | None = None,
+                   starting_conditions: dict | None = None, initial_files: list[str] | None = None) -> dict:
         """Queue research, literature, compute, audit or manuscript. Worker: id, provider, model, parameter_id.
         Grant materials and after (prerequisite jobs whose results are shared) explicitly. Manuscripts need claim:ID:REVISION materials.
+        For research to be verified, pin starting_conditions {problem, definitions, assumptions: [str]} and approved
+        initial_files before dispatch. These are the only inputs replayed to a blind verifier.
         Set fulfills to an open request ID. Use feedback sequence numbers to grant reports and changed premises to a researcher."""
-        return call(Project.queue, line, job, kind, goal, worker, materials or [], after or [], fulfills, feedback or [])
+        return call(Project.queue, line, job, kind, goal, worker, materials or [], after or [], fulfills, feedback or [],
+                    starting_conditions, initial_files or [])
 
     @server.tool()
     def resolve_request(request: str, action: str, reason: str, supplier: str | None = None) -> dict:
@@ -110,19 +114,25 @@ def create_server(root: Path):
 
     @server.tool()
     def record_finding(source: str, claim_id: str, revision: int, statement: str, assumptions: list[str],
-                       topics: list[str], premises: list[dict] | None = None, evidence: list[str] | None = None,
+                       topics: list[str], domain_of_validity: str, premises: list[dict] | None = None,
+                       evidence: list[str] | None = None,
                        outcome: str = 'unresolved', failure_reason: str | None = None,
-                       verifier: dict | None = None, brief: str | None = None,
-                       brief_files: list[str] | None = None) -> dict:
+                       verifier: dict | None = None) -> dict:
         """Append a finding from completed research with pinned premises [{id,revision}] and evidence artifact IDs.
-        Supply a distinct verifier (id/provider/model/parameter_id) and clean brief. Only brief_files go to blind derivation; evidence files follow after freeze."""
+        Supply a distinct verifier (id/provider/model/parameter_id) for mature claims. The blind stage reuses the
+        source job's starting conditions and initial files. Other evidence follows only after freeze."""
         return call(Project.finding, source, claim_id, revision, statement, assumptions, topics, premises or [],
-                    evidence or [], outcome, failure_reason, verifier, brief, brief_files or [])
+                    evidence or [], outcome, failure_reason, verifier, domain_of_validity)
 
     @server.tool()
     def find_memory(query: str, limit: int = 10, topics: list[str] | None = None) -> list[dict]:
         """Find project records. Supply topics for claims common to all listed topics; an empty query removes text filtering."""
         return call(search, query, limit, topics or [])
+
+    @server.tool()
+    def read_contribution_card(source_id: str) -> dict:
+        """Collect one paper's versioned readings across project lines and the claim revisions citing each."""
+        return call(contribution_card, source_id)
 
     @server.tool()
     def browse_topics(query: str = '', limit: int = 50, offset: int = 0) -> dict:

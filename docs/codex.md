@@ -97,11 +97,22 @@ It shows unfinished tasks, dependency blockers, feedback and the latest
 scientific choices per line. Ask for `line_history` to recover a previous
 receipt or decision; the full status also lists finished jobs.
 
+## Upgrading from 0.5.x
+
+Upgrade the package in the same environment with `pip install --upgrade` using
+the requirement above. Review local changes, run `torchbearer init --upgrade`
+and reopen the project. New `record_finding` calls require `domain_of_validity`.
+For new checks, set `starting_conditions` and optional `initial_files` at
+`queue_work` time instead of writing `brief` and `brief_files` after research.
+Existing records keep their original provenance. For older jobs without pinned
+inputs, issue a fresh research assignment before starting a new blind check.
+See the [dispatch example](TORCHBEARER.md#dispatch-through-the-host).
+
 ## Sending an assignment outside the project
 
 Ask the coordinator to retain the needed files, reserve the job and use
-`export_assignment`. For a blind check, authorize only the scientific brief
-and reviewed `brief_files` at this step. Keep the proof and other evidence for
+`export_assignment`. For a blind check, review `starting_conditions` and
+`initial_files` before the original research assignment. Keep the proof and other evidence for
 comparison. Review document contents and metadata before transferring them.
 
 1. Move **only the assignment ZIP** to the designated isolated environment.

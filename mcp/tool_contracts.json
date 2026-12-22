@@ -22,7 +22,7 @@
           }
         }
       },
-      "returns": "Allowed record identities, titles and kinds"
+      "returns": "Allowed records: id, source_id, revision, title and kind"
     },
     {
       "name": "read_record",
@@ -37,7 +37,7 @@
           }
         }
       },
-      "returns": "One allowed record with scientific content and provenance"
+      "returns": "One allowed record with source_id, revision, scientific content and provenance"
     }
   ]
 }

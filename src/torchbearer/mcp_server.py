@@ -2,6 +2,8 @@
 
 import argparse
 import json
+import sys
+from datetime import datetime, timezone
 from typing import Annotated
 
 from .knowledge import ReadOnlyKnowledge
@@ -16,15 +18,25 @@ def create_server(corpus_path: str, scope_path: str):
     knowledge = ReadOnlyKnowledge(corpus_path, scope["allowed_record_ids"])
     server = FastMCP("Torchbearer Knowledge")
 
+    def audit(operation, records):
+        # Only the host sees stderr. Exclude query text, content and denied IDs.
+        refs = [{k: row[k] for k in ('id', 'source_id', 'revision')} for row in records]
+        print(json.dumps({'time': datetime.now(timezone.utc).isoformat(), 'operation': operation,
+                          'records': refs}), file=sys.stderr, flush=True)
+
     @server.tool()
     def search_records(query: str, limit: Annotated[int, Field(strict=True, ge=1, le=50)] = 10) -> list[dict]:
         """Search records visible in the host-assigned scientific context."""
-        return knowledge.search(query, limit)
+        records = knowledge.search(query, limit)
+        audit('search_records', records)
+        return records
 
     @server.tool()
     def read_record(record_id: str) -> dict:
         """Read one allowed claim, source card or scientific brief by stable ID."""
-        return knowledge.read(record_id)
+        record = knowledge.read(record_id)
+        audit('read_record', [record])
+        return record
 
     return server
 

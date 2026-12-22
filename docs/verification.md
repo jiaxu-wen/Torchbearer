@@ -10,10 +10,14 @@ new questions to the researcher, who continues the investigation.
 
 ## Scientific starting conditions
 
-The brief contains the model, definitions, assumptions, complete problem or
-proposition, and admissible initial evidence. It can include the proposition
-being tested. The originating proof, intermediate lemmas, code, self-checks,
-research dialogue and originating assessment remain outside this scope.
+At `queue_work`, the coordinator fixes `starting_conditions` (problem,
+physical definitions and assumptions) and the approved `initial_files`.
+The project MCP grants these immutable inputs to the researcher, then reuses
+them for blind derivation. The verifier receives no author conclusions,
+intermediate lemmas, code, proof, self-critique or links to these materials.
+The coordinator checks content and metadata before granting initial evidence.
+Changed assumptions require a new assignment. Additional author feedback,
+results and files do not expand the blind packet.
 
 The host applies the same scope to source links and every knowledge service
 available to the verifier.
@@ -45,8 +49,9 @@ referenced `verification` entry. The IDs link to `work` for host receipts.
 
 ## Reference implementation
 
-`Coordinator.begin_verification` checks role and model identities, brief
-membership and prior access to the original artifact. Each case binds its
+`Coordinator.begin_verification` checks role and model identities, researcher
+access to every initial input and any prior verifier access to the original.
+The independent task must carry the complete ordered brief. Each case binds its
 derivation and comparison tasks to their respective stages. While the case is
 `deriving`, material routing and task dispatch enforce its allowlist. `freeze`
 retains the assigned task's completed account; `comparison_task` releases the
@@ -63,8 +68,8 @@ coordinator.begin_verification(
 )
 ```
 
-The target fixes the claim's identity, revision, statement, assumptions, evidence
-IDs and prerequisite revisions. `record_claim` matches those fields before
+The target fixes the claim's identity, revision, statement, assumptions, domain and
+software version when recorded, evidence IDs and prerequisite revisions. `record_claim` matches those fields before
 creating a `verified_by` relation. The claim may name the independent account
 that this case will produce as `<case_id>:independent-account`. Cases used only
 to exercise the protocol can omit `target_claim`; recording a scientific

@@ -37,6 +37,18 @@ project's added result explicit. The researcher uses the comparison to choose
 subsequent work; the auditor can inspect it when evaluating the scientific reason
 for continuing, changing approach or concluding.
 
+## Project records
+
+`read_contribution_card(source_id)` assembles one card across all lines in
+the current coordinator database. Each completed literature job adds a
+reading with its exact source version, provenance, passage, comparison and
+`JOB:result`. Include that ID in `record_finding.evidence` to link a specific
+claim revision back to that reading. Earlier readings are never overwritten.
+The card groups DOI resolver URLs and DOI strings under the same identifier;
+arXiv URLs and versioned IDs share an arXiv key. Keep the exact edition in
+`version`. Use a consistent verified identifier for cross-repository aliases.
+The coordinator scopes individual readings before sharing them with workers.
+
 ## Public example and MCP access
 
 The `toy:reference` record in [the synthetic corpus](../examples/corpus.json)

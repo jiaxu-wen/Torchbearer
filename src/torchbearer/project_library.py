@@ -7,6 +7,7 @@ import tempfile
 import zipfile
 
 from .graph import ScientificMemoryGraph, claim_at
+from .knowledge import source_identity
 from .project_files import identifier, inbox_file, private_dir, write_file
 from .store import now
 
@@ -37,7 +38,7 @@ def search(project, query, limit, topics=()):
             match.update(id=cid, revision=rev, outcome=body['outcome'], needs_recheck=(cid, rev) in stale,
                          topics=body['topic_ids'], verification=body['verification']['agent'])
         elif row['kind'] == 'literature':
-            match.update(source_id=body['source_id'], version=body['version'])
+            match.update(source_id=source_identity(body['source_id']), version=body['version'])
         summary = next((body[key] for key in ('statement', 'title', 'interpretation', 'understanding', 'filename') if body.get(key)), '')
         summary = str(summary)
         match['summary'] = summary[:500]
@@ -46,6 +47,26 @@ def search(project, query, limit, topics=()):
         if not terms or score:
             matches.append((score, match))
     return [m for _, m in sorted(matches, key=lambda pair: -pair[0])[:limit]]
+
+
+def contribution_card(project, source_id):
+    """Project a single living card from immutable readings and exact claim references."""
+    key = source_identity(source_id)
+    readings = {}
+    for row in project.db.execute("""SELECT w.id,w.line,t.result FROM work w JOIN tasks t USING(id)
+            WHERE t.state='completed' AND json_extract(t.spec,'$.kind')='literature' ORDER BY w.rowid"""):
+        result = json.loads(row['result'])
+        if source_identity(result['source_id']) == key:
+            aid = row['id'] + ':result'
+            readings[aid] = {'artifact': aid, 'line': row['line'], 'reading': result, 'claims': []}
+    if not readings:
+        raise ValueError('No completed readings for this paper')
+    for row in project.db.execute("""SELECT c.id,c.revision,e.value AS artifact
+            FROM claims c, json_each(c.body,'$.evidence_ids') e
+            WHERE e.value IN (SELECT value FROM json_each(?)) ORDER BY c.id,c.revision""",
+            (json.dumps(list(readings)),)):
+        readings[row['artifact']]['claims'].append({'id': row['id'], 'revision': row['revision']})
+    return {'source_id': key, 'readings': list(readings.values())}
 
 
 def topics(project, query, limit, offset):
@@ -153,11 +174,15 @@ def bundle(project, root, line, manuscript, files):
     # Only milestones for cases actually referenced by these exact revisions.
     # Use event sequence, not wall time, to establish the disclosure order.
     if reviews:
-        for event in project.db.execute("""SELECT seq,time,kind,json_extract(body,'$.case_id') AS review_id
+        for event in project.db.execute("""SELECT seq,time,kind,json_extract(body,'$.case_id') AS review_id,
+                                           json_extract(body,'$.software_version') AS software_version
                                            FROM events WHERE kind LIKE 'verification.%' ORDER BY seq"""):
             case = event['review_id']
             if case in reviews:
-                reviews[case]['timeline'].append({k: event[k] for k in ('seq', 'time', 'kind')})
+                milestone = {k: event[k] for k in ('seq', 'time', 'kind')}
+                if event['software_version']:
+                    milestone['software_version'] = event['software_version']
+                reviews[case]['timeline'].append(milestone)
     retained = {row[0]: 'evidence/' + row[0].split(':', 1)[1] + '/' + artifacts[row[0]]['content']['filename']
                 for row in project.db.execute('SELECT artifact FROM retained_files') if row[0] in artifacts}
     package = {'manuscript_job': manuscript, 'manuscript_claims': list(basis),

@@ -1,8 +1,10 @@
 # Running a bounded model-driven study
 
+This runner performs a bounded investigation. For the system paper's paired memory and verification conditions, see the [evaluation protocol](system-paper.md).
+
 For Codex CLI or desktop, use the [project installer](codex.md) instead.
 
-The `research` command runs a bounded investigation. The [coordinator](../src/torchbearer/research.py) schedules the work, [workers](../src/torchbearer/inference.py) supply scientific arguments, and SQLite holds the task history, independent accounts and claim revisions. The arithmetic `demo` uses synthetic results in a separate database.
+The [`research` coordinator](../src/torchbearer/research.py) schedules the work, [workers](../src/torchbearer/inference.py) supply scientific arguments, and SQLite holds the task history, independent accounts and claim revisions. The arithmetic `demo` uses synthetic results in a separate database.
 
 ## From question to reviewed argument
 

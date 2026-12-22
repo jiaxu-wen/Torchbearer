@@ -36,13 +36,23 @@ archives live under `.torchbearer/`. There is no separate background agent.
 
 ## Dispatch through the host
 
-- `queue_work(line, job, kind, goal, worker, materials?, after?, fulfills?, feedback?)`: declare the
+- `queue_work(line, job, kind, goal, worker, materials?, after?, fulfills?, feedback?, starting_conditions?, initial_files?)`: declare the
   actual worker as `{ "id": "...", "provider": "...", "model": "...",
   "parameter_id": "..." }`. Use the deployed model identity, not a role alias.
   Reserve `file`, `claim` and `request` for artifact namespaces, not job names.
   List allowed artifact IDs in `materials`. `after` lists prerequisite job IDs
   **and grants their results**. Grant only what this recipient needs. A source
   or compute job may run alongside research; gate only the dependent follow-up.
+- **Before dispatching a research problem for later verification**, set
+  `starting_conditions` to an object like
+  `{"problem":"Determine the decay rate of each Fourier mode.","definitions":"Continuous-time nearest-neighbour walk on a periodic ring of N sites.","assumptions":["N >= 3","Unit jump rate in each direction"]}`.
+  Use `initial_files` for the approved initial evidence (`file:ID` values).
+  The runtime sends this common packet to the researcher first. Reserve
+  `materials`, `after` and `feedback` for additional researcher-only context.
+  Keep conclusions, lemmas, code, self-checks and links to them out of the
+  common packet. Inspect the actual files and embedded metadata before queuing.
+  When research or human guidance changes the model or premises, dispatch
+  another research job with updated conditions before requesting a check.
 - Pick `ready` jobs. Call `take_work(job, context)` **before** sending, using a
   unique, stable host context label. Bind it to the real host handle in the
   receipt. Give the named worker only `packet` plus its role and required result
@@ -115,10 +125,9 @@ archives live under `.torchbearer/`. There is no separate background agent.
   line inbox. In `report_work`, set `response_file` to its relative path instead
   of passing `result`. The ticket ties it to one reservation. Record the real
   host execution receipt separately. An export does not establish delivery.
-- Before independent verification, check the content and embedded metadata of
-  every proposed `brief_files` attachment for proof or identity leakage. Only
-  those initial files are sent under neutral names. Evidence files are released
-  to the verifier with the comparison, after freezing. For each stage, use its
+- For blind derivation, only the preassigned `initial_files` are sent under
+  neutral names alongside the shared problem, definitions and assumptions.
+  Other evidence files are released with the comparison after freezing. For each stage, use its
   own assignment ZIP and response ticket in the same isolated host context.
 
 ## Result contracts
@@ -141,7 +150,9 @@ local holdings and authorized indexes. Follow citations in both directions.
 Read the relevant full text and supplements before making a technical
 comparison. If inaccessible, record the missing version and requested action
 in the receipt; keep metadata-only leads out of the full-text cards. Reuse the
-same source ID across lines; record each project's specific addition separately.
+same source ID across lines. Use `read_contribution_card(source_id)` to see
+all readings and claim links. Grant the exact `JOB:result` used as evidence,
+not an unfiltered history of other research lines.
 
 **Computation.** Follow `.agents/skills/torchbearer-research/references/computation.md`. State the discriminating observable, units, range, precision,
 resource ceiling and acceptance checks before execution. Use a host-approved
@@ -153,18 +164,22 @@ submission, not the result. Attach reusable files at delivery.
 ## Claims, verification and feedback
 
 `record_finding(source, claim_id, revision, statement, assumptions, topics,
-premises?, evidence?, outcome?, failure_reason?, verifier?, brief?, brief_files?)` takes a
-completed research job as `source`. Start at revision 1. Pin premises as
+domain_of_validity, premises?, evidence?, outcome?, failure_reason?, verifier?)` takes a
+completed research job as `source`. State the tested regime, boundaries and
+limits in `domain_of_validity`. Start at revision 1. Pin premises as
 `[{"id":"prior","revision":2}]`, evidence as artifact IDs. Include the exact
 literature and compute outputs used. Findings become `claim:ID:REVISION`.
 Preserve provisional results as `unresolved` or `conditional`; retain an
 informative `failed_attempt` with `failure_reason`, or a demonstrated
 `counterexample`. Append corrections as new revisions on the original line.
 
-For a mature or direction-changing claim, supply a fresh `verifier` worker
-with **different model parameters** and a `brief` containing only approved
-definitions, assumptions, proposition and initial evidence. Leave `outcome`
-unresolved. Review the brief for proof leakage. The task is created automatically.
+For an important question or mature claim, supply a fresh `verifier` worker
+with **different model weights**. Leave `outcome` unresolved. The verifier gets
+the original job's preassigned starting conditions, never a retrospective
+summary. Match `assumptions` to those inputs. Supply the author's argument
+in the research result and any original manuscript files in `evidence` for
+comparison after freezing. For another independent check, use a fresh worker
+and a new revision. Keep competing accounts and identify unresolved points.
 
 1. Use an isolated context with **no inherited messages, project filesystem,
    project MCP, other retrieval tools or prior access to the argument**. Provide
@@ -207,7 +222,8 @@ Use the advice to decide the next scientific step.
   details and references. Cross-check each headline statement against its evidence.
   For contribution scoring use the 100-point rubric and calibration table in
   `.agents/skills/torchbearer-coordinate/references/`. The 30-point rubric is
-  reserved for the system-paper experiment.
+  reserved for the system-paper experiment. Before journal publication, route
+  derivations and physical interpretation to the responsible human scientists.
 - Put selected code, figures, data and optional TeX/PDF in
   `.torchbearer/inbox/LINE/`. Call `package_line(line, manuscript?, files?)`
   with the manuscript job ID and explicit relative filenames. Report the private

@@ -75,6 +75,8 @@ def as_json(value: Any) -> dict[str, Any]:
 def verification_target(claim: dict, *, dependencies: list[dict] | None = None) -> dict:
     """Identify the exact scientific claim a verification case was assigned."""
     fields = ("id", "revision", "statement", "assumptions", "evidence_ids")
+    # Older cases retain their original target format across upgrades.
+    fields += tuple(k for k in ('domain_of_validity', 'software_version') if k in claim)
     if dependencies is None:
         dependencies = claim.get("resolved_dependencies", claim.get("depends_on", []))
     return {**{key: claim[key] for key in fields}, "depends_on": dependencies}

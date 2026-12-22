@@ -2,8 +2,9 @@
 
 # 🔥 Torchbearer
 
-**An autonomous theoretical research system with persistent scientific memory.**  
-*自主理论研究系统与持久化科学记忆图谱*
+**Autonomous theoretical research with persistent memory and blinded verification**
+
+*基于持久记忆与盲核验的自主理论研究*
 
 [![Explore the Research Catalogue](https://img.shields.io/badge/Research%20Catalogue-108%20Works%20(EN)-204e99?style=flat-square)](https://jiaxu-wen.github.io/Torchbearer/)
 [![浏览中文成果目录](https://img.shields.io/badge/成果目录-108%20项研究%20(中文)-3d7a74?style=flat-square)](https://jiaxu-wen.github.io/Torchbearer/zh/)
@@ -12,7 +13,11 @@
 
 </div>
 
-**Torchbearer** coordinates AI researchers, independent verifiers, and optional direction auditors around a **Scientific Memory Graph** that tracks claims, assumptions, evidence, and revisions. The public [research catalogue](https://jiaxu-wen.github.io/Torchbearer/) ([中文版](https://jiaxu-wen.github.io/Torchbearer/zh/)) showcases **108 theoretical physics works** across condensed matter, quantum many-body physics, quantum optics, quantum information, statistical physics, particle physics, and gravitation.
+**Torchbearer** is a reference framework for autonomous theoretical research. A coordinator manages researchers and independent verifiers through an existing agent host. Research Skills, scoped MCP knowledge services and a persistent execution runtime connect their work to a **Scientific Memory Graph**.
+
+[System paper: workflow, six studies and paired evaluation](docs/system-paper.md) · Jiaxu Wen, Mingzhe Liu and Chang-Kui Duan · 22 December 2026
+
+The public [research catalogue](https://jiaxu-wen.github.io/Torchbearer/) ([中文版](https://jiaxu-wen.github.io/Torchbearer/zh/)) showcases **108 theoretical physics works** across condensed matter, quantum many-body physics, quantum optics, quantum information, statistical physics, particle physics, and gravitation.
 
 ---
 
@@ -22,11 +27,11 @@
   <img src="assets/research-cycle.svg" alt="Continuous research driven by exchanges between the lead researcher and coordinator, with independent checks of selected claims feeding back into investigation and scientific memory" width="100%">
 </p>
 
-1. **Coordinator (`torchbearer-coordinate`)** — Manages the shared goal, dependency-aware task queue, material grants, and access boundaries across all roles.
-2. **Researchers (`torchbearer-research`)** — Formulate questions, derive models, run computations, and request source material or supporting checks.
-3. **Independent Verifiers (`torchbearer-verify`)** — Derive an independent account in an isolated context using only the approved scientific brief, freeze it, and then compare it against the original argument.
-4. **Direction Auditors (optional, `torchbearer-audit`)** — Review progress, exploration breadth, and continuation criteria, returning evidence-linked recommendations.
-5. **Scientific Memory Graph** — Connects claim revisions, assumptions, verification reports, and failed attempts to identify downstream conclusions that need reassessment when a premise changes.
+1. **Coordinator (`torchbearer-coordinate`)** — Translates human guidance into assignments, manages dependencies, sources and computing budgets, and keeps restricted contexts separate.
+2. **Researcher (`torchbearer-research`)** — Chooses questions, models and methods, examines primary sources, derives and computes, then reports progress and next steps.
+3. **Independent verifier (`torchbearer-verify`)** — Starts from the same definitions, assumptions and admissible initial evidence in isolation, using different model weights. After freezing the independent derivation, the same verifier sees the original argument and reports discrepancies for correction.
+
+The **Scientific Memory Graph** retains claim revisions, validity domains, evidence, failed paths and assessments. When a premise changes, dependent claims are flagged for re-examination. Human scientists guide research at any stage and verify derivations before journal publication. [Direction audit](docs/direction-audit.md) is an optional extension.
 
 ---
 
@@ -122,7 +127,8 @@ See [MCP & Agent Setup](mcp/README.md) to register the stdio server with per-rol
 
 ## Scientific memory & validation
 
-- **Memory scale (Nov 24, 2026 snapshot)**: **7,924 claim identifiers**, **473 topic views**, and **12,530 claim–topic memberships** linking revisions, assumptions, and evidence.
+- **Research snapshot (19 December 2026)**: the paper reports **13,069 claim identifiers**, **592 topics** and **17,494 memberships**, with 3,077 claims shared across topics. New installations start with an empty project database.
+- **[Paired study](docs/system-paper.md)**: across 15 problems and 60 anonymized manuscripts, the mean score rose from **23.37/30** at baseline to **26.87/30** with memory and blinded verification. The catalogue uses a separate 100-point scale.
 - **Automated validation**: [Isolated end-to-end CI](https://github.com/jiaxu-wen/Torchbearer/actions/workflows/isolated-e2e.yml) builds a clean wheel and tests the CLI, restart recovery, external workers, and MCP stdio. Details are in the [validation report](docs/validation.md).
 
 ---
@@ -134,7 +140,7 @@ See [MCP & Agent Setup](mcp/README.md) to register the stdio server with per-rol
 | System & runtime | [Codex setup](docs/codex.md) · [Local protocol](docs/TORCHBEARER.md) · [Bounded runner](docs/reproducibility.md) · [Architecture](docs/architecture.md) · [Operations & recovery](docs/operations.md) · [Command workers](docs/command-backend.md) |
 | Research & review | [Independent verification](docs/verification.md) · [Optional direction audit](docs/direction-audit.md) · [Human review](docs/human-review.md) |
 | Knowledge & attribution | [Scientific memory](docs/scientific-memory.md) · [Contribution cards](docs/contribution-cards.md) |
-| System paper experiment | [30-point manuscript rubric](docs/manuscript-review-rubric.md) · Originality, physical significance and reliability (10 points each) |
+| System paper experiment | [Protocol and reported results](docs/system-paper.md) · [30-point manuscript rubric](docs/manuscript-review-rubric.md) · Originality, physical significance and reliability (10 points each) |
 | Research catalogue | [100-point contribution rubric (V2.1)](docs/theory-scoring-rubric.md) · [百分制评分细则](docs/theory-scoring-rubric.zh.md) · [31-paper calibration table](docs/theory-calibration-20261217-bands.md) · Originality, physical value, transferability and external testability |
 | Integration & website | [Skills & MCP setup](mcp/README.md) · [Pages catalogue guide](website/README.md) · [Validation report](docs/validation.md) |
 

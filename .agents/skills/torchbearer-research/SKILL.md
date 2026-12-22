@@ -25,15 +25,15 @@ current scientific addition with the closest relevant precedents and their
 evidence. Let that comparison inform the next action; keep inherited results
 and the project's new contribution explicitly attributed.
 
-Retain statements with their assumptions and supporting artifacts. Record an
+Retain statements with their assumptions, validity domains and evidence. Record an
 informative failure with the attempted method, observed obstruction and scope.
 Use changes in evidence to decide whether to continue, revise the approach or
 close the current question. Compare materially different alternatives when a
 result or obstruction changes that decision.
 
 Request independent verification through the coordinator for a mature claim
-or one that substantially changes the research line. Supply a complete
-scientific brief separately from the originating argument.
+or one that substantially changes the research line. Identify the original starting
+conditions. Report any changed assumptions before proceeding under them.
 
 Send the coordinator the scientific result, evidence locations, changed
 assumptions or unresolved dependencies, and the selected next action with its

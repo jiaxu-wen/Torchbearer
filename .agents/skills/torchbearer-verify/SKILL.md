@@ -13,8 +13,8 @@ context. Keep retrieval and tool use within the supplied material scope.
 
 Record the derivation, checks, conditions and any unresolved scientific obstacle.
 Submit this account for retention before requesting the originating argument.
-A complete proposition may be part of the initial brief; its proof and the
-originating research dialogue belong to the later comparison packet.
+If the packet exposes the originating conclusions, proof, lemmas, code or
+self-checks, stop and report the exposure. A fresh context is required.
 
 After the coordinator releases that packet, compare the two arguments in the
 same verifier context. Identify agreement, discrepancies, implicit assumptions,

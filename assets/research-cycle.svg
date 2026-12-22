@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1160" viewBox="0 0 1440 1160" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
   <title id="title">Torchbearer: a continuous scientific research cycle</title>
-  <desc id="desc">A coordinator exchanges resources and findings with a researcher throughout investigation. Selected important questions enter independent derivation, frozen reporting and comparison by the same verifier. Corrections return to research. An optional direction auditor reviews progress and exploration. Scientific memory supports reuse and optional export of reviewed claims.</desc>
+  <desc id="desc">A coordinator exchanges resources and findings with a researcher throughout investigation. Selected important questions enter independent derivation, frozen reporting and comparison by the same verifier. Corrections return to research. Scientific memory supports reuse. Human scientists verify derivations before journal publication.</desc>
   <defs>
     <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#647c94"/></marker>
     <marker id="teal-arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#167d72"/></marker>
@@ -26,22 +26,19 @@
   <rect x="90" y="115" width="350" height="86" rx="13" fill="#f1eafa" stroke="#74569e" stroke-width="1.7"/>
   <text x="265" y="149" text-anchor="middle" class="heading">Human direction</text>
   <text x="265" y="179" text-anchor="middle" class="body">Scope · ideas · scientific guidance</text>
-  <rect x="1050" y="115" width="330" height="86" rx="13" fill="#edf4ff" stroke="#376ca5" stroke-width="1.7"/>
-  <text x="1215" y="149" text-anchor="middle" font-size="21" font-weight="700" fill="#172b43">Direction auditor (optional)</text>
-  <text x="1215" y="179" text-anchor="middle" font-size="17" fill="#52667c">Progress · feasibility · exploration</text>
   <path d="M210 201 V290" class="flow"/>
   <text x="226" y="251" class="label">Goals &amp; constraints</text>
-  <path d="M1050 158 H800 V215 H420 V290" class="flow"/>
-  <text x="920" y="145" text-anchor="middle" class="label">Scientific feedback</text>
-  <path d="M1250 290 V201" class="flow"/>
-  <text x="1265" y="251" font-size="16" fill="#52667c">Research trace</text>
+  <rect x="565" y="115" width="775" height="86" rx="13" fill="#f1faf7" stroke="#167d72" stroke-width="1.7"/>
+  <text x="952" y="149" text-anchor="middle" class="heading">Shared starting conditions</text>
+  <text x="952" y="179" text-anchor="middle" class="body">Physical definitions · assumptions · admissible initial evidence</text>
+  <path d="M1165 201 V290" class="check-flow"/>
 
   <rect x="90" y="290" width="350" height="125" rx="13" fill="#edf4ff" stroke="#376ca5" stroke-width="1.8"/>
   <text x="265" y="326" text-anchor="middle" class="heading">Coordinator</text>
-  <text x="265" y="357" text-anchor="middle" class="body">Supervises all three agent roles</text>
+  <text x="265" y="357" text-anchor="middle" class="body">Manages both agent roles</text>
   <text x="265" y="386" text-anchor="middle" class="body">Materials &amp; task coordination</text>
   <rect x="990" y="290" width="350" height="125" rx="13" fill="#edf4ff" stroke="#376ca5" stroke-width="2.3"/>
-  <text x="1165" y="326" text-anchor="middle" class="heading">Researcher</text>
+  <text x="1165" y="326" text-anchor="middle" class="heading">Researcher · Model A</text>
   <text x="1165" y="357" text-anchor="middle" class="body">Questions · models · methods</text>
   <text x="1165" y="386" text-anchor="middle" font-size="17" fill="#52667c">Derive · compute · plan next steps</text>
   <path d="M440 329 H990" class="flow"/>
@@ -65,14 +62,14 @@
   <!-- Independent checks are selected branches of research, not a parallel lane. -->
   <text x="790" y="537" text-anchor="middle" font-size="17" fill="#167d72">Mature claims · important questions</text>
   <rect x="560" y="550" width="820" height="250" rx="16" fill="#f1faf7" stroke="#a7d0c5" stroke-width="1.8"/>
-  <text x="585" y="582" font-size="20" font-weight="700" fill="#167d72">SELECTED INDEPENDENT CHECK</text>
-  <text x="585" y="608" font-size="17" fill="#52667c">Different model weights · Scoped access · Staged disclosure</text>
+  <text x="585" y="582" font-size="20" font-weight="700" fill="#167d72">INDEPENDENT VERIFIER · MODEL B</text>
+  <text x="585" y="608" font-size="17" fill="#52667c">Same starting conditions · Different model weights · Isolated context</text>
   <path d="M1080 415 V515 H535 V691 H585" class="check-flow"/>
   <rect x="585" y="635" width="225" height="121" rx="11" fill="#fff" stroke="#167d72" stroke-width="1.5"/>
   <text x="697.5" y="661" text-anchor="middle" font-size="21" font-weight="700" fill="#172b43">Independent</text>
   <text x="697.5" y="686" text-anchor="middle" font-size="21" font-weight="700" fill="#172b43">derivation</text>
   <text x="697.5" y="716" text-anchor="middle" font-size="16" fill="#52667c">Fresh, scoped context</text>
-  <text x="697.5" y="739" text-anchor="middle" font-size="15" fill="#52667c">Scientific brief &amp; initial evidence</text>
+  <text x="697.5" y="739" text-anchor="middle" font-size="15" fill="#52667c">Shared inputs only</text>
   <path d="M810 692 H850" class="check-flow"/>
   <rect x="850" y="635" width="180" height="121" rx="11" fill="#e6f5f0" stroke="#167d72" stroke-width="1.5"/>
   <text x="940" y="666" text-anchor="middle" font-size="21" font-weight="700" fill="#172b43">Freeze account</text>
@@ -94,7 +91,7 @@
   <rect x="560" y="850" width="820" height="145" rx="16" fill="#fff2d8" stroke="#d4aa65" stroke-width="1.8"/>
   <text x="585" y="888" class="heading">Scientific Memory Graph</text>
   <text x="585" y="924" font-size="20" fill="#52667c">Claims · revisions · evidence · dependencies</text>
-  <text x="585" y="957" font-size="18" fill="#52667c">Failed approaches · topic portals · cross-project reuse</text>
+  <text x="585" y="957" font-size="18" fill="#52667c">Assumptions · validity domains · failed paths · reuse</text>
   <g fill="none" stroke="#c69e63" stroke-width="2">
     <path d="M1225 884 L1305 878 L1345 922 L1290 967 L1210 944 Z M1225 884 L1290 967 M1305 878 L1210 944 M1210 944 L1345 922"/>
     <circle cx="1225" cy="884" r="7" fill="#fff"/><circle cx="1305" cy="878" r="8" fill="#fff"/>
@@ -104,15 +101,15 @@
   <path d="M560 970 H55 V366 H90" class="memory-flow"/>
   <text x="295" y="958" text-anchor="middle" font-size="17" fill="#a46d1f">Reuse evidence · revisit dependencies</text>
 
-  <!-- Optional reviewed export. -->
+  <!-- Human assessment before journal publication. -->
   <path d="M780 995 V1030" class="flow"/>
   <rect x="560" y="1030" width="440" height="90" rx="13" fill="#f1eafa" stroke="#74569e" stroke-width="1.7"/>
-  <text x="780" y="1065" text-anchor="middle" font-size="23" font-weight="700" fill="#172b43">Optional human assessment</text>
-  <text x="780" y="1096" text-anchor="middle" font-size="17" fill="#52667c">Correctness · interpretation · disclosure</text>
+  <text x="780" y="1065" text-anchor="middle" font-size="23" font-weight="700" fill="#172b43">Human scientific assessment</text>
+  <text x="780" y="1096" text-anchor="middle" font-size="17" fill="#52667c">Verify derivations · assess physical meaning</text>
   <path d="M1000 1075 H1060" class="flow"/>
   <rect x="1060" y="1030" width="320" height="90" rx="13" fill="#f1eafa" stroke="#74569e" stroke-width="1.7"/>
-  <text x="1220" y="1065" text-anchor="middle" font-size="23" font-weight="700" fill="#172b43">Reviewed export</text>
-  <text x="1220" y="1096" text-anchor="middle" font-size="17" fill="#52667c">Approved claim revisions</text>
+  <text x="1220" y="1065" text-anchor="middle" font-size="23" font-weight="700" fill="#172b43">Journal publication</text>
+  <text x="1220" y="1096" text-anchor="middle" font-size="17" fill="#52667c">Human responsibility for claims</text>
   <text x="90" y="1064" font-size="17" font-weight="700" fill="#376ca5">RESEARCH SKILLS</text>
   <text x="90" y="1091" font-size="17" font-weight="700" fill="#376ca5">SCOPED MCP · PERSISTENT EXECUTION</text>
 </svg>

@@ -5,12 +5,19 @@ calculations, independent checks and human assessments on which they depend.
 The unit is an exact claim revision. A stable claim identity groups its successive
 revisions; topics offer several ways to find the same record.
 
+The [system paper](system-paper.md#scientific-memory-graph) reports the
+historical research graph. Each new project starts with an empty database.
+New project findings carry `domain_of_validity` and the framework version
+at registration. Verification events record the version at each stage.
+Use compute `environment` for tool versions and cite the exact literature
+reading by artifact ID. Earlier records retain their original fields.
+
 ## Nodes and relations
 
 | Node | Retained information |
 |---|---|
 | Claim | Stable scientific-statement identity |
-| Claim revision | Statement, assumptions, outcome and exact prerequisite versions |
+| Claim revision | Statement, assumptions, validity domain, outcome, software version and pinned prerequisites |
 | Evidence | Immutable artifact identity, digest and origin |
 | Verification | Independent-account digest, responsible agents and comparison |
 | Topic | Research question or thematic view |

@@ -24,9 +24,9 @@ const indexJSON=JSON.stringify(listed.map(searchDocument)).replace(/</g,'\\u003c
   <div class="shell hero-grid">
    <div class="hero-copy">
     <p class="overline">{t('Theoretical physics · Open catalogue','理论物理 · 公开成果目录')}</p>
-    <h1>{t('AI derives. Physicists interpret.','AI 推导，人来诠释。')}</h1>
-    <p class="hero-deck">{t('Torchbearer explores a division of labour in theoretical physics: AI derives results from explicit models and assumptions, while physicists verify every step, map the boundaries of validity, and explain the physical meaning.','Torchbearer 尝试一种新的理论物理研究分工：AI 从明确的模型与假设出发完成推导，物理学家负责独立核验每一步论证、界定适用边界，并阐明背后的物理意义。')}</p>
-    <p class="credit-note">{t('We openly share 108 selected results—complete with assumptions, equations, and review status—and invite colleagues to inspect them. Anyone who independently verifies a result and stands behind it deserves full academic credit.','这里公开了 108 项精选成果（包含完整假设、核心公式与审阅状态），欢迎同行检验。任何独立核验结论并愿为其承担学术责任的研究者，都应获得相应的学术署名与认可。')}</p>
+    <h1>{t('Autonomous theoretical research','自主理论研究')}</h1>
+    <p class="hero-deck">{t('Torchbearer coordinates AI researchers and independent verifiers. For key claims, a different model starts from the same premises and saves its own derivation before seeing the original. A scientific memory graph connects the evidence, corrections and open questions.', 'Torchbearer 由协调者组织 AI 研究者和独立核验者开展理论研究。对关键主张，核验者使用另一模型，从相同前提出发，先独立推导并冻结报告，再与原稿对照。科学记忆图谱将证据、修正和未决问题联系起来。')}</p>
+    <p class="credit-note">{t('Explore 108 selected studies. Physicists assess their significance and check derivations before journal publication. We welcome independent checks and credit the researchers who provide them.', '这里公开展示 108 项精选研究。物理学家判断成果的物理意义，并在期刊发表前审核推导。我们欢迎同行独立核验，并为其贡献给予相应的学术认可。')} <a href={url(lang,'about/#manuscript')}>{t('About the system paper','了解系统论文')}</a></p>
     <div class="hero-actions">
      <a class="hero-button" href={url(lang,'#catalogue')}>{t('Browse the catalogue','浏览研究成果')}</a>
      <a class="hero-collaboration" href={url(lang,'about/#collaboration')}>{t('Request a manuscript or data','索取手稿或数据')}</a>
