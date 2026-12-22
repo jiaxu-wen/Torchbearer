@@ -1,5 +1,5 @@
 ---
-import {tr,works} from '../lib/catalogue.js';
+import {tr,works,repository} from '../lib/catalogue.js';
 const {lang}=Astro.props;
 const t=(en,zh)=>tr(lang,en,zh);
 const anchors=[
@@ -34,9 +34,9 @@ const chartDescription=t(
   <span>{t('Out of 100','满分 100')}</span>
  </header>
  <p class="evaluation-intro">{t(
-  'We assess originality, physical value, transferability and external testability. The reference anchors below calibrate this project’s internal scoring.',
-  '综合评价创新性、物理价值、可迁移性与外部可检验性。以下参照系用于校准本项目的内部评分标准。'
- )}</p>
+  'Catalogue scores use V2.1: originality, physical value, transferability and external testability. The system paper uses a separate 30-point rubric for its experiment.',
+  '成果目录采用 V2.1 百分制，评价原创性、物理价值、可迁移性和外部可检验性。系统论文中的对照实验另用三维 30 分制。'
+ )} <a href={`${repository}/blob/main/docs/theory-scoring-rubric${lang==='zh'?'.zh':''}.md`}>{t('How catalogue scores are calculated','查看百分制评分细则')}</a></p>
  <div class="evaluation-grid">
   <div class="evaluation-reference">
    <dl class="score-anchors">

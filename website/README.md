@@ -5,6 +5,7 @@ This directory builds the bilingual static website published at `/Torchbearer/` 
 ## Catalogue overview
 
 - **108 public works**: 34 retained studies from section 5 of the Torchbearer manuscript plus 74 qualifying recent results from the December 15 release (`src/data/recent-works.json`).
+- **Catalogue scores**: [V2.1 contribution scoring (100 points)](../docs/theory-scoring-rubric.md) · [中文细则](../docs/theory-scoring-rubric.zh.md). The [30-point manuscript rubric](../docs/manuscript-review-rubric.md) applies to the system paper experiment only.
 - **Inclusion threshold**: Only works scoring **≥ 50** on internal evaluation are published (the recent batch uses unrounded V2.1 scores **≥ 55**). Exact scores, versions, source paths, and the 8 five-point histogram bins (`40–80`) are recorded in `release-audit/2026-12-15-release.json`.
 - **Unified SVG figures**: All 108 works use clean, scalable 2D vector diagrams (`1200×800` SVG) under `public/figures/`.
 

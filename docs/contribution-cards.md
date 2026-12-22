@@ -20,7 +20,7 @@ established results from conjectures or proposed future uses. Compare the
 actual model, assumptions and observables. Distinguish changes in parameter
 range from new mechanisms or inferences.
 
-The [manuscript review rubric](manuscript-review-rubric.md) uses these four parts to compare a manuscript with its closest precedent and to score originality and physical significance.
+The [100-point contribution rubric](theory-scoring-rubric.md) uses these cards to identify what a study adds to its closest precedent. The [30-point rubric for the system paper experiment](manuscript-review-rubric.md) compares anonymized manuscripts addressing the same problem.
 
 ## Identity and reuse
 
