@@ -13,14 +13,17 @@ class Runtime:
             raise ValueError("Synthetic and project dispatch require separate databases")
         self.coordinator, self.store, self.backend = coordinator, coordinator.store, backend
 
-    def tick(self) -> str | None:
+    def tick(self, *, task_id: str | None = None) -> str | None:
         """Dispatch one eligible task. Each call is a recoverable control boundary."""
         with self.store.transaction():
             pause = self.store.db.execute("SELECT value FROM controls WHERE key='paused'").fetchone()
             if pause and pause["value"] == "true":
                 return None
             chosen = None
-            for row in self.store.db.execute("SELECT * FROM tasks WHERE state='pending' ORDER BY rowid"):
+            candidates = self.store.db.execute(
+                "SELECT * FROM tasks WHERE state='pending' AND (? IS NULL OR id=?) ORDER BY rowid",
+                (task_id, task_id))
+            for row in candidates:
                 spec = json.loads(row["spec"])
                 ready = all(self.store.db.execute("SELECT state FROM tasks WHERE id=?", (dep,)).fetchone()["state"] == "completed"
                             for dep in spec["depends_on"])
@@ -84,12 +87,12 @@ class Runtime:
                   definitely_not_executed: bool = False):
         if not evidence.strip() or ((completed is not None) == definitely_not_executed):
             raise ValueError("Provide receipt evidence and exactly one reconciled outcome")
-        row = self.store.db.execute("SELECT * FROM tasks WHERE id=?", (task_id,)).fetchone()
-        if not row or row["state"] != "held":
-            raise ValueError("Only held tasks need reconciliation")
-        spec = json.loads(row["spec"])
-        state = "completed" if completed is not None else ("pending" if row["attempts"] < spec["max_attempts"] else "failed")
         with self.store.transaction():
+            row = self.store.db.execute("SELECT * FROM tasks WHERE id=?", (task_id,)).fetchone()
+            if not row or row["state"] != "held":
+                raise ValueError("Only held tasks need reconciliation")
+            spec = json.loads(row["spec"])
+            state = "completed" if completed is not None else ("pending" if row["attempts"] < spec["max_attempts"] else "failed")
             self.store.db.execute("UPDATE tasks SET state=?,result=?,updated_at=? WHERE id=?",
                                   (state, canonical(completed if completed is not None else {"reconciliation": evidence}), now(), task_id))
             self.store.event("task.reconciled", task_id=task_id, evidence=evidence, state=state)

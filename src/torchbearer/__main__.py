@@ -54,7 +54,8 @@ def demo(store: Store) -> dict:
     queue_once(Task("research-1", "research-a", "research", "Investigate the supplied toy sequence.", ("toy:brief",)))
     queue_once(Task("research-2", "research-b", "research", "Use an alternative representation for the toy sequence.", ("toy:brief",)))
     runtime = Runtime(c, DemonstrationBackend())
-    runtime.run()
+    for task_id in ("research-1", "research-2"):
+        runtime.tick(task_id=task_id)
     if not store.db.execute("SELECT 1 FROM cases WHERE id='toy-check'").fetchone():
         c.begin_verification("toy-check", "research-a", "verify-a", ["toy:brief"], "toy:original",
                              target_claim=verified_claim)
@@ -62,14 +63,14 @@ def demo(store: Store) -> dict:
     if row["state"] == "deriving":
         queue_once(Task("verify-1", "verify-a", "blind_derivation", "Derive the supplied toy result independently.",
                         ("toy:brief",), depends_on=("research-1",), case_id="toy-check"))
-        runtime.run()
+        runtime.tick(task_id="verify-1")
         c.freeze("toy-check", "verify-1")
     row = store.db.execute("SELECT state FROM cases WHERE id='toy-check'").fetchone()
     if row["state"] == "frozen":
         queue_once(c.comparison_task("toy-check", "compare-1"))
     row = store.db.execute("SELECT state FROM cases WHERE id='toy-check'").fetchone()
     if row["state"] == "comparing":
-        runtime.run()
+        runtime.tick(task_id="compare-1")
         c.close_comparison("toy-check", "compare-1")
     if not store.db.execute("SELECT 1 FROM claims WHERE id='toy-claim'").fetchone():
         record_claim(store, verified_claim)
@@ -105,7 +106,7 @@ def main():
         with open(args.trace, encoding="utf-8") as f:
             print(json.dumps(scorecard(json.load(f), policy), indent=2))
         return
-    path = args.state or (".torchbearer/project.sqlite" if args.command == "run" else ".torchbearer/demo.sqlite")
+    path = args.state or (".torchbearer/demo.sqlite" if args.command == "demo" else ".torchbearer/project.sqlite")
     try:
         store = Store(path, demo=args.command == "demo")
     except ValueError as exc:
