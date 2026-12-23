@@ -30,7 +30,11 @@ available to the verifier.
 2. **Comparison.** After the account is frozen, the coordinator releases the
    originating argument to the same verifier. The comparison identifies
    agreement, discrepancies, additional assumptions, corrections and the scope
-   actually checked.
+   actually checked. The comparison includes the exact statements, assumptions,
+   domains, arguments and verification reports of pinned premises and their
+   ancestors. Selecting those premises authorizes this disclosure. Supply
+   required attachments separately as evidence. A decisive missing input
+   leaves the verdict unresolved.
 
 The independent account is retained alongside the comparison. A verifier that
 has already seen the originating argument performs a direct or nonblinded

@@ -97,7 +97,16 @@ It shows unfinished tasks, dependency blockers, feedback and the latest
 scientific choices per line. Ask for `line_history` to recover a previous
 receipt or decision; the full status also lists finished jobs.
 
-## Upgrading from 0.5.x
+## Upgrading to 0.7
+
+From 0.6, upgrade the installed package, review bundled file changes, run
+`torchbearer init --upgrade` and reopen the project. Existing data stays in
+place. Before using older conclusions as premises, check `usable_as_premise`.
+Unverified, incomplete or outdated records need fresh review. See the
+[legacy plan migration](reproducibility.md#migrating-the-former-plan-runner)
+and [optional cross-project configuration](../mcp/README.md#live-scoped-cross-project-memory).
+
+### Earlier 0.5.x installations
 
 Upgrade the package in the same environment with `pip install --upgrade` using
 the requirement above. Review local changes, run `torchbearer init --upgrade`
@@ -146,7 +155,7 @@ scope change. Never register both under the same name in one environment.
 The private `.torchbearer/project.sqlite` database is created on the first
 project operation. Use `project_status` to resume. Inspect graph, trace, impact
 and events with the ordinary CLI using `--state .torchbearer/project.sqlite`.
-Use separate databases for `research`, external `run` and `demo`.
+Keep legacy databases, external `run` and `demo` separate.
 
 Official Codex references: [project MCP configuration](https://developers.openai.com/codex/mcp/),
 [Skills discovery](https://developers.openai.com/codex/skills/),

@@ -68,6 +68,9 @@ def index_claim(store: Store, claim: dict):
     for aid in claim['evidence_ids']:
         index_artifact(store, aid)
         put_edge(store, current, 'supported_by', node_id('evidence', aid))
+    for aid in claim.get('background', []):
+        index_artifact(store, aid)
+        put_edge(store, current, 'background_only', node_id('evidence', aid))
     for dependency in claim.get('resolved_dependencies', []):
         put_edge(store, current, 'depends_on', node_id('claim_revision', dependency['id'], dependency['revision']))
     if claim.get('depends_on') and 'resolved_dependencies' not in claim:
@@ -129,32 +132,34 @@ class ScientificMemoryGraph:
             raise ValueError('Use a node limit from 1 to 10000')
         if allowed_node_ids is not None and seed not in allowed_node_ids:
             raise PermissionError('Seed is outside the assigned graph scope')
-        graph = self.snapshot(allowed_node_ids=allowed_node_ids)
-        known = {n['id'] for n in graph['nodes']}
-        if seed not in known:
+        db = self.store.db
+        if not db.execute('SELECT 1 FROM graph_nodes WHERE id=?', (seed,)).fetchone():
             raise KeyError(seed)
-        adjacency = {n: [] for n in known}
-        for edge in graph['edges']:
-            if relations is not None and edge['relation'] not in relations:
-                continue
-            if direction in {'out', 'both'}:
-                adjacency[edge['source']].append(edge['target'])
-            if direction in {'in', 'both'}:
-                adjacency[edge['target']].append(edge['source'])
+        # Walk indexed adjacency lists, not a deserialized snapshot of every project.
+        directions = {'out': ('source',), 'in': ('target',), 'both': ('source', 'target')}
         found, queue, truncated = {seed}, deque([(seed, 0)]), False
         while queue:
             current, depth = queue.popleft()
-            for target in sorted(adjacency[current]):
-                if target in found:
+            neighbors = set()
+            for column in directions[direction]:
+                for row in db.execute(f'SELECT * FROM graph_edges WHERE {column}=?', (current,)):
+                    if relations is None or row['relation'] in relations:
+                        neighbors.add(row['target' if column == 'source' else 'source'])
+            for target in sorted(neighbors - found):
+                if allowed_node_ids is not None and target not in allowed_node_ids:
                     continue
                 if depth == max_depth or len(found) == max_nodes:
                     truncated = True
                     continue
                 found.add(target)
                 queue.append((target, depth + 1))
-        return {'schema_version': 1, 'nodes': [n for n in graph['nodes'] if n['id'] in found],
-                'edges': [e for e in graph['edges'] if e['source'] in found and e['target'] in found
-                          and (relations is None or e['relation'] in relations)], 'truncated': truncated}
+        ids = canonical(sorted(found))
+        nodes = [dict(id=r['id'], type=r['kind'], data=json.loads(r['body'])) for r in db.execute(
+            'SELECT * FROM graph_nodes WHERE id IN (SELECT value FROM json_each(?)) ORDER BY id', (ids,))]
+        edges = [dict(r) for r in db.execute('SELECT * FROM graph_edges WHERE source IN '
+            '(SELECT value FROM json_each(?)) ORDER BY source,relation,target', (ids,))
+            if r['target'] in found and (relations is None or r['relation'] in relations)]
+        return {'schema_version': 1, 'nodes': nodes, 'edges': edges, 'truncated': truncated}
 
     def evidence_trace(self, claim_id: str, revision: int | None = None, **limits) -> dict:
         claim = claim_at(self.store, claim_id, revision)

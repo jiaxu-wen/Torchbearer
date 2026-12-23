@@ -28,3 +28,7 @@ separately from checks of the originating result.
 Return both records to the coordinator for attachment to the exact claim revision.
 Never open the coordinator project or its MCP to retrieve or write records. If human review is requested, send the checked statements,
 assumptions and remaining issues through the coordinator.
+
+During comparison, check the supplied premise statements, domains and
+arguments against the actual uses. If a decisive input is missing, return
+`unresolved` with the missing evidence and the next action.

@@ -43,3 +43,7 @@ the coordinator.
 Connect reusable claims to their exact prerequisite revisions, evidence and
 topics in the Scientific Memory Graph. Preserve failed attempts and superseded
 statements. When human review is requested, supply the argument, assumptions and evidence.
+
+For each received claim distinguish a necessary premise from comparison,
+refutation or other background. Name its exact revision. Treat provisional,
+failed and superseded statements as research leads, not established premises.

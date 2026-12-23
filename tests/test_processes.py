@@ -55,7 +55,7 @@ class ProcessIntegrationTest(unittest.TestCase):
         self.assertEqual(self.state()["state"], "held")
         self.assertEqual(runtime.run(), 0)
         self.assertEqual(marker.read_text(), "accepted-once")
-        runtime.reconcile("task", evidence="The worker receipt confirms acceptance.", completed={"receipt": marker.read_text()})
+        runtime.reconcile("task", attempt=1, evidence="The worker receipt confirms acceptance.", completed={"receipt": marker.read_text()})
         self.assertEqual(self.state()["state"], "completed")
 
     def test_timeout_and_invalid_output_do_not_retry(self):

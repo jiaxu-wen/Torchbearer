@@ -76,7 +76,7 @@ def verification_target(claim: dict, *, dependencies: list[dict] | None = None) 
     """Identify the exact scientific claim a verification case was assigned."""
     fields = ("id", "revision", "statement", "assumptions", "evidence_ids")
     # Older cases retain their original target format across upgrades.
-    fields += tuple(k for k in ('domain_of_validity', 'software_version') if k in claim)
+    fields += tuple(k for k in ('domain_of_validity', 'software_version', 'background') if k in claim)
     if dependencies is None:
         dependencies = claim.get("resolved_dependencies", claim.get("depends_on", []))
     return {**{key: claim[key] for key in fields}, "depends_on": dependencies}

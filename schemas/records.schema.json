@@ -164,6 +164,12 @@
           },
           "additionalProperties": false
         },
+        "background": {
+          "description": "Non-supporting context, never a scientific premise.",
+          "type": "array",
+          "items": {"type": "string", "minLength": 1},
+          "uniqueItems": true
+        },
         "failure_reason": {
           "type": "string",
           "minLength": 1
@@ -192,6 +198,10 @@
         }
       },
       "allOf": [
+        {
+          "if": {"properties": {"outcome": {"const": "supported"}}},
+          "then": {"properties": {"verification": {"properties": {"agent": {"type": "string", "minLength": 1}}}}}
+        },
         {
           "if": {
             "properties": {

@@ -60,6 +60,7 @@
               "supersedes",
               "in_topic",
               "supported_by",
+              "background_only",
               "depends_on",
               "unversioned_dependency",
               "verified_by",

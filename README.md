@@ -80,16 +80,12 @@ torchbearer status --state .torchbearer/demo.sqlite
 
 The demo runs two research tasks and a two-stage verification, retaining a supported claim and a failed attempt. Re-running reuses completed work. Use a fresh path for the first demo after upgrading: unmarked databases are treated as project data. See [`examples/graph_demo.py`](examples/graph_demo.py) for evidence tracing and revision impact.
 
-### Alternative: run a bounded investigation with configured endpoints
+### Continue a study
 
-Configure two distinct models using the [deployment guide](docs/reproducibility.md), then run:
-
-```bash
-torchbearer research --plan examples/diffusion.json --agents .torchbearer/agents.json \
-  --state .torchbearer/research.sqlite --rounds 1 --max-steps 5
-```
-
-The coordinator sends the question to a researcher and a separate verifier. It freezes the independent derivation before revealing the researcher's argument for comparison. Increase `--rounds` to feed the findings back into the next revision. The same command resumes interrupted work from SQLite. [Material requests, optional audits and recovery](docs/reproducibility.md#materials-and-direction).
+Use the [same project workflow](docs/reproducibility.md) for new research and
+resumption. To work across projects, configure [live scoped memory and optional
+literature adapters](mcp/README.md#live-scoped-cross-project-memory). The former
+`research --plan` scheduler is retired in 0.7; legacy receipts remain recoverable.
 
 ### Use individual Skills
 
@@ -116,6 +112,7 @@ See [MCP & Agent Setup](mcp/README.md) to register the stdio server with per-rol
 | Directory | Contents |
 | :--- | :--- |
 | `src/torchbearer/` | Core Python runtime, coordinator, memory graph, verification workflow, and CLI |
+| `paper/data/` | Anonymized graph and paired manuscript scores from the system paper |
 | `website/` | Bilingual Astro static site powering the 108-work GitHub Pages catalogue |
 | `.agents/skills/` | Five portable Agent Skills (`coordinate`, `research`, `paper-research`, `verify`, `audit`) |
 | `mcp/` | Scoped read-only MCP knowledge server and client configuration examples |
@@ -128,7 +125,7 @@ See [MCP & Agent Setup](mcp/README.md) to register the stdio server with per-rol
 ## Scientific memory & validation
 
 - **Research snapshot (19 December 2026)**: the paper reports **13,069 claim identifiers**, **592 topics** and **17,494 memberships**, with 3,077 claims shared across topics. New installations start with an empty project database.
-- **[Paired study](docs/system-paper.md)**: across 15 problems and 60 anonymized manuscripts, the mean score rose from **23.37/30** at baseline to **26.87/30** with memory and blinded verification. The catalogue uses a separate 100-point scale.
+- **[Paired study](docs/system-paper.md) · [Data](paper/data/)**: across 15 problems and 60 anonymized manuscripts, the mean score rose from **23.37/30** at baseline to **26.87/30** with memory and blinded verification. The catalogue uses a separate 100-point scale.
 - **Automated validation**: [Isolated end-to-end CI](https://github.com/jiaxu-wen/Torchbearer/actions/workflows/isolated-e2e.yml) builds a clean wheel and tests the CLI, restart recovery, external workers, and MCP stdio. Details are in the [validation report](docs/validation.md).
 
 ---
@@ -137,7 +134,7 @@ See [MCP & Agent Setup](mcp/README.md) to register the stdio server with per-rol
 
 | Topic | Guides |
 | :--- | :--- |
-| System & runtime | [Codex setup](docs/codex.md) · [Local protocol](docs/TORCHBEARER.md) · [Bounded runner](docs/reproducibility.md) · [Architecture](docs/architecture.md) · [Operations & recovery](docs/operations.md) · [Command workers](docs/command-backend.md) |
+| System & runtime | [Codex setup](docs/codex.md) · [Local protocol](docs/TORCHBEARER.md) · [Study and migration](docs/reproducibility.md) · [Architecture](docs/architecture.md) · [Operations & recovery](docs/operations.md) · [Command workers](docs/command-backend.md) |
 | Research & review | [Independent verification](docs/verification.md) · [Optional direction audit](docs/direction-audit.md) · [Human review](docs/human-review.md) |
 | Knowledge & attribution | [Scientific memory](docs/scientific-memory.md) · [Contribution cards](docs/contribution-cards.md) |
 | System paper experiment | [Protocol and reported results](docs/system-paper.md) · [30-point manuscript rubric](docs/manuscript-review-rubric.md) · Originality, physical significance and reliability (10 points each) |

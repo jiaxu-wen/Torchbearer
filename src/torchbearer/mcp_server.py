@@ -7,15 +7,23 @@ from datetime import datetime, timezone
 from typing import Annotated
 
 from .knowledge import ReadOnlyKnowledge
+from .library import Library
 
 
-def create_server(corpus_path: str, scope_path: str):
+def create_server(corpus_path=None, scope_path=None, *, library=None):
     from mcp.server.fastmcp import FastMCP
     from pydantic import Field
 
-    with open(scope_path, encoding="utf-8") as f:
-        scope = json.load(f)
-    knowledge = ReadOnlyKnowledge(corpus_path, scope["allowed_record_ids"])
+    if library:
+        if corpus_path or scope_path:
+            raise ValueError('Select one scoped knowledge source')
+        knowledge = Library(library)
+    else:
+        if not corpus_path or not scope_path:
+            raise ValueError('Provide both --corpus and --scope')
+        with open(scope_path, encoding="utf-8") as f:
+            scope = json.load(f)
+        knowledge = ReadOnlyKnowledge(corpus_path, scope["allowed_record_ids"])
     server = FastMCP("Torchbearer Knowledge")
 
     def audit(operation, records):
@@ -43,11 +51,12 @@ def create_server(corpus_path: str, scope_path: str):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--corpus", required=True)
-    parser.add_argument("--scope", required=True)
+    parser.add_argument("--corpus")
+    parser.add_argument("--scope")
+    parser.add_argument("--library", help="Host-owned scoped live project library JSON")
     args = parser.parse_args()
     try:
-        server = create_server(args.corpus, args.scope)
+        server = create_server(args.corpus, args.scope, library=args.library)
     except ModuleNotFoundError as exc:
         if exc.name == "mcp" or (exc.name and exc.name.startswith("mcp.")):
             parser.error("Install the optional MCP dependency: pip install 'mcp>=1.12,<2'")

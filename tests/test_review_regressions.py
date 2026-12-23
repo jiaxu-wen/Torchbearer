@@ -17,7 +17,9 @@ from torchbearer.store import Store
 
 class RecordingBackend:
     def run(self, agent, task, materials):
-        return Result("completed", {"task_id": task.id, "materials": [m["id"] for m in materials]})
+        if task.kind == 'comparison':
+            return Result('completed', {'verdict': 'supported', 'reasons': 'Fixture', 'next_action': 'Retain'})
+        return Result("completed", {"account": "Synthetic", "scope": "Fixture", "task_id": task.id, "materials": [m["id"] for m in materials]})
 
 
 class ReviewRegressionsTest(unittest.TestCase):
@@ -45,8 +47,8 @@ class ReviewRegressionsTest(unittest.TestCase):
         self.coordinator.submit(Task(case_id + ":derive", "v", "blind_derivation", "Derive independently",
                                      ("brief",), case_id=case_id))
 
-    def complete_case(self, case_id="case", target=None):
-        self.open_case(case_id, target)
+    def complete_case(self, case_id="case", target=None, original="original"):
+        self.open_case(case_id, target, original)
         self.runtime.run()
         self.coordinator.freeze(case_id, case_id + ":derive")
         self.coordinator.comparison_task(case_id, case_id + ":compare")
@@ -96,7 +98,7 @@ class ReviewRegressionsTest(unittest.TestCase):
         claim = self.claim()
         premise = {**self.claim(), "id": "another-premise", "evidence_ids": [],
                    "verification": {"agent": None, "human": None}}
-        record_claim(self.store, premise)
+        record_claim(self.store, {**premise, 'outcome': 'unresolved'})
         self.complete_case(target=claim)
         changes = {"id": "unrelated", "revision": 2, "statement": "An unrelated model is always stable.",
                    "assumptions": ["A different domain"], "evidence_ids": [], "depends_on": ["another-premise"]}
@@ -115,14 +117,27 @@ class ReviewRegressionsTest(unittest.TestCase):
     def test_verification_does_not_transfer_to_a_revised_prerequisite(self):
         premise = {**self.claim(), "id": "premise", "evidence_ids": [],
                    "verification": {"agent": None, "human": None}}
+        premise['verification']['agent'] = 'base'
+        self.complete_case('base', target=premise)
         record_claim(self.store, premise)
+        self.store.put_artifact('revised', {'argument': 'Updated argument'}, visibility='restricted')
         claim = {**self.claim(), "depends_on": ["premise"]}
-        self.complete_case(target=claim)
-        record_claim(self.store, {**premise, "revision": 2, "statement": "The premise has changed."})
+        self.complete_case(target=claim, original='revised')
+        record_claim(self.store, {**premise, "revision": 2, "statement": "The premise has changed.",
+                                  'outcome': 'unresolved', 'verification': {'agent': None, 'human': None}})
         with self.assertRaisesRegex(ValueError, "must target this exact claim"):
             record_claim(self.store, claim)
         pinned = {**claim, "depends_on": [{"id": "premise", "revision": 1}]}
         record_claim(self.store, pinned)
+
+    def test_no_support_without_agreeing_verdict(self):
+        with self.assertRaises(ValueError):
+            record_claim(self.store, {**self.claim(), 'evidence_ids': ['original'],
+                                      'verification': {'agent': None, 'human': None}})
+        claim = self.claim()
+        self.complete_case(target=claim)
+        with self.assertRaises(ValueError):
+            record_claim(self.store, {**claim, 'outcome': 'conditional'})
 
     def test_completed_case_without_target_cannot_attest_a_claim(self):
         self.complete_case()
@@ -137,7 +152,7 @@ class ReviewRegressionsTest(unittest.TestCase):
         self.coordinator.submit(Task("empty", "r", "research", "Synthetic empty result"))
         runtime = Runtime(self.coordinator, UnknownBackend())
         runtime.run()
-        runtime.reconcile("empty", evidence="Synthetic receipt confirms an empty success result", completed={})
+        runtime.reconcile("empty", attempt=1, evidence="Synthetic receipt confirms an empty success result", completed={})
         row = self.store.db.execute("SELECT state,result FROM tasks WHERE id='empty'").fetchone()
         self.assertEqual(row["state"], "completed")
         self.assertEqual(json.loads(row["result"]), {})

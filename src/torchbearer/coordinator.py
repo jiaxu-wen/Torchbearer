@@ -5,6 +5,7 @@ from dataclasses import asdict
 from . import __version__
 from .contracts import Agent, ModelIdentity, Task, verification_target
 from .graph import resolve_dependencies
+from .memory import check_references, trusted_premises
 from .store import Store, canonical, now
 
 
@@ -113,8 +114,11 @@ class Coordinator:
                 self.store.grant(artifact_id, verifier)
             target = None
             if target_claim is not None:
-                target = canonical(verification_target(target_claim,
-                    dependencies=resolve_dependencies(self.store, target_claim.get("depends_on", []))))
+                pins = resolve_dependencies(self.store, target_claim.get('depends_on', []))
+                check_references(target_claim, pins)
+                if any(p['id'] == target_claim['id'] for p in trusted_premises(self.store, pins)):
+                    raise ValueError('A premise would be invalidated by this revision')
+                target = canonical(verification_target(target_claim, dependencies=pins))
             self.store.db.execute("INSERT INTO cases(id,researcher,verifier,brief,original,state,target_claim) VALUES(?,?,?,?,?,'deriving',?)",
                                   (case_id, researcher, verifier, canonical(brief_ids), original_id, target))
             self.store.event("verification.opened", software_version=__version__, case_id=case_id, researcher=researcher,
@@ -154,6 +158,24 @@ class Coordinator:
         if not set(released).issubset(target.get('evidence_ids', [])):
             raise ValueError('Comparison attachments must belong to the exact verification target')
         materials = [*json.loads(case["brief"]), case["frozen_artifact"], case["original"], *released]
+        # Read exact prior statements only after freezing. Do not inherit the
+        # prior author's input scope, unrelated evidence or private receipts.
+        pins = target.get('depends_on', [])
+        if pins:
+            basis = []
+            for claim in trusted_premises(self.store, pins, current=False):
+                previous = self.store.db.execute('SELECT original,comparison FROM cases WHERE id=?',
+                    (claim['verification']['agent'],)).fetchone()
+                original = self.store.get_artifact(previous['original'])['content']
+                proof = original.get('argument')
+                if isinstance(proof, dict):  # pre-0.7 host report
+                    proof = proof.get('argument')
+                basis.append({'claim': claim, 'argument': proof,
+                              'comparison': json.loads(previous['comparison'])})
+            aid = case_id + ':premises'
+            self.store.put_artifact(aid, {'premises': basis}, visibility='restricted', origin=case_id)
+            materials.append(aid)
+            released = [*released, aid]
         task = Task(task_id, case["verifier"], "comparison",
                     goal or "Compare the retained independent account with the originating argument; record agreement, discrepancies and scope.",
                     tuple(dict.fromkeys(materials)), case_id=case_id)

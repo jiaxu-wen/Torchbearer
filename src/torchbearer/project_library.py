@@ -8,6 +8,7 @@ import zipfile
 
 from .graph import ScientificMemoryGraph, claim_at
 from .knowledge import source_identity
+from .memory import trusted_premises
 from .project_files import identifier, inbox_file, private_dir, write_file
 from .store import now
 
@@ -46,19 +47,37 @@ def search(project, query, limit, topics=()):
         score = sum((term in content) + 2 * (term in summary.casefold()) for term in terms)
         if not terms or score:
             matches.append((score, match))
-    return [m for _, m in sorted(matches, key=lambda pair: -pair[0])[:limit]]
+    results = [m for _, m in sorted(matches, key=lambda pair: -pair[0])[:limit]]
+    for match in results:
+        if match['kind'] == 'claim':
+            try:
+                trusted_premises(project.store, [match])
+                match['usable_as_premise'] = True
+            except (ValueError, KeyError):
+                match['usable_as_premise'] = False
+    return results
 
 
-def contribution_card(project, source_id):
+def contribution_card(project, source_id, library=None, include_shared=False):
     """Project a single living card from immutable readings and exact claim references."""
-    key = source_identity(source_id)
+    aliases = library.aliases() if library else {}
+    def identity(value):
+        key = source_identity(value)
+        return aliases.get(key, key)
+    key = identity(source_id)
     readings = {}
     for row in project.db.execute("""SELECT w.id,w.line,t.result FROM work w JOIN tasks t USING(id)
             WHERE t.state='completed' AND json_extract(t.spec,'$.kind')='literature' ORDER BY w.rowid"""):
         result = json.loads(row['result'])
-        if source_identity(result['source_id']) == key:
+        if identity(result['source_id']) == key:
             aid = row['id'] + ':result'
             readings[aid] = {'artifact': aid, 'line': row['line'], 'reading': result, 'claims': []}
+    if include_shared and library and library.config.exists():
+        for row in library.records():
+            if row['kind'] == 'literature' and identity(row['source_id']) == key:
+                aid = 'shared:' + row['id']
+                readings[aid] = {'shared_id': row['id'], 'reading': row['content'], 'claims': []}
+                project.store.event('library.card', source_id=key, revision=row['revision'], record_id=row['id'])
     if not readings:
         raise ValueError('No completed readings for this paper')
     for row in project.db.execute("""SELECT c.id,c.revision,e.value AS artifact
@@ -108,6 +127,7 @@ def manuscript_basis(project, materials, stale=None):
         elif (cid, current['revision']) in stale:
             issues.append(f'{key} depends on a superseded premise')
         else:
+            trusted_premises(project.store, [{'id': cid, 'revision': current['revision']}])
             basis[key] = current
     if issues:
         raise ValueError('Update the manuscript with current evidence: ' + '; '.join(issues))
@@ -143,6 +163,7 @@ def bundle(project, root, line, manuscript, files):
             claim = records[aid] = claim_at(project.store, cid, rev)
             pending.extend((d['id'], d['revision']) for d in claim['resolved_dependencies'])
             todo.extend(claim['evidence_ids'])
+            todo.extend(claim.get('background', []))
             case = claim['verification']['agent']
             if case:
                 review = project.db.execute('SELECT * FROM cases WHERE id=?', (case,)).fetchone()

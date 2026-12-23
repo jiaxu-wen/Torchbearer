@@ -7,7 +7,7 @@ from . import __version__, materials as supplies
 from .contracts import Agent, ModelIdentity, Task
 from .coordinator import Coordinator
 from .graph import resolve_dependencies
-from .memory import record_claim
+from .memory import record_claim, check_references, trusted_premises
 from .project_files import FILE_SCHEMA, FIELDS, file_ids, identifier, packet_materials
 from .project_library import manuscript_basis
 from .research import COMPARE, DERIVE, text, validate
@@ -311,7 +311,7 @@ class Project:
         return {'cancelled': job}
 
     def finding(self, source, claim_id, revision, statement, assumptions, topics, premises,
-                evidence, outcome, failure_reason, verifier, domain_of_validity):
+                evidence, outcome, failure_reason, verifier, domain_of_validity, background=()):
         w = self.work(source)
         self.line(w['line'], active=True)
         if w['spec']['kind'] != 'research' or w['state'] != 'completed':
@@ -332,6 +332,13 @@ class Project:
         if any(not isinstance(p, dict) or p.get('id') == claim_id for p in premises):
             raise ValueError('Pin other claims by ID and revision')
         dependencies = resolve_dependencies(self.store, premises)
+        pins = {f"claim:{d['id']}:{d['revision']}" for d in dependencies}
+        received = {a for a in w['spec']['artifact_ids'] if a.startswith('claim:')
+                    or (a.startswith('shared:') and '/claim:' in a)}
+        if set(background) - received or set(background) & pins or received - pins - set(background):
+            raise ValueError('Classify each received claim as a pinned premise or background only')
+        if any(c['id'] == claim_id for c in trusted_premises(self.store, dependencies)):
+            raise ValueError('A premise would be invalidated by this revision')
         original = source + ':result'
         initial = w['spec']['context'].get('initial_materials', [])
         evidence_ids = list(dict.fromkeys([original, *initial, *evidence]))
@@ -342,6 +349,9 @@ class Project:
                  'domain_of_validity': domain_of_validity, 'software_version': __version__,
                  'topic_ids': topics, 'depends_on': dependencies, 'evidence_ids': evidence_ids,
                  'outcome': outcome, 'verification': {'agent': case, 'human': None}}
+        if background:
+            claim['background'] = sorted(set(background))
+        check_references(claim, dependencies)
         if case:
             if outcome != 'unresolved' or failure_reason:
                 raise ValueError('Submit an unresolved verification target')
@@ -357,7 +367,8 @@ class Project:
             argument = case + ':argument'
             self.store.put_artifact(argument, {
                 'statement': statement, 'assumptions': assumptions, 'premises': dependencies,
-                'domain_of_validity': domain_of_validity, 'argument': w['result'],
+                'domain_of_validity': domain_of_validity, 'argument': w['result']['argument'],
+                'research_report': w['result'], 'background_only': list(background),
                 'evidence': [self.store.get_artifact(key)['content'] for key in evidence_ids[1:]],
             }, visibility='restricted', origin=source)
             self.coordinator.begin_verification(case, researcher.id, agent.id, initial, argument, target_claim=claim)

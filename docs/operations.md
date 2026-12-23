@@ -2,7 +2,7 @@
 
 For a [host-driven project](codex.md), start with `project_status` and use the [handoff and recovery protocol](TORCHBEARER.md). The host owns the execution handles. The backend operations below are for the separate programmatic runner.
 
-The coordinator routes tasks and materials to researchers and independent verifiers through a SQLite-backed runtime. The [example configuration](../config/agents.example.json) enables research and verification. To add [direction reviews](direction-audit.md), configure an `auditor` as described in [the research guide](reproducibility.md).
+The coordinator routes tasks and materials to researchers and independent verifiers through a SQLite-backed runtime. The optional [direction audit](direction-audit.md) uses the same project workflow.
 
 SQLite persists agent identities, material grants, verification state, claim revisions, and an append-only event log—so completed work remains intact across restarts.
 
@@ -20,7 +20,7 @@ SQLite persists agent identities, material grants, verification state, claim rev
 
 ### Recovery rules
 
-- **Interrupted runs**: After confirming an earlier owner has stopped, call `recover_interrupted(confirmed_stopped=True)`. Running tasks move to `held` until reconciled via `reconcile`.
+- **Interrupted runs**: After confirming an earlier owner has stopped, call `recover_interrupted(confirmed_stopped=True)`. Running tasks move to `held` until reconciled via `reconcile` with the exact `attempt` number.
 - **Retry safety**: A `retryable_failure` must provide `retry_basis` (`confirmed_not_executed` or `idempotent_operation`) and a `receipt`. Failures without retry-safety evidence are placed on hold.
 - **Scaling workers**: The reference scheduler dispatches serially; production hosts may run concurrent workers behind the coordinator while preserving task identity, access scope, and receipt semantics.
 

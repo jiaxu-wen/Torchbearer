@@ -1,0 +1,61 @@
+pair_id,subfield,research_question,manuscript_id,memory_graph,independent_verification,originality,physical_significance,reliability,total
+C01,Condensed Matter Physics,Under what conditions is the direct-current thermal Hall response quantized in a chiral spin liquid?,M2d60fc7a,0,0,6.5,6.0,9.5,22.0
+C01,Condensed Matter Physics,Under what conditions is the direct-current thermal Hall response quantized in a chiral spin liquid?,Mb35afbb8,0,1,7.0,6.5,9.5,23.0
+C01,Condensed Matter Physics,Under what conditions is the direct-current thermal Hall response quantized in a chiral spin liquid?,Ma1222064,1,0,9.0,7.0,9.0,25.0
+C01,Condensed Matter Physics,Under what conditions is the direct-current thermal Hall response quantized in a chiral spin liquid?,M07836622,1,1,9.5,7.5,9.0,26.0
+C02,Condensed Matter Physics,Do the unfolded bulk levels of a three-dimensional weakly disordered metal follow Gaussian orthogonal ensemble statistics at fixed energy?,M24d6e634,0,0,9.0,9.0,8.0,26.0
+C02,Condensed Matter Physics,Do the unfolded bulk levels of a three-dimensional weakly disordered metal follow Gaussian orthogonal ensemble statistics at fixed energy?,Maaecfadc,0,1,9.0,9.0,9.0,27.0
+C02,Condensed Matter Physics,Do the unfolded bulk levels of a three-dimensional weakly disordered metal follow Gaussian orthogonal ensemble statistics at fixed energy?,M939c9b66,1,0,8.0,9.0,8.5,25.5
+C02,Condensed Matter Physics,Do the unfolded bulk levels of a three-dimensional weakly disordered metal follow Gaussian orthogonal ensemble statistics at fixed energy?,M5356e28f,1,1,8.0,9.0,9.0,26.0
+C03,Condensed Matter Physics,Does a Josephson junction terminating a high-impedance transmission line behave as an open or a short circuit in the infrared?,M0d088ab3,0,0,8.0,7.0,8.5,23.5
+C03,Condensed Matter Physics,Does a Josephson junction terminating a high-impedance transmission line behave as an open or a short circuit in the infrared?,M16b1ef21,0,1,8.5,7.5,9.5,25.5
+C03,Condensed Matter Physics,Does a Josephson junction terminating a high-impedance transmission line behave as an open or a short circuit in the infrared?,M12889916,1,0,10.0,10.0,9.0,29.0
+C03,Condensed Matter Physics,Does a Josephson junction terminating a high-impedance transmission line behave as an open or a short circuit in the infrared?,M1e4346aa,1,1,10.0,10.0,9.0,29.0
+F01,Foundations of Quantum Theory and Fields,Can a stable three-dimensional lattice phase support a single left-handed Spin(10) multiplet without a low-energy mirror sector?,M04a2b1e6,0,0,8.5,7.0,0.0,15.5
+F01,Foundations of Quantum Theory and Fields,Can a stable three-dimensional lattice phase support a single left-handed Spin(10) multiplet without a low-energy mirror sector?,Mc14c4f9d,0,1,8.5,7.0,9.0,24.5
+F01,Foundations of Quantum Theory and Fields,Can a stable three-dimensional lattice phase support a single left-handed Spin(10) multiplet without a low-energy mirror sector?,Mf9aba3fb,1,0,9.0,7.5,9.0,25.5
+F01,Foundations of Quantum Theory and Fields,Can a stable three-dimensional lattice phase support a single left-handed Spin(10) multiplet without a low-energy mirror sector?,Mf9b60b97,1,1,9.5,7.5,9.0,26.0
+F02,Foundations of Quantum Theory and Fields,Which processes with indefinite causal order can be realized as the constraints on local laboratories are varied?,Ma41936fa,0,0,10.0,10.0,9.5,29.5
+F02,Foundations of Quantum Theory and Fields,Which processes with indefinite causal order can be realized as the constraints on local laboratories are varied?,Ma41936fa,0,1,10.0,10.0,9.5,29.5
+F02,Foundations of Quantum Theory and Fields,Which processes with indefinite causal order can be realized as the constraints on local laboratories are varied?,M9134067c,1,0,10.0,10.0,9.5,29.5
+F02,Foundations of Quantum Theory and Fields,Which processes with indefinite causal order can be realized as the constraints on local laboratories are varied?,M9134067c,1,1,10.0,10.0,9.5,29.5
+F03,Foundations of Quantum Theory and Fields,Can genuine third-order interference occur in a causal theory with purification and local tomography?,M03543f32,0,0,3.0,9.0,9.5,21.5
+F03,Foundations of Quantum Theory and Fields,Can genuine third-order interference occur in a causal theory with purification and local tomography?,M90020de2,0,1,3.5,9.5,10.0,23.0
+F03,Foundations of Quantum Theory and Fields,Can genuine third-order interference occur in a causal theory with purification and local tomography?,M41ae976a,1,0,4.0,9.5,9.5,23.0
+F03,Foundations of Quantum Theory and Fields,Can genuine third-order interference occur in a causal theory with purification and local tomography?,M41ae976a,1,1,4.0,9.5,9.5,23.0
+G01,Gravitation and Cosmology,Can helicity compensation distinguish the remaining energies of primordial magnetic fields with identical initial spectra at the same coarsening scale?,Mcacc45f8,0,0,9.0,10.0,9.5,28.5
+G01,Gravitation and Cosmology,Can helicity compensation distinguish the remaining energies of primordial magnetic fields with identical initial spectra at the same coarsening scale?,Mcacc45f8,0,1,9.0,10.0,9.5,28.5
+G01,Gravitation and Cosmology,Can helicity compensation distinguish the remaining energies of primordial magnetic fields with identical initial spectra at the same coarsening scale?,Mdee454b6,1,0,9.5,10.0,9.5,29.0
+G01,Gravitation and Cosmology,Can helicity compensation distinguish the remaining energies of primordial magnetic fields with identical initial spectra at the same coarsening scale?,Ma3d8d23b,1,1,10.0,10.0,10.0,30.0
+G02,Gravitation and Cosmology,Can Hawking radiation from an evaporating black hole trigger vacuum decay without exponential suppression?,M8123189a,0,0,8.5,7.0,0.0,15.5
+G02,Gravitation and Cosmology,Can Hawking radiation from an evaporating black hole trigger vacuum decay without exponential suppression?,Mf1c8d735,0,1,9.0,7.5,9.0,25.5
+G02,Gravitation and Cosmology,Can Hawking radiation from an evaporating black hole trigger vacuum decay without exponential suppression?,M3fbfc38f,1,0,8.5,7.0,8.5,24.0
+G02,Gravitation and Cosmology,Can Hawking radiation from an evaporating black hole trigger vacuum decay without exponential suppression?,Mc574df87,1,1,9.0,7.5,8.5,25.0
+G03,Gravitation and Cosmology,Must generalized entropy be nondecreasing between ordered cuts of a semiclassical black-hole event horizon?,M5185b729,0,0,8.0,6.5,0.0,14.5
+G03,Gravitation and Cosmology,Must generalized entropy be nondecreasing between ordered cuts of a semiclassical black-hole event horizon?,Md5a4e152,0,1,8.0,7.0,9.0,24.0
+G03,Gravitation and Cosmology,Must generalized entropy be nondecreasing between ordered cuts of a semiclassical black-hole event horizon?,Mabd85bd4,1,0,8.0,7.0,0.0,15.0
+G03,Gravitation and Cosmology,Must generalized entropy be nondecreasing between ordered cuts of a semiclassical black-hole event horizon?,M0965c2b7,1,1,8.5,7.5,9.0,25.0
+N01,Nonequilibrium Statistical Physics,Does quantum motion at fixed weak disorder in three dimensions converge on diffusive scales to a spectral mixture of heat kernels?,M4035fa86,0,0,9.5,9.5,9.0,28.0
+N01,Nonequilibrium Statistical Physics,Does quantum motion at fixed weak disorder in three dimensions converge on diffusive scales to a spectral mixture of heat kernels?,M4035fa86,0,1,9.5,9.5,9.0,28.0
+N01,Nonequilibrium Statistical Physics,Does quantum motion at fixed weak disorder in three dimensions converge on diffusive scales to a spectral mixture of heat kernels?,M8890dbfd,1,0,9.5,10.0,8.5,28.0
+N01,Nonequilibrium Statistical Physics,Does quantum motion at fixed weak disorder in three dimensions converge on diffusive scales to a spectral mixture of heat kernels?,Mfb51a57a,1,1,9.5,10.0,9.0,28.5
+N02,Nonequilibrium Statistical Physics,Does microscopic three-dimensional Hubbard dynamics converge to the kinetic prediction at each fixed positive kinetic time?,M76f1c132,0,0,7.5,6.5,9.0,23.0
+N02,Nonequilibrium Statistical Physics,Does microscopic three-dimensional Hubbard dynamics converge to the kinetic prediction at each fixed positive kinetic time?,M5ad422bc,0,1,8.0,7.0,9.5,24.5
+N02,Nonequilibrium Statistical Physics,Does microscopic three-dimensional Hubbard dynamics converge to the kinetic prediction at each fixed positive kinetic time?,Mec8a9934,1,0,8.5,7.0,8.5,24.0
+N02,Nonequilibrium Statistical Physics,Does microscopic three-dimensional Hubbard dynamics converge to the kinetic prediction at each fixed positive kinetic time?,Mee1e8aad,1,1,8.5,7.0,9.0,24.5
+N03,Nonequilibrium Statistical Physics,How much entropy can a dilute gas recover after an imperfect reversal of molecular velocities?,Ma7115580,0,0,10.0,10.0,9.0,29.0
+N03,Nonequilibrium Statistical Physics,How much entropy can a dilute gas recover after an imperfect reversal of molecular velocities?,Mafec0688,0,1,10.0,10.0,10.0,30.0
+N03,Nonequilibrium Statistical Physics,How much entropy can a dilute gas recover after an imperfect reversal of molecular velocities?,M9912cf52,1,0,9.0,7.0,9.0,25.0
+N03,Nonequilibrium Statistical Physics,How much entropy can a dilute gas recover after an imperfect reversal of molecular velocities?,M47c14c3d,1,1,9.5,7.5,9.5,26.5
+Q01,Quantum Information,"Under rapid mixing and a uniform spectral gap, can an algorithm distinguish bounded from logarithmic entanglement-breaking times for families of local quantum channels?",M1e582a83,0,0,8.0,7.0,9.5,24.5
+Q01,Quantum Information,"Under rapid mixing and a uniform spectral gap, can an algorithm distinguish bounded from logarithmic entanglement-breaking times for families of local quantum channels?",M1e582a83,0,1,8.0,7.0,9.5,24.5
+Q01,Quantum Information,"Under rapid mixing and a uniform spectral gap, can an algorithm distinguish bounded from logarithmic entanglement-breaking times for families of local quantum channels?",M657b388e,1,0,9.5,9.0,8.5,27.0
+Q01,Quantum Information,"Under rapid mixing and a uniform spectral gap, can an algorithm distinguish bounded from logarithmic entanglement-breaking times for families of local quantum channels?",M6ea7c50f,1,1,9.5,9.0,10.0,28.5
+Q02,Quantum Information,Can an ordered three-dimensional material passively protect an arbitrary qubit at positive temperature?,M261fb132,0,0,8.5,7.0,9.5,25.0
+Q02,Quantum Information,Can an ordered three-dimensional material passively protect an arbitrary qubit at positive temperature?,M96607b1a,0,1,8.5,7.5,9.5,25.5
+Q02,Quantum Information,Can an ordered three-dimensional material passively protect an arbitrary qubit at positive temperature?,M4461915c,1,0,9.0,7.5,9.0,25.5
+Q02,Quantum Information,Can an ordered three-dimensional material passively protect an arbitrary qubit at positive temperature?,M74e64918,1,1,9.5,7.5,9.0,26.0
+Q03,Quantum Information,Does losing a fixed fraction of measurement records destroy exponentially long storage at a positive quantum code rate?,M6ce0f666,0,0,8.0,7.0,9.5,24.5
+Q03,Quantum Information,Does losing a fixed fraction of measurement records destroy exponentially long storage at a positive quantum code rate?,M8e8a946f,0,1,8.0,7.0,9.5,24.5
+Q03,Quantum Information,Does losing a fixed fraction of measurement records destroy exponentially long storage at a positive quantum code rate?,Mafc6282b,1,0,9.5,10.0,9.5,29.0
+Q03,Quantum Information,Does losing a fixed fraction of measurement records destroy exponentially long storage at a positive quantum code rate?,Me34ea33b,1,1,10.0,10.0,9.5,29.5

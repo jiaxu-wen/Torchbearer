@@ -132,7 +132,7 @@ def main():
     if sys.argv[1:2] == ["research"]:
         from .research_cli import main as research
         return research(sys.argv[2:])
-    parser = argparse.ArgumentParser(description=__doc__, epilog="Project setup and pause: torchbearer init --help, torchbearer control --help. For model-driven investigations: torchbearer research --help")
+    parser = argparse.ArgumentParser(description=__doc__, epilog="Project setup and pause: torchbearer init --help, torchbearer control --help. Start research in the project MCP. Legacy receipts: torchbearer research --help")
     parser.add_argument("command", choices=["demo", "run", "status", "events", "audit", "graph", "trace", "impact", "release-status", "export-reviewed"])
     parser.add_argument("--state")
     parser.add_argument("--trace", help="JSON trace used by the audit command")
@@ -184,7 +184,7 @@ def main():
             if store.db.execute("SELECT 1 FROM controls WHERE key='host_project'").fetchone():
                 parser.error('Resume this project with the project MCP in your host')
             if store.db.execute("SELECT 1 FROM controls WHERE key='research_runner'").fetchone():
-                parser.error("Continue this investigation with research --plan, not generic run")
+                parser.error("Legacy state is for inspection or receipt recovery only")
             if not args.backend_config or args.max_steps < 1:
                 parser.error("run requires --backend-config and positive --max-steps")
             backend = CommandBackend.from_file(args.backend_config)

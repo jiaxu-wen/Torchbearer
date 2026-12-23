@@ -27,7 +27,10 @@ archives live under `.torchbearer/`. There is no separate background agent.
    for downstream consumers. Follow any truncated paths separately.
    Read relevant hits, including failures, using `read_artifact`. Check the
    assumptions and the exact version. Resolve `needs_recheck` before relying
-   on a result. Distinguish inherited results from new contributions.
+   on a result. Only use records marked `usable_as_premise` as established
+   premises. For other authorized projects use `search_shared`, then
+   `read_shared(record_id)` for an exact reading. Reestablish shared claims
+   locally before relying on them. Distinguish inherited results from new contributions.
 4. Assign `$torchbearer-research` to choose the highest-information step. After
    every decisive result, failed approach, new source, correction or stall,
    update what is known, viable alternatives, and the chosen next action with
@@ -151,7 +154,10 @@ Read the relevant full text and supplements before making a technical
 comparison. If inaccessible, record the missing version and requested action
 in the receipt; keep metadata-only leads out of the full-text cards. Reuse the
 same source ID across lines. Use `read_contribution_card(source_id)` to see
-all readings and claim links. Grant the exact `JOB:result` used as evidence,
+all local readings and claim links. Add `include_shared=true` for approved
+external readings. If the operator enabled public sources, send public terms
+only to `search_literature` and use `acquire_preprint` for a versioned arXiv
+PDF. Review the full text before recording a contribution. Grant the exact `JOB:result` used as evidence,
 not an unfiltered history of other research lines.
 
 **Computation.** Follow `.agents/skills/torchbearer-research/references/computation.md`. State the discriminating observable, units, range, precision,
@@ -164,7 +170,7 @@ submission, not the result. Attach reusable files at delivery.
 ## Claims, verification and feedback
 
 `record_finding(source, claim_id, revision, statement, assumptions, topics,
-domain_of_validity, premises?, evidence?, outcome?, failure_reason?, verifier?)` takes a
+domain_of_validity, premises?, evidence?, outcome?, failure_reason?, verifier?, background?)` takes a
 completed research job as `source`. State the tested regime, boundaries and
 limits in `domain_of_validity`. Start at revision 1. Pin premises as
 `[{"id":"prior","revision":2}]`, evidence as artifact IDs. Include the exact
@@ -172,6 +178,14 @@ literature and compute outputs used. Findings become `claim:ID:REVISION`.
 Preserve provisional results as `unresolved` or `conditional`; retain an
 informative `failed_attempt` with `failure_reason`, or a demonstrated
 `counterexample`. Append corrections as new revisions on the original line.
+
+Classify every claim received by research, including feedback, as a pinned
+premise or `background` (an array of artifact IDs for context, comparison or
+refutation only). Only exact, current, independently supported revisions with
+current supported ancestors can serve as premises. An internal claim in
+`evidence` also requires a matching premise. Shared claim snapshots are
+background only. Revise and verify conditional results under explicit conditions
+before using them as established premises.
 
 For an important question or mature claim, supply a fresh `verifier` worker
 with **different model weights**. Leave `outcome` unresolved. The verifier gets
@@ -189,6 +203,9 @@ and a new revision. Keep competing accounts and identify unresolved points.
    or leave the check open. Do not label a self-check independent.
 2. `take_work` on the returned derivation job, then `report_work` with the
    independent account. This freezes it and queues the comparison atomically.
+   Pinning a premise authorizes disclosure of its exact claim, argument and
+   comparison, including its premise chain, after freezing. Review permissions
+   before queuing. Grant required file evidence explicitly.
    Only now send the comparison packet to the **same verifier context**.
 3. Report the comparison. The exact revision enters memory with its verdict;
    refuted proposals become failed attempts. Give the researcher the report
@@ -216,7 +233,7 @@ Use the advice to decide the next scientific step.
   `completed`: resolve feedback, account for the evidence answering the question
   and close all work. State the outcome for each branch separately.
 - For a paper follow `.agents/skills/torchbearer-research/references/manuscript.md`.
-  Queue `manuscript` with exact `claim:ID:REVISION` artifacts in `materials`,
+  Queue `manuscript` with independently supported, current `claim:ID:REVISION` artifacts in `materials`,
   plus comparisons, source cards and computations. Write the question, closest prior work, precise
   addition, assumptions, argument, negative results, limitations, reproducibility
   details and references. Cross-check each headline statement against its evidence.

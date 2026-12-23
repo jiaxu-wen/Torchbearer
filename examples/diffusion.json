@@ -1,7 +1,0 @@
-{
-  "id": "ring-diffusion",
-  "topics": ["transport", "finite-size-effects"],
-  "question": "A particle hops to either neighbor of an N-site periodic ring at rate k per edge. For N >= 3 and k > 0, derive the slowest decay rate of a nonuniform density perturbation. Relate it to continuum diffusion at lattice spacing a. Quantify the leading finite-size correction, specify the limiting procedure, and check N=3 independently.",
-  "sources": [],
-  "depends_on": []
-}

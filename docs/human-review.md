@@ -38,7 +38,7 @@ authenticated human interface.
 ## Reviewed export decision
 
 `release_status(store, claim_ids)` checks the selected latest revisions and all
-of their pinned scientific prerequisites. This export requires a human approval
+of their pinned scientific prerequisites. This export requires current independent support, human approval
 and disclosure authorization for each exact revision. The most recent decision
 from each reviewer is used; an unresolved `revise` or `reject` decision blocks
 export. Each new revision requires fresh approval.

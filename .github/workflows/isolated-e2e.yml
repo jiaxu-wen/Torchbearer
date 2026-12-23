@@ -46,3 +46,8 @@ jobs:
         run: |
           unset PYTHONPATH
           "$RUNNER_TEMP/check-env/bin/python" -I tests/e2e_installed.py
+      - name: Exercise installed project init, blinded handoffs, dependency invalidation and shared records
+        working-directory: ${{ runner.temp }}/check-data
+        run: |
+          unset PYTHONPATH
+          "$RUNNER_TEMP/check-env/bin/python" -I tests/e2e_project.py

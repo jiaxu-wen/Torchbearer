@@ -22,6 +22,8 @@ From 29 September to 19 December 2026 the research index accumulated **13,069 di
 
 In Fig. 2, two topics share an edge if they share a claim ID. Edge weight counts shared IDs, node size counts claims, and colour encodes the fraction shared. The 784 edges connect 274 topics in 15 components; the largest contains 231 topics. Another 318 topics are isolated.
 
+**Figure 2 data:** [claim–topic memberships](../paper/data/memory_memberships.csv), [topics](../paper/data/memory_topics.csv), [weighted edges](../paper/data/memory_edges.csv) and [network statistics](../paper/data/memory_network_stats.json). Anonymized IDs are consistent across tables. Count shared claim IDs once per topic pair; keep isolated topics in the node set.
+
 ## Six featured studies (§5)
 
 The paper illustrates the workflow with six open preprints (references 25–30). The [108-work catalogue](https://jiaxu-wen.github.io/Torchbearer/) has a broader scope.
@@ -36,6 +38,8 @@ The paper illustrates the workflow with six open preprints (references 25–30).
 At the manuscript date, complete line-by-line human verification and formal peer review were still outstanding for these preprints. Human scientists assess physical significance, audit derivations before journal publication and take responsibility for published claims. Formal proofs can supplement the mathematical checks.
 
 ## Paired evaluation (§6, Fig. 4 and Methods)
+
+**Figure 4 data:** [15 questions](../paper/data/figure4_problems.csv), [60 anonymized scores](../paper/data/figure4_raw.csv) and [group summaries](../paper/data/figure4_means.csv). Pair by `pair_id`; `memory_graph` and `independent_verification` encode the two interventions (0 off, 1 on). These are 30-point experiment data.
 
 The paper evaluates 15 problems in condensed matter, gravitation and cosmology, nonequilibrium statistical physics, quantum information, and foundations of quantum theory and fields. The unit of analysis is the **problem**, with four manuscripts per problem (60 in total).
 
@@ -59,4 +63,4 @@ Use exact two-sided Wilcoxon signed ranks, dropping zero differences, averaging 
 
 **Example (Appendix B).** In the generalized second law problem, matching separate marginals did not restore cross-region correlations, and the draft lacked a bound on late-time backreaction. The revision retained the mean-field inequality, withdrew the unconditional counterexample and left the general question open. Reliability rose from 0 to 9 and total score from 15 to 25.
 
-Memory retrieval and independent derivation cost additional tokens and runtime. Different models can still share errors. The [bounded runner](reproducibility.md) executes one investigation; the [local validation record](validation.md) documents a separate workflow exercise. Neither produces the paper's historical experiment on installation.
+Memory retrieval and independent derivation cost additional tokens and runtime. Different models can still share errors. The [host workflow](reproducibility.md) and [validation record](validation.md) describe separate framework exercises.

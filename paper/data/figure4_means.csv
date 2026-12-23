@@ -1,0 +1,5 @@
+group,memory_graph,independent_verification,n,originality_mean,originality_sd,physical_significance_mean,physical_significance_sd,reliability_mean,reliability_sd,total_mean,total_sd,total_median,fatal_failures_reliability_0
+Baseline (M-V-),0,0,15,8.1333,1.6952,7.9,1.4784,7.3333,3.8204,23.3667,4.908,24.5,3
+Memory only (M+V-),1,0,15,8.7333,1.45,8.5,1.3628,8.3667,2.3488,25.6,3.6115,25.5,1
+Verifier only (M-V+),0,1,15,8.3,1.5561,8.1333,1.3425,9.4,0.3381,25.8333,2.2493,25.5,0
+Full system (M+V+),1,1,15,9.0,1.5119,8.6333,1.2169,9.2333,0.4169,26.8667,2.142,26.0,0

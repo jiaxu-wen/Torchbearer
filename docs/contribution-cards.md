@@ -47,6 +47,9 @@ claim revision back to that reading. Earlier readings are never overwritten.
 The card groups DOI resolver URLs and DOI strings under the same identifier;
 arXiv URLs and versioned IDs share an arXiv key. Keep the exact edition in
 `version`. Use a consistent verified identifier for cross-repository aliases.
+With [a scoped library](../mcp/README.md#live-scoped-cross-project-memory),
+`include_shared=true` also returns authorized readings from independent projects.
+`source_aliases` links verified DOI and arXiv versions without matching by title.
 The coordinator scopes individual readings before sharing them with workers.
 
 ## Public example and MCP access

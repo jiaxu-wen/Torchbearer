@@ -85,7 +85,7 @@ class Runtime:
                 self.store.event("task.recovered", task_id=task_id, state="held")
         return ids
 
-    def reconcile(self, task_id: str, *, evidence: str, completed: dict | None = None,
+    def reconcile(self, task_id: str, *, attempt: int, evidence: str, completed: dict | None = None,
                   definitely_not_executed: bool = False):
         if not evidence.strip() or ((completed is not None) == definitely_not_executed):
             raise ValueError("Provide receipt evidence and exactly one reconciled outcome")
@@ -93,8 +93,10 @@ class Runtime:
             row = self.store.db.execute("SELECT * FROM tasks WHERE id=?", (task_id,)).fetchone()
             if not row or row["state"] != "held":
                 raise ValueError("Only held tasks need reconciliation")
+            if type(attempt) is not int or attempt != row['attempts']:
+                raise ValueError('Receipt does not match this execution attempt')
             spec = json.loads(row["spec"])
             state = "completed" if completed is not None else ("pending" if row["attempts"] < spec["max_attempts"] else "failed")
             self.store.db.execute("UPDATE tasks SET state=?,result=?,updated_at=? WHERE id=?",
                                   (state, canonical(completed if completed is not None else {"reconciliation": evidence}), now(), task_id))
-            self.store.event("task.reconciled", task_id=task_id, evidence=evidence, state=state)
+            self.store.event("task.reconciled", task_id=task_id, attempt=attempt, evidence=evidence, state=state)

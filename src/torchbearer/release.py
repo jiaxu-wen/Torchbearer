@@ -3,6 +3,7 @@
 import json
 from typing import Callable
 from .graph import ScientificMemoryGraph, claim_at, node_id, put_edge, put_node
+from .memory import check_references, check_verdict
 from .store import Store, canonical, digest, now
 
 
@@ -86,6 +87,13 @@ def release_status(store: Store, claim_ids: list[str]) -> dict:
             issues.append({**ref, 'reason': 'prerequisite_revision_changed'})
         if claim.get('depends_on') and 'resolved_dependencies' not in claim:
             issues.append({**ref, 'reason': 'unversioned_legacy_dependency'})
+        try:
+            check_verdict(store, claim)
+            check_references(claim, claim.get('resolved_dependencies', []))
+            if claim['outcome'] != 'supported':
+                raise ValueError('Unverified premise')
+        except ValueError:
+            issues.append({**ref, 'reason': 'independent_support_required'})
         latest_by_reviewer = {}
         for row in store.db.execute('SELECT body FROM human_reviews WHERE claim_id=? AND revision=? ORDER BY seq', (identity, revision)):
             report = json.loads(row['body'])

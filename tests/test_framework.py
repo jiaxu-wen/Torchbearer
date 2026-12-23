@@ -115,7 +115,9 @@ class FrameworkTest(unittest.TestCase):
         self.assertEqual(runtime.run(), 1)
         self.assertEqual(self.store.db.execute("SELECT state FROM tasks").fetchone()[0], "held")
         self.assertEqual(runtime.run(), 0)
-        runtime.reconcile("a", evidence="Provider receipt confirms the completed invocation.", completed={"result": "retained"})
+        with self.assertRaises(ValueError):
+            runtime.reconcile('a', attempt=2, evidence='Wrong receipt', definitely_not_executed=True)
+        runtime.reconcile("a", attempt=1, evidence="Provider receipt confirms the completed invocation.", completed={"result": "retained"})
         self.assertEqual(self.store.db.execute("SELECT state FROM tasks").fetchone()[0], "completed")
 
     def test_interrupted_running_task_is_held_not_replayed(self):

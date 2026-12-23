@@ -4,6 +4,8 @@ import argparse
 from pathlib import Path
 
 from .audit import scorecard
+from .library import Library
+from .literature import crossref, arxiv_pdf, save_pdf
 from .materials import decide as decide_material
 from .project import Project
 from .project_files import handoff, private_dir, response_result, restore_file, retain_file
@@ -20,6 +22,7 @@ def create_server(root: Path):
     server = FastMCP('Torchbearer Project')
     state = root / '.torchbearer/project.sqlite'
     private_dir(root, 'inbox')
+    library = Library(root / '.torchbearer/library.json')
 
     def call(operation, *args):
         for suffix in ('', '-wal', '-shm', '-journal'):
@@ -117,12 +120,13 @@ def create_server(root: Path):
                        topics: list[str], domain_of_validity: str, premises: list[dict] | None = None,
                        evidence: list[str] | None = None,
                        outcome: str = 'unresolved', failure_reason: str | None = None,
-                       verifier: dict | None = None) -> dict:
+                       verifier: dict | None = None, background: list[str] | None = None) -> dict:
         """Append a finding from completed research with pinned premises [{id,revision}] and evidence artifact IDs.
+        Classify received claim artifacts as premises or background (non-supporting context only).
         Supply a distinct verifier (id/provider/model/parameter_id) for mature claims. The blind stage reuses the
         source job's starting conditions and initial files. Other evidence follows only after freeze."""
         return call(Project.finding, source, claim_id, revision, statement, assumptions, topics, premises or [],
-                    evidence or [], outcome, failure_reason, verifier, domain_of_validity)
+                    evidence or [], outcome, failure_reason, verifier, domain_of_validity, background or [])
 
     @server.tool()
     def find_memory(query: str, limit: int = 10, topics: list[str] | None = None) -> list[dict]:
@@ -130,9 +134,45 @@ def create_server(root: Path):
         return call(search, query, limit, topics or [])
 
     @server.tool()
-    def read_contribution_card(source_id: str) -> dict:
+    def search_shared(query: str, limit: int = 10) -> list[dict]:
+        """Search live approved records in the host's optional cross-project library."""
+        return library.search(query, limit) if library.config.exists() else []
+
+    @server.tool()
+    def read_shared(record_id: str) -> dict:
+        """Read an exact shared record. Reestablish external claims locally before using them as premises."""
+        record = library.read(record_id)
+        def retain(project):
+            aid = 'shared:' + record_id
+            project.store.put_artifact(aid, record, visibility='restricted', origin='shared-library')
+            project.store.event('library.read', artifact=aid, source_id=record['source_id'], revision=record['revision'])
+            return {'artifact': aid, 'record': record}
+        return call(retain)
+
+    if (root / '.torchbearer/enable-public-literature').is_file():
+        @server.tool()
+        def search_literature(query: str, limit: int = 5) -> list[dict]:
+            """Send only public bibliographic terms to Crossref. Returns metadata, not a full-text reading."""
+            rows = crossref(query, limit)
+            def log(project):
+                project.store.event('literature.discovery', records=[(r['source_id'], r['revision']) for r in rows])
+                return rows
+            return call(log)
+
+        @server.tool()
+        def acquire_preprint(line: str, file_id: str, version: str) -> dict:
+            """Retrieve and retain an authorized versioned arXiv PDF. Assign the file to a literature worker."""
+            def authorize(project):
+                project.line(line, active=True)
+                if project.paused():
+                    raise ValueError('Project is paused')
+            call(authorize)
+            return call(save_pdf, root, line, file_id, version, arxiv_pdf(version))
+
+    @server.tool()
+    def read_contribution_card(source_id: str, include_shared: bool = False) -> dict:
         """Collect one paper's versioned readings across project lines and the claim revisions citing each."""
-        return call(contribution_card, source_id)
+        return call(contribution_card, source_id, library, include_shared)
 
     @server.tool()
     def browse_topics(query: str = '', limit: int = 50, offset: int = 0) -> dict:

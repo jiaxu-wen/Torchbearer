@@ -1,0 +1,10 @@
+{
+  "snapshot_date": "2026-12-19",
+  "unique_claims": 13069,
+  "topic_nodes": 592,
+  "topic_projection_edges": 784,
+  "claim_topic_memberships": 17494,
+  "shared_claims": 3077,
+  "node_definition": "Each topic appearing in at least one claim-topic membership, including projection isolates. Unique claims count all distinct claim identifiers present in the topic-level membership table.",
+  "edge_definition": "An undirected pair of distinct topics sharing at least one claim. Weight is the number of distinct shared claims; degree counts distinct neighbors."
+}

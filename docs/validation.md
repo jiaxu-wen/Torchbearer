@@ -1,5 +1,13 @@
 # Reference implementation validation
 
+## Project MCP coverage in 0.7
+
+The installed-wheel CI step [e2e_project.py](../tests/e2e_project.py) uses
+`init` and the generated stdio configuration in two disposable projects.
+It exercises isolated synthetic handoffs, post-freeze premise disclosure,
+private packaging, source cards, scoped sharing, restart, transitive
+invalidation and refusal of stale manuscripts. It makes no model calls.
+
 ## Host-driven acceptance run (23 December 2026, UTC+8)
 
 A fresh Linux project installed the public Git revision `8a025c6` (0.5.1)
@@ -36,7 +44,7 @@ included this timeline, the independent account, comparison, revision-2
 manuscript evidence map, program and both output tables. No open work,
 feedback, material requests or stale premises remained on the completed line.
 
-The isolated CI workflow below covers the original runner and scoped read-only
+The earlier CI workflow covered the original runner and scoped read-only
 server. The host-driven run above was separate from CI.
 
 ## Earlier reference implementation checks
@@ -131,6 +139,7 @@ cd "$check_root/check-data"
 "$check_root/check-env/bin/python" -I -c 'import pathlib, sys, torchbearer; assert pathlib.Path(torchbearer.__file__).resolve().is_relative_to(pathlib.Path(sys.prefix))'
 "$check_root/check-env/bin/python" -I -m unittest discover -s tests -v
 "$check_root/check-env/bin/python" -I tests/e2e_installed.py
+"$check_root/check-env/bin/python" -I tests/e2e_project.py
 ```
 
 The basic installation skips the optional MCP test. The integration installation

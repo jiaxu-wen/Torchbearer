@@ -30,6 +30,7 @@ reading by artifact ID. Earlier records retain their original fields.
 | Revision → evidence: `supported_by` | Locate the basis of a scientific statement |
 | Revision → prerequisite revision: `depends_on` | Record the exact scientific premise used |
 | Revision → topic: `in_topic` | Make one record available through several topics |
+| Revision → evidence: `background_only` | Non-supporting references for comparison or correction |
 | Revision → verification: `verified_by` | Attach the completed independent comparison |
 | Verification → evidence | Distinguish `independent_account` from `original_argument` |
 | Revision → human review: `reviewed_by` | Attach the final human scientific assessment |
@@ -57,6 +58,21 @@ an informative failure, an unresolved question or a correction. A failed attempt
 retains the conditions tested and the obstruction encountered. It remains
 searchable alongside successful work. Each revision retains its dependency
 links, preserving the basis of downstream arguments.
+
+### Reuse policy
+
+Only `supported` with a matching completed independent verdict can serve as an
+established premise. The same rule applies to each ancestor and to manuscript
+bases. A counterexample to a proposed claim records a failed attempt. Recheck
+conditional results as explicit restricted statements. A stale comparison
+remains in the historical record; it cannot authorize reuse. Human approval
+for a reviewed export is an additional requirement.
+
+Do not cite `claim:ID:REVISION` as evidence without the corresponding dependency.
+Declare non-supporting references as `background`. In `find_memory`, consult
+`usable_as_premise` as well as `needs_recheck`, including on legacy records.
+[Live scoped retrieval](../mcp/README.md#live-scoped-cross-project-memory) exposes
+approved cross-project statements and literature readings to other projects.
 
 ## Read the graph
 

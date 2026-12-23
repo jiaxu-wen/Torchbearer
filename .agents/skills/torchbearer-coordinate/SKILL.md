@@ -47,3 +47,9 @@ a human judgement of correctness, physical significance and disclosure scope.
 Accept release approval from an authenticated human reviewer through the
 trusted human-review gateway. Route revisions or unresolved objections back
 to research.
+
+Check `usable_as_premise` before reuse. Classify received claim artifacts as
+pinned premises or non-supporting `background`. Before granting a premise,
+confirm permission to disclose its argument and ancestor comparisons after
+freezing. Consult `search_shared` for approved cross-project records and
+reestablish external claims locally before using them as premises.

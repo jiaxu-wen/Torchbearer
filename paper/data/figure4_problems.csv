@@ -1,0 +1,16 @@
+pair_id,subfield,research_question
+C01,Condensed Matter Physics,Under what conditions is the direct-current thermal Hall response quantized in a chiral spin liquid?
+C02,Condensed Matter Physics,Do the unfolded bulk levels of a three-dimensional weakly disordered metal follow Gaussian orthogonal ensemble statistics at fixed energy?
+C03,Condensed Matter Physics,Does a Josephson junction terminating a high-impedance transmission line behave as an open or a short circuit in the infrared?
+G01,Gravitation and Cosmology,Can helicity compensation distinguish the remaining energies of primordial magnetic fields with identical initial spectra at the same coarsening scale?
+G02,Gravitation and Cosmology,Can Hawking radiation from an evaporating black hole trigger vacuum decay without exponential suppression?
+G03,Gravitation and Cosmology,Must generalized entropy be nondecreasing between ordered cuts of a semiclassical black-hole event horizon?
+N01,Nonequilibrium Statistical Physics,Does quantum motion at fixed weak disorder in three dimensions converge on diffusive scales to a spectral mixture of heat kernels?
+N02,Nonequilibrium Statistical Physics,Does microscopic three-dimensional Hubbard dynamics converge to the kinetic prediction at each fixed positive kinetic time?
+N03,Nonequilibrium Statistical Physics,How much entropy can a dilute gas recover after an imperfect reversal of molecular velocities?
+Q01,Quantum Information,"Under rapid mixing and a uniform spectral gap, can an algorithm distinguish bounded from logarithmic entanglement-breaking times for families of local quantum channels?"
+Q02,Quantum Information,Can an ordered three-dimensional material passively protect an arbitrary qubit at positive temperature?
+Q03,Quantum Information,Does losing a fixed fraction of measurement records destroy exponentially long storage at a positive quantum code rate?
+F01,Foundations of Quantum Theory and Fields,Can a stable three-dimensional lattice phase support a single left-handed Spin(10) multiplet without a low-energy mirror sector?
+F02,Foundations of Quantum Theory and Fields,Which processes with indefinite causal order can be realized as the constraints on local laboratories are varied?
+F03,Foundations of Quantum Theory and Fields,Can genuine third-order interference occur in a causal theory with purification and local tomography?

@@ -5,7 +5,8 @@ import sqlite3
 import tempfile
 from pathlib import Path
 import unittest
-from torchbearer.contracts import Agent, ModelIdentity
+from torchbearer.contracts import Agent, ModelIdentity, Task, Result
+from torchbearer.runtime import Runtime
 from torchbearer.coordinator import Coordinator
 from torchbearer.graph import ScientificMemoryGraph, claim_at, node_id
 from torchbearer.memory import record_claim
@@ -19,9 +20,9 @@ class MemoryGraphTest(unittest.TestCase):
         self.store = Store(Path(self.directory.name) / 'state.sqlite')
         self.store.put_artifact('calculation', {'argument': 'Synthetic exact calculation'}, visibility='restricted')
         self.store.put_artifact('failure', {'argument': 'Synthetic failed approximation'}, visibility='restricted')
-        record_claim(self.store, self.claim('base', topics=['topic-a', 'topic-b']))
-        record_claim(self.store, self.claim('derived', dependencies=['base']))
-        record_claim(self.store, self.claim('downstream', dependencies=['derived']))
+        self.retain(self.claim('base', topics=['topic-a', 'topic-b']))
+        self.retain(self.claim('derived', dependencies=['base']))
+        self.retain(self.claim('downstream', dependencies=['derived']))
         self.graph = ScientificMemoryGraph(self.store)
 
     def tearDown(self):
@@ -33,6 +34,30 @@ class MemoryGraphTest(unittest.TestCase):
                 'assumptions': ['Specified synthetic inputs'], 'outcome': 'supported',
                 'evidence_ids': [evidence], 'topic_ids': topics or ['topic-a'],
                 'depends_on': dependencies or [], 'verification': {'agent': None, 'human': None}}
+
+    def retain(self, claim):
+        class Fixture:
+            def run(self, agent, task, materials):
+                if task.kind == 'comparison':
+                    return Result('completed', {'verdict': 'supported', 'reasons': 'Synthetic agreement', 'next_action': 'Retain'})
+                return Result('completed', {'account': 'Synthetic derivation', 'scope': 'Fixture'})
+
+        case = f"case-{claim['id']}-{claim['revision']}"
+        claim['verification']['agent'] = case
+        c = Coordinator(self.store)
+        c.register(Agent('author', 'researcher', ModelIdentity('fixture', 'a', 'A')))
+        c.register(Agent(case, 'verifier', ModelIdentity('fixture', 'b', 'B')))
+        self.store.put_artifact('brief', {'question': 'Synthetic fixture'}, visibility='restricted')
+        c.share('brief', ['author'])
+        c.begin_verification(case, 'author', case, ['brief'], claim['evidence_ids'][0], target_claim=claim)
+        c.submit(Task(case + '-d', case, 'blind_derivation', 'Derive', ('brief',), case_id=case))
+        runtime = Runtime(c, Fixture())
+        runtime.run()
+        c.freeze(case, case + '-d')
+        c.comparison_task(case, case + '-c')
+        runtime.run()
+        c.close_comparison(case, case + '-c')
+        record_claim(self.store, claim)
 
     def gateway(self, kind='human', identity='physicist'):
         def authenticate(credential):
@@ -64,7 +89,7 @@ class MemoryGraphTest(unittest.TestCase):
         self.assertEqual(claim_at(self.store, 'derived')['resolved_dependencies'], [{'id': 'base', 'revision': 1}])
 
     def test_trace_retains_old_prerequisite_after_revision(self):
-        record_claim(self.store, self.claim('base', 2, evidence='failure'))
+        self.retain(self.claim('base', 2, evidence='failure'))
         trace = self.graph.evidence_trace('downstream', max_depth=6)
         ids = {n['id'] for n in trace['nodes']}
         self.assertIn(node_id('claim_revision', 'base', 1), ids)
@@ -118,7 +143,7 @@ class MemoryGraphTest(unittest.TestCase):
 
     def test_new_revision_requires_fresh_review(self):
         self.approve('base')
-        record_claim(self.store, self.claim('base', 2))
+        self.retain(self.claim('base', 2))
         self.assertFalse(release_status(self.store, ['base'])['eligible'])
         with self.assertRaises(PermissionError):
             export_reviewed_claims(self.store, ['base'])
@@ -128,13 +153,13 @@ class MemoryGraphTest(unittest.TestCase):
     def test_changed_prerequisite_cannot_be_silently_reused(self):
         for identity in ['base', 'derived', 'downstream']:
             self.approve(identity)
-        record_claim(self.store, self.claim('base', 2))
+        self.retain(self.claim('base', 2))
         status = release_status(self.store, ['downstream'])
         self.assertIn('prerequisite_revision_changed', {x['reason'] for x in status['issues']})
         self.approve('base', suffix='2')
         self.assertFalse(release_status(self.store, ['downstream'])['eligible'])
-        record_claim(self.store, self.claim('derived', 2, dependencies=['base']))
-        record_claim(self.store, self.claim('downstream', 2, dependencies=['derived']))
+        self.retain(self.claim('derived', 2, dependencies=['base']))
+        self.retain(self.claim('downstream', 2, dependencies=['derived']))
         self.approve('derived', suffix='2'); self.approve('downstream', suffix='2')
         self.assertTrue(release_status(self.store, ['downstream'])['eligible'])
 

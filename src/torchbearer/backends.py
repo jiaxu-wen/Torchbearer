@@ -16,7 +16,8 @@ class DemonstrationBackend:
                           "argument": "The induction step adds 2n+1 to n squared, producing (n+1) squared.",
                           "scope": "The supplied toy problem."})
         if task.kind == "comparison":
-            return Result("completed", {**common, "agreement": "Both arguments yield the same identity.",
+            return Result("completed", {**common, "verdict": "supported", "reasons": "Both arguments agree.",
+                          "next_action": "Retain the synthetic identity.", "agreement": "Both arguments yield the same identity.",
                           "discrepancies": [], "conditions": ["n is a nonnegative integer"],
                           "unresolved": [], "verification_type": "independent_then_comparison"})
         return Result("completed", {**common, "statement": "Toy sequence investigated.",
