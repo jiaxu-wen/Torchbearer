@@ -41,7 +41,11 @@ async def connect(config):
                 response = await client.call_tool(name, args)
                 assert bool(response.isError) == reject, (name, response.content)
                 if not reject:
-                    return response.structuredContent
+                    # Bare dict returns can arrive as JSON text on the v1 transport.
+                    if response.structuredContent is not None:
+                        return response.structuredContent
+                    assert len(response.content) == 1 and response.content[0].type == 'text'
+                    return json.loads(response.content[0].text)
             yield call
 
 
