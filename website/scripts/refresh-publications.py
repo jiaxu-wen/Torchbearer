@@ -28,7 +28,8 @@ def records():
              ' AND metadata.resource_type.id:publication-preprint')
     page = 1
     while True:
-        params = urlencode({'q': query, 'size': 25, 'page': page})
+        params = urlencode({'q': query, 'size': 25, 'page': page, 'allversions': 'true',
+                            'sort': 'mostrecent'})
         req = Request('https://zenodo.org/api/records?' + params,
                       headers={'Accept': 'application/vnd.inveniordm.v1+json'})
         with urlopen(req, timeout=35) as response:
@@ -39,7 +40,7 @@ def records():
         page += 1
 
 
-def publication(record):
+def publication(record, first):
     meta = record['metadata']
     files = record['files']['entries']
     if not (record['versions']['is_latest'] and record['access']['status'] == 'open'
@@ -60,6 +61,8 @@ def publication(record):
         'title': meta['title'],
         'authors': [f"{a['given_name']} {a['family_name']}" for a in authors],
         'date': meta['publication_date'], 'version': meta['version'],
+        'firstDate': first['metadata']['publication_date'],
+        'firstDoi': first['pids']['doi']['identifier'],
         'doi': record['pids']['doi']['identifier'],
         'conceptDoi': record['parent']['pids']['doi']['identifier'],
         'abstract': paragraphs,
@@ -69,9 +72,15 @@ def publication(record):
 
 
 def refresh(items):
-    by_parent = {item['parent']['id']: item for item in items}
+    latest, first = {}, {}
+    for item in items:
+        parent = item['parent']['id']
+        if item['versions']['index'] == 1:
+            first[parent] = item
+        if item['versions']['is_latest']:
+            latest[parent] = item
     sections = [{'id': key, 'en': en, 'zh': zh,
-                 'papers': [publication(by_parent[parent]) for parent in parents]}
+                 'papers': [publication(latest[parent], first[parent]) for parent in parents]}
                 for key, en, zh, parents in SECTIONS]
     OUT.write_text(json.dumps(sections, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
 

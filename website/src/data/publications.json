@@ -15,6 +15,8 @@
         ],
         "date": "2026-12-26",
         "version": "1.1.0",
+        "firstDate": "2026-12-24",
+        "firstDoi": "10.5281/zenodo.25589658",
         "doi": "10.5281/zenodo.25660333",
         "conceptDoi": "10.5281/zenodo.25589657",
         "abstract": [
@@ -43,6 +45,8 @@
         ],
         "date": "2026-12-29",
         "version": "3.3.0",
+        "firstDate": "2026-12-23",
+        "firstDoi": "10.5281/zenodo.25566513",
         "doi": "10.5281/zenodo.25726439",
         "conceptDoi": "10.5281/zenodo.25566512",
         "abstract": [
@@ -66,6 +70,8 @@
         ],
         "date": "2026-12-29",
         "version": "1.2.0",
+        "firstDate": "2026-12-27",
+        "firstDoi": "10.5281/zenodo.25671980",
         "doi": "10.5281/zenodo.25726418",
         "conceptDoi": "10.5281/zenodo.25671979",
         "abstract": [
@@ -87,6 +93,8 @@
         ],
         "date": "2026-12-29",
         "version": "1.3.0",
+        "firstDate": "2026-12-25",
+        "firstDoi": "10.5281/zenodo.25632276",
         "doi": "10.5281/zenodo.25726465",
         "conceptDoi": "10.5281/zenodo.25632275",
         "abstract": [
@@ -108,6 +116,8 @@
         ],
         "date": "2026-12-29",
         "version": "1.3.0",
+        "firstDate": "2026-12-25",
+        "firstDoi": "10.5281/zenodo.25632295",
         "doi": "10.5281/zenodo.25726469",
         "conceptDoi": "10.5281/zenodo.25632294",
         "abstract": [
@@ -136,6 +146,8 @@
         ],
         "date": "2026-12-29",
         "version": "1.2.0",
+        "firstDate": "2026-12-26",
+        "firstDoi": "10.5281/zenodo.25658926",
         "doi": "10.5281/zenodo.25726448",
         "conceptDoi": "10.5281/zenodo.25658925",
         "abstract": [
@@ -158,6 +170,8 @@
         ],
         "date": "2026-12-29",
         "version": "1.2.0",
+        "firstDate": "2026-12-26",
+        "firstDoi": "10.5281/zenodo.25658994",
         "doi": "10.5281/zenodo.25726442",
         "conceptDoi": "10.5281/zenodo.25658993",
         "abstract": [
@@ -180,6 +194,8 @@
         ],
         "date": "2026-12-29",
         "version": "1.2.0",
+        "firstDate": "2026-12-19",
+        "firstDoi": "10.5281/zenodo.25376492",
         "doi": "10.5281/zenodo.25726444",
         "conceptDoi": "10.5281/zenodo.25376491",
         "abstract": [
@@ -200,6 +216,8 @@
         ],
         "date": "2026-12-29",
         "version": "1.2.0",
+        "firstDate": "2026-12-19",
+        "firstDoi": "10.5281/zenodo.25404304",
         "doi": "10.5281/zenodo.25726445",
         "conceptDoi": "10.5281/zenodo.25404303",
         "abstract": [
@@ -220,6 +238,8 @@
         ],
         "date": "2026-12-29",
         "version": "1.2.0",
+        "firstDate": "2026-12-19",
+        "firstDoi": "10.5281/zenodo.25404300",
         "doi": "10.5281/zenodo.25726463",
         "conceptDoi": "10.5281/zenodo.25404299",
         "abstract": [
@@ -241,6 +261,8 @@
         ],
         "date": "2026-12-29",
         "version": "1.2.0",
+        "firstDate": "2026-12-19",
+        "firstDoi": "10.5281/zenodo.25404302",
         "doi": "10.5281/zenodo.25726457",
         "conceptDoi": "10.5281/zenodo.25404301",
         "abstract": [
@@ -261,6 +283,8 @@
         ],
         "date": "2026-12-29",
         "version": "1.1.0",
+        "firstDate": "2026-12-26",
+        "firstDoi": "10.5281/zenodo.25662405",
         "doi": "10.5281/zenodo.25726471",
         "conceptDoi": "10.5281/zenodo.25662404",
         "abstract": [
@@ -282,6 +306,8 @@
         ],
         "date": "2026-12-29",
         "version": "1.2.0",
+        "firstDate": "2026-12-19",
+        "firstDoi": "10.5281/zenodo.25404310",
         "doi": "10.5281/zenodo.25726449",
         "conceptDoi": "10.5281/zenodo.25404309",
         "abstract": [
@@ -302,6 +328,8 @@
         ],
         "date": "2026-12-29",
         "version": "1.2.0",
+        "firstDate": "2026-12-27",
+        "firstDoi": "10.5281/zenodo.25672073",
         "doi": "10.5281/zenodo.25726434",
         "conceptDoi": "10.5281/zenodo.25672072",
         "abstract": [
@@ -330,6 +358,8 @@
         ],
         "date": "2026-12-29",
         "version": "1.2.0",
+        "firstDate": "2026-12-22",
+        "firstDoi": "10.5281/zenodo.25519923",
         "doi": "10.5281/zenodo.25726460",
         "conceptDoi": "10.5281/zenodo.25519922",
         "abstract": [
@@ -351,6 +381,8 @@
         ],
         "date": "2026-12-29",
         "version": "1.1.0",
+        "firstDate": "2026-12-27",
+        "firstDoi": "10.5281/zenodo.25672678",
         "doi": "10.5281/zenodo.25726433",
         "conceptDoi": "10.5281/zenodo.25672677",
         "abstract": [
@@ -372,6 +404,8 @@
         ],
         "date": "2026-12-28",
         "version": "1.0.0",
+        "firstDate": "2026-12-28",
+        "firstDoi": "10.5281/zenodo.25706250",
         "doi": "10.5281/zenodo.25706250",
         "conceptDoi": "10.5281/zenodo.25706249",
         "abstract": [
@@ -400,6 +434,8 @@
         ],
         "date": "2026-12-29",
         "version": "1.2.0",
+        "firstDate": "2026-12-27",
+        "firstDoi": "10.5281/zenodo.25672075",
         "doi": "10.5281/zenodo.25726432",
         "conceptDoi": "10.5281/zenodo.25672074",
         "abstract": [
@@ -421,6 +457,8 @@
         ],
         "date": "2026-12-29",
         "version": "1.1.0",
+        "firstDate": "2026-12-27",
+        "firstDoi": "10.5281/zenodo.25672245",
         "doi": "10.5281/zenodo.25726437",
         "conceptDoi": "10.5281/zenodo.25672244",
         "abstract": [
@@ -442,6 +480,8 @@
         ],
         "date": "2026-12-29",
         "version": "1.1.0",
+        "firstDate": "2026-12-28",
+        "firstDoi": "10.5281/zenodo.25694650",
         "doi": "10.5281/zenodo.25726430",
         "conceptDoi": "10.5281/zenodo.25694649",
         "abstract": [
@@ -463,6 +503,8 @@
         ],
         "date": "2026-12-29",
         "version": "1.1.0",
+        "firstDate": "2026-12-27",
+        "firstDoi": "10.5281/zenodo.25689451",
         "doi": "10.5281/zenodo.25726431",
         "conceptDoi": "10.5281/zenodo.25689450",
         "abstract": [
@@ -484,6 +526,8 @@
         ],
         "date": "2026-12-29",
         "version": "1.1.0",
+        "firstDate": "2026-12-28",
+        "firstDoi": "10.5281/zenodo.25693675",
         "doi": "10.5281/zenodo.25726429",
         "conceptDoi": "10.5281/zenodo.25693674",
         "abstract": [
@@ -505,6 +549,8 @@
         ],
         "date": "2026-12-29",
         "version": "1.2.0",
+        "firstDate": "2026-12-19",
+        "firstDoi": "10.5281/zenodo.25404308",
         "doi": "10.5281/zenodo.25726458",
         "conceptDoi": "10.5281/zenodo.25404307",
         "abstract": [
@@ -534,6 +580,8 @@
         ],
         "date": "2026-12-29",
         "version": "1.2.0",
+        "firstDate": "2026-12-23",
+        "firstDoi": "10.5281/zenodo.25566515",
         "doi": "10.5281/zenodo.25726459",
         "conceptDoi": "10.5281/zenodo.25566514",
         "abstract": [
@@ -555,6 +603,8 @@
         ],
         "date": "2026-12-29",
         "version": "1.2.0",
+        "firstDate": "2026-12-23",
+        "firstDoi": "10.5281/zenodo.25566510",
         "doi": "10.5281/zenodo.25726468",
         "conceptDoi": "10.5281/zenodo.25566509",
         "abstract": [

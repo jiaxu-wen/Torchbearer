@@ -1,5 +1,6 @@
 ---
 import CollaborationNote from '../components/CollaborationNote.astro';
+import PublicationDates from '../components/PublicationDates.astro';
 import Page from '../layouts/Page.astro';
 import { url, tr, repository } from '../lib/catalogue.js';
 import { systemPapers, pdfUrl } from '../lib/publications.js';
@@ -24,7 +25,7 @@ const description = t(
     {systemPapers.map(paper => <div class="reference" id={`p${paper.parent}`}>
      <h3 lang="en"><a href={`https://zenodo.org/records/${paper.record}`}>{paper.title}</a></h3>
      <p lang="en">{paper.authors.join(', ')}</p>
-     <p class="version">Zenodo · v{paper.version} · <time datetime={paper.date}>{paper.date}</time></p>
+     <p class="version">Zenodo · <PublicationDates {paper} {lang}/></p>
      <div class="paper-links">
       <a class="contact" href={pdfUrl(paper)}>{t('Full text (PDF)', '全文 PDF')}</a>
       <a href={url(lang,`publications/${paper.parent}/`)}>{t('Abstract', '摘要')}</a>

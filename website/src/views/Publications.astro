@@ -1,5 +1,6 @@
 ---
 import Page from '../layouts/Page.astro';
+import PublicationDates from '../components/PublicationDates.astro';
 import { researchSections as sections, systemPapers, pdfUrl } from '../lib/publications.js';
 import alphaXiv from '../data/alphaxiv.json';
 import { tr, url } from '../lib/catalogue.js';
@@ -58,7 +59,7 @@ const fileLabels = {
   <article class="shell paper">
    <a class="back" href={url(lang,isSystemPaper ? 'about/#manuscript' : `#p${paper.parent}`)}>← {isSystemPaper ? t('About Torchbearer','关于 Torchbearer') : heading}</a>
    <header>
-    <p class="overline">Zenodo · {t('Preprint', '预印本')} · v{paper.version} · <time datetime={paper.date}>{paper.date}</time></p>
+    <p class="overline">Zenodo · {t('Preprint', '预印本')} · <PublicationDates {paper} {lang}/></p>
     <h1 lang="en">{paper.title}</h1>
     <p class="authors" lang="en">{paper.authors.join(', ')}</p>
     <p class="doi">DOI: <a href={`https://doi.org/${paper.doi}`}>{paper.doi}</a></p>
@@ -97,7 +98,7 @@ const fileLabels = {
       <h2>{section[lang]}</h2>
       {section.papers.map(item => <article id={`p${item.parent}`}>
        <h3 lang="en"><a href={url(lang,`publications/${item.parent}/`)}>{item.title}</a></h3>
-       <p class="byline"><span lang="en">{item.authors.join(', ')}</span> · <time datetime={item.date}>{item.date}</time> · v{item.version}</p>
+       <p class="byline"><span lang="en">{item.authors.join(', ')}</span> · <PublicationDates paper={item} {lang}/></p>
        <div class="row">
         <details>
          <summary>{t('Abstract', '摘要')}</summary>

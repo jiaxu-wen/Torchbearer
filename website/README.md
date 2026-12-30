@@ -29,6 +29,8 @@ The English and Chinese homepages list public preprints. The earlier `/publicati
 
 The `system` section appears on About, while the other sections appear on Publications. All papers retain their individual pages and sitemap entries.
 
+Revised papers show both the first Zenodo publication date (linked to the first version DOI) and the date of the displayed version. The refresh groups public versions by parent ID and uses Zenodo's version index 1 for the first release. A v1.0.0 entry displays its date only once.
+
 For a new paper, add its **parent** ID to `SECTIONS` in `scripts/refresh-publications.py`. For a revision, leave the ID unchanged. From `website/`, run `python3 scripts/refresh-publications.py` (requires Beautiful Soup 4), review the changes to `src/data/publications.json` against the public records, then build and commit the snapshot. The refresh reads anonymous metadata only; the site build does not call Zenodo. The bilingual navigation, citation metadata and `sitemap.xml` are generated at build time.
 
 ## Record structure & editing rules

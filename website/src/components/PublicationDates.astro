@@ -1,0 +1,12 @@
+---
+import { tr } from '../lib/catalogue.js';
+const { paper, lang } = Astro.props;
+const revised = paper.version !== '1.0.0';
+---
+{revised && <><span>{tr(lang, 'First posted', '首版')} <a href={`https://doi.org/${paper.firstDoi}`}><time datetime={paper.firstDate}>{paper.firstDate}</time></a></span> · </>}
+<span>v{paper.version} {revised && tr(lang, 'updated', '更新于')} <time datetime={paper.date}>{paper.date}</time></span>
+<style>
+ span { display: inline-block; text-transform: none; letter-spacing: normal; }
+ a { color: inherit; }
+ a:hover { color: var(--blue-hover); }
+</style>
