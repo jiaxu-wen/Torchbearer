@@ -10,7 +10,7 @@ import Collaboration from '../components/Collaboration.astro';
 const {lang, path, title, description=tr(lang,'Selected results in theoretical physics developed with Torchbearer.','Torchbearer 理论物理研究成果选集。')}=Astro.props;
 const t=(en,zh)=>tr(lang,en,zh);
 const opposite=lang==='en'?'zh':'en';
-const workId = path.match(/^work\/(TB-W\d+)\//)?.[1];
+const { paper, work } = Astro.props;
 ---
 <!doctype html>
 <html lang={t('en','zh-CN')}>
@@ -59,7 +59,7 @@ const workId = path.match(/^work\/(TB-W\d+)\//)?.[1];
     <a class="repo-link" href={repository}>GitHub</a>
    </nav>
    <div class="mast-actions"><div class="language-control" aria-label={t('Language','语言')} role="group"><span aria-current="true">{t('English','中文')}</span><a data-language={opposite} lang={t('zh-CN','en')} hreflang={t('zh-CN','en')} href={url(opposite,path)} aria-label={t('切换到中文','Switch to English')}>{t('中文','English')}</a></div>
-    <div class="mast-utilities"><ThemeToggle {lang}/><Collaboration {lang} {workId}/></div>
+    <div class="mast-utilities"><ThemeToggle {lang}/><Collaboration {lang} {paper} {work}/></div>
    </div>
   </div></header>
   <main id="main"><slot /></main>

@@ -7,7 +7,7 @@ const [targetPath, fragment] = destination.split('#');
 // A relative index file also works on file:// in the offline edition.
 const relative = posix.relative(path, posix.join(targetPath, 'index.html'));
 const offlineTarget = relative + (fragment ? '#' + fragment : '');
-const linkText = tr(lang,'Continue to the research catalogue','前往研究成果目录');
+const linkText = tr(lang,'Continue to the research archive','前往往期成果目录');
 ---
 <!doctype html>
 <html lang={lang === 'zh' ? 'zh-CN' : 'en'}>

@@ -91,7 +91,7 @@ export function pageEntries() {
   }
   for(const node of uniqueNodes(works,0)) addArchives(filterTrail(works,[node]),[node]);
   for (const [path, destination] of Object.entries(olderArchives)) {
-    entries.push({path: path + '/', view:'redirect', destination});
+    entries.push({path: path + '/', view:'redirect', destination: destination === '#catalogue' ? 'catalogue/#catalogue' : destination});
   }
   return entries;
 }

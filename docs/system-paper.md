@@ -1,6 +1,6 @@
 # Autonomous theoretical research with persistent memory and blinded verification
 
-**Jiaxu Wen, Mingzhe Liu and Chang-Kui Duan** · Manuscript dated 22 December 2026
+**Jiaxu Wen, Mingzhe Liu and Chang-Kui Duan** · [System preprint on Zenodo](https://doi.org/10.5281/zenodo.25589657)
 
 This guide maps the paper to the public reference framework. The graph counts and evaluation results below are reported in the manuscript. The paper's accompanying files contain the anonymized claim–topic memberships, network statistics and manuscript evaluation data. Installing the framework creates a separate research workspace.
 
@@ -26,7 +26,7 @@ In Fig. 2, two topics share an edge if they share a claim ID. Edge weight counts
 
 ## Six featured studies (§5)
 
-The paper illustrates the workflow with six open preprints (references 25–30). The [108-work catalogue](https://jiaxu-wen.github.io/Torchbearer/catalogue/) has a broader scope.
+The six links below identify the versions cited in the system paper (references 25–30). The [publications page](https://jiaxu-wen.github.io/Torchbearer/) lists the latest versions.
 
 1. [The spatial cost of passive quantum storage in three dimensions](https://doi.org/10.5281/zenodo.25376492)
 2. [A trace of heat flattens the quantum communication threshold](https://doi.org/10.5281/zenodo.25404300)
@@ -34,8 +34,6 @@ The paper illustrates the workflow with six open preprints (references 25–30).
 4. [Quantum information transmission via hydrodynamic sound](https://doi.org/10.5281/zenodo.25404302)
 5. [Two Hawking quanta can veto a soft purifier](https://doi.org/10.5281/zenodo.25404308)
 6. [Unused quantum information as a certificate of causal order](https://doi.org/10.5281/zenodo.25404310)
-
-At the manuscript date, complete line-by-line human verification and formal peer review were still outstanding for these preprints. Human scientists assess physical significance, audit derivations before journal publication and take responsibility for published claims. Formal proofs can supplement the mathematical checks.
 
 ## Paired evaluation (§6, Fig. 4 and Methods)
 

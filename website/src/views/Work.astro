@@ -1,4 +1,5 @@
 ---
+import { archivePreprint } from '../lib/publications.js';
 import WorkTitle from '../components/WorkTitle.astro';
 import BenchmarkTable from '../components/BenchmarkTable.astro';
 import CitedText from '../components/CitedText.astro';
@@ -11,6 +12,7 @@ import ReviewBadge from '../components/ReviewBadge.astro';
 import { href, url, tr, trailsFor, taxonomyPath } from '../lib/catalogue.js';
 
 const { lang, path, work } = Astro.props;
+const preprint = archivePreprint(work.id);
 const t = (en, zh) => tr(lang, en, zh);
 const paragraphs = value => (Array.isArray(value) ? value : [value]).filter(Boolean);
 const introduction = paragraphs(work.context);
@@ -39,17 +41,18 @@ const sections = [
 ].filter(section => section.present);
 const secondaryFigure = work.additionalFigureSrc && href(work.additionalFigureSrc);
 ---
-<Page {lang} {path} title={work.title} description={work.summary}>
+<Page {lang} {path} {work} title={work.title} description={work.summary}>
  <div class="shell document work-document">
   <Crumbs {lang} trails={trails} />
   <header class="doc-head">
    <div class="meta">
-    <span class="id">{t('Work','研究编号')} {work.id}</span>
+    <span class="id">{t('Archive','往期成果')} {work.id}</span>
     <ReviewBadge {work} {lang}/>
     <InternalScore {work} {lang}/>
     {references.length > 0 && <span class="ref-count">{t(`${references.length} references`, `${references.length} 篇参考文献`)}</span>}
    </div>
    <h1><WorkTitle {work} {lang}/></h1>
+   {preprint && <p class="preprint-link">{t('Related preprint: ', '相关预印本：')}<a lang="en" href={url(lang,`publications/${preprint.parent}/`)}>{preprint.title}</a></p>}
    {trails.length > 0 && <div class="work-topics">
     {trails.map(trail => (
      <a class="topic-chip" href={url(lang, taxonomyPath(trail))}>
@@ -99,6 +102,7 @@ const secondaryFigure = work.additionalFigureSrc && href(work.additionalFigureSr
  </div>
 </Page>
 <style>
+ .preprint-link { margin: .6rem 0 1rem; font-size: 1.1rem; }
  .ref-count {
   font: 500 .86rem/1.4 var(--sans);
   color: var(--muted);

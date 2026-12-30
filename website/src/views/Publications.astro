@@ -1,6 +1,7 @@
 ---
 import Page from '../layouts/Page.astro';
 import { researchSections as sections, systemPapers, pdfUrl } from '../lib/publications.js';
+import alphaXiv from '../data/alphaxiv.json';
 import { tr, url } from '../lib/catalogue.js';
 
 const {lang, path, paper} = Astro.props;
@@ -8,8 +9,10 @@ const t = (en, zh) => tr(lang, en, zh);
 const papers = sections.flatMap(section => section.papers);
 const heading = t('Publications', '预印本');
 const isSystemPaper = paper && systemPapers.some(item => item.parent === paper.parent);
-const intro = t(`${papers.length} preprints on Zenodo. Select a title for the abstract, full text and supporting files.`,
-                `共 ${papers.length} 篇 Zenodo 预印本。点击题名查看英文摘要、全文和补充材料。`);
+const editions = alphaXiv[paper?.parent] ?? [];
+const related = editions.filter(item => item.title);
+const intro = t(`${papers.length} theoretical physics preprints. Select a title for the abstract, full text and supporting files.`,
+                `共 ${papers.length} 篇理论物理预印本。点击题名查看英文摘要、全文和补充材料。`);
 const description = paper ? paper.abstract[0].replace(/^Results?\. /, '') : intro;
 const canonical = new URL(paper ? url('en', path) : url(lang), Astro.site).href;
 const fileLabels = {
@@ -18,18 +21,21 @@ const fileLabels = {
   'LevelComparison.pdf': t('Level comparison', '能级比较'),
 };
 ---
-<Page {lang} {path} title={paper?.title ?? heading} {description}>
+<Page {lang} {path} {paper} title={paper?.title ?? heading} {description}>
  <Fragment slot="head">
   <link rel="canonical" href={canonical} />
-  {path === '' && <script is:inline>
-   // Old catalogue bookmarks used the home URL plus a fragment or filters.
-   const filters = new URLSearchParams(location.search);
-   if (location.hash === '#catalogue' || ['topic','direction','subdirection','collection','q','sort','status'].some(key => filters.has(key))) {
-     const catalogue = new URL('catalogue/', location.href);
-     catalogue.search = location.search;
-     catalogue.hash = location.hash || '#catalogue';
-     location.replace(catalogue.href);
-   }
+  {!paper && <script is:inline data-archive={url(lang,'catalogue/')} data-about={url(lang,'about/#manuscript')} data-system={systemPapers.map(item => `#p${item.parent}`).join(' ')}>
+   // Preserve bookmarks from before the catalogue and system paper moved.
+   (() => {
+     const {archive, about, system} = document.currentScript.dataset;
+     const filters = new URLSearchParams(location.search);
+     if (location.hash === '#system' || system.split(' ').includes(location.hash)) {
+       location.replace(about);
+     } else if (['#catalogue', '#internal-evaluation'].includes(location.hash) ||
+                ['topic','direction','subdirection','collection','q','sort','status'].some(key => filters.has(key))) {
+       location.replace(archive + location.search + (location.hash || '#catalogue'));
+     }
+   })();
   </script>}
   {paper && lang === 'en' && <>
    <meta name="citation_title" content={paper.title} />
@@ -59,6 +65,7 @@ const fileLabels = {
     <div class="links">
      {paper.pdfs.map(name => <a href={pdfUrl(paper, name)}>{fileLabels[name] ?? name}</a>)}
      <a href={`https://zenodo.org/records/${paper.record}`}>{t('Source & files on Zenodo','Zenodo 源码与文件')}</a>
+     {editions.filter(item => !item.title).map(item => <a href={item.url}>{t('αXiv edition','αXiv 版')}</a>)}
     </div>
    </header>
    <section>
@@ -67,7 +74,12 @@ const fileLabels = {
      {paper.abstract.map(text => <p><strong>{text.split('. ')[0]}.</strong> {text.substring(text.indexOf('. ') + 2)}</p>)}
     </div>
    </section>
-   <p class="note">{t('Abstract from the Zenodo record. Latest version: ', '摘要来自 Zenodo 记录。最新版本：')}<a href={`https://doi.org/${paper.conceptDoi}`}>{paper.conceptDoi}</a></p>
+   {related.length > 0 && <section>
+    <h2>{t('Related papers on αXiv','αXiv 相关论文')}</h2>
+    <ul>{related.map(item => <li lang="en"><a href={item.url}>{item.title}</a></li>)}</ul>
+   </section>}
+   <p class="note">{t('Summary from Zenodo. For the latest version, use ', '摘要来自 Zenodo。最新版入口：')}<a href={`https://doi.org/${paper.conceptDoi}`}>{paper.conceptDoi}</a></p>
+   <p class="feedback"><button type="button" data-open-contact-modal aria-haspopup="dialog" aria-controls="contact-modal">{t('Discuss this paper','讨论这篇论文')}</button></p>
   </article>
  ) : (
   <div class="shell index">
@@ -131,6 +143,9 @@ const fileLabels = {
  .links a:first-child { background: var(--blue); color: var(--on-accent); padding: .45rem .9rem; border-radius: 4px; font-weight: 620; text-decoration: none; }
  .links a:first-child:hover { background: var(--blue-hover); }
  .note { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+ .feedback { margin-top: 1rem; }
+ .feedback button { border: 1px solid var(--control-border); background: var(--soft); color: var(--blue); padding: .45rem .85rem; border-radius: .3rem; }
+ @media (scripting: none) { .feedback { display: none; } }
  @media (max-width: 48rem) {
   .directory { display: block; }
   nav { position: static; margin-bottom: 2rem; }

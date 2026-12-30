@@ -30,7 +30,7 @@ const chartDescription=t(
 ---
 <section class="evaluation-scale" id="internal-evaluation" aria-labelledby="evaluation-title">
  <header>
-  <h3 id="evaluation-title">{t('Internal evaluation','内部评价标尺')}</h3>
+  <h3 id="evaluation-title">{t('Archive scoring','往期成果评分')}</h3>
   <span>{t('Out of 100','满分 100')}</span>
  </header>
  <p class="evaluation-intro">{t(
@@ -47,15 +47,15 @@ const chartDescription=t(
    </dl>
    <p class="calibration-note">{t('Journal and historical examples are project reference points. Compare the four scoring dimensions in the','期刊与经典成果是项目的总分参照。四维分档及判据见')} <a href={`${repository}/blob/main/docs/theory-calibration-20261217-bands.md`}>{t('31-paper calibration table (Chinese)','31 篇外部论文校准表')}</a>{t('.','。')}</p>
    <p class="nonlinear">{t('Scores have a nonlinear relationship with academic contribution and impact.','分值与学术贡献或影响力呈非线性关系。')}</p>
-   <p class="inclusion-note">{t('This website includes only works with an internal evaluation score of at least 50.','本网站仅收录内部评价 ≥ 50 分者。')} {pending>0 && t(`${pending} ${pending===1?'work remains':'works remain'} pending evaluation.`,`另有 ${pending} 项成果待评。`)}</p>
+   <p class="inclusion-note">{t('The archive includes studies with an internal score of 50 or higher.','往期目录收录内部评分不低于 50 分的研究。')} {pending>0 && t(`${pending} ${pending===1?'work remains':'works remain'} pending evaluation.`,`另有 ${pending} 项成果待评。`)}</p>
   </div>
   <figure class="score-distribution">
    <figcaption>
-    <h4>{t('Score distribution of public research works','公开成果评分分布')}</h4>
+    <h4>{t('Score distribution in the archive','往期成果评分分布')}</h4>
     <span>n = {included}</span>
    </figcaption>
    <svg viewBox="0 0 560 315" role="img" aria-labelledby="distribution-title distribution-description">
-    <title id="distribution-title">{t('Score distribution of public research works','公开成果评分分布')}</title>
+    <title id="distribution-title">{t('Score distribution in the archive','往期成果评分分布')}</title>
     <desc id="distribution-description">{chartDescription}</desc>
     {ticks.map(n=><g>
      <line x1="49" x2="534" y1={y(n)} y2={y(n)} class="chart-gridline"/>

@@ -62,8 +62,8 @@ for lang,catalogue in [('en','catalogue/index.html'),('zh','zh/catalogue/index.h
     assert sum('TB-W214.png' in src for src in page.images)==2,(lang,'hero and catalogue figure')
     assert not any('TB-W004' in x or 'TB-W005' in x for x in page.work_ids)
 
-assert '有人类审阅' in ''.join(pages['zh/work/TB-W101/index.html'].text)
+assert '已人工审阅' in ''.join(pages['zh/work/TB-W101/index.html'].text)
 assert 'Human-reviewed' in ''.join(pages['work/TB-W101/index.html'].text)
 assert pages['zh/work/TB-W214/index.html'].badge_count==0
-assert '本网站仅收录内部评价 ≥ 50 分者。' in ''.join(pages['zh/catalogue/index.html'].text)
+assert '往期目录收录内部评分不低于 50 分的研究。' in ''.join(pages['zh/catalogue/index.html'].text)
 print(json.dumps({'htmlPages':len(pages),'localLinksAndImages':local_links,'publicWorks':108,'visibleLabels':'passed','internalLinks':'passed'},ensure_ascii=False,indent=2))

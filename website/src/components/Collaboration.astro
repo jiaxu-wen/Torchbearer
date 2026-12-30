@@ -1,21 +1,11 @@
 ---
 import CollaborationNote from './CollaborationNote.astro';
 import { contactEmail, web3formsAccessKey, tr } from '../lib/catalogue.js';
-const { lang, workId } = Astro.props;
+import { contactDetails } from '../lib/contact.js';
+const { lang, paper, work } = Astro.props;
 const t = (en, zh) => tr(lang, en, zh);
-const defaultSubject = workId ? `Torchbearer · ${workId}` : 'Torchbearer · Collaboration Inquiry';
-const templateText = workId
-  ? t(
-      `To: ${contactEmail}\nSubject: ${defaultSubject}\n\nHello,\n\nI am writing regarding Torchbearer work ${workId}. I would like to request the manuscript / additional data or discuss potential collaboration.\n\nName & Affiliation:\nProposed collaboration / request:\n`,
-      `收件人：${contactEmail}\n主题：${defaultSubject}\n\n您好：\n\n我对 Torchbearer 项目中的工作 ${workId} 很感兴趣，希望索取相关手稿/数据或探讨合作。\n\n姓名与单位：\n合作意向或说明：\n`
-    )
-  : t(
-      `To: ${contactEmail}\nSubject: ${defaultSubject}\n\nHello,\n\nI am writing regarding the Torchbearer project and would like to discuss potential collaboration or request research materials.\n\nName & Affiliation:\nWork ID (if applicable):\nProposed collaboration / request:\n`,
-      `收件人：${contactEmail}\n主题：${defaultSubject}\n\n您好：\n\n我对 Torchbearer 项目很感兴趣，希望索取研究手稿/数据或探讨合作。\n\n姓名与单位：\n关注的工作编号（选填）：\n合作意向或说明：\n`
-    );
-const mailtoUrl = `mailto:${contactEmail}?subject=${encodeURIComponent(defaultSubject)}`;
-const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(contactEmail)}&su=${encodeURIComponent(defaultSubject)}`;
-const outlookUrl = `https://outlook.live.com/mail/0/deeplink/compose?to=${encodeURIComponent(contactEmail)}&subject=${encodeURIComponent(defaultSubject)}`;
+const details = contactDetails(lang, paper, work);
+const { reference, subject, template, mailto, gmail, outlook } = details;
 ---
 <details class="contact-menu" id="project-contact">
   <summary aria-label={t('Project email and contact options', '查看项目邮箱并在线联络')} title={t('Contact project', '联络项目')}>
@@ -27,8 +17,8 @@ const outlookUrl = `https://outlook.live.com/mail/0/deeplink/compose?to=${encode
   <div class="contact-popover">
     <label for="project-email">{t('Project email', '项目邮箱')}</label>
     <input id="project-email" type="text" readonly dir="ltr" value={contactEmail} spellcheck="false"/>
-    {workId && <p class="contact-work-note">{t('Work reference', '当前工作编号')} <bdi>{workId}</bdi></p>}
-    <CollaborationNote {lang} {workId}/>
+    {reference && <p class="contact-work-note">{paper ? 'DOI: ' : t('Archive: ', '往期成果：')}<bdi>{reference}</bdi></p>}
+    <CollaborationNote {lang} {details}/>
     <div class="contact-copy-row">
       <button type="button" class="copy-email" data-copy-email hidden
         data-success={t('Email address copied.', '已复制邮箱地址。')}
@@ -38,7 +28,7 @@ const outlookUrl = `https://outlook.live.com/mail/0/deeplink/compose?to=${encode
         </svg>
         {t('Copy email', '复制邮箱')}
       </button>
-      <button type="button" class="copy-template" data-copy-template={templateText}
+      <button type="button" class="copy-template" hidden data-copy-template={template}
         data-success={t('Email template copied.', '已复制邮件模板。')}
         data-failure={t('Copy failed. Please use the online form.', '复制失败，请直接使用在线表单。')}>
         {t('Copy template', '复制模板')}
@@ -52,8 +42,8 @@ const outlookUrl = `https://outlook.live.com/mail/0/deeplink/compose?to=${encode
   <div class="contact-modal-inner">
     <div class="contact-modal-head">
       <div>
-        <h2 id="contact-modal-title">{t('Contact the Torchbearer Project', '联络 Torchbearer 项目')}</h2>
-        <p class="contact-modal-sub">{t('Your message will be delivered directly to the project contact inbox.', '消息将直接发送至项目联络人邮箱，无需配置本地邮件客户端。')}</p>
+        <h2 id="contact-modal-title">{t('Contact Torchbearer', '联系 Torchbearer')}</h2>
+        <p class="contact-modal-sub">{t('Web3Forms forwards this message to the project team.', '留言由 Web3Forms 转发至项目邮箱。')}</p>
       </div>
       <button type="button" class="contact-modal-close" data-close-contact-modal aria-label={t('Close', '关闭')}>&times;</button>
     </div>
@@ -61,38 +51,36 @@ const outlookUrl = `https://outlook.live.com/mail/0/deeplink/compose?to=${encode
     <form class="contact-form" id="torchbearer-contact-form" action="https://api.web3forms.com/submit" method="POST"
       data-sending={t('Sending...', '发送中...')}
       data-submit-label={t('Send message', '发送消息')}
-      data-success={t('Message sent! Thank you—we will reply to your email address.', '发送成功！感谢联系，我们会尽快回复到您的邮箱。')}
-      data-error={t('Could not send right now. Please try Gmail/Outlook or copy the email below.', '暂时无法发送，请稍后重试，或使用下方网页邮箱 / 复制模板。')}>
+      data-success={t('Thank you. Your message was submitted.', '留言已提交，谢谢！')}
+      data-error={t('Submission failed. Your draft is still here. You can also email us below.', '提交失败，已保留填写的内容。也可以通过下方邮箱联系。')}>
       <input type="hidden" name="access_key" value={web3formsAccessKey} />
       <input type="hidden" name="from_name" value="Torchbearer Website" />
-      <input type="hidden" name="subject" id="contact-form-subject" value={defaultSubject} />
+      <input type="hidden" name="subject" id="contact-form-subject" value={subject} />
       <input type="checkbox" name="botcheck" class="contact-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" />
 
       <div class="contact-form-grid">
         <div class="contact-field">
           <label for="cf-name">{t('Your name *', '您的姓名 *')}</label>
-          <input id="cf-name" name="name" type="text" required placeholder={t('e.g. Jane Doe', '例如：张明')} />
+          <input id="cf-name" name="name" autocomplete="name" type="text" required placeholder={t('e.g. Jane Doe', '例如：张明')} />
         </div>
         <div class="contact-field">
           <label for="cf-email">{t('Your email *', '您的邮箱 *')}</label>
-          <input id="cf-email" name="email" type="email" required placeholder="name@institution.edu" />
-        </div>
-      </div>
-
-      <div class="contact-form-grid">
-        <div class="contact-field">
-          <label for="cf-affiliation">{t('Affiliation / Group', '所属单位 / 课题组')}</label>
-          <input id="cf-affiliation" name="affiliation" type="text" placeholder={t('University, lab, or independent', '高校、研究所或个人')} />
-        </div>
-        <div class="contact-field">
-          <label for="cf-work-id">{t('Work ID (optional)', '关联成果编号（选填）')}</label>
-          <input id="cf-work-id" name="work_id" type="text" value={workId || ''} placeholder="TB-W214" />
+          <input id="cf-email" name="email" autocomplete="email" type="email" required placeholder="name@example.org" />
         </div>
       </div>
 
       <div class="contact-field">
-        <label for="cf-message">{t('Message / Collaboration inquiry *', '留言或合作说明 *')}</label>
-        <textarea id="cf-message" name="message" rows="4" required placeholder={t('Tell us which study or materials you are interested in and how you would like to collaborate.', '请说明您感兴趣的研究、需要索取的手稿/数据，或希望探讨的合作方向。')}></textarea>
+        <label for="cf-affiliation">{t('Affiliation (optional)', '单位或课题组（选填）')}</label>
+        <input id="cf-affiliation" name="affiliation" autocomplete="organization" type="text" placeholder={t('University, lab, or independent', '高校、研究所或个人')} />
+      </div>
+      <div class="contact-field">
+        <label for="cf-reference">{work ? t('Archive entry (optional)', '往期成果（选填）') : t('Paper title or DOI (optional)', '论文题名或 DOI（选填）')}</label>
+        <input id="cf-reference" name="reference" type="text" dir="auto" value={reference} placeholder={t('Paste a title, DOI or link', '粘贴题名、DOI 或链接')} />
+      </div>
+
+      <div class="contact-field">
+        <label for="cf-message">{t('Message *', '留言 *')}</label>
+        <textarea id="cf-message" name="message" rows="4" required placeholder={t('Share a question, correction or collaboration idea. For a specific result, include the page or equation number.', '欢迎提问、指出错误或讨论合作。若涉及具体推导，可附页码或公式编号。')}></textarea>
       </div>
 
       <div class="contact-form-footer">
@@ -103,12 +91,12 @@ const outlookUrl = `https://outlook.live.com/mail/0/deeplink/compose?to=${encode
 
     <div class="contact-modal-alt">
       <span>{t('Or email directly:', '或通过邮箱直接联系：')}</span>
-      <a href={gmailUrl} target="_blank" rel="noopener noreferrer">Gmail</a>
-      <a href={outlookUrl} target="_blank" rel="noopener noreferrer">Outlook</a>
-      <a href={mailtoUrl}>{t('Mail app', '本地邮箱')}</a>
+      <a href={gmail} target="_blank" rel="noopener noreferrer">Gmail</a>
+      <a href={outlook} target="_blank" rel="noopener noreferrer">Outlook</a>
+      <a href={mailto}>{t('Mail app', '本地邮箱')}</a>
       <button type="button" class="contact-alt-copy" data-copy-address={contactEmail}
         data-copied={t('Copied!', '已复制！')}>{t('Copy address', '复制邮箱')}</button>
-      <button type="button" class="contact-alt-copy" data-copy-template={templateText}
+      <button type="button" class="contact-alt-copy" data-copy-template={template}
         data-copied={t('Template copied!', '模板已复制！')}>{t('Copy template', '复制模板')}</button>
     </div>
   </div>
@@ -184,7 +172,8 @@ const outlookUrl = `https://outlook.live.com/mail/0/deeplink/compose?to=${encode
   }
   .contact-modal-close:hover { border-color: var(--blue); color: var(--blue); }
 
-  .contact-form { margin-top: 1rem; display: grid; gap: .8rem; }
+  .contact-form { margin-top: 1rem; display: grid; grid-template-columns: minmax(0, 1fr); gap: .8rem; }
+  .contact-field { min-width: 0; }
   .contact-honeypot { display: none !important; }
   .contact-form-grid {
     display: grid;
@@ -192,7 +181,8 @@ const outlookUrl = `https://outlook.live.com/mail/0/deeplink/compose?to=${encode
     gap: .75rem;
   }
   @media (max-width: 34rem) {
-    .contact-form-grid { grid-template-columns: 1fr; }
+    .contact-form-grid { grid-template-columns: minmax(0, 1fr); }
+    .contact-modal-inner { padding: 1rem; }
   }
   .contact-field label {
     display: block;
@@ -242,8 +232,8 @@ const outlookUrl = `https://outlook.live.com/mail/0/deeplink/compose?to=${encode
     line-height: 1.4;
     color: var(--blue);
   }
-  .contact-form-status[data-state="error"] { color: #b91c1c; }
-  .contact-form-status[data-state="success"] { color: #0f766e; font-weight: 600; }
+  .contact-form-status[data-state="error"] { color: light-dark(#b91c1c, #ffafa6); }
+  .contact-form-status[data-state="success"] { color: light-dark(#0f766e, #7ae1c8); font-weight: 600; }
 
   .contact-modal-alt {
     display: flex;
@@ -291,11 +281,11 @@ const outlookUrl = `https://outlook.live.com/mail/0/deeplink/compose?to=${encode
       ta.value = text;
       ta.style.position = 'fixed';
       ta.style.opacity = '0';
-      document.body.appendChild(ta);
+      (modal?.open ? modal : document.body).appendChild(ta);
       ta.select();
       let ok = false;
       try { ok = document.execCommand('copy'); } catch {}
-      document.body.removeChild(ta);
+      ta.remove();
       return ok;
     };
 
@@ -310,6 +300,7 @@ const outlookUrl = `https://outlook.live.com/mail/0/deeplink/compose?to=${encode
     }
 
     if (copyTplBtn) {
+      copyTplBtn.hidden = false;
       copyTplBtn.addEventListener('click', async () => {
         const ok = await copyText(copyTplBtn.dataset.copyTemplate || '');
         feedback.textContent = ok ? copyTplBtn.dataset.success : copyTplBtn.dataset.failure;
@@ -337,7 +328,7 @@ const outlookUrl = `https://outlook.live.com/mail/0/deeplink/compose?to=${encode
       const form = modal.querySelector('#torchbearer-contact-form');
       const statusEl = form?.querySelector('.contact-form-status');
       const submitBtn = form?.querySelector('.contact-submit-btn');
-      const workInput = form?.querySelector('#cf-work-id');
+      const referenceInput = form?.querySelector('#cf-reference');
       const subjectInput = form?.querySelector('#contact-form-subject');
 
       // The About page renders its contact button after this inline header script.
@@ -345,8 +336,6 @@ const outlookUrl = `https://outlook.live.com/mail/0/deeplink/compose?to=${encode
         const btn = event.target.closest('[data-open-contact-modal]');
         if (!btn) return;
         contact.open = false;
-        const wid = btn.getAttribute('data-work-id');
-        if (wid && workInput) workInput.value = wid;
         if (statusEl) { statusEl.textContent = ''; statusEl.removeAttribute('data-state'); }
         if (typeof modal.showModal === 'function') modal.showModal();
         else modal.setAttribute('open', '');
@@ -375,9 +364,9 @@ const outlookUrl = `https://outlook.live.com/mail/0/deeplink/compose?to=${encode
       if (form && statusEl && submitBtn) {
         form.addEventListener('submit', async (e) => {
           e.preventDefault();
-          const widVal = (workInput?.value || '').trim();
+          const ref = (referenceInput?.value || '').trim().replace(/\s+/g, ' ');
           if (subjectInput) {
-            subjectInput.value = widVal ? `Torchbearer Collaboration · ${widVal}` : 'Torchbearer Collaboration Inquiry';
+            subjectInput.value = ref ? `Torchbearer · ${ref.slice(0, 150)}` : 'Torchbearer';
           }
           submitBtn.disabled = true;
           submitBtn.textContent = form.dataset.sending || 'Sending...';
@@ -388,7 +377,7 @@ const outlookUrl = `https://outlook.live.com/mail/0/deeplink/compose?to=${encode
             const fd = new FormData(form);
             const emailVal = (fd.get('email') || '').toString().trim();
             if (emailVal) fd.set('replyto', emailVal);
-            const res = await fetch('https://api.web3forms.com/submit', {
+            const res = await fetch(form.action, {
               method: 'POST',
               headers: { 'Accept': 'application/json' },
               body: fd
@@ -398,7 +387,6 @@ const outlookUrl = `https://outlook.live.com/mail/0/deeplink/compose?to=${encode
               statusEl.dataset.state = 'success';
               statusEl.textContent = form.dataset.success;
               form.reset();
-              if (widVal && workInput) workInput.value = widVal;
             } else {
               throw new Error(data.message || 'Submission failed');
             }

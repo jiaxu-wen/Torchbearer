@@ -6,12 +6,12 @@ const score=evaluation && new Intl.NumberFormat(lang==='zh'?'zh-CN':'en', {
  minimumFractionDigits:1, maximumFractionDigits:1
 }).format(evaluation.total);
 ---
-{evaluation && <a class="internal-score" href={url(lang,'#internal-evaluation')}
+{evaluation && <a class="internal-score" href={url(lang,'catalogue/#internal-evaluation')}
  title={tr(lang,
   'View the internal evaluation reference scale.',
   '查看内部评价的定标参照。'
  )}>
- <span>{tr(lang,'Internal evaluation','内部评价')}</span>
+ <span>{tr(lang,'Archive score','往期评分')}</span>
  <strong>{score}<small> / 100</small></strong>
 </a>}
 <style>

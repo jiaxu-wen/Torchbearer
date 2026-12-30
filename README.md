@@ -113,7 +113,7 @@ See [MCP & Agent Setup](mcp/README.md) to register the stdio server with per-rol
 | :--- | :--- |
 | `src/torchbearer/` | Core Python runtime, coordinator, memory graph, verification workflow, and CLI |
 | `paper/data/` | Anonymized graph and paired manuscript scores from the system paper |
-| `website/` | Bilingual Astro static site powering the 108-work GitHub Pages catalogue |
+| `website/` | Bilingual preprint directory, system paper and archive of 108 earlier studies |
 | `.agents/skills/` | Five portable Agent Skills (`coordinate`, `research`, `paper-research`, `verify`, `audit`) |
 | `mcp/` | Scoped read-only MCP knowledge server and client configuration examples |
 | `docs/` | Architecture, operations, verification, memory graph, and validation guides |
@@ -125,7 +125,7 @@ See [MCP & Agent Setup](mcp/README.md) to register the stdio server with per-rol
 ## Scientific memory & validation
 
 - **Research snapshot (19 December 2026)**: the paper reports **13,069 claim identifiers**, **592 topics** and **17,494 memberships**, with 3,077 claims shared across topics. New installations start with an empty project database.
-- **[Paired study](docs/system-paper.md) · [Data](paper/data/)**: across 15 problems and 60 anonymized manuscripts, the mean score rose from **23.37/30** at baseline to **26.87/30** with memory and blinded verification. The catalogue uses a separate 100-point scale.
+- **[Paired study](docs/system-paper.md) · [Data](paper/data/)**: across 15 problems and 60 anonymized manuscripts, the mean score rose from **23.37/30** at baseline to **26.87/30** with memory and blinded verification. The research archive uses a separate 100-point scale.
 - **Automated validation**: [Isolated end-to-end CI](https://github.com/jiaxu-wen/Torchbearer/actions/workflows/isolated-e2e.yml) builds a clean wheel and tests the CLI, restart recovery, external workers, and MCP stdio. Details are in the [validation report](docs/validation.md).
 
 ---
@@ -139,7 +139,7 @@ See [MCP & Agent Setup](mcp/README.md) to register the stdio server with per-rol
 | Knowledge & attribution | [Scientific memory](docs/scientific-memory.md) · [Contribution cards](docs/contribution-cards.md) |
 | System paper experiment | [Protocol and reported results](docs/system-paper.md) · [30-point manuscript rubric](docs/manuscript-review-rubric.md) · Originality, physical significance and reliability (10 points each) |
 | Research catalogue | [100-point contribution rubric (V2.1)](docs/theory-scoring-rubric.md) · [百分制评分细则](docs/theory-scoring-rubric.zh.md) · [31-paper calibration table](docs/theory-calibration-20261217-bands.md) · Originality, physical value, transferability and external testability |
-| Integration & website | [Skills & MCP setup](mcp/README.md) · [Pages catalogue guide](website/README.md) · [Validation report](docs/validation.md) |
+| Integration & website | [Skills & MCP setup](mcp/README.md) · [Website guide](website/README.md) · [Validation report](docs/validation.md) |
 
 ---
 

@@ -67,6 +67,8 @@
   right: 0;
   top: calc(100% + .48rem);
   width: min(18.5rem, calc(100vw - 1.3rem));
+  max-height: calc(100dvh - var(--mast-clearance) - 1rem);
+  overflow-y: auto;
   padding: .9rem;
   border: 1px solid var(--control-border);
   border-radius: .4rem;
@@ -91,7 +93,7 @@
   padding: .34rem .45rem;
 }
 .contact-work-note { margin-bottom: .55rem; color: var(--muted); font-size: .92rem; }
-.contact-work-note bdi { color: var(--ink); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.contact-work-note bdi { color: var(--ink); overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
 .contact-popover .copy-email {
   display: inline-flex; align-items: center; gap: .38rem;
   padding: .43rem .65rem; min-height: 2.25rem;

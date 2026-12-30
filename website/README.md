@@ -2,11 +2,11 @@
 
 This directory builds the bilingual static website published at `/Torchbearer/` (English) and `/Torchbearer/zh/` (Chinese).
 
-## Catalogue overview
+## Research archive
 
 - **108 public works**: 34 retained studies from the earlier catalogue plus 74 qualifying recent results from the December 15 release (`src/data/recent-works.json`). The [system paper](../docs/system-paper.md) features six preprints and reports a separate 60-manuscript evaluation.
 - **Catalogue scores**: [V2.1 contribution scoring (100 points)](../docs/theory-scoring-rubric.md) · [中文细则](../docs/theory-scoring-rubric.zh.md). The [30-point manuscript rubric](../docs/manuscript-review-rubric.md) applies to the system paper experiment only.
-- **Inclusion threshold**: Only works scoring **≥ 50** on internal evaluation are published (the recent batch uses unrounded V2.1 scores **≥ 55**). Exact scores, versions, source paths, and the 8 five-point histogram bins (`40–80`) are recorded in `release-audit/2026-12-15-release.json`.
+- **Inclusion threshold**: In the archive, only works scoring **≥ 50** on internal evaluation were selected (the recent batch uses unrounded V2.1 scores **≥ 55**). Exact scores, versions, source paths, and the 8 five-point histogram bins (`40–80`) are recorded in `release-audit/2026-12-15-release.json`.
 - **Unified SVG figures**: All 108 works use clean, scalable 2D vector diagrams (`1200×800` SVG) under `public/figures/`.
 
 ## Local development & validation
@@ -43,10 +43,12 @@ Each work is a self-contained bilingual record (`en` at top level, `zh` inside `
 | `equation`, `symbols` | LaTeX display equation (rendered via KaTeX) and notation guide |
 | `publicDetails` | Optional `{ heading, text }` blocks for specific result discussions |
 | `references` | Shared bibliography list (`https://` URLs, retaining original publication titles) |
-| `verification` | `human_verified` (displayed as *Human-reviewed* / *有人类审阅*) or `unverified` (no badge) |
+| `verification` | `human_verified` (displayed as *Human-reviewed* / *已人工审阅*) or `unverified` (no badge) |
 
 - **Figures**: Keep English labels inside SVG files so one figure serves both languages; translate `figureAlt` and `figureCaption` inside `work.zh` (or `src/data/mechanism-figures.json`).
 - **Taxonomy**: `src/data/taxonomy.json` groups works by **Field** and **Research area** (sorted by descending count). Works in two areas resolve to the same canonical `/work/TB-Wxxx/` URL. Legacy routes are preserved in `src/data/legacy-work-links.json` and `src/data/legacy-archives.json`.
+
+The homepage lists the Zenodo research preprints. For each published αXiv link in `src/data/alphaxiv.json`, key the entry by Zenodo parent ID. Use `url` for an edition of the same work and include the independent `title` for a related paper. Archive cross-links in `src/lib/publications.js` also use parent IDs; only add a link when the research correspondence is established.
 
 ## Collaboration & deployment
 
