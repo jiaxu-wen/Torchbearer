@@ -1,17 +1,17 @@
 ---
 import Page from '../layouts/Page.astro';
-import sections from '../data/publications.json';
+import { researchSections as sections, systemPapers, pdfUrl } from '../lib/publications.js';
 import { tr, url } from '../lib/catalogue.js';
 
 const {lang, path, paper} = Astro.props;
 const t = (en, zh) => tr(lang, en, zh);
 const papers = sections.flatMap(section => section.papers);
 const heading = t('Publications', '预印本');
+const isSystemPaper = paper && systemPapers.some(item => item.parent === paper.parent);
 const intro = t(`${papers.length} preprints on Zenodo. Select a title for the abstract, full text and supporting files.`,
                 `共 ${papers.length} 篇 Zenodo 预印本。点击题名查看英文摘要、全文和补充材料。`);
 const description = paper ? paper.abstract[0].replace(/^Results?\. /, '') : intro;
 const canonical = new URL(paper ? url('en', path) : url(lang), Astro.site).href;
-const pdfUrl = (item, name) => `https://zenodo.org/records/${item.record}/files/${encodeURIComponent(name)}`;
 const fileLabels = {
   'Preprint.pdf': t('Full text (PDF)', '全文 PDF'),
   'Supplement.pdf': t('Supplement', '补充材料'),
@@ -50,7 +50,7 @@ const fileLabels = {
  </Fragment>
  {paper ? (
   <article class="shell paper">
-   <a class="back" href={url(lang,`#p${paper.parent}`)}>← {heading}</a>
+   <a class="back" href={url(lang,isSystemPaper ? 'about/#manuscript' : `#p${paper.parent}`)}>← {isSystemPaper ? t('About Torchbearer','关于 Torchbearer') : heading}</a>
    <header>
     <p class="overline">Zenodo · {t('Preprint', '预印本')} · v{paper.version} · <time datetime={paper.date}>{paper.date}</time></p>
     <h1 lang="en">{paper.title}</h1>

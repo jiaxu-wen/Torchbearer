@@ -55,7 +55,7 @@ const workId = path.match(/^work\/(TB-W\d+)\//)?.[1];
    <a class="brand" href={url(lang)} aria-label={t('Torchbearer home','Torchbearer 首页')}><img width="26" height="31" src={href('favicon.svg')} alt="" /><span>Torchbearer</span></a>
    <nav aria-label={t('Main navigation','主导航')}>
     <a href={url(lang)} aria-current={path==='' || path==='publications/' ? 'page' : undefined}>{t('Publications','预印本')}</a>
-    <a href={url(lang,'about/')}>{t('About','关于')}</a>
+    <a href={url(lang,'about/')} aria-current={path==='about/' ? 'page' : undefined}>{t('About','关于')}</a>
     <a class="repo-link" href={repository}>GitHub</a>
    </nav>
    <div class="mast-actions"><div class="language-control" aria-label={t('Language','语言')} role="group"><span aria-current="true">{t('English','中文')}</span><a data-language={opposite} lang={t('zh-CN','en')} hreflang={t('zh-CN','en')} href={url(opposite,path)} aria-label={t('切换到中文','Switch to English')}>{t('中文','English')}</a></div>
