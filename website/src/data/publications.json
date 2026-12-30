@@ -138,6 +138,30 @@
     "zh": "量子信息与动力学",
     "papers": [
       {
+        "parent": "25813618",
+        "record": "25813619",
+        "title": "Beyond the Exchange Sign: A Strict Hierarchy of Correlations in Quantum Networks",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2026-12-31",
+        "version": "1.0.0",
+        "firstDate": "2026-12-31",
+        "firstDoi": "10.5281/zenodo.25813619",
+        "doi": "10.5281/zenodo.25813619",
+        "conceptDoi": "10.5281/zenodo.25813618",
+        "abstract": [
+          "Result. Can two carriers with the same negative exchange sign generate different correlations in a quantum network? Three independent sources send messages through a relay that selects one of three swaps or two directed triangles. The outputs must multiply to −1 on a swap and +1 on a triangle. With m-th roots of unity as outputs (m even), perfect play is possible exactly when some negative-sign charge g satisfies mg = 0. Otherwise the mean failure probability exceeds 2.8%, independently of m and the message dimension.",
+          "Classification. For complex matrix models with finite abelian charges, the least order of a negative-sign charge classifies the full family of one-round correlation tables. The classes form a strictly descending hierarchy indexed by 2, 4, 8, … . Their tablewise closures intersect precisely in the closure of particle-number-conserving fermionic networks, which strictly contains the closure of ordinary quantum networks.",
+          "Physical tests. Ordinary networks have a sharp phase-score ceiling of 5 cos(π/5) ≈ 4.0451. Parity-conserving sources and binary readouts achieve 5, or 4.096576 under 4% independent output flips. Under strict number conservation a fixed-number protocol surpasses the ceiling using seven consecutive sent occupations. The optimal mean-phase deficit scales as the inverse square of the occupation range, although the exact-product failure gap persists.",
+          "Method and scope. A charge difference circulates around each directed cycle. Comparing its harmonics across hidden wirings detects its order. The relay acts once; a receiver knows the sender and reuses the same response for each local input. Arbitrarily large finite messages and shared classical randomness independent of the wiring and settings are allowed, without initial quantum links between sites. Separately, finite-dimensional purification and additional operational assumptions yield a graded circuit reconstruction without local tomography. For complex sectors the universal measurement block size is the Davenport constant, even though interference is at most second order."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
         "parent": "25658925",
         "record": "25726448",
         "title": "Decidability and Undecidability of Entanglement-Breaking Times in Local Quantum Dynamics",
@@ -573,16 +597,16 @@
     "papers": [
       {
         "parent": "25566514",
-        "record": "25726459",
+        "record": "25780239",
         "title": "One Left-Handed Spin(10) Spinor from Local Quantum Matter: Microscopic Spectrum, Optical Absorption, and Chiral Winding Transfer",
         "authors": [
           "Jiaxu Wen"
         ],
-        "date": "2026-12-29",
-        "version": "1.2.0",
+        "date": "2026-12-30",
+        "version": "1.4.0",
         "firstDate": "2026-12-23",
         "firstDoi": "10.5281/zenodo.25566515",
-        "doi": "10.5281/zenodo.25726459",
+        "doi": "10.5281/zenodo.25780239",
         "conceptDoi": "10.5281/zenodo.25566514",
         "abstract": [
           "Result. A static, finite-range three-dimensional lattice Hamiltonian with on-site Spin(10) symmetry and a finite local Hilbert space realizes a single left-handed Weyl multiplet in the 16 representation. On an antiperiodic cube, the first three shells contain 256, 768 and 32,640 states. A zero of the cell-averaged Green matrix at nonzero momentum coexists with positive optical absorption and no massless mirror.",
@@ -596,16 +620,16 @@
       },
       {
         "parent": "25566509",
-        "record": "25726468",
+        "record": "25780232",
         "title": "Stable Neutral Phase of a Single Left-Handed Spin(10) Multiplet: Unfiltered Stability, Flat-Twist Crossings, Hall Staircase, and Optical Absorption",
         "authors": [
           "Jiaxu Wen"
         ],
-        "date": "2026-12-29",
-        "version": "1.2.0",
+        "date": "2026-12-30",
+        "version": "1.4.0",
         "firstDate": "2026-12-23",
         "firstDoi": "10.5281/zenodo.25566510",
-        "doi": "10.5281/zenodo.25726468",
+        "doi": "10.5281/zenodo.25780232",
         "conceptDoi": "10.5281/zenodo.25566509",
         "abstract": [
           "Result. A single left-handed Spin(10) Weyl multiplet in the 16 representation remains stable at neutrality under sufficiently small symmetry-preserving perturbations of any fixed finite range. For each such perturbation there is a density setting that preserves the low-energy many-body ranks and the leading T⁴ thermal free energy. At least 151 disjoint flat-twist regions contain ground-state degeneracies, including at least 124 isolated four-state clusters with charges {−5, 0, 0, 5}.",
