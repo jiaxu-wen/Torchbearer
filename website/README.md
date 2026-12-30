@@ -1,4 +1,4 @@
-# Torchbearer Research Catalogue (GitHub Pages)
+# Torchbearer Publications (GitHub Pages)
 
 This directory builds the bilingual static website published at `/Torchbearer/` (English) and `/Torchbearer/zh/` (Chinese).
 
@@ -25,7 +25,7 @@ Open the local Astro URL at `/Torchbearer/`. Use `npm run dev` for live editing;
 
 ## Publications
 
-`/Torchbearer/publications/` and `/Torchbearer/zh/publications/` are static directories of public preprints, separate from the selected research catalogue. Each paper has a stable path based on its Zenodo parent ID. The version DOI, date, PDFs and summary refer to the same release. Full texts stay on Zenodo.
+The English and Chinese homepages list public preprints. The earlier `/publications/` links remain available in both languages. The footer links to the separate research catalogue at `/Torchbearer/catalogue/` or `/Torchbearer/zh/catalogue/`. Each paper has a stable path based on its Zenodo parent ID. The version DOI, date, PDFs and summary refer to the same release. Full texts stay on Zenodo.
 
 For a new paper, add its **parent** ID to `SECTIONS` in `scripts/refresh-publications.py`. For a revision, leave the ID unchanged. From `website/`, run `python3 scripts/refresh-publications.py` (requires Beautiful Soup 4), review the changes to `src/data/publications.json` against the public records, then build and commit the snapshot. The refresh reads anonymous metadata only; the site build does not call Zenodo. The bilingual navigation, citation metadata and `sitemap.xml` are generated at build time.
 

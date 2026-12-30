@@ -1,5 +1,5 @@
 ---
-import Home from '../views/Home.astro';
+import Catalogue from '../views/Catalogue.astro';
 import About from '../views/About.astro';
 import Work from '../views/Work.astro';
 import Redirect from '../views/Redirect.astro';
@@ -22,7 +22,7 @@ export function getStaticPaths() {
 const {view,lang,path,record,records,trail,destination}=Astro.props;
 const props={lang,path,work:record && localWork(record,lang),records,trail};
 ---
-{view==='home' && <Home {...props} />}
+{view==='catalogue' && <Catalogue {...props} />}
 {view==='about' && <About {...props} />}
 {view==='publications' && <Publications {lang} {path} paper={Astro.props.paper} />}
 {view==='work' && <Work {...props} />}

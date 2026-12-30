@@ -1,6 +1,6 @@
 # Research contribution scoring · V2.1 (100 points)
 
-[中文细档版：逐档判据与论文示例](theory-scoring-rubric.zh.md) · [Research catalogue](https://jiaxu-wen.github.io/Torchbearer/)
+[中文细档版：逐档判据与论文示例](theory-scoring-rubric.zh.md) · [Research catalogue](https://jiaxu-wen.github.io/Torchbearer/catalogue/)
 
 The catalogue reports the contribution of each study on a 100-point scale. The system paper's experiment compares anonymized manuscripts on the same problem using a separate [30-point rubric](manuscript-review-rubric.md). The two scores measure different things and have no conversion rule.
 

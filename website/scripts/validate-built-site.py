@@ -53,8 +53,8 @@ for name,page in pages.items():
         if fragment and dest in pages: assert fragment in pages[dest].ids,(name,'missing anchor',link)
         local_links+=1
 
-for lang,home in [('en','index.html'),('zh','zh/index.html')]:
-    page=pages[home]
+for lang,catalogue in [('en','catalogue/index.html'),('zh','zh/catalogue/index.html')]:
+    page=pages[catalogue]
     assert len(page.work_ids)==108 and len(set(page.work_ids))==108,(lang,'catalogue count')
     assert page.badge_count==1,(lang,'human-reviewed badge count')
     assert '69.2' in ''.join(page.text),(lang,'featured score')
@@ -65,5 +65,5 @@ for lang,home in [('en','index.html'),('zh','zh/index.html')]:
 assert '有人类审阅' in ''.join(pages['zh/work/TB-W101/index.html'].text)
 assert 'Human-reviewed' in ''.join(pages['work/TB-W101/index.html'].text)
 assert pages['zh/work/TB-W214/index.html'].badge_count==0
-assert '本网站仅收录内部评价 ≥ 50 分者。' in ''.join(pages['zh/index.html'].text)
+assert '本网站仅收录内部评价 ≥ 50 分者。' in ''.join(pages['zh/catalogue/index.html'].text)
 print(json.dumps({'htmlPages':len(pages),'localLinksAndImages':local_links,'publicWorks':108,'visibleLabels':'passed','internalLinks':'passed'},ensure_ascii=False,indent=2))

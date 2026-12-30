@@ -3,7 +3,6 @@ import sections from '../data/publications.json';
 
 export function GET({ site }) {
   const paths = pageEntries().filter(entry => entry.view !== 'redirect').map(entry => entry.path);
-  paths.push('publications/');
   const pages = languages.flatMap(lang => paths.map(path => url(lang, path)));
   // Both interfaces show the same English paper. List the canonical URL once.
   for (const section of sections) {

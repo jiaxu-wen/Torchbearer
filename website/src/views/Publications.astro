@@ -10,7 +10,7 @@ const heading = t('Publications', '预印本');
 const intro = t(`${papers.length} preprints on Zenodo. Select a title for the abstract, full text and supporting files.`,
                 `共 ${papers.length} 篇 Zenodo 预印本。点击题名查看英文摘要、全文和补充材料。`);
 const description = paper ? paper.abstract[0].replace(/^Results?\. /, '') : intro;
-const canonical = new URL(url(paper ? 'en' : lang, path), Astro.site).href;
+const canonical = new URL(paper ? url('en', path) : url(lang), Astro.site).href;
 const pdfUrl = (item, name) => `https://zenodo.org/records/${item.record}/files/${encodeURIComponent(name)}`;
 const fileLabels = {
   'Preprint.pdf': t('Full text (PDF)', '全文 PDF'),
@@ -21,6 +21,16 @@ const fileLabels = {
 <Page {lang} {path} title={paper?.title ?? heading} {description}>
  <Fragment slot="head">
   <link rel="canonical" href={canonical} />
+  {path === '' && <script is:inline>
+   // Old catalogue bookmarks used the home URL plus a fragment or filters.
+   const filters = new URLSearchParams(location.search);
+   if (location.hash === '#catalogue' || ['topic','direction','subdirection','collection','q','sort','status'].some(key => filters.has(key))) {
+     const catalogue = new URL('catalogue/', location.href);
+     catalogue.search = location.search;
+     catalogue.hash = location.hash || '#catalogue';
+     location.replace(catalogue.href);
+   }
+  </script>}
   {paper && lang === 'en' && <>
    <meta name="citation_title" content={paper.title} />
    {paper.authors.map(author => <meta name="citation_author" content={author} />)}
@@ -40,7 +50,7 @@ const fileLabels = {
  </Fragment>
  {paper ? (
   <article class="shell paper">
-   <a class="back" href={url(lang,`publications/#p${paper.parent}`)}>← {heading}</a>
+   <a class="back" href={url(lang,`#p${paper.parent}`)}>← {heading}</a>
    <header>
     <p class="overline">Zenodo · {t('Preprint', '预印本')} · v{paper.version} · <time datetime={paper.date}>{paper.date}</time></p>
     <h1 lang="en">{paper.title}</h1>

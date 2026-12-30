@@ -52,10 +52,9 @@ const workId = path.match(/^work\/(TB-W\d+)\//)?.[1];
  <body>
   <a class="skip" href="#main">{t('Skip to content','跳到正文')}</a>
   <header class="mast"><div class="shell mast-inner">
-   <a class="brand" href={url(lang)} aria-label={t('Torchbearer research catalogue','Torchbearer 研究成果目录')}><img width="26" height="31" src={href('favicon.svg')} alt="" /><span>Torchbearer</span></a>
+   <a class="brand" href={url(lang)} aria-label={t('Torchbearer home','Torchbearer 首页')}><img width="26" height="31" src={href('favicon.svg')} alt="" /><span>Torchbearer</span></a>
    <nav aria-label={t('Main navigation','主导航')}>
-    <a href={url(lang,'#catalogue')}>{t('Research catalogue','成果目录')}</a>
-    <a href={url(lang,'publications/')} aria-current={path==='publications/'?'page':undefined}>{t('Publications','预印本')}</a>
+    <a href={url(lang)} aria-current={path==='' || path==='publications/' ? 'page' : undefined}>{t('Publications','预印本')}</a>
     <a href={url(lang,'about/')}>{t('About','关于')}</a>
     <a class="repo-link" href={repository}>GitHub</a>
    </nav>
@@ -64,7 +63,14 @@ const workId = path.match(/^work\/(TB-W\d+)\//)?.[1];
    </div>
   </div></header>
   <main id="main"><slot /></main>
-  <footer><div class="shell footer-inner"><a class="footer-name" href={url(lang)}>Torchbearer</a><div><a href={url(lang,'about/')}>{t('About the research','关于项目')}</a><a href={repository}>{t('Framework on GitHub','GitHub 项目框架')}</a></div></div></footer>
+  <footer><div class="shell footer-inner">
+   <a class="footer-name" href={url(lang)}>Torchbearer</a>
+   <div>
+    <a href={url(lang,'about/')}>{t('About the research','关于项目')}</a>
+    <a href={repository}>{t('Framework on GitHub','GitHub 项目框架')}</a>
+    <a class="archive-link" id={path==='' ? 'catalogue' : undefined} href={url(lang,'catalogue/')}>{t('Research archive','往期成果目录')}</a>
+   </div>
+  </div></footer>
   <script is:inline>
     (() => {
       const toggle = document.querySelector('[data-language]');

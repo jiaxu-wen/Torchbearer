@@ -6,8 +6,8 @@
 
 *基于持久记忆与盲核验的自主理论研究*
 
-[![Explore the Research Catalogue](https://img.shields.io/badge/Research%20Catalogue-108%20Works%20(EN)-204e99?style=flat-square)](https://jiaxu-wen.github.io/Torchbearer/)
-[![浏览中文成果目录](https://img.shields.io/badge/成果目录-108%20项研究%20(中文)-3d7a74?style=flat-square)](https://jiaxu-wen.github.io/Torchbearer/zh/)
+[![Browse publications](https://img.shields.io/badge/Publications-English-204e99?style=flat-square)](https://jiaxu-wen.github.io/Torchbearer/)
+[![浏览预印本](https://img.shields.io/badge/预印本-中文-3d7a74?style=flat-square)](https://jiaxu-wen.github.io/Torchbearer/zh/)
 
 [Research Cycle](#research-cycle) · [Quick Start](#quick-start) · [Repository Layout](#repository-layout) · [Documentation](#documentation)
 
@@ -17,7 +17,7 @@
 
 [System paper: workflow, six studies and paired evaluation](docs/system-paper.md) · Jiaxu Wen, Mingzhe Liu and Chang-Kui Duan · 22 December 2026
 
-The public [research catalogue](https://jiaxu-wen.github.io/Torchbearer/) ([中文版](https://jiaxu-wen.github.io/Torchbearer/zh/)) showcases **108 theoretical physics works** across condensed matter, quantum many-body physics, quantum optics, quantum information, statistical physics, particle physics, and gravitation.
+The [publications page](https://jiaxu-wen.github.io/Torchbearer/) ([中文版](https://jiaxu-wen.github.io/Torchbearer/zh/)) links to preprints, abstracts, supporting files and DOIs on Zenodo.
 
 ---
 

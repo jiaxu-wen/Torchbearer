@@ -26,7 +26,7 @@ In Fig. 2, two topics share an edge if they share a claim ID. Edge weight counts
 
 ## Six featured studies (§5)
 
-The paper illustrates the workflow with six open preprints (references 25–30). The [108-work catalogue](https://jiaxu-wen.github.io/Torchbearer/) has a broader scope.
+The paper illustrates the workflow with six open preprints (references 25–30). The [108-work catalogue](https://jiaxu-wen.github.io/Torchbearer/catalogue/) has a broader scope.
 
 1. [The spatial cost of passive quantum storage in three dimensions](https://doi.org/10.5281/zenodo.25376492)
 2. [A trace of heat flattens the quantum communication threshold](https://doi.org/10.5281/zenodo.25404300)

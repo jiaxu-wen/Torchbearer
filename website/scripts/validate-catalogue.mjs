@@ -100,9 +100,9 @@ for(const work of retiredEntries) {
  assert(!ids.has(work.id),`Retired work remains public: ${work.id}`);
  assert(scores[work.id],`Retired score history retained: ${work.id}`);
 }
-const home=fs.readFileSync(path.join(root,'src/views/Home.astro'),'utf8');
-assert(home.includes("TB-W214"),'Featured high-scoring work');
-assert(!/署名依据|没有优先署名权|Authorship reflects|no priority in authorship/.test(home),'Removed authorship paragraph');
+const cataloguePage=fs.readFileSync(path.join(root,'src/views/Catalogue.astro'),'utf8');
+assert(cataloguePage.includes("TB-W214"),'Featured high-scoring work');
+assert(!/署名依据|没有优先署名权|Authorship reflects|no priority in authorship/.test(cataloguePage),'Removed authorship paragraph');
 const scale=fs.readFileSync(path.join(root,'src/components/InternalEvaluation.astro'),'utf8');
 assert(scale.includes('本网站仅收录内部评价 ≥ 50 分者。'));
 assert(!/slightly stronger|略强于/.test(scale));

@@ -75,7 +75,7 @@ export function figureSrc(work) {
 }
 
 export function pageEntries() {
-  const entries=[{path:'',view:'home'},{path:'about/',view:'about'}];
+  const entries=[{path:'',view:'publications'},{path:'catalogue/',view:'catalogue'},{path:'about/',view:'about'}];
   for(const work of works) {
     entries.push({path:`work/${work.id}/`,view:'work',record:work});
   }

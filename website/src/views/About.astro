@@ -5,7 +5,7 @@ import {url,tr,repository,paperTitle} from '../lib/catalogue.js';
 const {lang,path}=Astro.props; const t=(en,zh)=>tr(lang,en,zh);
 ---
 <Page {lang} {path} title={t('About Torchbearer','关于 Torchbearer')}><div class="shell document">
- <header class="doc-head"><h1>{t('About Torchbearer','关于 Torchbearer')}</h1><p class="standfirst">{t('Torchbearer is an autonomous theoretical-research system. This catalogue openly shares selected results in theoretical physics for inspection and independent verification.','Torchbearer 是一套自主理论研究系统。本目录公开收录了项目在理论物理领域取得的部分成果，供同行审阅与独立核验。')}</p></header>
+ <header class="doc-head"><h1>{t('About Torchbearer','关于 Torchbearer')}</h1><p class="standfirst">{t('Torchbearer is an autonomous theoretical-research system. The project shares preprints in theoretical physics for inspection and independent verification.','Torchbearer 是一套自主理论研究系统。项目公开理论物理预印本，供同行审阅与独立核验。')}</p></header>
  <article class="prose about">
   <h2>{t('How research proceeds','研究如何开展')}</h2>
   <p>{t('A coordinator translates scientific goals into assignments, supplies literature, allocates computing resources and controls access. Researchers choose questions, build models and test their reasoning through derivations and computation. Human scientists can revise an assumption, change scope or request another check at any stage.', '协调者将科学目标转化为任务，提供文献、分配计算资源并管理取材权限。研究者自主选题、建立模型，开展解析推导和数值检验。人类科学家可随时通过协调者修改假设、调整范围或追加核验。')}</p>
@@ -20,6 +20,6 @@ const {lang,path}=Astro.props; const t=(en,zh)=>tr(lang,en,zh);
   <p>{t('The “Human-reviewed” badge records a human assessment of the displayed version. Model verification is tracked separately. At the manuscript date, the six preprints still awaited complete line-by-line human verification and formal peer review. Human scientists assess physical meaning, check derivations before journal publication and take responsibility for published claims.', '“有人类审阅”表示当前展示的版本已有人工审阅记录。模型盲核验单独记录。截至系统论文成稿时，六篇预印本尚未完成逐行人工核验和正式同行评审。人类科学家负责判断物理意义，在期刊发表前审核推导，并对发表的主张承担责任。')}</p>
   <h2 id="collaboration">{t('Collaboration and research materials','合作与资料索取')}</h2>
   <CollaborationNote {lang}/>
-  <div class="about-actions"><a class="contact" href={url(lang,'#catalogue')}>{t('Browse the catalogue','浏览成果目录')}</a><a class="text-link" href={repository}>{t('Framework on GitHub','在 GitHub 查看项目框架')}</a></div>
+  <div class="about-actions"><a class="contact" href={url(lang)}>{t('Browse publications','浏览预印本')}</a><a class="text-link" href={repository}>{t('Framework on GitHub','在 GitHub 查看项目框架')}</a></div>
  </article>
 </div></Page>
