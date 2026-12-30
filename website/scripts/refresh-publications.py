@@ -1,0 +1,80 @@
+"""Refresh the reviewed list of Zenodo preprints. No token or PDF requests."""
+import json
+from pathlib import Path
+from urllib.parse import urlencode
+from urllib.request import Request, urlopen
+
+from bs4 import BeautifulSoup
+
+# Long-lived Zenodo parent IDs, ordered within each section. New works are opt-in.
+SECTIONS = [
+    ('system', 'Torchbearer system', '研究系统', ['25589657']),
+    ('anderson', 'Anderson localization and transport', '安德森局域化与输运',
+     ['25566512', '25671979', '25632275', '25632294']),
+    ('quantum', 'Quantum information and dynamics', '量子信息与动力学',
+     ['25658925', '25658993', '25376491', '25404303', '25404299', '25404301',
+      '25662404', '25404309', '25672072']),
+    ('many-body', 'Many-body physics and hydrodynamics', '多体物理与流体力学',
+     ['25519922', '25672677', '25706249']),
+    ('gravity', 'Gravitation and quantum fields', '引力与量子场',
+     ['25672074', '25672244', '25694649', '25689450', '25693674', '25404307']),
+    ('chiral', 'Chiral matter', '手征物质', ['25566514', '25566509']),
+]
+OUT = Path(__file__).resolve().parents[1] / 'src/data/publications.json'
+
+
+def records():
+    query = ('metadata.creators.person_or_org.identifiers.identifier:"0009-0001-5017-5453"'
+             ' AND metadata.resource_type.id:publication-preprint')
+    page = 1
+    while True:
+        params = urlencode({'q': query, 'size': 25, 'page': page})
+        req = Request('https://zenodo.org/api/records?' + params,
+                      headers={'Accept': 'application/vnd.inveniordm.v1+json'})
+        with urlopen(req, timeout=35) as response:
+            hits = json.load(response)['hits']
+        yield from hits['hits']
+        if page * 25 >= hits['total']:
+            break
+        page += 1
+
+
+def publication(record):
+    meta = record['metadata']
+    files = record['files']['entries']
+    if not (record['versions']['is_latest'] and record['access']['status'] == 'open'
+            and 'Preprint.pdf' in files):
+        raise ValueError(f"Check visibility and files: {record['id']}")
+    paragraphs = []
+    for tag in BeautifulSoup(meta['description'], 'html.parser').find_all('p'):
+        text = ' '.join(tag.get_text().split())
+        if text.startswith(('Version ', 'Files.', 'Proof guide.')):
+            break
+        if text:
+            paragraphs.append(text)
+    if not paragraphs or not paragraphs[0].startswith(('Result.', 'Results.')):
+        raise ValueError(f"Review abstract format: {record['id']}")
+    authors = [creator['person_or_org'] for creator in meta['creators']]
+    return {
+        'parent': record['parent']['id'], 'record': record['id'],
+        'title': meta['title'],
+        'authors': [f"{a['given_name']} {a['family_name']}" for a in authors],
+        'date': meta['publication_date'], 'version': meta['version'],
+        'doi': record['pids']['doi']['identifier'],
+        'conceptDoi': record['parent']['pids']['doi']['identifier'],
+        'abstract': paragraphs,
+        'pdfs': sorted((key for key in files if key.endswith('.pdf')),
+                       key=lambda key: (key != 'Preprint.pdf', key != 'Supplement.pdf', key)),
+    }
+
+
+def refresh(items):
+    by_parent = {item['parent']['id']: item for item in items}
+    sections = [{'id': key, 'en': en, 'zh': zh,
+                 'papers': [publication(by_parent[parent]) for parent in parents]}
+                for key, en, zh, parents in SECTIONS]
+    OUT.write_text(json.dumps(sections, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+
+
+if __name__ == '__main__':
+    refresh(records())

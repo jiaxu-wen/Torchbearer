@@ -4,9 +4,17 @@ import About from '../views/About.astro';
 import Work from '../views/Work.astro';
 import Redirect from '../views/Redirect.astro';
 import Archive from '../views/Archive.astro';
+import Publications from '../views/Publications.astro';
+import publications from '../data/publications.json';
 import { languages, pageEntries, localWork } from '../lib/catalogue.js';
 export function getStaticPaths() {
-  return pageEntries().flatMap(entry => languages.map(lang => ({
+  const entries = [...pageEntries(), {path:'publications/', view:'publications'}];
+  for (const section of publications) {
+    for (const paper of section.papers) {
+      entries.push({path:`publications/${paper.parent}/`, view:'publications', paper});
+    }
+  }
+  return entries.flatMap(entry => languages.map(lang => ({
     params:{path:((lang==='zh'?'zh/':'')+entry.path).replace(/\/$/,'') || undefined},
     props:{...entry,lang}
   })));
@@ -16,6 +24,7 @@ const props={lang,path,work:record && localWork(record,lang),records,trail};
 ---
 {view==='home' && <Home {...props} />}
 {view==='about' && <About {...props} />}
+{view==='publications' && <Publications {lang} {path} paper={Astro.props.paper} />}
 {view==='work' && <Work {...props} />}
 {view==='redirect' && <Redirect {lang} {path} {destination} />}
 {view==='archive' && <Archive {...props} />}

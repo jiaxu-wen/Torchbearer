@@ -1,0 +1,129 @@
+---
+import Page from '../layouts/Page.astro';
+import sections from '../data/publications.json';
+import { tr, url } from '../lib/catalogue.js';
+
+const {lang, path, paper} = Astro.props;
+const t = (en, zh) => tr(lang, en, zh);
+const papers = sections.flatMap(section => section.papers);
+const heading = t('Publications', '预印本');
+const intro = t(`${papers.length} preprints on Zenodo. Select a title for the abstract, full text and supporting files.`,
+                `共 ${papers.length} 篇 Zenodo 预印本。点击题名查看英文摘要、全文和补充材料。`);
+const description = paper ? paper.abstract[0].replace(/^Results?\. /, '') : intro;
+const canonical = new URL(url(paper ? 'en' : lang, path), Astro.site).href;
+const pdfUrl = (item, name) => `https://zenodo.org/records/${item.record}/files/${encodeURIComponent(name)}`;
+const fileLabels = {
+  'Preprint.pdf': t('Full text (PDF)', '全文 PDF'),
+  'Supplement.pdf': t('Supplement', '补充材料'),
+  'LevelComparison.pdf': t('Level comparison', '能级比较'),
+};
+---
+<Page {lang} {path} title={paper?.title ?? heading} {description}>
+ <Fragment slot="head">
+  <link rel="canonical" href={canonical} />
+  {paper && lang === 'en' && <>
+   <meta name="citation_title" content={paper.title} />
+   {paper.authors.map(author => <meta name="citation_author" content={author} />)}
+   <meta name="citation_publication_date" content={paper.date.replaceAll('-', '/')} />
+   <meta name="citation_doi" content={paper.doi} />
+   <meta name="citation_language" content="en" />
+   <script type="application/ld+json" is:inline set:html={JSON.stringify({
+     '@context': 'https://schema.org', '@type': 'ScholarlyArticle',
+     headline: paper.title, url: canonical, inLanguage: 'en',
+     author: paper.authors.map(name => ({'@type': 'Person', name})),
+     datePublished: paper.date, version: paper.version, creativeWorkStatus: 'Preprint',
+     abstract: paper.abstract.join('\n\n'), sameAs: `https://doi.org/${paper.doi}`,
+     isAccessibleForFree: true,
+     encoding: {'@type': 'MediaObject', encodingFormat: 'application/pdf', contentUrl: pdfUrl(paper, 'Preprint.pdf')},
+   }).replace(/</g, '\\u003c')} />
+  </>}
+ </Fragment>
+ {paper ? (
+  <article class="shell paper">
+   <a class="back" href={url(lang,`publications/#p${paper.parent}`)}>← {heading}</a>
+   <header>
+    <p class="overline">Zenodo · {t('Preprint', '预印本')} · v{paper.version} · <time datetime={paper.date}>{paper.date}</time></p>
+    <h1 lang="en">{paper.title}</h1>
+    <p class="authors" lang="en">{paper.authors.join(', ')}</p>
+    <p class="doi">DOI: <a href={`https://doi.org/${paper.doi}`}>{paper.doi}</a></p>
+    <div class="links">
+     {paper.pdfs.map(name => <a href={pdfUrl(paper, name)}>{fileLabels[name] ?? name}</a>)}
+     <a href={`https://zenodo.org/records/${paper.record}`}>{t('Source & files on Zenodo','Zenodo 源码与文件')}</a>
+    </div>
+   </header>
+   <section>
+    <h2>{t('Abstract','摘要')}</h2>
+    <div class="abstract" lang="en">
+     {paper.abstract.map(text => <p><strong>{text.split('. ')[0]}.</strong> {text.substring(text.indexOf('. ') + 2)}</p>)}
+    </div>
+   </section>
+   <p class="note">{t('Abstract from the Zenodo record. Latest version: ', '摘要来自 Zenodo 记录。最新版本：')}<a href={`https://doi.org/${paper.conceptDoi}`}>{paper.conceptDoi}</a></p>
+  </article>
+ ) : (
+  <div class="shell index">
+   <header>
+    <p class="overline">Torchbearer · Zenodo</p>
+    <h1>{heading}</h1>
+    <p>{intro}</p>
+   </header>
+   <div class="directory">
+    <nav aria-label={t('Topics', '按主题浏览')}>
+     {sections.map(section => <a href={`#${section.id}`}><span>{section[lang]}</span><span>{section.papers.length}</span></a>)}
+    </nav>
+    <div>
+     {sections.map(section => <section id={section.id}>
+      <h2>{section[lang]}</h2>
+      {section.papers.map(item => <article id={`p${item.parent}`}>
+       <h3 lang="en"><a href={url(lang,`publications/${item.parent}/`)}>{item.title}</a></h3>
+       <p class="byline"><span lang="en">{item.authors.join(', ')}</span> · <time datetime={item.date}>{item.date}</time> · v{item.version}</p>
+       <div class="row">
+        <details>
+         <summary>{t('Abstract', '摘要')}</summary>
+         <div class="abstract" lang="en">{item.abstract.map(text => <p>{text}</p>)}</div>
+        </details>
+        <a href={pdfUrl(item, 'Preprint.pdf')}>PDF</a>
+        <a class="doi" href={`https://doi.org/${item.doi}`}>{item.doi}</a>
+       </div>
+      </article>)}
+     </section>)}
+    </div>
+   </div>
+  </div>
+ )}
+</Page>
+<style>
+ .index, .paper { padding-block: clamp(2rem,5vw,4rem) 5rem; }
+ header { border-bottom: 2px solid var(--ink); padding-bottom: 1.65rem; margin-bottom: 2rem; }
+ h1 { font-size: clamp(2.5rem,5vw,4.5rem); line-height: 1.07; margin: .55rem 0 .8rem; }
+ .index header p:last-child, .authors { font-size: 1.2rem; }
+ .directory { display: grid; grid-template-columns: minmax(13rem, 24%) minmax(0,1fr); gap: clamp(2rem,5vw,5rem); align-items: start; }
+ nav { position: sticky; top: var(--mast-clearance); }
+ nav a { display: flex; justify-content: space-between; gap: .75rem; padding: .7rem 0; border-bottom: 1px solid var(--line); text-decoration: none; line-height: 1.35; font-weight: 580; }
+ nav a:hover, h3 a:hover { text-decoration: underline; }
+ nav a span:last-child, .byline, .note { color: var(--muted); }
+ h2 { font-size: clamp(1.6rem,2.8vw,2.15rem); }
+ section + section { margin-top: 3.2rem; }
+ .index h2 { padding-bottom: .75rem; border-bottom: 1px solid var(--ink); }
+ .index article { padding: 1.4rem 0; border-bottom: 1px solid var(--line); }
+ h3 { font-size: clamp(1.28rem,2vw,1.6rem); line-height: 1.28; }
+ h3 a { color: var(--ink); text-decoration: none; }
+ .byline { margin: .42rem 0; }
+ .row, .links { display: flex; flex-wrap: wrap; align-items: baseline; gap: .5rem 1.2rem; }
+ .doi { overflow-wrap: anywhere; }
+ details[open] { flex-basis: 100%; }
+ summary { color: var(--blue); font-weight: 600; width: fit-content; }
+ .paper { max-width: 49rem; }
+ .paper header { margin-top: 2rem; }
+ .paper h1 { font-size: clamp(1.85rem,3.7vw,3.1rem); line-height: 1.16; }
+ .abstract { font-size: 1.12rem; line-height: 1.65; }
+ .abstract p { margin: .85rem 0; }
+ .links { margin-top: 1.2rem; align-items: center; }
+ .links a:first-child { background: var(--blue); color: var(--on-accent); padding: .45rem .9rem; border-radius: 4px; font-weight: 620; text-decoration: none; }
+ .links a:first-child:hover { background: var(--blue-hover); }
+ .note { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+ @media (max-width: 48rem) {
+  .directory { display: block; }
+  nav { position: static; margin-bottom: 2rem; }
+  .row { column-gap: .85rem; }
+ }
+</style>

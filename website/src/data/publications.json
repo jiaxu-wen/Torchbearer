@@ -1,0 +1,573 @@
+[
+  {
+    "id": "system",
+    "en": "Torchbearer system",
+    "zh": "研究系统",
+    "papers": [
+      {
+        "parent": "25589657",
+        "record": "25660333",
+        "title": "Autonomous theoretical research with persistent memory and blinded verification",
+        "authors": [
+          "Jiaxu Wen",
+          "Mingzhe Liu",
+          "Chang-Kui Duan"
+        ],
+        "date": "2026-12-26",
+        "version": "1.1.0",
+        "doi": "10.5281/zenodo.25660333",
+        "conceptDoi": "10.5281/zenodo.25589657",
+        "abstract": [
+          "Result. Autonomous artificial intelligence agents can perform isolated calculations and construct short proofs. Sustained theoretical research requires researchers to revisit assumptions, cross-check arguments and build on earlier results across weeks and subfields. Here we present Torchbearer, a multi-agent system that combines persistent scientific memory with blinded independent verification.",
+          "Method. Torchbearer coordinates researchers and independent verifiers through Research Skills, Model Context Protocol (MCP) services and a persistent runtime. A distinct model rederives key claims from the same premises before seeing the original argument. A Scientific Memory Graph links claims to their assumptions, evidence, failed attempts and revisions. Human scientists retain control of research scope, verification and interpretation.",
+          "Scope. Between 29 September and 19 December 2026, the graph accumulated 13,069 distinct claim identifiers across 592 topic nodes, with 3,077 claims shared across topics. Six analytical studies illustrate the workflow in quantum storage, quantum communication, time crystals, relativistic hydrodynamics, black-hole physics and indefinite causal order.",
+          "Evaluation. In a paired 2 × 2 factorial evaluation, a blinded language-model evaluator scored 60 anonymized manuscripts covering 15 theoretical-physics problems. Persistent memory contributed most to originality and physical significance, while independent verification contributed most to reliability. Compared with the baseline without either component, the full system raised the mean score from 23.37 to 26.87 out of 30 (Holm-adjusted P = 0.010), reduced the standard deviation from 4.91 to 2.14 and reduced the number of manuscripts scoring zero for reliability from 3 of 15 to 0 of 15."
+        ],
+        "pdfs": [
+          "Preprint.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "anderson",
+    "en": "Anderson localization and transport",
+    "zh": "安德森局域化与输运",
+    "papers": [
+      {
+        "parent": "25566512",
+        "record": "25726439",
+        "title": "Diffusion, DC Conductivity, and Mobility Edges in the Three-Dimensional Anderson Model",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2026-12-29",
+        "version": "3.3.0",
+        "doi": "10.5281/zenodo.25726439",
+        "conceptDoi": "10.5281/zenodo.25566512",
+        "abstract": [
+          "Result. At fixed weak disorder in the three-dimensional Anderson model with independent uniform site energies, we connect the position of the mobility edges with a pointwise law for quantum diffusion. At every energy of the open interior window, the density of states, diffusion coefficient and sharp zero-temperature dc conductivity are continuous, positive and finite and obey the Einstein relation.",
+          "Mobility edges. We extend the fixed-window transport analysis to a moving interval that reaches beyond the clean band. Both the boundary of strong dynamical localization and that of the closed absolutely continuous support are confined near |E| = 6 + 0.08424367… λ². For ℓ = 1 + log(1/λ), the inner error is ελ⁴ℓ¹⁹² and the exterior localization bound has correction λ⁴ log(1/λ)/(72π²) + O(λ⁴). This one-sided coefficient belongs to a sufficient condition for localization. At fixed energy just outside the clean band we obtain at least two transitions as disorder increases. An open family of sloping cuts exhibits at least three. We also control the spectral weight of arbitrarily short intervals within the shifted edge layer.",
+          "Dynamics and a static measurement. At individual late times a fixed filter yields a sample-dependent heat-kernel mixture. A shrinking filter wider than inverse time gives a single Gaussian after sample normalization, with convergence in mean absolute error against bounded continuous tests. At inverse-time bandwidth the filter profile remains visible in the averaged law. Two equal-time observables recover the same conductivity σ: the truncated coordinate moment of the Fermi projection has logarithmic coefficient 4σ/π, and the connected structure factor has coefficient 2σ/π multiplying k² log(1/|k|).",
+          "Scope. The interior proof uses specified finite-matrix estimates. The number of transitions in the residual strip and critical powers at the actual boundary remain open. The separate conditional GOE comparison on periodic cubes is retained from version 2 with its Gaussian-model hypotheses."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf",
+          "LevelComparison.pdf"
+        ]
+      },
+      {
+        "parent": "25671979",
+        "record": "25726418",
+        "title": "Unfiltered Transport in the Anderson Model: A Positive Single-Sample Limsup",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2026-12-29",
+        "version": "1.2.0",
+        "doi": "10.5281/zenodo.25726418",
+        "conceptDoi": "10.5281/zenodo.25671979",
+        "abstract": [
+          "Result. Launch a particle at one site of the nearest-neighbor Anderson model in dimension three or higher, with independent uniform site potentials and sufficiently weak fixed positive disorder. For each prescribed sequence of observation times tending to infinity, the probability mass at distances between c√t and C√t from the origin almost surely has positive limsup. The shell radii use the maximum norm and deterministic constants independent of the sequence. The mean-square distance from the origin divided by time also has positive limsup, without energy filtering or averaging over time or disorder.",
+          "Method. A detector that varies slowly between neighboring sites defines a reducing subspace of states whose detected norm tends to zero. Rank-one scattering under a change of one potential transfers vanishing from one site source to every site in an absolutely continuous band. Ergodicity then turns Goel's disorder-averaged bound for a filtered packet into the single-sample limsup, using the purely absolutely continuous interval of OpenAI's spectral theorem.",
+          "Scope. The exceptional set may depend on the prescribed sequence. The existence and finiteness of the full limit in the single-sample formulation of Simon's Problem 3 remain open. In three dimensions, under the fixed-band current and deterministic-time heat estimates of Wen (version 3.2.0, DOI 10.5281/zenodo.25660318) at the same weak coupling, the second moment of a smooth packet in the band divided by time converges in mean absolute error. Under these estimates the expected shortfall of the unfiltered scaled moment below a sample-dependent contribution from two reflected bands tends to zero."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
+        "parent": "25632275",
+        "record": "25726465",
+        "title": "Absence of Ballistic Current, Canonical Zero-Temperature Conductivity, and Local Current Probes in the Three-Dimensional Anderson Model",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2026-12-29",
+        "version": "1.3.0",
+        "doi": "10.5281/zenodo.25726465",
+        "conceptDoi": "10.5281/zenodo.25632275",
+        "abstract": [
+          "Result. For the three-dimensional Anderson model with independent uniform site energies at any positive disorder strength, the velocity has zero projection onto the kernel of the Liouvillian. This answers the kernel question raised by Klein and Müller in Remark 6 of The Conductivity Measure for the Anderson Model for the box distribution. The disorder-averaged mean-square displacement is subballistic.",
+          "Thermal limit. A small-square estimate on the joint current measure holds at every prescribed Fermi energy. It rules out the diagonal current weight and also controls concentration on cooling. The electrical conductivity measures converge in total variation to a canonical zero-temperature measure with no atom at zero, uniformly in the Fermi level and on compact intervals of positive disorder. Its total optical mass is positive strictly inside the spectrum.",
+          "Local probes. A finitely supported bond current with nonzero circulation detects the closed absolutely continuous support. On the positive-density branch the limiting momentum-space current measure has a density of rank two at almost every wave vector. These transverse channels and the homogeneous dc response probe different limits."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
+        "parent": "25632294",
+        "record": "25726469",
+        "title": "Directional Exponential Decay, Continuity of the Typical Localization Length, and Spectral-Type Counting in the Three-Dimensional Anderson Model",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2026-12-29",
+        "version": "1.3.0",
+        "doi": "10.5281/zenodo.25726469",
+        "conceptDoi": "10.5281/zenodo.25632294",
+        "abstract": [
+          "Result. For the cubic Anderson model at arbitrary positive box disorder, exponential attenuation and strong dynamical localization define the same region at every prescribed spectral energy. The spatial shape is a deterministic norm there. Outside this region every subsequential joint weak limit of the potential and Green matrix has an attenuation seminorm whose kernel contains a plane. At energies with an almost surely finite ordinary diagonal boundary value the seminorm vanishes in every direction outside the localized region.",
+          "Typical rate. The axial inverse localization length obtained from small fractional moments is jointly continuous in energy and positive disorder. We invert the operator on the Dirichlet box D_{L²} and sample opposite faces of the inner cube [0,L]³. The median of the three face costs converges to this rate in every finite Lᵖ, uniformly on compact parameter sets. Two-sided variational estimates give a complementary approximation.",
+          "Spectral types. Shrink the energy interval first, then count sites whose local spectral weight relative to the origin exceeds one. Almost surely, up to a set of zero spectral projection, bounded counts identify the pure point component, divergent counts of zero density identify the singular continuous component, and positive limiting density identifies the absolutely continuous component. The classification includes any singular continuous component without presupposing its existence."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "quantum",
+    "en": "Quantum information and dynamics",
+    "zh": "量子信息与动力学",
+    "papers": [
+      {
+        "parent": "25658925",
+        "record": "25726448",
+        "title": "Decidability and Undecidability of Entanglement-Breaking Times in Local Quantum Dynamics",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2026-12-29",
+        "version": "1.2.0",
+        "doi": "10.5281/zenodo.25726448",
+        "conceptDoi": "10.5281/zenodo.25658925",
+        "abstract": [
+          "Result. No algorithm can decide from a finite table of local Lindblad rules whether the exact entanglement-breaking time stays bounded or grows as Θ(log N), even when these are the only promised alternatives. The construction uses time-independent dynamics on open squares of N sites. At every size the stationary state is unique and full rank, and both branches obey the same spectral-gap and rapid-mixing bounds.",
+          "Fixed tolerance. On the same family, the distinction between bounded time and Θ(log log N) remains undecidable for every fixed tolerance between zero and one. The result holds for the distance of the normalized Choi state to separable states, the worst-case output distance to separability with an idle reference, and the diamond distance to entanglement-breaking channels. A fixed product measurement detects the lower bound without postselection, even against correlated states with positive partial transpose.",
+          "Method and scope. Independent resets erase input dependence rapidly, while conditions on the output propagate backwards and encode a computation. The local dimension and strength bound are uniform. Either the boundary depth or the interaction range depends on the program, not on N. For finite-range Pauli conjugation noise without a Hamiltonian, uniform boundedness is decidable by checking whether nearby jumps generate each single-qubit X and Z. Two chains with the same relaxation spectrum have lifetimes log(1 + √2) and Θ(log N).",
+          "Finite samples. For explicitly listed rational inputs, the 1-versus-log N promise problem belongs to promise-NE in general and to P for local Pauli noise. A coNP-hardness result under rapid mixing uses a different short threshold, δ log N for each fixed 0 < δ < 1. The general complexity at the original threshold remains open."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
+        "parent": "25658993",
+        "record": "25726442",
+        "title": "Exact Entanglement-Breaking Lifetimes: Sharp Growth Bounds and an Isospectral Separation",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2026-12-29",
+        "version": "1.2.0",
+        "doi": "10.5281/zenodo.25726442",
+        "conceptDoi": "10.5281/zenodo.25658993",
+        "abstract": [
+          "Result. How long can a rapidly mixing open system remain entangled with an idle reference? For fixed algebraic local Lindblad rules on open squares of N sites with a unique full-rank stationary state, the sharp worst-case growth of the exact entanglement-breaking time is singly exponential under rapid mixing, or whenever the inverse real-part gap grows at most singly exponentially. Without a quantitative gap bound the sharp worst-case growth is doubly exponential.",
+          "Mechanism. A model with two qutrits per site has lifetime Θ(4^N log(2N)) and gap at least 2, although the trace-distance error from replacement, even with an idle reference, is at most 4N exp(−2t). Reaching a terminal excitation requires a long sequence of elementary transfers. The resulting small probability allows a decaying coherence to witness entanglement long after the channel is close to replacement at fixed error.",
+          "Isospectral separation. Two systems have the same faithful stationary state and generators that are unitarily similar on operator space. Their spectra, Jordan structures and evolution singular values agree, yet their exact lifetimes grow singly and doubly exponentially. The distinction is whether four classical labels or a qubit survive until a rare reset. In the quantum case the product of the gap and lifetime tends to log 3; in the classical case it tends to zero.",
+          "Scope. The matching bounds concern growth classes, not a universal exponential base. The upper bounds use nonnormal relaxation estimates, a whole-channel separability criterion and determinant bounds over a fixed number field. For each prescribed computable integer function f(N) ≥ N, a suitable fixed rapidly mixing table with a computable rotation angle gives a lifetime exceeding f(N) on infinitely many squares."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
+        "parent": "25376491",
+        "record": "25726444",
+        "title": "The Spatial Cost of Passive Quantum Storage in Three Dimensions",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2026-12-29",
+        "version": "1.2.0",
+        "doi": "10.5281/zenodo.25726444",
+        "conceptDoi": "10.5281/zenodo.25376491",
+        "abstract": [
+          "Result. Under independent single-site X,Y,Z Davies thermal baths at fixed β = 1/T > 0, equilibrium thermal logical write, and optimal Bell-overlap recovery, bounded-strength coupling disorder on any fixed periodic commuting Pauli template—even with arbitrary checks switched off—cannot yield superpolynomial storage lifetime (sharpened to O(1) for maximally mixed spectators). Superpolynomial lifetime requires ω(log L) modified sites outside the template, and the obstruction extends to slowly growing axial periods p = o((log log L)^(1/148)). Under the same protocol on a padded cubic torus, the recursive 3D code of Balasubramanian–Davydova–Lin retains lifetime exp(c L^α), with a full-scale active region. For fixed-seed Cartesian nesting on an active cube of side ℓ = (log L)^(ν/3), the lifetime is at least exp[c(log L)^(να/3)] with O((log L)^ν) modified sites, for ν > 6 and 3/ν < α < 1/2.",
+          "Method. Auxiliary-parity positive mixtures, signed heat-bath spectral gaps, stabilizer-coset homogenization, effective three-variable syzygy bounds, and a two-endpoint equilibrium jump-flux bound.",
+          "Scope. The negative bounds apply to frustration-free commuting Pauli models; closing the edit-cost gap between ω(log L) and polylogarithmic volume remains open."
+        ],
+        "pdfs": [
+          "Preprint.pdf"
+        ]
+      },
+      {
+        "parent": "25404303",
+        "record": "25726445",
+        "title": "Time Crystals Outliving Quantum Memory: Sharp Locality Thresholds for Entanglement Loss",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2026-12-29",
+        "version": "1.2.0",
+        "doi": "10.5281/zenodo.25726445",
+        "conceptDoi": "10.5281/zenodo.25404303",
+        "abstract": [
+          "Result. We construct a smooth, translation-invariant continuous-time 2D spin Lindbladian (one qubit/site, no readout stroke) whose staggered two-time correlation stays ≥ 1 − 2ρ − 2√ρ at all times under weak aperiodic perturbations after taking the thermodynamic limit at each fixed time. Phase exchange and the subharmonic spectral atom require drive-periodic perturbations. In finite volume every unit-time propagator at any drive phase has a fully separable Choi operator (breaking entanglement even under arbitrary postselection). For weak perturbations of a relaxing single-site bath (minimal eigenvalue p > 0) with arity weight e^(α|X|), uniform volume-independent entanglement breaking (EB) and all-bipartition separability hold iff α > log(1/p), whereas full Choi separability holds iff α > log B(ω) (√5 ≤ B(I/2) ≤ √6). For purely Hamiltonian perturbations of qubit depolarization, the EB threshold drops to α > 0; even with unrestricted Hamiltonian and unital Lindblad controls on N qubits, every interval t ≥ (2 log N + log 24)/γ is strictly EB.",
+          "Method. Disjoint-family separable-cone expansions, inter-feedback segment stochastic representations with coarse-grained Toom contours, Haar-measure product-positive witnesses, and hypercontractivity.",
+          "Scope. Purely analytical; determining the exact value of B(I/2) inside [√5, √6] and the optimal logarithmic EB prefactor remain open."
+        ],
+        "pdfs": [
+          "Preprint.pdf"
+        ]
+      },
+      {
+        "parent": "25404299",
+        "record": "25726463",
+        "title": "A Trace of Heat Flattens the Quantum Communication Threshold",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2026-12-29",
+        "version": "1.2.0",
+        "doi": "10.5281/zenodo.25726463",
+        "conceptDoi": "10.5281/zenodo.25404299",
+        "abstract": [
+          "Result. For the generalized amplitude-damping channel (damping g = 1/2 − ε, bath population ν ∈ [0, 1/2]), unassisted quantum and private capacities obey exp[−exp(C/√ε)] ≤ Q_ν(ε) ≤ P_ν(ε) ≤ Cε exp(−c√(ν/ε)): any fixed ν > 0 flattens the zero-temperature linear onset to super-polynomial suppression without shifting g = 1/2, so the normalized onset Q/ε has different iterated limits. More generally, for each fixed a > 0, a qubit channel with normalized Choi state J ≥ aI and positive distance u ↓ 0 from antidegradability satisfies e^(−C/√u) ≤ Q_ss(N) ≤ C u e^(−c/√u), minimal symmetric-side dimension d_+(N) = Θ(u^(−1/2)), and environment relative-entropy dominance up to c/√u uses. The same geometry separates forward (≤ C s e^(−c/√s)) and reverse (> 0.07 ebits/pair) distillation on identical optimal CHSH tables and tightens isotropic depolarizing converses by 18× at q = 0.24.",
+          "Method. Iterated two-qubit symmetric-extension supporting Hamiltonians, resolvent Fourier-tail bounds, Chebyshev-weighted rational filters, and exact-arithmetic Pauli/rational checks.",
+          "Scope. Whether the unassisted depolarizing threshold equals 1/4 remains open."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
+        "parent": "25404301",
+        "record": "25726457",
+        "title": "Quantum Information Transmission via Hydrodynamic Sound",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2026-12-29",
+        "version": "1.2.0",
+        "doi": "10.5281/zenodo.25726457",
+        "conceptDoi": "10.5281/zenodo.25404301",
+        "abstract": [
+          "Result. In the large-central-charge operator Gaussian fluctuation limit of a normal conformal fluid in d spatial dimensions, right-moving sound launched on (0, L) and captured on (D, D+L) at t = D/c (ρ = D/L > 1) reduces to independent unit-gain additive Gaussian channels with noise n_m = m n_*, n_* = 4π(d−1)(Tη/w)ρ, and slab capacity lim_{x↓0} x Q_slab(x) = K ∈ [1/(e ln 2), 1]. Across two-derivative holographic plasmas with η/s = 1/(4π): (i) 5D Einstein–Maxwell black branes transmit a Fock qubit with entanglement fidelity > 0.9485 outside the butterfly cone (5.30 v_B); (ii) 4D N = 4 three-charge STU thermodynamic stability forces v_B > c and n_* > ρ/2 > 1/2 (zero unassisted capacity); (iii) on the M2 normal branch (ρ = 1.03), an integer-certified Fock code achieves I_c ≥ 4.105 × 10^(−4) bits/mode at T/μ ≈ 0.176152, above the numerically located onset T_c/μ ≈ 0.173910. At this point every multimode Gaussian input has nonpositive coherent information.",
+          "Method. Periodic Poincaré lower bound, distributed two-pulse transducer, charge-Hessian minor bounds, integer-quantized spectral certification, and one-loop long-time-tail integrals.",
+          "Scope. Results hold in the stated large-rank/long-flight order of limits; global dominance over all Kaluza–Klein phases of AdS_4 × S^7 is not claimed."
+        ],
+        "pdfs": [
+          "Preprint.pdf"
+        ]
+      },
+      {
+        "parent": "25662404",
+        "record": "25726471",
+        "title": "Entanglement with a Local Model for Every Single-Copy Measurement Tree",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2026-12-29",
+        "version": "1.1.0",
+        "doi": "10.5281/zenodo.25726471",
+        "conceptDoi": "10.5281/zenodo.25662404",
+        "abstract": [
+          "Result. Can a sequence of local measurements reveal the nonlocality of every entangled state on a single copy? For the two-qubit Werner state with singlet weight 0 ≤ v ≤ 166667/500000, one uniformly sampled twelve-valued label and two fixed local response rules reproduce the joint probabilities of every pair of prefixes of every finite local instrument tree. The state is entangled for 1/3 < v ≤ 0.333334. This gives counterexamples to the local causal hidden-variable conjectures of Teufel and collaborators for discrete generalized measurements, and for ideal projectors in higher dimensions.",
+          "Method. Bob uses the Born rule on one of twelve pure states at the vertices of an icosahedron. Alice can reach the same quantum effect with different posterior distributions over the label. A support-function construction ensures that every posterior already chosen can be decomposed for every next setting, including failed filters. No communication or knowledge of later settings is required.",
+          "Scope. Local ancillas, quantum memory, adaptive inputs and unequal stopping times are allowed. In all finite local dimensions of at least two we give full-dimensional open balls of full-rank states with negative partial transpose and a single-copy model. By the multi-copy theorem of Barizien and collaborators, each state in these balls violates a Bell inequality under joint local measurements on some finite tensor power. The visibility above is a sufficient bound."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
+        "parent": "25404309",
+        "record": "25726449",
+        "title": "Unused Quantum Information as a Certificate of Causal Order",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2026-12-29",
+        "version": "1.2.0",
+        "doi": "10.5281/zenodo.25726449",
+        "conceptDoi": "10.5281/zenodo.25404309",
+        "abstract": [
+          "Result. An acyclic circuit with silence before a single receipt per laboratory achieves a uniform LGYNI score of 41/48 and a separate weighted witness of 481/240, above the single-slot bound of 2. A common completely positive lift of repeated logical events recovers QC-QC under the stated prefix and receipt conditions. Supplying trusted unknown quantum inputs and verifying unused returned registers resolves this: a single target-independent experiment with classical outcomes admits a QC-CC (resp. QC-QC) explanation iff the underlying process is causally separable (resp. QC-QC), without MDCI. For two parties, arbitrary silent ≤ 1-receipt acyclic circuits reproduce the experiment iff the target is causally separable, with a window-independent trace-norm gap. One-sided unused-qubit verification fails ((5+√5)/8 at zero loss; replaceable Bob obeys optimal 3/4 + O(√ε)), and independent remote-preparation networks admit a whole-wing partial-transpose simulation that one shared Bell/GHZ state eliminates universally.",
+          "Method. Faithful return/Weyl codes, backward Schur-complement cone decomposition, explicit two-sided OCB witness, and GHZ orientation alignment.",
+          "Scope. Exact microscopic exclusion of silent extended circuits is proved for two parties; the n ≥ 3 multipartite extended-circuit converse remains open."
+        ],
+        "pdfs": [
+          "Preprint.pdf"
+        ]
+      },
+      {
+        "parent": "25672072",
+        "record": "25726434",
+        "title": "Bounding the Order of Interference with a Finite Probe",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2026-12-29",
+        "version": "1.2.0",
+        "doi": "10.5281/zenodo.25726434",
+        "conceptDoi": "10.5281/zenodo.25672072",
+        "abstract": [
+          "Result. Can a third path contribute to a detection probability in a way invisible to all one- and two-path experiments? For distinguishable slit faces and mask effects calibrated on their joins and distinguishable complements, one nonsingleton finite-dimensional face anywhere in the theory suffices to rule out interference of order three or higher on the smallest face containing the slits. For Boolean shutters with complementary instruments and full dual complementarity, a finite face containing a perfectly distinguishable pair gives the bound on every input.",
+          "Method. A reversible dilation routes two probes and two identical spares. Exchanging two outputs and undoing the dilation gives a controlled swap. Two commutation relations split the probe space into tensor factors. A real readout selects one factor or a conjugate pair, so each contribution involves at most two path labels. A readable flag transfers the cancellation to physical shutters.",
+          "Scope. The direct proof assumes causal convex circuits, local tomography for every composite, purification with reversible uniqueness on every common purifying system, and state cones closed in finite-dimensional sections. Carriers and purifiers may be infinite dimensional. For the finite-dimensional framework cited in Open Quantum Problems F15, Blore observed that the all-input result for slit effects follows from Nakahira's reconstruction. On a dense preparation domain with a missing ray, two ways of counting one outcome give third differences of 1/8 and zero for the same detector and input outside the slit face."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "many-body",
+    "en": "Many-body physics and hydrodynamics",
+    "zh": "多体物理与流体力学",
+    "papers": [
+      {
+        "parent": "25519922",
+        "record": "25726460",
+        "title": "Weak-Coupling Kinetic Limit of the 3D Spin-1/2 Hubbard Model: Early Spin Pulses, Many-Body Obstructions, and Closure Criteria",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2026-12-29",
+        "version": "1.2.0",
+        "doi": "10.5281/zenodo.25726460",
+        "conceptDoi": "10.5281/zenodo.25519922",
+        "abstract": [
+          "Result. We construct a family of smooth spin counterflows with zero total spin that develop spontaneous nonlinear pulses in the three-dimensional simple-cubic spin-1/2 Hubbard model. The first pulse occurs at λt ∼ [3/(2γ∗)] log(1/λ), ruling out uniform convergence to the Hubbard–Boltzmann equation from t = 0. For the noncollinear preparation with a = b = 1/2 in Supplement S09, each pulse leaves a velocity-dependent transverse phase. Its curvature generates any finite number of recurrences fixed before the weak-coupling limit. At kinetic times, the exact linear response around any constant interior background converges to the full linearized equation, including principal-value spin rotation. For zero-entropy-production Fermi–Dirac states, convergence is uniform in time.",
+          "Method. Taking the thermodynamic limit first and then λ → 0⁺, we isolate the full nonlinear collision operator on bounded kinetic intervals without regularity bounds on the evolving occupation. A sixth-cumulant return term updates the collision loss from W₀ to Uₜ. Directional memory bounds, variational pressure and RMS-to-entropy estimates yield fixed-time tests. For specific current-carrying states, convergence on positive kinetic intervals requires singular many-body correlations, including an eight-field scale of at least λ⁻¹ when the combined four- and six-field norms stay bounded, or state separation on typical cubes for a charge current.",
+          "Scope. The pulses occur at kinetic times tending to zero. Convergence for general smooth nonequilibrium preparations at a prespecified τ = λ²t > 0 remains open. The remaining terms are signed forward-lag connected currents, local covariance mixing and post-pulse long-lag torques."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
+        "parent": "25672677",
+        "record": "25726433",
+        "title": "Euler Limit of the Repulsive Lieb–Liniger Gas after Release from a Local Potential",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2026-12-29",
+        "version": "1.1.0",
+        "doi": "10.5281/zenodo.25726433",
+        "conceptDoi": "10.5281/zenodo.25672677",
+        "abstract": [
+          "Result. Which fluid describes a one-dimensional Bose gas after a local potential is switched off? For the repulsive Lieb–Liniger gas at positive temperature, we derive generalized hydrodynamics from the quantum evolution. The rapidity distribution evolves from the local Yang–Yang thermal profile. At every fixed Euler time, smooth spatial averages of the expected particle, momentum and energy densities converge to the corresponding averages of its zeroth, first and second moments. The second moment includes the contact interaction energy.",
+          "Method. In a finite cloud, two ensembles with the same mean profile in the coordinate where rapidities stream freely can differ in physical particle count at second order in the pulse amplitude. We follow the joint law of the counts through transport and inversion. A bound on jumps of marked Bethe waves controls the currents in the product equations. The thermal initial law and a contraction select a unique profile. Conservation of relative entropy rules out energy loss at large rapidity in the limit.",
+          "Scope. The coupling is finite and repulsive (c > 0). The grand canonical preparation allows any smooth, compactly supported perturbation of a finite background chemical potential on scale ℓ. The spatial averaging functions are smooth and compactly supported. For ring length R and time t = ℓτ with fixed τ ≥ 0, the result holds both as R → ∞ followed by ℓ → ∞ and along every sequence with ℓ → ∞ and R/ℓ → ∞. We also establish the thermodynamic limit at fixed preparation scale and real time, and compute the mixed response of the limiting flow to two initially disjoint pulses."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
+        "parent": "25706249",
+        "record": "25706250",
+        "title": "Which Initial Data Determine Euler-Scale Currents in the Repulsive Lieb–Liniger Gas?",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2026-12-28",
+        "version": "1.0.0",
+        "doi": "10.5281/zenodo.25706250",
+        "conceptDoi": "10.5281/zenodo.25706249",
+        "abstract": [
+          "Results. Which initial measurements fix an instantaneous current in the repulsive Lieb–Liniger gas? For a fixed smooth spectral Gibbs preparation, or a state with subextensive relative entropy to it on the Euler length, we derive generalized hydrodynamics for the spatially tested currents of a separating family of charges, the stress and the contact. At each Euler time the full quantum state on a fixed interval converges in spatial mean of energy-weighted trace distance. Conversely, smooth drives of increasing resolution can match the entire limiting field of initial interval states, including their energies, and the weak rapidity trajectory at every time, but produce a finite stress deficit at a time chosen before preparation.",
+          "Method. The entropy of an unknown interface gives uniqueness of the physical equilibrium state. Applying the variational bound to two copies at the same position identifies spatial fluctuations of local readings. A boundary phase variation fixes the absolute current. In the counterexample, inverse evolution hides a spatial modulation in the initial rapidity dependence. At refocusing the strict concavity of the stress produces the deficit. The article uses the marked transport estimates for scalar release in J. Wen, Euler Limit of the Repulsive Lieb–Liniger Gas after Release from a Local Potential (doi:10.5281/zenodo.25672678).",
+          "Scope. The coupling is finite and repulsive, with positive background temperature and finite chemical potential. The joint limit takes the Euler length ℓ and the ratio R/ℓ of ring length to Euler length to infinity. For the exact fixed preparations the thermodynamic limit may also be taken first. For the exact inverse drive of a smooth compact perturbation of the thermal filling, we obtain two further results: ordinary trace convergence at prescribed microscopic centers and the uncut physical energy current against fixed smooth spatial tests, including tests of nonzero integral. This support condition is on the filling. It excludes nonzero scalar potentials and nonzero compact rapidity drives. A pair of rare-boost mixtures changes the energy flux by a finite amount at bounded total relative entropy cost."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gravity",
+    "en": "Gravitation and quantum fields",
+    "zh": "引力与量子场",
+    "papers": [
+      {
+        "parent": "25672074",
+        "record": "25726432",
+        "title": "Local Vacuum Realization of Smooth Massless Einstein–Vlasov Metrics",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2026-12-29",
+        "version": "1.2.0",
+        "doi": "10.5281/zenodo.25726432",
+        "conceptDoi": "10.5281/zenodo.25672074",
+        "abstract": [
+          "Result. Can vacuum gravitational waves reproduce the geometry of a gas of collisionless massless particles? Near each interior event of a smooth four-dimensional massless Einstein–Vlasov solution with smooth finite initial radial intensity, we construct exact vacuum metrics on one common neighborhood. The metrics converge uniformly, their first derivatives converge weakly in local L² and remain bounded in L⁴, and the effective stress is the full Vlasov tensor.",
+          "Method. We approximate the initial angular distribution by finitely many null streams and evolve them on the metric they source together. A fourth-moment bound gives a common ball for the vacuum constraints. We displace the phases of the oscillatory metric and its coordinate source together to cancel resonant refraction. Transport along each ray and an elliptic estimate on the two-dimensional wavefront give a gain of one quarter of a power of the wavelength parameter in the nonlinear estimate. This permits the wavelength to be chosen separately at each angular resolution without shortening the common time interval.",
+          "Scope. This is a local form of Burnett's converse question in a weak first-derivative topology, with zero cosmological constant and no symmetry or smallness assumption on the target. The initial third radial moment must be finite and smooth in position and direction; support in a compact momentum annulus suffices. The construction realizes the metric and stress, leaving the radial spectrum of the waves free to separate interacting directions."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
+        "parent": "25672244",
+        "record": "25726437",
+        "title": "Negative Averaged Null Energy on Self-Consistent Null Lines",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2026-12-29",
+        "version": "1.1.0",
+        "doi": "10.5281/zenodo.25726437",
+        "conceptDoi": "10.5281/zenodo.25672244",
+        "abstract": [
+          "Results. Can a quantum field have negative integrated null energy along a complete achronal geodesic in the spacetime it sources? Two families of exact solutions of the four-dimensional large-N semiclassical Einstein equation give a positive answer. The integral of the null Ricci curvature equals minus one half the integral of the squared expansion. It is strictly negative for every member of both families and tends to zero from below. In the geodesically complete family the same pulse has positive integrated null energy in the flat reference metric.",
+          "Method. A conformal factor depending on one null coordinate reduces the full tensor equation to a prescribed flat stress. For one Maxwell field per copy, four tilted periodic vacuum covariances and a smooth wave produce a single negative null component on an open region. Backreaction makes the selected ray complete. In the second family two Maxwell fields and a periodic massless Dirac field cancel the static vacuum stress on a transverse two-torus. Reparametrizing four photon currents and adding a positive wave covariance supplies the exact pulse.",
+          "Scope. The cosmological constant is zero and the local Einstein coupling is fixed and positive. The large-N limit at fixed NG_N precedes the long-wavelength limit. Curvature and its derivatives become uniformly small in specified geodesic observer frames. The first family retains a short timelike duration through its central region and the second has asymptotic transverse area 3 NG_N in natural units. Whether the sign persists with macroscopic separation of all relevant scales and controlled gravitational response remains open."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
+        "parent": "25694649",
+        "record": "25726430",
+        "title": "Negative Averaged Null Energy and Decreasing Generalized Entropy in a Semiclassical Bounce",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2026-12-29",
+        "version": "1.1.0",
+        "doi": "10.5281/zenodo.25726430",
+        "conceptDoi": "10.5281/zenodo.25694649",
+        "abstract": [
+          "Results. Can a light ray have negative integrated null energy and also generate a horizon whose generalized entropy decreases? In a four-dimensional semiclassical Einstein solution every null geodesic is complete and achronal, and the total energy integral is strictly negative on each one. Two complete spatial slices at the same scale factor cut the future cosmological horizon of a comoving observer. The later sphere has one quarter of the earlier area. Its generalized entropy is smaller, including the curvature contact and the entropy of all quantum fields on the observer side. Both results hold for one state at the same finite couplings.",
+          "Method. Real conformal scalars are antiperiodic around the three cycles of a cubic torus. Their vacuum has positive Casimir energy and a negative renormalized field square. A massive classical scalar couples a timelike vector and a clock to a local Wick polynomial. Its equation requires the mean of that polynomial to vanish. The vacuum satisfies this condition; any real classical replacement of the quantum fields at the same data fails it. Light travels at most a quarter period in the full conformal history. A common Gaussian displacement construction bounds the finite-volume entropy correction on both balls.",
+          "Scope. Both signs are exact on the mean geometry. In order-reduced semiclassical Einstein theory they violate Graham and Olum's Condition 1 and the forward generalized second law for general future causal horizons. At any fixed order, smooth resolved vacuum forcing gives small root-mean-square changes in the complete null integral and the horizon areas. Direct coupling instead admits an excitable growing pole. The massive scalar changes the homogeneous response below that pole; the new growing pair in the extrapolated equations lies above the scale where the weak Einstein expansion breaks down. The calculation concerns a cosmological horizon and a classical metric responding to propagating quantum matter."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
+        "parent": "25689450",
+        "record": "25726431",
+        "title": "Generalized Entropy Decrease on Cosmological Horizons",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2026-12-29",
+        "version": "1.1.0",
+        "doi": "10.5281/zenodo.25726431",
+        "conceptDoi": "10.5281/zenodo.25689450",
+        "abstract": [
+          "Results. Does the growth of a cosmological horizon compensate for the entropy lost when one member of an entangled pair leaves the observer's causal past? In two four-dimensional semiclassical solutions the gravitational gain is smaller than the matter loss. In a closed cosmology with N copies of a compact gauge theory, the observer-side entropy falls by N log 2 while the gravitational entropy grows by less than 0.344N. Generalized entropy decreases by more than 0.349N nats. With a bias that splits the sign energies, a balanced state gives a decrease greater than 0.34N for even N ≥ 1024.",
+          "Method. Charged layers of finite thickness support two independently measurable signs of a three-form electric field. Occupation costs positive energy. The electric profiles have disjoint supports. At zero bias reversing either sign leaves the stress and all forces on the material unchanged for every regular history. The coupled evolution fixes the observer horizon. Both cuts have sharp zero electric displacement, and the gravitational entropy includes the nonminimal scalar coupling. In the second solution the bulk horizon cuts a timelike sheet of massless Dirac fields along a spacelike surface. Replacing one vacuum disk by three at equal total proper perimeter decreases generalized entropy by more than 0.72N nats for N parity pairs. A second comparison keeps the number of circles fixed and uses only the change in vacuum correlations.",
+          "Scope. Each comparison uses one state and two strictly ordered complete Cauchy surfaces at finite positive gravitational coupling. The metric and its scalar polarizations are classical. The first model takes the compact gauge fields and their transmission through the layers as fundamental. The second uses fields intrinsic to the sheet at all wavelengths. Its retarded metric response preserves causal support and has a growing mode when extrapolated to lengths of order √(NG)."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
+        "parent": "25693674",
+        "record": "25726429",
+        "title": "Wilson Loops and Generalized Entropy Decrease on a Black Hole Horizon",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2026-12-29",
+        "version": "1.1.0",
+        "doi": "10.5281/zenodo.25726429",
+        "conceptDoi": "10.5281/zenodo.25693674",
+        "abstract": [
+          "Results. Can a black hole exterior lose a Wilson loop measurement while the horizon area grows and the genus of the cut stays fixed? On two genus-seven cuts of a four-dimensional event horizon, two exterior passages initially measure independent holonomies and later measure the same one. With N binary gauge fields the exterior loses N log 2 nats. In semiclassical Einstein gravity we give finite couplings for which generalized entropy decreases by (3/4) N log 2. In a separate constrained quantum metric theory the decrease exceeds (2/3) N log 2 with a spatial trace and an intrinsic gravitational entropy calibrated to the stationary state count.",
+          "Method. A compact hyperbolic core with one asymptotically locally anti-de Sitter end fixes the future causal horizon of an observer. An early Wilson loop crosses a closed surface that lies entirely inside the black hole on the late slice. A translation supported on that surface changes the lost holonomy while commuting with the full late exterior algebra. New generators supply the area gain. In the quantum metric theory the state combines a coherent pair of three-form fluxes 4 and 5 with the uniform mixture of all flat gauge classes. Counting all possible global extensions of the exterior state instead of using the local weights gives zero entropy change.",
+          "Scope. Each comparison uses one state and two ordered complete Cauchy surfaces. Both cuts have two crease curves with matched total proper length and opening angle. The first model couples exact finite gauge fields to a classical Einstein metric. In the second, quantizing a compact three-form makes the curvature radius a quantum variable. Constraints fix the causal cones and remove local tensor waves. The extension to Einstein gravity with propagating quantum gravitons remains open."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
+        "parent": "25404307",
+        "record": "25726458",
+        "title": "Two Hawking Quanta Can Veto a Soft Purifier",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2026-12-29",
+        "version": "1.2.0",
+        "doi": "10.5281/zenodo.25726458",
+        "conceptDoi": "10.5281/zenodo.25404307",
+        "abstract": [
+          "Result. A rigid translation leaves the statistics of completed angular energy flux invariant. Yet one flat angular octave can carry at least (3/19 + o(1)) M² nats at recoil-scale one-ray width. For a black hole of mass M, a relative rotation of two rays at fixed total momentum cancels the common translation phase. At gate width M², a bounded all-angle rotation cost limits the entropy of an independent leading coherent record to O(M^(4/3)) for hard energy O(M), controlled angular flux and nonzero gated intensity at almost every angular pair.",
+          "Visibility. An area-order rotation-covariant record forces lim sup V(a/M) < 1 for fixed a > 0 under passive selection with logarithmic bandwidth O(M⁴), or under ungated rms cost O(M) with pair density bounded below by a fixed multiple of its positive mean. The moving-source and quantum recoil models give a deficit O(M^(−2)). In a separate example with equal energies and orthogonal marked rays, the flat octave gives V_∞(1) ≈ 0.3504.",
+          "Method. Divergence-free momentum-preserving two-ray flow, shifted-annihilator commutator bounds, dyadic Bernstein dictionaries, and deterministic Legendre/multipole sums.",
+          "Scope. Bounds apply to an independent coherent universal-response electric-memory register in a regulated hard–soft–remainder split; nonadditive infrared couplings, spin memory, and dressed non-commuting splits remain distinct."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chiral",
+    "en": "Chiral matter",
+    "zh": "手征物质",
+    "papers": [
+      {
+        "parent": "25566514",
+        "record": "25726459",
+        "title": "One Left-Handed Spin(10) Spinor from Local Quantum Matter: Microscopic Spectrum, Optical Absorption, and Chiral Winding Transfer",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2026-12-29",
+        "version": "1.2.0",
+        "doi": "10.5281/zenodo.25726459",
+        "conceptDoi": "10.5281/zenodo.25566514",
+        "abstract": [
+          "Result. A static, finite-range three-dimensional lattice Hamiltonian with on-site Spin(10) symmetry and a finite local Hilbert space realizes a single left-handed Weyl multiplet in the 16 representation. On an antiperiodic cube, the first three shells contain 256, 768 and 32,640 states. A zero of the cell-averaged Green matrix at nonzero momentum coexists with positive optical absorption and no massless mirror.",
+          "Method. A fluctuating pairing field and momentum-filtered interactions suppress high-momentum modes. Coupling the full Hamiltonian, including interaction currents, to a long-root SU(2) background gives an integrated conductivity b²/(24π) [1 + 3b²/80 + O(b^(5/2) log(2/b))]. A smooth unit-winding pulse transfers four units of low-energy fermion number with probability tending to one in the scaling limit.",
+          "Scope. For a fixed scaled cutoff Z away from limiting levels, all excitation energies with 0 < LE ≤ Z agree with the free sums to O_Z(L⁻⁴). The optical limit takes the thermodynamic limit first. Spin(10) is a global symmetry and the gauge field is external."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
+        "parent": "25566509",
+        "record": "25726468",
+        "title": "Stable Neutral Phase of a Single Left-Handed Spin(10) Multiplet: Unfiltered Stability, Flat-Twist Crossings, Hall Staircase, and Optical Absorption",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2026-12-29",
+        "version": "1.2.0",
+        "doi": "10.5281/zenodo.25726468",
+        "conceptDoi": "10.5281/zenodo.25566509",
+        "abstract": [
+          "Result. A single left-handed Spin(10) Weyl multiplet in the 16 representation remains stable at neutrality under sufficiently small symmetry-preserving perturbations of any fixed finite range. For each such perturbation there is a density setting that preserves the low-energy many-body ranks and the leading T⁴ thermal free energy. At least 151 disjoint flat-twist regions contain ground-state degeneracies, including at least 124 isolated four-state clusters with charges {−5, 0, 0, 5}.",
+          "Method. A multiscale reconstruction of the low-energy fields and a charge-preserving Fock frame relate twist crossings to Chern numbers. The bulk Hall law 2πσᴴᵢⱼ = nₖ/R − DKₖ/(2π) is accompanied by a finite-size transverse Chern staircase. Normalizing to the visible multiplet in each model and combining optical absorption with the thermal coefficient gives a dimensionless ratio of at least one, versus 17/128 in the equal-speed long-range comparison model.",
+          "Scope. The stability radius is independent of volume at fixed interaction range. Perturbations preserve cell translations, fermion parity and on-site Spin(10), without momentum-zero filters or common particle-number conservation. The staircase formula applies away from the twist cuts.",
+          "Construction. The filtered starting point is given in the companion Spin(10) preprint, Supplement SP1. The present article treats stability without the external momentum filters."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      }
+    ]
+  }
+]

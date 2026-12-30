@@ -23,6 +23,12 @@ npm run preview
 
 Open the local Astro URL at `/Torchbearer/`. Use `npm run dev` for live editing; `npm run build` outputs the static site to `dist/` with build-time KaTeX math rendering.
 
+## Publications
+
+`/Torchbearer/publications/` and `/Torchbearer/zh/publications/` are static directories of public preprints, separate from the selected research catalogue. Each paper has a stable path based on its Zenodo parent ID. The version DOI, date, PDFs and summary refer to the same release. Full texts stay on Zenodo.
+
+For a new paper, add its **parent** ID to `SECTIONS` in `scripts/refresh-publications.py`. For a revision, leave the ID unchanged. From `website/`, run `python3 scripts/refresh-publications.py` (requires Beautiful Soup 4), review the changes to `src/data/publications.json` against the public records, then build and commit the snapshot. The refresh reads anonymous metadata only; the site build does not call Zenodo. The bilingual navigation, citation metadata and `sitemap.xml` are generated at build time.
+
 ## Record structure & editing rules
 
 Each work is a self-contained bilingual record (`en` at top level, `zh` inside `work.zh`):

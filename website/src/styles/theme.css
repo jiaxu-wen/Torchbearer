@@ -119,11 +119,12 @@
   background: #fff;
   color-scheme: light;
 }
-@media (min-width: 67rem) {
+.mast nav a[aria-current="page"] { color: var(--blue); text-decoration: underline; text-underline-offset: .35em; }
+@media (min-width: 74rem) {
   .contact-menu > summary { padding-inline: .55rem; }
   .contact-address-preview { display: inline; }
 }
-@media (max-width: 46rem) {
+@media (max-width: 58rem) {
   :root { --mast-clearance: 7rem; }
   .mast-inner {
     grid-template-columns: minmax(0,1fr) auto;
@@ -138,6 +139,11 @@
   .mast nav a { font-size: .94rem; }
   .mast-utilities { grid-column: 2; grid-row: 2; justify-self: end; gap: .1rem; }
   .theme-toggle, .contact-menu > summary { min-height: 2.25rem; min-width: 2.25rem; }
+}
+@media (max-width: 31rem) {
+  .mast .repo-link { display: none; }
+  .mast nav { gap: .25rem .7rem; }
+  .mast nav a { font-size: .87rem; }
 }
 @media print {
   :root { color-scheme: light !important; }

@@ -20,6 +20,7 @@ const workId = path.match(/^work\/(TB-W\d+)\//)?.[1];
   <meta name="color-scheme" content="light dark" />
   <link rel="icon" href={href('favicon.svg')} type="image/svg+xml" />
   <link rel="alternate" hreflang="en" href={url('en',path)} /><link rel="alternate" hreflang="zh-CN" href={url('zh',path)} />
+  <slot name="head" />
   <title>{title} · Torchbearer</title>
   <script is:inline>
     (() => {
@@ -52,7 +53,12 @@ const workId = path.match(/^work\/(TB-W\d+)\//)?.[1];
   <a class="skip" href="#main">{t('Skip to content','跳到正文')}</a>
   <header class="mast"><div class="shell mast-inner">
    <a class="brand" href={url(lang)} aria-label={t('Torchbearer research catalogue','Torchbearer 研究成果目录')}><img width="26" height="31" src={href('favicon.svg')} alt="" /><span>Torchbearer</span></a>
-   <nav aria-label={t('Main navigation','主导航')}><a href={url(lang,'#catalogue')}>{t('Research catalogue','成果目录')}</a><a href={url(lang,'about/')}>{t('About','关于')}</a><a class="repo-link" href={repository}>GitHub</a></nav>
+   <nav aria-label={t('Main navigation','主导航')}>
+    <a href={url(lang,'#catalogue')}>{t('Research catalogue','成果目录')}</a>
+    <a href={url(lang,'publications/')} aria-current={path==='publications/'?'page':undefined}>{t('Publications','预印本')}</a>
+    <a href={url(lang,'about/')}>{t('About','关于')}</a>
+    <a class="repo-link" href={repository}>GitHub</a>
+   </nav>
    <div class="mast-actions"><div class="language-control" aria-label={t('Language','语言')} role="group"><span aria-current="true">{t('English','中文')}</span><a data-language={opposite} lang={t('zh-CN','en')} hreflang={t('zh-CN','en')} href={url(opposite,path)} aria-label={t('切换到中文','Switch to English')}>{t('中文','English')}</a></div>
     <div class="mast-utilities"><ThemeToggle {lang}/><Collaboration {lang} {workId}/></div>
    </div>
