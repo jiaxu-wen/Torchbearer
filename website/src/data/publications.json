@@ -138,6 +138,29 @@
     "zh": "量子信息与动力学",
     "papers": [
       {
+        "parent": "25819095",
+        "record": "25819096",
+        "title": "When Can Quantum Laboratories Be Merged? From One-Packet Causal Tests to the Cost of a Common Order",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2026-12-31",
+        "version": "1.0.0",
+        "firstDate": "2026-12-31",
+        "firstDoi": "10.5281/zenodo.25819096",
+        "doi": "10.5281/zenodo.25819096",
+        "conceptDoi": "10.5281/zenodo.25819095",
+        "abstract": [
+          "Result. In a forward circuit with one receipt and one later reply per laboratory, four possible input ports suffice to transmit a bit perfectly in either requested direction. Simultaneous exchange has a uniform error gap, while both parties can learn the logical AND with vanishing error. For an unknown coherent control word, merging a bank of switches into two replaceable operations has optimal heralding rate d^(−2k), where k is the largest minority count in the codebook. For a fixed tagged program at zero error the inverse rate is the mean of d^(2K) over the actual minority count K.",
+          "Method. A decomposition by first receipt gives a channel criterion and bounds on the predictability of arrival times. A frequency-selective pulse and a Bell comparison determine how the optimal Lazy GYNI loss scales with the number of ports. Opposite messages test normalization under local feedback between lanes. Bell projections on the reversed lanes attain the merging bound. Spatial averaging forces a common order in each component of a stationary grouped field. In two dimensions the first correction to the volume cost for a low-temperature Ising source measures the interface free energy.",
+          "Scope. The timing games use specified forward ports and no postselection. Merging requires normalization on arbitrary joint local operations, with all herald outcomes included. At maximal CHSH violation and zero word error on heralded trials, the three-qubit-lane design with an early flag and isolated readouts has rate ceilings of 0.10 for classical order with quantum devices, 0.25 for coherent grouping and 1 for separate lanes. The thermal formation bound starts with a prepared positive-temperature finite-range source and a fixed positive gap over chance in each directional average and includes all local processing and readout that can correlate sites."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
         "parent": "25816663",
         "record": "25816664",
         "title": "How Far Must Quantum Circuits Reach to Prepare Two-Dimensional Gibbs States?",
@@ -397,6 +420,98 @@
     "en": "Many-body physics and hydrodynamics",
     "zh": "多体物理与流体力学",
     "papers": [
+      {
+        "parent": "25819037",
+        "record": "25819038",
+        "title": "How Many Initial Windows Predict a Spin Wave?",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2026-12-31",
+        "version": "1.0.0",
+        "firstDate": "2026-12-31",
+        "firstDoi": "10.5281/zenodo.25819038",
+        "doi": "10.5281/zenodo.25819038",
+        "conceptDoi": "10.5281/zenodo.25819037",
+        "abstract": [
+          "Result. How many initial intervals must be measured jointly to predict a later spin wave? For a single diffusive-scale detector in the zero-field easy-axis XXZ chain at infinite temperature, fix the thermal mean energy and a total relative entropy budget of 0.5 nat. At tolerance 0.075 thermal standard deviations, exactly four windows are needed under an operator likelihood band of 0.2 to 1.8 times the reference state. Without the band, every fixed order fails. The error exceeds 0.45 even for a suitably slowly growing number of windows.",
+          "Method. A microscopic displacement estimate converts the prediction problem into approximation of a randomly translated spin wave. The band gives a Gaussian absolute-error problem. Under total relative entropy, rare events can repair higher moments at vanishing cost, leaving the minimax radius at its two-window value. Histogram matching and a correction of the two thermal edges of each cell realize exact finite-volume equality on all allowed window unions.",
+          "Scope. The spin formulas cover fixed finite nonnegative inverse temperature and windows of diverging, sublinear width. A separate test in the repulsive Lieb–Liniger gas uses ordered limiting moments of calibrated initial waves. For a single bare density wave, thermal averages of Poisson tails determine the sharp errors in the final large-aspect limit. A moving hard-rod pulse illustrates the distinction between fluctuation and ordinary density resolution."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
+        "parent": "25819013",
+        "record": "25819014",
+        "title": "Spin Diffusion from Initial Fluctuations in the Easy-Axis XXZ Chain",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2026-12-31",
+        "version": "1.0.0",
+        "firstDate": "2026-12-31",
+        "firstDoi": "10.5281/zenodo.25819014",
+        "doi": "10.5281/zenodo.25819014",
+        "conceptDoi": "10.5281/zenodo.25819013",
+        "abstract": [
+          "Result. The longitudinal Drude weight of the zero-field easy-axis spin-½ XXZ chain vanishes. An initial spin fluctuation paired with the signed flux of spin-reversal-even fluctuations predicts the full triangular current variance. The displacement variance rate B is finite and strictly positive. The heat coefficient is B/2.",
+          "Method. Nested projections control the memory of a transfer sweep in a correlated Gibbs state. A comparison between two auxiliary spin sizes bounds the contribution of arbitrarily large labels. A positive source in the equilibrium equations fixes strict positivity. A separate finite twist translates the spin test at diffusion times; the thermal average gives the heat kernel.",
+          "Scope. The thermodynamic limit precedes the long-time limit and the refinement of the initial probes. The result holds at each fixed finite inverse temperature, including the infinite-temperature trace. It concerns one longitudinal channel and a one-time fluctuation law. Two bounded-likelihood preparations can agree inside every energy block and on any fixed number of windows shorter than the ballistic travel scale, yet differ in the leading spin fluctuation at diffusion times."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
+        "parent": "25818837",
+        "record": "25818838",
+        "title": "Diffusion from Initial Crossings in the Toda and Defocusing Ablowitz–Ladik Hierarchies",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2026-12-31",
+        "version": "1.0.0",
+        "firstDate": "2026-12-31",
+        "firstDoi": "10.5281/zenodo.25818838",
+        "doi": "10.5281/zenodo.25818838",
+        "conceptDoi": "10.5281/zenodo.25818837",
+        "abstract": [
+          "Result. In the Toda and defocusing Ablowitz–Ladik hierarchies, the integrated regular current of every fixed smooth spectral charge is predicted in the spatial covariance norm by pairs of initial ballistic fluctuations. The variance rate is strictly positive for nonconstant normal tests under nontrivial flows, yet the residual rate is zero. The coefficient of linear growth in the second spatial moment of the equilibrium density response follows after subtracting the ballistic term.",
+          "Method. Boundary spectral weights and a prefix determinant give an exact microscopic identity. Subtracting the spectral root's own prefix mass localizes a logarithmic correction at the cut. Moving a density–current product to macroscopic separations then yields a signed crossing kernel weighted by the difference of velocities. The same kernel predicts the regular current in smooth space-time windows in every fixed finite moment norm.",
+          "Scope. We use chain-site coordinates, positive-parameter equilibrium products, fixed polynomial Toda or trigonometric Ablowitz–Ladik flows and the thermodynamic limit before the long-time limit. In the physical flows, three disjoint windows can have zero pair covariance and a positive connected third moment. For Ablowitz–Ladik, shrinking the windows after the scale limit changes the leading width power from three at nonzero interior slopes to two at the speed edge."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
+        "parent": "25818823",
+        "record": "25818824",
+        "title": "Predicting Diffusively Broadened Density Waves in Interacting Gases",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2026-12-31",
+        "version": "1.0.0",
+        "firstDate": "2026-12-31",
+        "firstDoi": "10.5281/zenodo.25818824",
+        "doi": "10.5281/zenodo.25818824",
+        "conceptDoi": "10.5281/zenodo.25818823",
+        "abstract": [
+          "Result. A recoil-calibrated density wave in the thermal repulsive Bose gas has a heat line with variance rate γ(k) and scaled spectral half-width γ(k)/2. Initial density waves reconstruct the evolved mode with vanishing thermal mean-square error. Predicting the bare density over a whole interval still requires Θ(1/q) real single-copy expectations for a continuous spread of velocities, as in a smooth hard-rod gas. Finitely many rod velocities have bounded cost.",
+          "Method. One large Bethe-integer move and all finite lists of small moves exhaust the static susceptibility. The relative phases give the complete width; a one-sided count mask reads the sign that is lost on squaring the displacement. A common chirped measurement and sign reversals yield matching upper and lower bounds for the prediction cost.",
+          "Scope. At time t = s/q² the ring size first increases with Lq² tending to fixed b, before b grows. The thermal line uses size-dependent nonlocal calibration. The interval cost applies to an operator band or a total relative-entropy budget at fixed error below the zero-record threshold. Measurement bases, scalar means and pooled reports are counted separately."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
       {
         "parent": "25818757",
         "record": "25818758",
