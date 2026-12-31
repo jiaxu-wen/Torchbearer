@@ -84,16 +84,16 @@
       },
       {
         "parent": "25566512",
-        "record": "25820412",
+        "record": "25829896",
         "title": "Diffusion, DC Conductivity, and Mobility Edges in the Three-Dimensional Anderson Model",
         "authors": [
           "Jiaxu Wen"
         ],
         "date": "2026-12-31",
-        "version": "3.4.0",
+        "version": "3.5.0",
         "firstDate": "2026-12-23",
         "firstDoi": "10.5281/zenodo.25566513",
-        "doi": "10.5281/zenodo.25820412",
+        "doi": "10.5281/zenodo.25829896",
         "conceptDoi": "10.5281/zenodo.25566512",
         "abstract": [
           "Result. At fixed weak disorder in the three-dimensional Anderson model with independent uniform site energies, we connect the position of the mobility edges with a pointwise law for quantum diffusion. At every energy of the open interior window, the density of states, diffusion coefficient and sharp zero-temperature dc conductivity are continuous, positive and finite and obey the Einstein relation.",
@@ -109,16 +109,16 @@
       },
       {
         "parent": "25671979",
-        "record": "25820423",
+        "record": "25829897",
         "title": "Unfiltered Transport in the Anderson Model: A Positive Single-Sample Limsup",
         "authors": [
           "Jiaxu Wen"
         ],
         "date": "2026-12-31",
-        "version": "1.3.0",
+        "version": "1.4.0",
         "firstDate": "2026-12-27",
         "firstDoi": "10.5281/zenodo.25671980",
-        "doi": "10.5281/zenodo.25820423",
+        "doi": "10.5281/zenodo.25829897",
         "conceptDoi": "10.5281/zenodo.25671979",
         "abstract": [
           "Result. Launch a particle at one site of the nearest-neighbor Anderson model in dimension three or higher, with independent uniform site potentials and sufficiently weak fixed positive disorder. For each prescribed sequence of observation times tending to infinity, the probability mass at distances between c√t and C√t from the origin almost surely has positive limsup. The shell radii use the maximum norm and deterministic constants independent of the sequence. The mean-square distance from the origin divided by time also has positive limsup, without energy filtering or averaging over time or disorder.",
