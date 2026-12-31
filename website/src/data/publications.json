@@ -302,16 +302,16 @@
       },
       {
         "parent": "25404299",
-        "record": "25820382",
+        "record": "25821271",
         "title": "A Trace of Heat Flattens the Quantum Communication Threshold",
         "authors": [
           "Jiaxu Wen"
         ],
         "date": "2026-12-31",
-        "version": "1.3.0",
+        "version": "1.4.0",
         "firstDate": "2026-12-19",
         "firstDoi": "10.5281/zenodo.25404300",
-        "doi": "10.5281/zenodo.25820382",
+        "doi": "10.5281/zenodo.25821271",
         "conceptDoi": "10.5281/zenodo.25404299",
         "abstract": [
           "Result. For the generalized amplitude-damping channel (damping g = 1/2 − ε, bath population ν ∈ [0, 1/2]), unassisted quantum and private capacities obey exp[−exp(C/√ε)] ≤ Q_ν(ε) ≤ P_ν(ε) ≤ Cε exp(−c√(ν/ε)): any fixed ν > 0 flattens the zero-temperature linear onset to super-polynomial suppression without shifting g = 1/2, so the normalized onset Q/ε has different iterated limits. More generally, for each fixed a > 0, a qubit channel with normalized Choi state J ≥ aI and positive distance u ↓ 0 from antidegradability satisfies e^(−C/√u) ≤ Q_ss(N) ≤ C u e^(−c/√u), minimal symmetric-side dimension d_+(N) = Θ(u^(−1/2)), and environment relative-entropy dominance up to c/√u uses. The same geometry separates forward (≤ C s e^(−c/√s)) and reverse (> 0.07 ebits/pair) distillation on identical optimal CHSH tables and tightens isotropic depolarizing converses by 18× at q = 0.24.",
@@ -420,6 +420,98 @@
     "en": "Many-body physics and hydrodynamics",
     "zh": "多体物理与流体力学",
     "papers": [
+      {
+        "parent": "25821474",
+        "record": "25821475",
+        "title": "Exact Saturation Threshold for Scalar Increments in the Three-Dimensional Kraichnan Model",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2026-12-31",
+        "version": "1.0.0",
+        "firstDate": "2026-12-31",
+        "firstDoi": "10.5281/zenodo.25821475",
+        "doi": "10.5281/zenodo.25821475",
+        "conceptDoi": "10.5281/zenodo.25821474",
+        "abstract": [
+          "Results. The even-order exponents of a passively advected scalar in the incompressible three-dimensional Kraichnan model saturate precisely for 1 < ξ < 2. They grow on the scale (log p)^(1−ξ) below one and (log log p)^(3/2) at one. For small ε > 0 at ξ = 1 + ε the crossover is governed by [min{log log p, 1/ε}]^(3/2), and the finite ceiling M diverges on the scale ε^(−3/2). In the saturated regime, a signed increment in a fixed positive interval and a resolved step across adjacent half-balls have the same probability exponent M. Just above the threshold the field has a locally Hölder continuous modification even though the exponents saturate.",
+          "Method. The difference of two conditional tracer distributions records how much contrast survives transport by the same velocity. At each fixed even order p, including two, the exponent times the logarithm of the scale factor is the attained minimum of relative entropy plus p times the mean logarithmic loss. Competing constructions make the two distributions overlap or keep them apart. Transverse detours and a bound on all sampled paths give matching orders near the threshold.",
+          "Scope. The velocity and independent forcing are Gaussian and white in time, with smooth radial rapidly decreasing positive-definite forcing covariance. Stationarity precedes removal of the infrared cutoff and molecular diffusion. Separation tends to zero at each fixed order before the order increases. Starting from the fixed-order theorem of Wen (2026), v1.1.0, the analysis resolves summability of successive exponent differences, fixed-jump costs and an annular dissipation response. Two molecular dissipation weights have a common weak limit on separation annuli. A separate fixed-distance estimate gives faster-than-Gaussian moment growth and a sublinear logarithmic density derivative."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
+        "parent": "25821410",
+        "record": "25821411",
+        "title": "Cold Detectors and Energy-Flux Defects in the Lieb–Liniger Gas",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2026-12-31",
+        "version": "1.0.0",
+        "firstDate": "2026-12-31",
+        "firstDoi": "10.5281/zenodo.25821411",
+        "doi": "10.5281/zenodo.25821411",
+        "conceptDoi": "10.5281/zenodo.25821410",
+        "abstract": [
+          "Result. Fix a nonzero nonnegative spatial detector and a positive Euler time in the repulsive Lieb–Liniger gas. The initial canonical interval field determines the currents for all real Fourier marks of finite first range moment precisely when the transported filling is zero or one almost everywhere on the detector, assuming countable essential boundaries on cold slices. Partial filling allows a discrepancy at any positive excess entropy allowance. Distant particles can add any finite signed time measure supported on a compact subset of positive times to the uncut energy flux, with spatial factor dX and added relative entropy per Euler length β‖λ‖TV in the construction.",
+          "Method. Particle and hole constraints yield stationarity at a cold detector. A single-time ordered identity fixes the absolute current. At partial filling, a dressed variation preserves the mean root but lowers stress. For a supplied matrix dominated by a resolved mixture of smooth Gibbs states, initial bin probabilities weight a signed current test and a positive interval variance. On the same previously constructed preparation, the first vanishes while the second detects a local discrepancy. Tracing fast particles to their initial positions explains how positive and negative flux pulses accumulate.",
+          "Scope. The field criterion uses a finite thermal rate, a second-moment filling envelope and family-dependent linear cost. The individual tests require resolved branches with common weak entrance and moment control. The signed-flux construction preserves finite-rapidity transport, initial window energy tightness and initial cubic-tail tightness in the specified cut-cell measurement. Spatial factorization of an existing flux defect follows from both energy balances and a vanishing distributional energy defect. An atom alone leaves the instantaneous flux unspecified."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
+        "parent": "25821338",
+        "record": "25821339",
+        "title": "A Lower Bound on Spin Transfer across an XXZ Domain Wall at an Irrational Easy-Plane Angle",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2026-12-31",
+        "version": "1.0.0",
+        "firstDate": "2026-12-31",
+        "firstDoi": "10.5281/zenodo.25821339",
+        "doi": "10.5281/zenodo.25821339",
+        "conceptDoi": "10.5281/zenodo.25821338",
+        "abstract": [
+          "Result. Join two independent spin reservoirs of magnetizations +m and −m. At any fixed irrational easy-plane angle in the stated range the Euler-scale spin transferred to the right by time T has a lower bound at every cut X: (maT/2) max(1 − |X|/(aT), 0)², with a = J sin γ. At the origin this gives ballistic transfer. The integrated excess over the bound is a spin dipole increment above ma²T²/3. Vanishing excess at a given time is equivalent to the full spatial-mean prediction for all fixed-interval density matrices at that time.",
+          "Method. A spin-odd adaptive measurement with a calibrated time-integrated current resolves two positive measures at each rapidity. The reservoirs fix their net displacement, so a sorted step minimizes the spin to the right of every cut. Sorting within stationary components before mixing produces zero magnetization and spin current greater than ma/2 while keeping all ordinary density and current means fixed. A determinant identity for two ordinary probes excludes this specific mixture from almost every spacetime cell reached by the wall.",
+          "Scope. The cut bound holds almost surely under every subsequential Euler law for the sharp spin-1/2 XXZ product wall with J > 0, 0 < m < 1/2, 0 < γ < π/2 and γ/π irrational. Equality is attained by taking the Euler limit at each rational angle before increasing its denominator and, at fixed m, on subsequences for a dense residual set of irrational angles. Full-sequence equality at a given irrational angle requires an upper bound on the mixed ordinary and spin-odd determinant averaged over the evolving wall."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
+        "parent": "25821076",
+        "record": "25821077",
+        "title": "From Ordered Quantum Measurements to Generalized Hydrodynamics in a Bose Gas and a Spin Chain",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2026-12-31",
+        "version": "1.0.0",
+        "firstDate": "2026-12-31",
+        "firstDoi": "10.5281/zenodo.25821077",
+        "doi": "10.5281/zenodo.25821077",
+        "conceptDoi": "10.5281/zenodo.25821076",
+        "abstract": [
+          "Result. In the repulsive Lieb–Liniger Bose gas and the spin-½ XXZ chain, the derivative of a single spatially ordered pair of density readings determines the nonlinear current on the measured spectral rows. The resulting graph transports incident populations across flat portions of the available-state coordinate. Two releases can follow the same weak density trajectory and still have different currents at a prescribed time.",
+          "Method. A compensated rapidity shift in the gas and a physical time increment at a cut in the spin chain implement the same comparison. Differentiating the sharp and smoothed spatial orders under the same density constraints removes a covariance left undetermined by separate averages. Two copies translated to the same center convert entropy saturation and uniqueness into spatial-mean convergence of interval states.",
+          "Scope. A linear thermal entropy cost and a deterministic entrance suffice for weak gas transport without a common rapidity envelope. For the stated finite-source spin Gibbs preparations the interval result holds on the easy axis and at each fixed rational easy-plane angle, with field-zero conditions at isotropy. At irrational angles, common-sign fields yield a weak signed spin pair. General currents are identified in space-time; the density graph holds at each time."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
       {
         "parent": "25819037",
         "record": "25820307",
