@@ -398,6 +398,99 @@
     "zh": "多体物理与流体力学",
     "papers": [
       {
+        "parent": "25818757",
+        "record": "25818758",
+        "title": "Coherent Spin and Charge Waves on Polarized Quantum Backgrounds",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2026-12-31",
+        "version": "1.0.0",
+        "firstDate": "2026-12-31",
+        "firstDoi": "10.5281/zenodo.25818758",
+        "doi": "10.5281/zenodo.25818758",
+        "conceptDoi": "10.5281/zenodo.25818757",
+        "abstract": [
+          "Result. In polarized one-dimensional Hubbard, supersymmetric t-J and isotropic Heisenberg chains, a signed initial crossing count and a coherent rotation together predict the wave on the square-length clock. The count exhausts the regular variance rate of the summed current, but a scalar displacement misses the conversion of the orthogonal quadrature. For an electron-density wave at unit mean filling, opposite pair phases can produce opposite physical hopping currents.",
+          "Method. On saturated gases, ordered scattering amplitudes select both the crossing law and a quadratic phase. In mixed polarized products, an open spin-exchange identity and averaging over disjoint ranges of operator support give a norm estimate for the torque. Charge tags and two-clock observables distinguish the predicted translation from independent resampling.",
+          "Scope. The saturated calculation has no reversed carriers in its reference and excludes the t-J rapidity pole. The full-rank calculation uses nonzero axial bias at infinite temperature. For a specified phase-marked Hubbard pulse, five short windows suffice and are necessary at error 0.155 under bounded tilt; an entropy cap alone leaves a positive error at every fixed order. In the full-rank experiments the optimal number of single-copy mean channels for an interval of clocks scales as ε^(−2)."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
+        "parent": "25818738",
+        "record": "25818739",
+        "title": "How Much Initial Information Predicts a Scattering Pulse or a Spin Texture?",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2026-12-31",
+        "version": "1.0.0",
+        "firstDate": "2026-12-31",
+        "firstDoi": "10.5281/zenodo.25818739",
+        "doi": "10.5281/zenodo.25818739",
+        "conceptDoi": "10.5281/zenodo.25818738",
+        "abstract": [
+          "Result. For one fixed hard-rod release with three dimer loaders, the least order of the initial record at error 0.1 is one or two. No algorithm decides between them on all rational schedules in a specified list. In the nearest-neighbor spin-half XXX chain the weak spin of an arbitrary smooth product texture follows a Schrödinger map with error O(L^(−1/3)) at time TL². At time τL the change follows the exchange torque with error O(L^(−4/3)).",
+          "Method. Sorting contracted rod coordinates gives the physical detector background and pulse Jacobian. A crossing cutoff reads a band of a fixed smooth velocity spectrum. For the spin chain, local singlet and triplet bounds close a relative-energy estimate without imposing factorization after preparation. Approximation on the space of textures gives the prediction radius for their mixtures.",
+          "Scope. The scattering decision fixes each ray before the train-length limit and uses exact ensemble marginals. The site law has unbounded internal levels; finite-time means admit effective truncation. The spin rates are for smooth product textures. Initial polarization and rotated-bond defects quantify the errors for general density matrices."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
+        "parent": "25818718",
+        "record": "25818719",
+        "title": "Microwave Reflection from a Finite Josephson Barrier at the Schmid Transition",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2026-12-31",
+        "version": "1.0.0",
+        "firstDate": "2026-12-31",
+        "firstDoi": "10.5281/zenodo.25818719",
+        "doi": "10.5281/zenodo.25818719",
+        "conceptDoi": "10.5281/zenodo.25818718",
+        "abstract": [
+          "Result. A weak infrared voltage packet returns with the open-end sign above the Cooper-pair resistance quantum and with the short-circuit sign below it. At equality the magnitude of the overlap with the incident mode stays strictly below one. Voltage noise and pair transfer both contribute to each infrared octave, with normalized weights adding to one in the limit.",
+          "Method. Neutral integer phase rises and continuous pair-transfer windows bound complementary quadratic forms of the microscopic junction. Away from criticality a circle-gas comparison recovers the full free variance. At criticality a finite matching calculation bounds both fluctuations below. Passivity relates these estimates to the traveling voltage at the junction.",
+          "Scope. The ground-state, zero-offset experiment uses a single finite Josephson cosine and capacitance on an open-tailed LC ladder with fixed finite bandwidth. The line becomes infinite before the carrier frequency vanishes, at fixed fractional bandwidth and bounded rescaled spectral density. The critical bound permits waveform distortion as well as inelastic loss. For separate Ohmic thermal-circle models, lifted well parity vanishes on approach to unit coupling; the possibility of separate parity ordering above one remains open.",
+          "Earlier disclosure. A research catalogue entry summarized the reflection signs and the critical overlap bound on 14 December 2026 (UTC). This preprint gives the derivations and resolution criteria."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
+        "parent": "25818657",
+        "record": "25818658",
+        "title": "Local States, Point Contact, and the Initial Information for Transport in the Lieb–Liniger Gas",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2026-12-31",
+        "version": "1.0.0",
+        "firstDate": "2026-12-31",
+        "firstDoi": "10.5281/zenodo.25818658",
+        "doi": "10.5281/zenodo.25818658",
+        "conceptDoi": "10.5281/zenodo.25818657",
+        "abstract": [
+          "Result. Even simultaneous agreement of all tested Euler currents, including the energy flux, can coexist with an incorrect microscopic interval state. At fixed smooth Gibbs logarithm, the state converges in energy-weighted trace norm at prescribed centers, the contact converges at the point itself, and the spatially tested energy current converges without cutting off fast particles.",
+          "Method. A moving comparison state reduces the relative entropy below the square-root scale. Translation derivatives recover the prescribed position, while spectral bands control the cubic energy flux. When the preparation is refined, a positive variance and a signed contraction test different correlations between the initial rapidities that meet at a detector. A pair of finite-ring preparations matches position statistics, Bethe populations and all reductions missing any one control region but yields distinct currents.",
+          "Scope. The gas has finite positive repulsion and a positive-temperature reference. The fixed-drive theorem covers arbitrary fixed strengths under the stated Fourier range moments, both in the joint limit and with the thermodynamic limit first. The two equivalences require sufficiently slow refinement; the uncut flux in this class uses a third-moment envelope. The single charge discriminator applies to mixtures over the constructed settings."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
         "parent": "25818440",
         "record": "25818441",
         "title": "Universal Intermittency at Every Fixed Even Order in the Three-Dimensional Kraichnan Model",
@@ -497,6 +590,98 @@
     "en": "Gravitation and quantum fields",
     "zh": "引力与量子场",
     "papers": [
+      {
+        "parent": "25818787",
+        "record": "25818788",
+        "title": "Asymptotic Completeness for Particles and Kinks in the Two-Vacuum Quartic Field Theory",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2026-12-31",
+        "version": "1.0.0",
+        "firstDate": "2026-12-31",
+        "firstDoi": "10.5281/zenodo.25818788",
+        "doi": "10.5281/zenodo.25818788",
+        "conceptDoi": "10.5281/zenodo.25818787",
+        "abstract": [
+          "Result. In the gapped two-vacuum phase of the continuum quartic scalar field on the line, spatially ordered neutral particles, kinks and antikinks span the entire chosen vacuum space in both time directions. Adjacent vacuum labels match, and both ends return to the chosen phase. The wall sector has at least one positive mass eigenvalue.",
+          "Method. Two walls can enclose a long segment of the opposite vacuum at no bulk energy cost. A local graded extension counts the walls as separate excitations. Conditional information estimates in one pure phase lead to local transfer operators. Two-sided localization, propagation and reconstruction at a fixed radius exclude a slow continuous-mass remainder. The final even projection retains matched pairs of oppositely oriented walls.",
+          "Scope. The model has zero external field, positive quartic coupling and exactly two translation-invariant pure vacua with positive gap m. The argument uses all positive mass eigenvalues, including bound states and internal multiplicities. It works on successive finite-energy subspaces and exhausts their dense union. The mass lower bound m/2 and the existence of a wall mass eigenvalue enter at separate steps."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
+        "parent": "25818775",
+        "record": "25818776",
+        "title": "Can Horizon Growth Compensate for Lost Gauge Information?",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2026-12-31",
+        "version": "1.0.0",
+        "firstDate": "2026-12-31",
+        "firstDoi": "10.5281/zenodo.25818776",
+        "doi": "10.5281/zenodo.25818776",
+        "conceptDoi": "10.5281/zenodo.25818775",
+        "abstract": [
+          "Result. The area contribution to generalized entropy can grow by less than the entropy of the gauge information that becomes inaccessible. In four dimensions a new sphere removes a pair of finite gauge registers. Choosing their entropy larger than the added area term gives a strict decrease for an observer horizon and, in a distinct geometry, a black-hole event horizon. In a three-dimensional spacetime the accessible region can instead lose a handle while the cut remains one separating circle.",
+          "Method. Interior matrix algebras and branched gauge sums give the same entropy loss for the paired fields. In a pure compact-photon state, the same Euclidean functional fixes the mean stress and single-region entropy. The late generalized entropy is twice the early value minus the mutual information of two visible arcs. This yields positive totals with a negative step in three and four dimensions.",
+          "Scope. The results compare ordered complete slices on classical, expectation-sourced metrics at finite coupling and fixed topology. The propagating examples use covariant electric sewing. The interacting construction uses finite separated information at fixed charge. Long-wavelength compactification modes enter the distinction between the invariant mean solution and perturbed histories. Equal-area Maxwell currents and a later scalar pulse give comparisons at fixed generator labels."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
+        "parent": "25818698",
+        "record": "25818699",
+        "title": "Asymptotic Completeness for Low-Energy Compton Scattering with Recoil and No Infrared Cutoff",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2026-12-31",
+        "version": "1.0.0",
+        "firstDate": "2026-12-31",
+        "firstDoi": "10.5281/zenodo.25818699",
+        "doi": "10.5281/zenodo.25818699",
+        "conceptDoi": "10.5281/zenodo.25818698",
+        "abstract": [
+          "Result. For every sufficiently small positive coupling there is a nonempty low-energy spectral window in which the incoming and outgoing dressed-electron channels, with free transverse radiation, each exhaust the full space. The window allows arbitrarily many photons at arbitrarily low frequencies.",
+          "Method. A radial occupation estimate counts only photons close enough to affect later interactions. Ordered rotations preserve recoil. A correction involving the momentum derivative of the hard ground vector cancels the kinetic velocity fluctuation. Summable errors on successive frequency bands give a uniform distance bound to the channel, and a packetwise velocity estimate permits compact momentum supports arbitrarily close to zero at fixed coupling.",
+          "Scope. One spinless nonrelativistic electron moves in three dimensions without an external potential. The vector potential has a sharp ultraviolet edge at 1 and no infrared cutoff. The channels use the Chen–Fröhlich–Pizzo phase and simultaneous cutoff removal. The photon-count conclusion after cloud removal applies state by state."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
+        "parent": "25818629",
+        "record": "25818630",
+        "title": "The Light-Speed Threshold for Growing Gravitational Modes of Kerr–AdS",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2026-12-31",
+        "version": "1.0.0",
+        "firstDate": "2026-12-31",
+        "firstDoi": "10.5281/zenodo.25818630",
+        "doi": "10.5281/zenodo.25818630",
+        "conceptDoi": "10.5281/zenodo.25818629",
+        "abstract": [
+          "Result. A four-dimensional subextremal Kerr–AdS black hole admits an exponentially growing vacuum gravitational mode exactly when its horizon angular speed exceeds the speed of light on the boundary cylinder, |Ω_H|L > 1. Equality belongs to the side without growing modes. On every fixed supercritical background both physical boundary polarizations admit a growing mode on the lowest angular branch at every sufficiently large co-rotating azimuthal number.",
+          "Method. A stationary angular square and a radial comparison function exclude real crossings. A transformed radial current controls high frequencies during continuation from Schwarzschild–AdS. On the fast side a boundary oscillator locates two roots, and the exact real-axis flux fixes the signs of their imaginary parts. Hertz potentials recover the metrics; a first-order Killing spinor identifies the zero-curvature kernel.",
+          "Scope. The mode class imposes smooth conformal Dirichlet regularity with fixed Einstein-cylinder conformal metric, a regular future horizon and axis, and finite renormalized canonical energy. The spectral result concerns linear exponential modes at each subextremal background."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
       {
         "parent": "25818537",
         "record": "25818538",
