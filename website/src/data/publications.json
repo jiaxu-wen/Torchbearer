@@ -33,9 +33,55 @@
   },
   {
     "id": "anderson",
-    "en": "Anderson localization and transport",
-    "zh": "安德森局域化与输运",
+    "en": "Localization and transport",
+    "zh": "局域化与输运",
     "papers": [
+      {
+        "parent": "25826502",
+        "record": "25826503",
+        "title": "Critical Delocalization and the Two-Dimensional Limit of the Chalker–Coddington Network",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2026-12-31",
+        "version": "1.0.0",
+        "firstDate": "2026-12-31",
+        "firstDoi": "10.5281/zenodo.25826503",
+        "doi": "10.5281/zenodo.25826503",
+        "conceptDoi": "10.5281/zenodo.25826502",
+        "abstract": [
+          "Results. In the single-channel Chalker–Coddington network the smallest positive Lyapunov exponent on a periodic cylinder tends to an even, continuous rate m(x) as the circumference grows. The localization length ξ = 1/m is infinite at equal turning amplitudes and finite for sufficiently large |x|, where x = log(t/r). For some δ > 0, the finite-width rate is bounded above by C(M^(−2δ) + |x|^δ) near zero, giving ξ ≥ c|x|^(−δ) on both sides.",
+          "Method. Averaging the logarithmic loss over one link phase gives an infimum over finite planar scattering experiments. A simultaneous estimate for all port pairs controls the best channel on the cylinder. In a rectangle with short-range scattering, two independent windows force the same integer flow. Reflection sends that integer to its complement. The resulting long transmissions reduce the loss on successive scales. A separate test of the maximum exit amplitude of an open square characterizes positivity of m and, as the thresholds vary, recovers every positive rate to arbitrary relative accuracy.",
+          "Scope. Link phases are independent and uniform. Length tends to infinity at fixed circumference 2M before M increases at fixed x. One unit is a vertex layer. The bound is one-sided: finiteness at every small nonzero detuning, the leading critical law and any multiplicative logarithm remain open. The positive-feedback escape exponent 4/(3 + 2B) is derived for a proposed truncated flow; relating its exit time to the network requires additional assumptions."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
+        "parent": "25825272",
+        "record": "25825273",
+        "title": "A Single Band-Center Transition for Eigenstate Participation on Random Cubic Graphs",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2026-12-31",
+        "version": "1.0.0",
+        "firstDate": "2026-12-31",
+        "firstDoi": "10.5281/zenodo.25825273",
+        "doi": "10.5281/zenodo.25825273",
+        "conceptDoi": "10.5281/zenodo.25825272",
+        "abstract": [
+          "Results. At the band center of the Anderson model on a random cubic graph, a uniformly chosen eigenstate has one participation transition. Below the critical disorder width Wc the inverse participation ratio P₂ is of order 1/N in probability, excluding even a diverging logarithmic multiplier. At and above Wc it has a strictly positive limiting law given by three real tree branches conditioned on insertion of a level at the root. The information and correlation dimensions jump together from one to zero.",
+          "Method. Projecting away exceptional exit columns bounds large peaks of an individual eigenvector. On the localized side a fractional column-norm weight controls rare configurations, and the eigenvalue derivative at the root converts the tree calculation into the sampling law on a finite graph. The real-cavity half-exponent criterion has one crossing in 16.5 < Wc < 30. Rational bounds on 675 half-width intervals establish both the direction of crossing and the negative quadratic energy coefficient. A reversed path with zero logarithmic drift rules out escape of norm to distant shells at criticality.",
+          "Scope. The graph is uniform, simple, labelled and 3-regular, with hopping one and independent box potentials of fixed full width W > 0. A sample is drawn before a level is chosen uniformly in its nonempty energy window. The number of vertices tends to infinity before the band-center window shrinks. The numerical estimate Wc ≈ 18.17 is due to Tikhonov and Mirlin (2019); the proof uses the operator criterion rather than that decimal estimate."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
       {
         "parent": "25566512",
         "record": "25820412",
@@ -137,6 +183,29 @@
     "en": "Quantum information and dynamics",
     "zh": "量子信息与动力学",
     "papers": [
+      {
+        "parent": "25826492",
+        "record": "25826493",
+        "title": "Adaptive GHZ Distillation from W States via Local Measurement Records",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2026-12-31",
+        "version": "1.0.0",
+        "firstDate": "2026-12-31",
+        "firstDoi": "10.5281/zenodo.25826493",
+        "doi": "10.5281/zenodo.25826493",
+        "conceptDoi": "10.5281/zenodo.25826492",
+        "abstract": [
+          "Results. The asymptotic GHZ yield of a finite-dimensional permutation-invariant pure tripartite source equals half its regularized LOCC-measured relative entropy against the product of its marginals. For W states the yield D is given by a nonnegative series with coefficients obtained by finite rational recursion and logarithms. The explicit bracket is 3h₂(1/3)/4 ≤ D ≤ (log₂ 3)/2, or approximately 0.68872 to 0.79248. Two cycles of an excitation-transfer protocol already give a threshold of 0.67379, above the joint GHZ and Bell-pair construction at 0.64327.",
+          "Method. A refined measurement record gives the converse. The protocol pairs six assignments of the laboratory roles so both receivers decode at the same rate. Sorting leaves pure conditional states in fixed slots, allowing a new pairing when the sender changes. For W, local effect splits on dyadic grids yield a monotone sequence of lower approximations. The first table has 2197 entries and gives a₁ = log₂(3/2).",
+          "Scope. All branches count under trace-preserving LOCC, without extra shared entanglement, catalysts or quantum communication. Each rational rate strictly below D has a finite witness. A vanishing computable bound on the truncation error remains open. The cycle limit optimizes the coded yield within deterministic coordinate-decrease paths. Above D the trace error has a positive asymptotic floor. Above (log₂ 3)/2 the squared fidelity decays exponentially for all trace-preserving separable channels."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
       {
         "parent": "25819095",
         "record": "25820301",
@@ -797,6 +866,52 @@
     "en": "Gravitation and quantum fields",
     "zh": "引力与量子场",
     "papers": [
+      {
+        "parent": "25826566",
+        "record": "25826567",
+        "title": "A Determinant Obstruction to Five-Dimensional Vacuum Black Lenses",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2026-12-31",
+        "version": "1.0.0",
+        "firstDate": "2026-12-31",
+        "firstDoi": "10.5281/zenodo.25826567",
+        "doi": "10.5281/zenodo.25826567",
+        "conceptDoi": "10.5281/zenodo.25826566",
+        "abstract": [
+          "Results. In five-dimensional stationary biaxisymmetric vacuum gravity, the primitive circles collapsing on either side of a single regular horizon have absolute determinant one if there are no ordinary axis corners and zero if there is at least one. This excludes all lens spaces L(p,q) with p > 1. A spherical horizon requires the two asymptotic axes as its neighbors; with ordinary corners the neighbors must be parallel.",
+          "Method. Real parallel transport gives reciprocal spectral matrices with a single negative direction in each pole representation. At an extremal throat, a uniform estimate through both poles of the horizon section gives a positive rank-one double-pole coefficient in each matrix. Smooth polar geometry fixes the primitive scale of the axis vectors even when a principal minor vanishes. Projecting both sides onto a common Euclidean space turns the horizon determinant into a product of two bounded volumes.",
+          "Scope. The smooth, globally hyperbolic exterior has a single standard asymptotically flat end with three-sphere sections, an effective stationary and biaxial isometry action, and one connected regular horizon with a compact spatial section whose torus quotient is an interval. The orbit surface is compact after attaching the horizon collar and truncating the flat end. Every primitive axis is elementary flat, ordinary corners are smooth and unimodular, and there are no other singular or exceptional orbits. Both positive and zero surface gravity, unrestricted angular momenta, arbitrary finite axis chains and exterior two-cycles are allowed."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
+        "parent": "25825833",
+        "record": "25825834",
+        "title": "Energy and Rigidity of the Marked AdS Soliton beyond Maximal Slices",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2026-12-31",
+        "version": "1.0.0",
+        "firstDate": "2026-12-31",
+        "firstDoi": "10.5281/zenodo.25825834",
+        "doi": "10.5281/zenodo.25825834",
+        "conceptDoi": "10.5281/zenodo.25825833",
+        "abstract": [
+          "Results. In five spacetime dimensions, gravitational momentum cannot lower the energy of the marked vacuum initial data considered here below that of the corresponding anti-de Sitter soliton. Equality identifies the original metric and extrinsic curvature with both fundamental forms of a complete embedded spacelike graph in that soliton. The minimizing slice need not be maximal. A nonempty compact inner boundary with strictly negative future expansion toward the end forces strict inequality.",
+          "Method. A coupled Jang and conformal deformation with a cubic spatial lapse controls the change of mass and permits a marked systolic comparison. At equality a variation of the original data produces a causal Killing field. Transverse transport excludes null leaves, a double cover eliminates interior time periods, and the marked boundary lengths determine the soliton quotient.",
+          "Scope. This is a vacuum initial-data formulation of the Horowitz–Myers question at cosmological constant −6. The data have one toroidal end in a fixed asymptotic rest frame, with a rectangular conformal metric, a smooth tangential mass coefficient and the decay of Theorem 1. Two angular maps extend through the interior, marking the remaining circle even when it is not the shortest. The interior requires neither torus symmetry nor a sign of the mean curvature."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
       {
         "parent": "25818787",
         "record": "25820326",
