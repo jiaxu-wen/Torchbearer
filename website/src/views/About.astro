@@ -3,7 +3,7 @@ import CollaborationNote from '../components/CollaborationNote.astro';
 import PublicationDates from '../components/PublicationDates.astro';
 import Page from '../layouts/Page.astro';
 import { url, tr, repository } from '../lib/catalogue.js';
-import { systemPapers, pdfUrl } from '../lib/publications.js';
+import { systemPapers } from '../lib/publications.js';
 
 const { lang, path } = Astro.props;
 const t = (en, zh) => tr(lang, en, zh);
@@ -27,7 +27,6 @@ const description = t(
      <p lang="en">{paper.authors.join(', ')}</p>
      <p class="version">Zenodo · <PublicationDates {paper} {lang}/></p>
      <div class="paper-links">
-      <a class="contact" href={pdfUrl(paper)}>{t('Full text (PDF)', '全文 PDF')}</a>
       <a href={url(lang,`publications/${paper.parent}/`)}>{t('Abstract', '摘要')}</a>
       <a href={`https://doi.org/${paper.doi}`}>DOI: {paper.doi}</a>
      </div>
@@ -76,5 +75,4 @@ const description = t(
  .reference h3 a:hover { color: var(--blue); text-decoration: underline; }
  .reference .version { color: var(--muted); margin-top: .1rem; font-size: 1rem; }
  .paper-links { display: flex; flex-wrap: wrap; gap: .55rem 1.25rem; align-items: center; margin-top: 1rem; font-size: 1rem; overflow-wrap: anywhere; }
- .paper-links .contact:hover { background: var(--blue-hover); }
 </style>

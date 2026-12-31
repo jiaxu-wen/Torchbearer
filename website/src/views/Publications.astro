@@ -1,7 +1,7 @@
 ---
 import Page from '../layouts/Page.astro';
 import PublicationDates from '../components/PublicationDates.astro';
-import { researchSections as sections, systemPapers, pdfUrl } from '../lib/publications.js';
+import { researchSections as sections, systemPapers } from '../lib/publications.js';
 import alphaXiv from '../data/alphaxiv.json';
 import { tr, url } from '../lib/catalogue.js';
 
@@ -12,15 +12,10 @@ const heading = t('Publications', '预印本');
 const isSystemPaper = paper && systemPapers.some(item => item.parent === paper.parent);
 const editions = alphaXiv[paper?.parent] ?? [];
 const related = editions.filter(item => item.title);
-const intro = t(`${papers.length} theoretical physics preprints. Select a title for the abstract, full text and supporting files.`,
-                `共 ${papers.length} 篇理论物理预印本。点击题名查看英文摘要、全文和补充材料。`);
+const intro = t(`${papers.length} theoretical physics preprints. Select a title for the abstract and links to the preprint.`,
+                `共 ${papers.length} 篇理论物理预印本。点击题名查看英文摘要和预印本链接。`);
 const description = paper ? paper.abstract[0].replace(/^Results?\. /, '') : intro;
 const canonical = new URL(paper ? url('en', path) : url(lang), Astro.site).href;
-const fileLabels = {
-  'Preprint.pdf': t('Full text (PDF)', '全文 PDF'),
-  'Supplement.pdf': t('Supplement', '补充材料'),
-  'LevelComparison.pdf': t('Level comparison', '能级比较'),
-};
 ---
 <Page {lang} {path} {paper} title={paper?.title ?? heading} {description}>
  <Fragment slot="head">
@@ -51,7 +46,6 @@ const fileLabels = {
      datePublished: paper.date, version: paper.version, creativeWorkStatus: 'Preprint',
      abstract: paper.abstract.join('\n\n'), sameAs: `https://doi.org/${paper.doi}`,
      isAccessibleForFree: true,
-     encoding: {'@type': 'MediaObject', encodingFormat: 'application/pdf', contentUrl: pdfUrl(paper, 'Preprint.pdf')},
    }).replace(/</g, '\\u003c')} />
   </>}
  </Fragment>
@@ -64,8 +58,7 @@ const fileLabels = {
     <p class="authors" lang="en">{paper.authors.join(', ')}</p>
     <p class="doi">DOI: <a href={`https://doi.org/${paper.doi}`}>{paper.doi}</a></p>
     <div class="links">
-     {paper.pdfs.map(name => <a href={pdfUrl(paper, name)}>{fileLabels[name] ?? name}</a>)}
-     <a href={`https://zenodo.org/records/${paper.record}`}>{t('Source & files on Zenodo','Zenodo 源码与文件')}</a>
+     <a href={`https://zenodo.org/records/${paper.record}`}>{t('View on Zenodo','在 Zenodo 查看')}</a>
      {editions.filter(item => !item.title).map(item => <a href={item.url}>{t('αXiv edition','αXiv 版')}</a>)}
     </div>
    </header>
@@ -104,7 +97,6 @@ const fileLabels = {
          <summary>{t('Abstract', '摘要')}</summary>
          <div class="abstract" lang="en">{item.abstract.map(text => <p>{text}</p>)}</div>
         </details>
-        <a href={pdfUrl(item, 'Preprint.pdf')}>PDF</a>
         <a class="doi" href={`https://doi.org/${item.doi}`}>{item.doi}</a>
        </div>
       </article>)}
