@@ -398,6 +398,30 @@
     "zh": "多体物理与流体力学",
     "papers": [
       {
+        "parent": "25818440",
+        "record": "25818441",
+        "title": "Universal Intermittency at Every Fixed Even Order in the Three-Dimensional Kraichnan Model",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2026-12-31",
+        "version": "1.0.0",
+        "firstDate": "2026-12-31",
+        "firstDoi": "10.5281/zenodo.25818441",
+        "doi": "10.5281/zenodo.25818441",
+        "conceptDoi": "10.5281/zenodo.25818440",
+        "abstract": [
+          "Result. Does changing how a passive scalar is injected change the scaling of its most intense fluctuations? In the three-dimensional incompressible Kraichnan model, every fixed even-order structure function has a positive leading amplitude and a forcing-independent exponent throughout 0 < ξ < 2. Starting from ζ₂ = 2 − ξ, each increase of two in order raises the exponent by a strictly smaller positive amount. Intermittency is strict from fourth order onward. The leading power has a power-saving relative remainder, without logarithmic multipliers or oscillations of the same order.",
+          "Method. Conditional on the velocity, the scalar increment is Gaussian with a random variance. Jointly transporting all copies of this variance removes lower-order contributions before the spectral radius is taken. Common volume-preserving rearrangements select a simple dominant mode. Compactness of the normalized signed particle clouds preserves strict concavity across scales. A two-sided approximation procedure encloses the exponents at any fixed order.",
+          "Comparison. Fourth-order shape estimates peak near ξ = 0.895 with anomaly 0.3874. On the same four-tracer trajectories at ξ = 1.25, shifting the fit window in L/r from 1–8 to 8–64 increases the slope from 0.30890 to 0.33691. At ξ = 0.20 a discrepancy with the published marker refit remains at nominal diffusivity. Matching second-order temperature exponents gives fourth-order anomalies 7.6–20.9% below four wind-tunnel and field values; the separate helium relative anomaly differs in the opposite direction.",
+          "Scope. The velocity and independent source are Gaussian and white in time; the source covariance is radial, smooth, rapidly decreasing, positive definite and normalized. The stationary limit precedes removal of the velocity infrared cutoff and molecular diffusion, then the small-separation limit. The large-order saturation question remains open."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
         "parent": "25519922",
         "record": "25726460",
         "title": "Weak-Coupling Kinetic Limit of the 3D Spin-1/2 Hubbard Model: Early Spin Pulses, Many-Body Obstructions, and Closure Criteria",
@@ -473,6 +497,29 @@
     "en": "Gravitation and quantum fields",
     "zh": "引力与量子场",
     "papers": [
+      {
+        "parent": "25818537",
+        "record": "25818538",
+        "title": "Exact Elastic Unitarity and Sustained Log-Squared Growth of the Total Cross Section",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2026-12-31",
+        "version": "1.0.0",
+        "firstDate": "2026-12-31",
+        "firstDoi": "10.5281/zenodo.25818538",
+        "doi": "10.5281/zenodo.25818538",
+        "conceptDoi": "10.5281/zenodo.25818537",
+        "abstract": [
+          "Result. One crossing-symmetric amplitude with exact two-particle elastic unitarity has a total cross section asymptotic to 8πεc₀² log² s. The same positive coefficient is recovered from a normalized dyadic average. The contributing partial waves form a disk with a soft edge and a radius proportional to log s.",
+          "Method. A continuum of angular-momentum powers coalesces at zero transfer. Dispersing its density at fixed cut parameter protects the forward growth. A rapidity convolution and a separate spin-zero equation give the elastic fixed point. Relative estimates at the disk edge and two distinct spectral scales in the tail control every even spin.",
+          "Scope. The construction concerns a pole-free two-to-two amplitude for identical neutral unit-mass scalars in four spacetime dimensions. The first inelastic threshold is 16. The double spectral density may change sign. The parameters are fixed before the energy limit; the coefficient is positive and not optimized."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
       {
         "parent": "25672074",
         "record": "25726432",
