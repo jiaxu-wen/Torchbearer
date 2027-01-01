@@ -490,22 +490,68 @@
     "zh": "多体物理与流体力学",
     "papers": [
       {
-        "parent": "25821474",
-        "record": "25821475",
-        "title": "Exact Saturation Threshold for Scalar Increments in the Three-Dimensional Kraichnan Model",
+        "parent": "25818440",
+        "record": "25855875",
+        "title": "Universal Intermittency at Every Fixed Even Order in the Three-Dimensional Kraichnan Model",
         "authors": [
           "Jiaxu Wen"
         ],
-        "date": "2026-12-31",
-        "version": "1.0.0",
+        "date": "2027-01-01",
+        "version": "1.2.0",
+        "firstDate": "2026-12-31",
+        "firstDoi": "10.5281/zenodo.25818441",
+        "doi": "10.5281/zenodo.25855875",
+        "conceptDoi": "10.5281/zenodo.25818440",
+        "abstract": [
+          "Results. In the three-dimensional incompressible Kraichnan model, every fixed even-order structure function has a positive leading amplitude and a forcing-independent exponent throughout 0 < ξ < 2. Starting from ζ₂ = 2 − ξ, each increase of two in order raises the exponent by a strictly smaller positive amount. Intermittency is strict from fourth order onward. The leading power has a power-saving relative remainder. Fourth-order shape estimates peak near ξ = 0.895 with anomaly 0.3874. On the same four-tracer trajectories at ξ = 1.25, shifting the fit window in L/r from 1–8 to 8–64 increases the slope from 0.30890 to 0.33691. At ξ = 0.20 a discrepancy with the published marker refit remains at nominal diffusivity. Matching second-order temperature exponents gives fourth-order anomalies 7.6–20.9% below four wind-tunnel and field values; the separate helium relative anomaly differs in the opposite direction.",
+          "Method. Conditional on the velocity, the scalar increment is Gaussian with a random variance. Jointly transporting all copies of this variance removes lower-order contributions before the spectral radius is taken. Common volume-preserving rearrangements select a simple dominant mode. Compactness of the normalized signed particle clouds preserves strict concavity across scales. A two-sided approximation procedure encloses the exponents at any fixed order.",
+          "Scope. The velocity and independent source are Gaussian and white in time; the source covariance is radial, smooth, rapidly decreasing, positive definite and normalized. The stationary limit precedes removal of the velocity infrared cutoff and molecular diffusion, then the small-separation limit."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
+        "parent": "25821474",
+        "record": "25855777",
+        "title": "Saturation, Persistent Fronts, and Sampling in the Three-Dimensional Kraichnan Model",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2027-01-01",
+        "version": "2.0.0",
         "firstDate": "2026-12-31",
         "firstDoi": "10.5281/zenodo.25821475",
-        "doi": "10.5281/zenodo.25821475",
+        "doi": "10.5281/zenodo.25855777",
         "conceptDoi": "10.5281/zenodo.25821474",
         "abstract": [
-          "Results. The even-order exponents of a passively advected scalar in the incompressible three-dimensional Kraichnan model saturate precisely for 1 < ξ < 2. They grow on the scale (log p)^(1−ξ) below one and (log log p)^(3/2) at one. For small ε > 0 at ξ = 1 + ε the crossover is governed by [min{log log p, 1/ε}]^(3/2), and the finite ceiling M diverges on the scale ε^(−3/2). In the saturated regime, a signed increment in a fixed positive interval and a resolved step across adjacent half-balls have the same probability exponent M. Just above the threshold the field has a locally Hölder continuous modification even though the exponents saturate.",
-          "Method. The difference of two conditional tracer distributions records how much contrast survives transport by the same velocity. At each fixed even order p, including two, the exponent times the logarithm of the scale factor is the attained minimum of relative entropy plus p times the mean logarithmic loss. Competing constructions make the two distributions overlap or keep them apart. Transverse detours and a bound on all sampled paths give matching orders near the threshold.",
-          "Scope. The velocity and independent forcing are Gaussian and white in time, with smooth radial rapidly decreasing positive-definite forcing covariance. Stationarity precedes removal of the infrared cutoff and molecular diffusion. Separation tends to zero at each fixed order before the order increases. Starting from the fixed-order theorem of Wen (2026), v1.1.0, the analysis resolves summability of successive exponent differences, fixed-jump costs and an annular dissipation response. Two molecular dissipation weights have a common weak limit on separation annuli. A separate fixed-distance estimate gives faster-than-Gaussian moment growth and a sublinear logarithmic density derivative."
+          "Results. A turbulent scalar can have saturated structure-function exponents and still be continuous. In the stationary three-dimensional Kraichnan model the ceiling M is finite exactly for 1 < ξ < 2. It grows on the scale (ξ − 1)^(−3/2) just above one and tends to zero as ξ approaches two. Mark a ball when more than a fixed fraction of its point pairs exceed a prescribed contrast. At a single time, the centers marked at arbitrarily small radii almost surely form an empty set for M > 3 and a set of Hausdorff dimension 3 − M for M < 3 in full space. At M = 3, if attained, the set is uncountable and zero-dimensional.",
+          "Method. Two tracer distributions transported backward by one velocity field retain a scalar contrast at a cost set by their loss of signed mass. A spatial estimate controls both detection in a bounded window and the persistence of earlier marks at their original centers. With a total number of measurements proportional to the inverse cube of separation, a finite critical moment has the correct exponent in two sampling designs. Its ratio to the ensemble mean tends in probability to zero in one dense image and to one half across a power-law growing number of independent images.",
+          "Scope. Stationarity precedes removal of the infrared cutoff and molecular diffusion. We take the spatial limit at each fixed order before increasing that order. A bounded window can miss the recurrent set. Comparisons on a separate simulation plane and three experimental mixer frames test how the choice of measurement region affects front counts. The fixed-order input is Wen, Theorem 1. For the fixed-order laws and qualitative saturation transition in general dimension see also D'Ambrosio, Theorem 1."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
+        "parent": "25855940",
+        "record": "25855941",
+        "title": "Fusion of Scalar Increments in the Three-Dimensional Kraichnan Flow",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2027-01-01",
+        "version": "1.0.0",
+        "firstDate": "2027-01-01",
+        "firstDoi": "10.5281/zenodo.25855941",
+        "doi": "10.5281/zenodo.25855941",
+        "conceptDoi": "10.5281/zenodo.25855940",
+        "abstract": [
+          "Results. How do two small scalar differences depend on the distance between them? For positive even powers, the individual orders govern the two short lengths, while their sum determines the change of scaling beyond the separation. The leading coefficient is positive and the law is uniform in direction and in the ratio of lengths. For signed increments, a moving triangle can defeat a multiplicative prediction by an unbounded factor even when its exact local covariance stays nonzero.",
+          "Method. We transport the increments backward in the same flow and project each group before it meets its neighbors. Iterating the argument gives a finite tree of mergers. For an even order p and an integer k ≥ 2, normalized continuum averages and cubic mesh sums converge in Lᵏ to the same random measure on all continuous compactly supported tests exactly when k z(p) − z(kp) < 3(k − 1), where z is the structure-function exponent.",
+          "Scope. The scalar is stationary in the three-dimensional incompressible Kraichnan model with smooth radial forcing. The signed counterexample applies for 0 < ξ < 1. For 1 < ξ < 2 we obtain the joint logarithmic probability law for two fixed absolute jumps and for two balls with a prescribed fraction of high-contrast pairs, including concentric balls."
         ],
         "pdfs": [
           "Preprint.pdf",
@@ -767,30 +813,6 @@
         ]
       },
       {
-        "parent": "25818440",
-        "record": "25820352",
-        "title": "Universal Intermittency at Every Fixed Even Order in the Three-Dimensional Kraichnan Model",
-        "authors": [
-          "Jiaxu Wen"
-        ],
-        "date": "2026-12-31",
-        "version": "1.1.0",
-        "firstDate": "2026-12-31",
-        "firstDoi": "10.5281/zenodo.25818441",
-        "doi": "10.5281/zenodo.25820352",
-        "conceptDoi": "10.5281/zenodo.25818440",
-        "abstract": [
-          "Result. Does changing how a passive scalar is injected change the scaling of its most intense fluctuations? In the three-dimensional incompressible Kraichnan model, every fixed even-order structure function has a positive leading amplitude and a forcing-independent exponent throughout 0 < ξ < 2. Starting from ζ₂ = 2 − ξ, each increase of two in order raises the exponent by a strictly smaller positive amount. Intermittency is strict from fourth order onward. The leading power has a power-saving relative remainder, without logarithmic multipliers or oscillations of the same order.",
-          "Method. Conditional on the velocity, the scalar increment is Gaussian with a random variance. Jointly transporting all copies of this variance removes lower-order contributions before the spectral radius is taken. Common volume-preserving rearrangements select a simple dominant mode. Compactness of the normalized signed particle clouds preserves strict concavity across scales. A two-sided approximation procedure encloses the exponents at any fixed order.",
-          "Comparison. Fourth-order shape estimates peak near ξ = 0.895 with anomaly 0.3874. On the same four-tracer trajectories at ξ = 1.25, shifting the fit window in L/r from 1–8 to 8–64 increases the slope from 0.30890 to 0.33691. At ξ = 0.20 a discrepancy with the published marker refit remains at nominal diffusivity. Matching second-order temperature exponents gives fourth-order anomalies 7.6–20.9% below four wind-tunnel and field values; the separate helium relative anomaly differs in the opposite direction.",
-          "Scope. The velocity and independent source are Gaussian and white in time; the source covariance is radial, smooth, rapidly decreasing, positive definite and normalized. The stationary limit precedes removal of the velocity infrared cutoff and molecular diffusion, then the small-separation limit. The large-order saturation question remains open."
-        ],
-        "pdfs": [
-          "Preprint.pdf",
-          "Supplement.pdf"
-        ]
-      },
-      {
         "parent": "25519922",
         "record": "25820387",
         "title": "Weak-Coupling Kinetic Limit of the 3D Spin-1/2 Hubbard Model: Early Spin Pulses, Many-Body Obstructions, and Closure Criteria",
@@ -868,21 +890,21 @@
     "papers": [
       {
         "parent": "25826566",
-        "record": "25826567",
-        "title": "A Determinant Obstruction to Five-Dimensional Vacuum Black Lenses",
+        "record": "25855945",
+        "title": "Classification of Five-Dimensional Stationary Vacuum Black Hole Exteriors with Two Axial Symmetries and a Connected Horizon",
         "authors": [
           "Jiaxu Wen"
         ],
-        "date": "2026-12-31",
-        "version": "1.0.0",
+        "date": "2027-01-01",
+        "version": "2.0.0",
         "firstDate": "2026-12-31",
         "firstDoi": "10.5281/zenodo.25826567",
-        "doi": "10.5281/zenodo.25826567",
+        "doi": "10.5281/zenodo.25855945",
         "conceptDoi": "10.5281/zenodo.25826566",
         "abstract": [
-          "Results. In five-dimensional stationary biaxisymmetric vacuum gravity, the primitive circles collapsing on either side of a single regular horizon have absolute determinant one if there are no ordinary axis corners and zero if there is at least one. This excludes all lens spaces L(p,q) with p > 1. A spherical horizon requires the two asymptotic axes as its neighbors; with ordinary corners the neighbors must be parallel.",
-          "Method. Real parallel transport gives reciprocal spectral matrices with a single negative direction in each pole representation. At an extremal throat, a uniform estimate through both poles of the horizon section gives a positive rank-one double-pole coefficient in each matrix. Smooth polar geometry fixes the primitive scale of the axis vectors even when a principal minor vanishes. Projecting both sides onto a common Euclidean space turns the horizon determinant into a product of two bounded volumes.",
-          "Scope. The smooth, globally hyperbolic exterior has a single standard asymptotically flat end with three-sphere sections, an effective stationary and biaxial isometry action, and one connected regular horizon with a compact spatial section whose torus quotient is an interval. The orbit surface is compact after attaching the horizon collar and truncating the flat end. Every primitive axis is elementary flat, ordinary corners are smooth and unimodular, and there are no other singular or exceptional orbits. Both positive and zero surface gravity, unrestricted angular momenta, arbitrary finite axis chains and exterior two-cycles are allowed."
+          "Results. Which regular five-dimensional vacuum black hole exteriors admit two axial symmetries and a connected horizon? Under the hypotheses below, the exterior and its smooth future horizon boundary belong to the Myers–Perry family or the balanced Pomeransky–Sen'kov black rings, including the singly spinning ring limit and regular extremal members. The two possible horizon topologies are the three-sphere and the product of a circle with a two-sphere.",
+          "Method. Real transport of the vacuum linear system yields reciprocal axis matrices. The determinant constrains the circles adjacent to the horizon, and principal cofactors leave at most one ordinary axis corner. Two spectral moments and the lapse at a surviving corner determine the admissible interval lengths and angular momenta. We realize these data by explicit solutions and match the metrics up to the future horizon.",
+          "Scope. We assume a smooth stationary spacetime with one standard asymptotically flat end, a globally hyperbolic exterior, two commuting axial symmetries, a connected regular future horizon with compact section, regular axes and corners, and a compact truncated orbit space. Mass and angular momenta alone can correspond to distinct exteriors."
         ],
         "pdfs": [
           "Preprint.pdf",
