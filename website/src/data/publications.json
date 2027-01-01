@@ -84,21 +84,22 @@
       },
       {
         "parent": "25566512",
-        "record": "25865576",
+        "record": "25865918",
         "title": "Diffusion, DC Conductivity, and Mobility Edges in the Three-Dimensional Anderson Model",
         "authors": [
           "Jiaxu Wen"
         ],
         "date": "2027-01-01",
-        "version": "3.6.0",
+        "version": "3.7.0",
         "firstDate": "2026-12-23",
         "firstDoi": "10.5281/zenodo.25566513",
-        "doi": "10.5281/zenodo.25865576",
+        "doi": "10.5281/zenodo.25865918",
         "conceptDoi": "10.5281/zenodo.25566512",
         "abstract": [
           "Result. At fixed weak disorder in the three-dimensional Anderson model with independent uniform site energies, we connect the position of the mobility edges with a pointwise law for quantum diffusion. At every energy of the open interior window, the density of states, diffusion coefficient and sharp zero-temperature dc conductivity are continuous, positive and finite and obey the Einstein relation. The two-cut estimate gives an explicit logarithmic rate for the current kernel.",
           "Mobility edges. We extend the fixed-window transport analysis to a moving interval that reaches beyond the clean band. Both the boundary of strong dynamical localization and that of the closed absolutely continuous support are confined near |E| = 6 + 0.08424367… λ². For ℓ = 1 + log(1/λ), the inner error is ελ⁴ℓ¹⁹² and the exterior localization bound has correction λ⁴ log(1/λ)/(72π²) + O(λ⁴). This one-sided coefficient belongs to a sufficient condition for localization. At fixed energy just outside the clean band we obtain at least two transitions as disorder increases. An open family of sloping cuts exhibits at least three. We also control the spectral weight of arbitrarily short intervals within the shifted edge layer.",
           "Dynamics and a static measurement. At individual late times a fixed filter yields a sample-dependent heat-kernel mixture. A shrinking filter wider than inverse time gives a single Gaussian after sample normalization, with convergence in mean absolute error against bounded continuous tests. At inverse-time bandwidth the filter profile remains visible in the averaged law. Two equal-time observables recover the same conductivity σ: the truncated coordinate moment of the Fermi projection has logarithmic coefficient 4σ/π, and the connected structure factor has coefficient 2σ/π multiplying k² log(1/|k|).",
+          "Fixed filters. For a smooth plateau covering a compact set of transport energies, the lower bound on the growth of the disorder-averaged Abel moment depends on the Hausdorff dimension of the set and the infimum of its finite-cube propagation exponents. For the uniform law, this bound applies when the infimum exceeds two. The proof samples the resolvent at a different height for each energy.",
           "Scope. The interior proof uses specified finite-matrix estimates. The number of transitions in the residual strip and critical powers at the actual boundary remain open. The separate conditional GOE comparison on periodic cubes is retained from version 2 with its Gaussian-model hypotheses."
         ],
         "pdfs": [
@@ -207,24 +208,25 @@
       },
       {
         "parent": "25863174",
-        "record": "25863175",
-        "title": "The Cost of Reading a Product Basis and the Gap Between Separable and Two-Way LOCC Distillation",
+        "record": "25866255",
+        "title": "Reading a Product Basis: Irreversibility and the Gap Between Separable and Two-Way LOCC Distillation",
         "authors": [
           "Jiaxu Wen"
         ],
         "date": "2027-01-01",
-        "version": "1.0.0",
+        "version": "2.0.0",
         "firstDate": "2027-01-01",
         "firstDoi": "10.5281/zenodo.25863175",
-        "doi": "10.5281/zenodo.25863175",
+        "doi": "10.5281/zenodo.25866255",
         "conceptDoi": "10.5281/zenodo.25863174",
         "abstract": [
-          "Results. A separable channel recovers a maximally entangled pair of dimension 1369 from every copy of a rank-36 state. Even with unlimited two-way classical communication, local operations lose more than 0.001026 ebits per copy relative to that yield. A partial measurement followed by hashing with quantum side information achieves a loss of about 0.208935 ebits per copy. For a separate task, reading an independent uniform sequence of nine domino states with vanishing word error requires at least about 0.02849 initial Bell pairs per letter.",
-          "Method. An interactive protocol scores well only if its transcript locates each domino while keeping the two cells balanced. A direct product theorem bounds the unassisted word success by the one-letter supremum raised to half the word length. Dephasing the resource bounds the gain by a factor of two per initial Bell pair. In distillation, evaluating the same operations on locally prepared registers and averaging over phases bounds the Bell fidelity even for coherent protocols that never report the labels.",
-          "Scope. The state has local dimension 8214. The distillation bound holds at every block length and output dimension for the norm closure of finite-round LOCC, without shared entanglement or a catalyst. The word task counts the initial supply, including returned pairs, and treats aborts as failures. The stronger constants use Steven Abel's one-letter supremum. Elementary bounds give a rate gap above 0.0001507 ebits per copy and an initial cost above 0.00502 Bell pairs per letter. The smaller encoding of local dimension 27 has a fixed-block obstruction at the full target dimension; its two-way asymptotic rate remains open."
+          "Result. We prove that separable operations (SEP) can recover the full entanglement cost of a bipartite state while two-way LOCC fails to recover even a constant fraction: any complete bipartite orthogonal product basis that cannot be recursively split into locally orthogonal spans has a positive whole-word reading exponent E > 0 (p_n <= 2^(-nE)) and generates a family of states rho_r (r >= 1) with E_C(rho_r) = D_SEP(rho_r) = r ebits per copy and 0 < D_LOCC(rho_r) < log2(1 + 2^(-r)), even though D_SEP > 0 and D_LOCC > 0 remain equivalent at every fixed finite dimension. For the nine-state domino basis, a single rank-36 state of local dimension 8214 yields D_SEP = log2 1369 ebits per copy with a two-way LOCC deficit below 0.209 and above 0.001026 (via Abel's one-letter value) or 0.0001507 (elementary).",
+          "Method. A common Bell-contraction identity links coherent overlap to fixed-register shield statistics without requiring any label report: on the rank-36 state, Sidon-set phase averaging over F_37^2 trades word concentration against reduced purity; on the growing family rho_r, submatrix-incoherent auxiliary bases and local auxiliary purification separate heavy predictors (bounded by word guessing) from light rectangles (canceled by orthogonal relative phase matrices without losing any factor of the target rank).",
+          "Scope. At each fixed state the limit is taken over many copies before increasing the register size. The coding bound concerns classical inputs. In the disposal problem the preparation circuit must clear both instruction copies."
         ],
         "pdfs": [
-          "Preprint.pdf"
+          "Preprint.pdf",
+          "Supplement.pdf"
         ]
       },
       {
@@ -976,6 +978,29 @@
     "en": "Gravitation and quantum fields",
     "zh": "引力与量子场",
     "papers": [
+      {
+        "parent": "25866288",
+        "record": "25866289",
+        "title": "Pinching Limits and Double-Cone Geometry of Five-Dimensional Localized Black Holes and Nonuniform Black Strings",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2027-01-01",
+        "version": "1.0.0",
+        "firstDate": "2027-01-01",
+        "firstDoi": "10.5281/zenodo.25866289",
+        "doi": "10.5281/zenodo.25866289",
+        "conceptDoi": "10.5281/zenodo.25866288",
+        "abstract": [
+          "Result. In five-dimensional static Kaluza-Klein vacuum gravity, both the small localized black-hole branch (S^3 horizon) and the nonuniform black-string branch (S^2 x S^1 horizon) issuing from the fundamental Gregory-Laflamme point admit continuous paths of regular solutions reaching arbitrarily small pinch size. Across all intermediate scales between the pinch and the compactification period, both paths converge smoothly on annuli to the same Ricci-flat double cone of volume density 2/3, and on the final smooth scale every admissible pinching sequence of a fixed topology converges to its unique complete cap; the hole and string caps are locally isometric after exchanging the two round S^2 factors and rescaling by pi, while global coincidence of the limiting exterior with fixed Euclidean time circle remains open. Global convergence of both full tails to one common exterior is equivalent to uniform vanishing of a finite normalized horizon bulge-jet difference at independent sizes, and under global vanishing of the regular exterior kernel the two original seeds are linked by an odd chain of exteriors, so merger fails only through an exterior kernel or at least three distinct exteriors separated by extra regular components carrying fixed-size zero modes on both topologies.",
+          "Method. Combining warped Einstein gradient and curvature estimates, sign propagation for the orbit Jacobian, compact negative-mode tests yielding uniform meridian length bounds, noncollapsed tangent classification, exhaustion of the small-hole end via five-dimensional Tangherlini-Schwarzschild uniqueness, and mod-2 Euler parity on compact subanalytic truncations establishes continuous paths and multiscale cone geometry without an artificial outer wall. The mass and temperature predictions assume a common exterior with vanishing regular kernel and a nonzero response. The supplement reports the sensitivity of the exterior discretization to the mesh and outer boundary.",
+          "Scope. All theorems apply to five-dimensional uncharged, nonrotating static vacuum equilibria with zero cosmological constant, transverse SO(3) and spatial reflection symmetries, one connected nondegenerate horizon, smooth axes, and primitive Kaluza-Klein period, continuing strictly on the equivariant manifolds of the two seeds without extra rods or bubbles."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
       {
         "parent": "25863068",
         "record": "25863069",
