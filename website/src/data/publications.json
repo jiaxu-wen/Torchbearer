@@ -84,19 +84,19 @@
       },
       {
         "parent": "25566512",
-        "record": "25829896",
+        "record": "25865576",
         "title": "Diffusion, DC Conductivity, and Mobility Edges in the Three-Dimensional Anderson Model",
         "authors": [
           "Jiaxu Wen"
         ],
-        "date": "2026-12-31",
-        "version": "3.5.0",
+        "date": "2027-01-01",
+        "version": "3.6.0",
         "firstDate": "2026-12-23",
         "firstDoi": "10.5281/zenodo.25566513",
-        "doi": "10.5281/zenodo.25829896",
+        "doi": "10.5281/zenodo.25865576",
         "conceptDoi": "10.5281/zenodo.25566512",
         "abstract": [
-          "Result. At fixed weak disorder in the three-dimensional Anderson model with independent uniform site energies, we connect the position of the mobility edges with a pointwise law for quantum diffusion. At every energy of the open interior window, the density of states, diffusion coefficient and sharp zero-temperature dc conductivity are continuous, positive and finite and obey the Einstein relation.",
+          "Result. At fixed weak disorder in the three-dimensional Anderson model with independent uniform site energies, we connect the position of the mobility edges with a pointwise law for quantum diffusion. At every energy of the open interior window, the density of states, diffusion coefficient and sharp zero-temperature dc conductivity are continuous, positive and finite and obey the Einstein relation. The two-cut estimate gives an explicit logarithmic rate for the current kernel.",
           "Mobility edges. We extend the fixed-window transport analysis to a moving interval that reaches beyond the clean band. Both the boundary of strong dynamical localization and that of the closed absolutely continuous support are confined near |E| = 6 + 0.08424367… λ². For ℓ = 1 + log(1/λ), the inner error is ελ⁴ℓ¹⁹² and the exterior localization bound has correction λ⁴ log(1/λ)/(72π²) + O(λ⁴). This one-sided coefficient belongs to a sufficient condition for localization. At fixed energy just outside the clean band we obtain at least two transitions as disorder increases. An open family of sloping cuts exhibits at least three. We also control the spectral weight of arbitrarily short intervals within the shifted edge layer.",
           "Dynamics and a static measurement. At individual late times a fixed filter yields a sample-dependent heat-kernel mixture. A shrinking filter wider than inverse time gives a single Gaussian after sample normalization, with convergence in mean absolute error against bounded continuous tests. At inverse-time bandwidth the filter profile remains visible in the averaged law. Two equal-time observables recover the same conductivity σ: the truncated coordinate moment of the Fermi projection has logarithmic coefficient 4σ/π, and the connected structure factor has coefficient 2σ/π multiplying k² log(1/|k|).",
           "Scope. The interior proof uses specified finite-matrix estimates. The number of transitions in the residual strip and critical powers at the actual boundary remain open. The separate conditional GOE comparison on periodic cubes is retained from version 2 with its Gaussian-model hypotheses."
@@ -694,19 +694,19 @@
       },
       {
         "parent": "25821076",
-        "record": "25821077",
+        "record": "25865575",
         "title": "From Ordered Quantum Measurements to Generalized Hydrodynamics in a Bose Gas and a Spin Chain",
         "authors": [
           "Jiaxu Wen"
         ],
-        "date": "2026-12-31",
-        "version": "1.0.0",
+        "date": "2027-01-01",
+        "version": "1.1.0",
         "firstDate": "2026-12-31",
         "firstDoi": "10.5281/zenodo.25821077",
-        "doi": "10.5281/zenodo.25821077",
+        "doi": "10.5281/zenodo.25865575",
         "conceptDoi": "10.5281/zenodo.25821076",
         "abstract": [
-          "Result. In the repulsive Lieb–Liniger Bose gas and the spin-½ XXZ chain, the derivative of a single spatially ordered pair of density readings determines the nonlinear current on the measured spectral rows. The resulting graph transports incident populations across flat portions of the available-state coordinate. Two releases can follow the same weak density trajectory and still have different currents at a prescribed time.",
+          "Result. In the repulsive Lieb–Liniger Bose gas and the spin-½ XXZ chain, the derivative of a single spatially ordered pair of density readings determines the nonlinear current on the measured spectral rows. The resulting graph transports incident populations across flat portions of the available-state coordinate. Two releases can follow the same weak density trajectory and still have different currents at a prescribed time. At fixed positive field the XXX equilibrium blocks have a length-independent expected joining cost, also on two copies.",
           "Method. A compensated rapidity shift in the gas and a physical time increment at a cut in the spin chain implement the same comparison. Differentiating the sharp and smoothed spatial orders under the same density constraints removes a covariance left undetermined by separate averages. Two copies translated to the same center convert entropy saturation and uniqueness into spatial-mean convergence of interval states.",
           "Scope. A linear thermal entropy cost and a deterministic entrance suffice for weak gas transport without a common rapidity envelope. For the stated finite-source spin Gibbs preparations the interval result holds on the easy axis and at each fixed rational easy-plane angle, with field-zero conditions at isotropy. At irrational angles, common-sign fields yield a weak signed spin pair. General currents are identified in space-time; the density graph holds at each time."
         ],
