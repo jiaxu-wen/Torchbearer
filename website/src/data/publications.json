@@ -184,6 +184,72 @@
     "zh": "量子信息与动力学",
     "papers": [
       {
+        "parent": "25863626",
+        "record": "25863627",
+        "title": "The Cost of Stabilizer Encoding on Pauli Channels",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2027-01-01",
+        "version": "1.0.0",
+        "firstDate": "2027-01-01",
+        "firstDoi": "10.5281/zenodo.25863627",
+        "doi": "10.5281/zenodo.25863627",
+        "conceptDoi": "10.5281/zenodo.25863626",
+        "abstract": [
+          "Results. For every prime dimension d of at least five, an explicit memoryless Pauli channel has zero stabilizer capacity in its Pauli basis and transmits at least 1 − h₂(1/4) qubits per use with unrestricted coding. At five levels the separation persists throughout a full-support open ball, with quantum capacity above 45/1024 qubits per use. The largest rate loss over Pauli laws is half the base-two logarithm of d up to an additive constant.",
+          "Method. Rescaling shifts and relabeling stabilizer checks preserves the syndrome and logical-error probabilities at every block length and code dimension. This transfers a converse from a channel with two identical receivers. After doubling the shifts, the receiver can distinguish the translated two-level subspaces without resolving the encoded qubit. For growing dimensions, a Fourier entropy estimate bounds the cost of the residual phase noise.",
+          "Scope. The comparison is between unassisted quantum capacity and isometric encoding onto full joint eigenspaces of commuting Paulis in the fixed noise basis, with arbitrary recovery. A second family starting at seven levels gives a fidelity ceiling of 1/K for every K-dimensional stabilizer code. At dimension 257, independent uniform shift and phase labels on a rectangle give two positive rates separated by more than 73/1152 qubits per use. All single-site Weyl representations of that channel as a Pauli mixture yield the same stabilizer class."
+        ],
+        "pdfs": [
+          "Preprint.pdf"
+        ]
+      },
+      {
+        "parent": "25863174",
+        "record": "25863175",
+        "title": "The Cost of Reading a Product Basis and the Gap Between Separable and Two-Way LOCC Distillation",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2027-01-01",
+        "version": "1.0.0",
+        "firstDate": "2027-01-01",
+        "firstDoi": "10.5281/zenodo.25863175",
+        "doi": "10.5281/zenodo.25863175",
+        "conceptDoi": "10.5281/zenodo.25863174",
+        "abstract": [
+          "Results. A separable channel recovers a maximally entangled pair of dimension 1369 from every copy of a rank-36 state. Even with unlimited two-way classical communication, local operations lose more than 0.001026 ebits per copy relative to that yield. A partial measurement followed by hashing with quantum side information achieves a loss of about 0.208935 ebits per copy. For a separate task, reading an independent uniform sequence of nine domino states with vanishing word error requires at least about 0.02849 initial Bell pairs per letter.",
+          "Method. An interactive protocol scores well only if its transcript locates each domino while keeping the two cells balanced. A direct product theorem bounds the unassisted word success by the one-letter supremum raised to half the word length. Dephasing the resource bounds the gain by a factor of two per initial Bell pair. In distillation, evaluating the same operations on locally prepared registers and averaging over phases bounds the Bell fidelity even for coherent protocols that never report the labels.",
+          "Scope. The state has local dimension 8214. The distillation bound holds at every block length and output dimension for the norm closure of finite-round LOCC, without shared entanglement or a catalyst. The word task counts the initial supply, including returned pairs, and treats aborts as failures. The stronger constants use Steven Abel's one-letter supremum. Elementary bounds give a rate gap above 0.0001507 ebits per copy and an initial cost above 0.00502 Bell pairs per letter. The smaller encoding of local dimension 27 has a fixed-block obstruction at the full target dimension; its two-way asymptotic rate remains open."
+        ],
+        "pdfs": [
+          "Preprint.pdf"
+        ]
+      },
+      {
+        "parent": "25863516",
+        "record": "25863521",
+        "title": "Exact GHZ Distillation Rates for Pure Tripartite States via Adaptive Local Measurements",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2027-01-01",
+        "version": "1.0.0",
+        "firstDate": "2027-01-01",
+        "firstDoi": "10.5281/zenodo.25863521",
+        "doi": "10.5281/zenodo.25863521",
+        "conceptDoi": "10.5281/zenodo.25863516",
+        "abstract": [
+          "Results. This work determines the exact asymptotic rate for distilling Greenberger-Horne-Zeilinger states from any finite-dimensional pure tripartite state under local operations and classical communication. Five equivalent variational formulas over adaptive local measurement trees characterize this rate via receiver Holevo drops, with a quantitative error floor above threshold. Comparing distillation with regularized locally measured correlation isolates a single potentially deficient laboratory, yields equality under cyclic symmetry, improves rates for asymmetric W states, proves exact cut saturation on a continuous asymmetric W-state interval, and bounds distillation rates by outgoing classical message alphabets.",
+          "Method. Achievability employs a staggered finite-block code that decodes stronger receivers before measuring edge-pairing parities and decoding weaker receivers, allowing coherent sorting and state reuse with all phases preserved. Fixed-block computability combines dyadic tables with trace-coordinate polynomial upper certificates and tangent reductions. The alphabet converse combines projected three-experiment relative-entropy tracking, a multiplicative fourth-moment bound, and hardwired reply replay.",
+          "Scope. The analysis covers general finite-dimensional pure tripartite states without entanglement assistance, catalysts, or round limits, while leaving open whether distillation always equals locally measured correlation and whether effective convergence rates exist in the block length."
+        ],
+        "pdfs": [
+          "Preprint.pdf"
+        ]
+      },
+      {
         "parent": "25826492",
         "record": "25826493",
         "title": "Adaptive GHZ Distillation from W States via Local Measurement Records",
@@ -489,6 +555,28 @@
     "en": "Many-body physics and hydrodynamics",
     "zh": "多体物理与流体力学",
     "papers": [
+      {
+        "parent": "25863518",
+        "record": "25863520",
+        "title": "Universal First Waveform at a Generic Dispersive Catastrophe with Third- and Fifth-Order Dispersion",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2027-01-01",
+        "version": "1.0.0",
+        "firstDate": "2027-01-01",
+        "firstDoi": "10.5281/zenodo.25863520",
+        "doi": "10.5281/zenodo.25863520",
+        "conceptDoi": "10.5281/zenodo.25863518",
+        "abstract": [
+          "Results. Near a generic cubic breaking catastrophe of a scalar dispersive equation with smooth wave speed, positive third-order dispersion, and fixed fifth-order dispersion of either sign, the normalized first oscillatory waveform is unchanged by the fifth-order term. For real Schwartz data, smooth solutions persist past breaking across every fixed critical window, while the rescaled field and its first spatial derivative converge uniformly on bounded critical boxes to the real pole-free four-ray Painlevé I hierarchy solution.",
+          "Method. Global skew-symmetry of both odd dispersive operators and the sharp inviscid compression lower bound yield whole-line Sobolev entry estimates to a fixed precritical time without integrability or analyticity. Direct remote-past asymptotics and an energy inequality select the incoming profile. Gluing it to the exact dispersionless tails cancels non-integrable exterior transport, enabling a two-stage proof separating long-time energy transfer from fixed-window continuation across the fold.",
+          "Scope. The theorem proves lifespan divergence beyond breaking on the critical time scale and characterizes the universal profile by incoming energy alone. The proof relies on constant local dispersion and does not claim uniformity in the fifth-order coefficient or the general Hamiltonian conjecture."
+        ],
+        "pdfs": [
+          "Preprint.pdf"
+        ]
+      },
       {
         "parent": "25818440",
         "record": "25855875",
@@ -888,6 +976,97 @@
     "en": "Gravitation and quantum fields",
     "zh": "引力与量子场",
     "papers": [
+      {
+        "parent": "25863068",
+        "record": "25863069",
+        "title": "Nonlinear Instability of Fast Kerr–AdS Black Holes in Four Dimensions",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2027-01-01",
+        "version": "1.0.0",
+        "firstDate": "2027-01-01",
+        "firstDoi": "10.5281/zenodo.25863069",
+        "doi": "10.5281/zenodo.25863069",
+        "conceptDoi": "10.5281/zenodo.25863068",
+        "abstract": [
+          "Result. For each four-dimensional subextremal Kerr–AdS black hole with |Ω_H|L > 1, a single smooth vacuum spacetime approaches that black hole in the infinite past. On a fixed cut of the boundary cylinder its full stress tensor is a positive distance from every axisymmetric tensor, for any axis, and from every image of a nearby Kerr–AdS stress tensor under the connected global conformal group. Taking earlier cuts of the same spacetime gives arbitrarily small initial data that reach this fixed separation in finite elapsed time.",
+          "Method. Starting with one growing gravitational mode from the linear threshold theorem, we continue conserved sources through resonant frequencies, retaining the full time polynomial at each harmonic. A regular conformal wave system realizes the resulting expansion on a common past interval. The ten conserved charges control both changes of rotation axis and noncompact conformal transformations of the comparison family.",
+          "Scope. The boundary condition is smooth conformal Dirichlet reflection. The slices cross the background future horizon, and the initial data satisfy the vacuum constraints and all corner compatibility conditions. The comparison fixes the observed cut, clock and observer. The theorem establishes existence of escaping data at each fast background; the behavior of generic perturbations and the late-time evolution remain open."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
+        "parent": "25863286",
+        "record": "25863287",
+        "title": "Joint Analyticity of Lightest-Particle Scattering on the Physical Sheet",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2027-01-01",
+        "version": "1.0.0",
+        "firstDate": "2027-01-01",
+        "firstDoi": "10.5281/zenodo.25863287",
+        "doi": "10.5281/zenodo.25863287",
+        "conceptDoi": "10.5281/zenodo.25863286",
+        "abstract": [
+          "Results. In local relativistic quantum field theory (d≥2 spatial dimensions), this work builds one joint meromorphic continuation of the connected invariant 2→2 amplitude (reflection-even in two spatial dimensions) of identical lightest scalars carrying all three physical scattering distributions as boundary values. Setting m=1, it covers |t|<R and |s|>C(b)(1+|t|)⁵⁄² uniformly on strict subparabolas |Re √t|<b<√R/2 off normal cuts (R=1 generally; R=4 for bounded subthreshold coupled spins). For R=4, it also covers the real subthreshold region and reaches |Y|≤26.1 on the symmetric imaginary line s=iY (|Y|≤53 in an interacting 2+1D two-field model). Two local 2+1D theories show weakening the spectral assumptions can produce accumulating exchange poles or an inverse-logarithmic branch point.",
+          "Method. A tempered local interpolator, spacelike clustering, and isolated-particle scattering limits construct this branch. Under the ordinary subthreshold spectrum, full-sheet analyticity is equivalent to bounded-band signed spectral cancellations. A unitary scattering operator with spacelike cluster factorization and exact low-energy elasticity violates the cancellation criterion.",
+          "Scope. Positive results assume positive metric, unique vacuum, mass gap, true mass minimum counting charged states, and locally finitely many isolated shells below 2m, without asymptotic completeness. Whether local causality and multiparticle crossing exclude such moving poles at comparable large complex scales remains open."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
+        "parent": "25863202",
+        "record": "25863203",
+        "title": "Six-Particle Crossing and Multiparticle Exchange Through Retarded Edges",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2027-01-01",
+        "version": "1.0.0",
+        "firstDate": "2027-01-01",
+        "firstDoi": "10.5281/zenodo.25863203",
+        "doi": "10.5281/zenodo.25863203",
+        "conceptDoi": "10.5281/zenodo.25863202",
+        "abstract": [
+          "Results. The exact connected amplitudes for two particles producing four and three particles scattering into three are boundary values of one chain of holomorphic germs on the 14-dimensional complex mass shell with momentum conservation. The endpoints are nonempty open physical patches. A separate exchange theorem applies to any fixed two-particle incidence with three or more outgoing particles. Matching the physical patches connects all two- and three-incident six-particle channels. Scalar CPT with compatible phases adds the four-incident channels.",
+          "Method. Two analytic turns bring the physical edges to distinct restrictions of a common retarded distribution. When one incoming leg is exchanged with one outgoing leg, spectrally free cuts allow an arbitrary transfer between two slots. At six legs, two independent null translations in a vacuum-subtracted squared norm constrain the analytic wave front. Lorentz covariance of an individual covector rules out the last forward configuration and permits the wedges to overlap in every mass-shell variable.",
+          "Scope. The argument assumes a positive-metric four-dimensional local scalar theory, a unique vacuum with a mass gap, the spectrum condition, sharp covariant time-ordered products with causal factorization, tempered ordered vacuum products including products with adjoints, and LSZ reduction at stable isolated poles. Lower timelike spectra outside the pole gaps are allowed. From seven legs onward both turns and a real path between the returns are constructed for arbitrary finite lists of at least two particles each. The general analytic join for different numbers of incoming particles remains open."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
+        "parent": "25863517",
+        "record": "25863519",
+        "title": "Certified Approximation of the Intrinsic Hausdorff Dimension of Liouville Quantum Gravity",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2027-01-01",
+        "version": "1.0.0",
+        "firstDate": "2027-01-01",
+        "firstDoi": "10.5281/zenodo.25863519",
+        "doi": "10.5281/zenodo.25863519",
+        "conceptDoi": "10.5281/zenodo.25863517",
+        "abstract": [
+          "Results. We establish an effective analytic characterization of the almost sure intrinsic Hausdorff dimension of two-dimensional subcritical Liouville quantum gravity across the full matter central charge regime below one. The dimension is uniquely pinned down by intervals with geometrically decaying half-widths, obtained by minimizing strictly convex polynomials built from a single charge-independent sequence of rational polynomials uniformly approximating the Liouville first passage percolation exponent.",
+          "Method. Rather than reweighting a fixed geodesic, we work at a fixed coupling and control all competing lattice paths through an exact scale decomposition of a unit-disk overlap Gaussian field. Independent parallel strips and transverse barrier columns give opposite doubling inequalities with explicit numerical constants. An explicit logarithmic map and position-scale white-noise coupling bound the discrete aspect-ratio gap between complementary rectangles before evaluation, while level-set duality expresses crossing means as Gaussian heat transforms of cut-packing linear programs with deterministic quadrature bounds.",
+          "Scope. This construction proves effective computability with certified stopping criteria and uses no fitted normalizations or unknown constants in its error bounds. Direct high-dimensional quadrature remains prohibitive at these conservative cutoffs."
+        ],
+        "pdfs": [
+          "Preprint.pdf"
+        ]
+      },
       {
         "parent": "25826566",
         "record": "25855945",

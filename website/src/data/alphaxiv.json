@@ -267,5 +267,45 @@
     {
       "url": "https://www.alphaxiv.org/abs/2701.scalar-increments-kraichnan-flow"
     }
+  ],
+  "25863068": [
+    {
+      "url": "https://www.alphaxiv.org/abs/2701.kerr-ads-nonlinear-instability-gravitational-waves"
+    }
+  ],
+  "25863286": [
+    {
+      "url": "https://www.alphaxiv.org/abs/2701.lightest-particle-scattering-analyticity"
+    }
+  ],
+  "25863202": [
+    {
+      "url": "https://www.alphaxiv.org/abs/2701.six-particle-crossing-retarded-edges"
+    }
+  ],
+  "25863517": [
+    {
+      "url": "https://www.alphaxiv.org/abs/2701.certified-liouville-quantum-gravity-dimension"
+    }
+  ],
+  "25863626": [
+    {
+      "url": "https://www.alphaxiv.org/abs/2701.stabilizer-encoding-pauli-channels"
+    }
+  ],
+  "25863174": [
+    {
+      "url": "https://www.alphaxiv.org/abs/2701.product-basis-locc-distillation-gap"
+    }
+  ],
+  "25863516": [
+    {
+      "url": "https://www.alphaxiv.org/abs/2701.ghz-distillation-adaptive-local-measurements"
+    }
+  ],
+  "25863518": [
+    {
+      "url": "https://www.alphaxiv.org/abs/2701.universal-waveform-dispersive-catastrophe"
+    }
   ]
 }
