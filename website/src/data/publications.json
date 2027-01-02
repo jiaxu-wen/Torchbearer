@@ -788,21 +788,22 @@
       },
       {
         "parent": "25819037",
-        "record": "25820307",
+        "record": "25892761",
         "title": "How Many Initial Windows Predict a Spin Wave?",
         "authors": [
           "Jiaxu Wen"
         ],
-        "date": "2026-12-31",
-        "version": "1.1.0",
+        "date": "2027-01-02",
+        "version": "1.2.0",
         "firstDate": "2026-12-31",
         "firstDoi": "10.5281/zenodo.25819038",
-        "doi": "10.5281/zenodo.25820307",
+        "doi": "10.5281/zenodo.25892761",
         "conceptDoi": "10.5281/zenodo.25819037",
         "abstract": [
-          "Result. How many initial intervals must be measured jointly to predict a later spin wave? For a single diffusive-scale detector in the zero-field easy-axis XXZ chain at infinite temperature, fix the thermal mean energy and a total relative entropy budget of 0.5 nat. At tolerance 0.075 thermal standard deviations, exactly four windows are needed under an operator likelihood band of 0.2 to 1.8 times the reference state. Without the band, every fixed order fails. The error exceeds 0.45 even for a suitably slowly growing number of windows.",
-          "Method. A microscopic displacement estimate converts the prediction problem into approximation of a randomly translated spin wave. The band gives a Gaussian absolute-error problem. Under total relative entropy, rare events can repair higher moments at vanishing cost, leaving the minimax radius at its two-window value. Histogram matching and a correction of the two thermal edges of each cell realize exact finite-volume equality on all allowed window unions.",
-          "Scope. The spin formulas cover fixed finite nonnegative inverse temperature and windows of diverging, sublinear width. A separate test in the repulsive Lieb–Liniger gas uses ordered limiting moments of calibrated initial waves. For a single bare density wave, thermal averages of Poisson tails determine the sharp errors in the final large-aspect limit. A moving hard-rod pulse illustrates the distinction between fluctuation and ordinary density resolution."
+          "Results. We determine the initial spatial data, measurement precision and sample complexity required to predict a diffusively scaled spin wave in the zero-field easy-axis spin-1/2 XXZ chain at fixed finite inverse temperature.",
+          "For full complex reduced density matrices on unions of at most k sliding windows of width w_L → ∞ with w_L = o(L), bounded likelihood ratios yield finite required orders (illustrated by a certified infinite-temperature cosine-train benchmark where tolerance 0.075 requires order four inside 0.2 to 1.8 times the reference state, whereas every fixed order fails without this band under the same 0.5-nat entropy budget with the same thermal mean energy) and polynomial sample costs in the system scale, separated from relative entropy at infinite temperature by a sharp convex tail transition. With total relative entropy as the sole tail constraint, allowing k to grow with L uncovers two strictly separated error plateaus 0 < B₂ < A for every positive budget, with window orders of √(L/w_L) between them and L/√(w_L) below B₂. Below B₂, writing m = L²/w_L, sufficiently small adversarial trace-norm error delta per reduced matrix forces order max{√(m), m/log(1/delta)} up to constants, and adaptive fresh-copy estimation obeys log(1 + S) of order m/k for C₀√m ≤ k ≤ m, proved via a positive random-segment decomposition of one-dimensional Gibbs states, Chebyshev sign interpolation, and Bernoulli thinning.",
+          "Removing the block-count cap entirely and granting real and complex instruments the same disjoint width-w blocks on each copy reveals a sharp cost threshold on the time-even spin wave Y_e = (Y_+ + Y_-)/2 at positive inverse temperature and Cβ log L ≤ w = o(L), for sufficiently large Cβ: although a thermal YY-bond relay makes exact real expectation records asymptotically error-free, a stopped bond vote and termwise boundary-deletion bounds prove that below the direct real prediction radius R_dir > 0 complex local measurements require Θ(1) copies whereas real local measurements require exp(Θ(L²/w)) copies and exp(-Θ(L²/w)) per-product precision, while a constant number of copies with real effects already suffice above R_dir.",
+          "Scope. All results hold in the infinite-volume-first scaling limit with exact thermal total mean energy (without imposing a sharp energy shell) and are conditional on the published microscopic strong transport approximations; compact companion analyses cover the calibrated finite-coupling repulsive Lieb-Liniger Bose gas, the ballistic spin clock, and classical moving hard rods."
         ],
         "pdfs": [
           "Preprint.pdf",
@@ -1118,21 +1119,20 @@
       },
       {
         "parent": "25867123",
-        "record": "25867124",
-        "title": "Crossing at Arbitrary Finite Multiplicity in a Cyclic Local Scalar Field System",
+        "record": "25892763",
+        "title": "Crossing at Arbitrary Finite Multiplicity for Charged and Composite Particles in Graded Local Field Systems",
         "authors": [
           "Jiaxu Wen"
         ],
-        "date": "2027-01-01",
-        "version": "1.0.0",
+        "date": "2027-01-02",
+        "version": "1.1.0",
         "firstDate": "2027-01-01",
         "firstDoi": "10.5281/zenodo.25867124",
-        "doi": "10.5281/zenodo.25867124",
+        "doi": "10.5281/zenodo.25892763",
         "conceptDoi": "10.5281/zenodo.25867123",
         "abstract": [
-          "Result. At seven external legs we connect two-to-five production to three-to-four scattering on the 17-dimensional conserving complex mass shell. At eight legs both lists can have three daughters, and the continuation connects two-to-six to four-to-four. For every fixed finite multiplicity and every pair of crossed assignments with at least two particles on each side, the exact connected scattering distributions on nonempty open physical patches are boundary values of a single chain of holomorphic elements.",
-          "Method. Two translated discs reach distinct real neighborhoods of the same generalized retarded distribution. The earlier six-particle construction supplied the returns for long lists and the fixed two-incident exchange. The new join excludes convex combinations of candidate singular directions by moving two boost-cut levels. Ordered products of smeared scalar fields and a simultaneous scattering limit recover the physical spin and species indices, with PCT pairing on reversed legs.",
-          "Scope. The setting is a four-dimensional positive-metric local scalar Wightman system with forward spectrum, a cyclic unique vacuum and a positive mass gap. Each chosen mass shell is isolated on both sides in the full translation spectrum and has finite total fiber multiplicity. This replaces sharp time-ordered products and assumed pole reduction by a probe construction but requires stronger spectral isolation. The continuation is between open patches, with no global single-valuedness assumption."
+          "Results. Building on the arbitrary-multiplicity geometric continuation of our earlier scalar edition, we prove exact multiparticle crossing for charged, spinning, fermionic, and composite stable particles in four-dimensional positive-metric, polynomially vacuum-cyclic, graded-local Wightman field systems with normal spin-statistics, forward spectrum, unique vacuum, positive vacuum mass gap, and compact internal symmetry accessible by local field projections. In Theorem A, each selected positive mass hyperboloid need only be isolated on both sides in its compact charge type and conjugate — unrelated charge sectors may carry continua across that mass — with finite selected fiber multiplicity; no elementary interpolator per particle, sharp chronological product, or asymptotic completeness is assumed. For every finite labeled list and any two crossed assignments with at least two particles on each side, nonempty relatively open physical patches are joined by a finite chain of full holomorphic elements whose boundaries are the exact stripped connected scattering distributions, with physical PCT conjugation in local spin coordinates and exact spin-statistics signs; the scalar theorem follows as a corollary.",
+          "In Theorem B we drop the finite-rank assumption, establishing crossing for every finite-multiplicity spin type even with infinitely many other spins present, and for every prescribed multiplicity vector approximated in full multiplicity norm at error O_A(exp(−An)) for every A > 0 by a single sequence of compact local operations satisfying the stated wedge and PCT conditions, with cost C exp(bn) and working-origin radius O(√n) sharing a common slot spectral window, using uniform Baire corridors, entire opposite-wedge boost pairs, and real-boost Laurent reproduction without inverting an infinite residue matrix. We also analyze single-particle sides under sector isolation and establish two structural obstructions — a four-dimensional generalized free field net with compact local observation yet trivial scattering, and an oblique-tube rank obstruction for spacelike-cone charges — distinguishing failure of a preparation or support-cone proof from a counterexample to crossing."
         ],
         "pdfs": [
           "Preprint.pdf",
