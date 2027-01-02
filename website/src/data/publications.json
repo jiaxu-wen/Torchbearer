@@ -207,6 +207,29 @@
     "zh": "量子信息与动力学",
     "papers": [
       {
+        "parent": "25897990",
+        "record": "25897991",
+        "title": "Nonvanishing Fidelity and the Role of Feedback in Mixed-State Entanglement Conversion",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2027-01-02",
+        "version": "1.0.0",
+        "firstDate": "2027-01-02",
+        "firstDoi": "10.5281/zenodo.25897991",
+        "doi": "10.5281/zenodo.25897991",
+        "conceptDoi": "10.5281/zenodo.25897990",
+        "abstract": [
+          "Results. This work characterizes when a full multi-copy delivery of bipartite entangled states can retain nonvanishing squared fidelity above the reliable asymptotic conversion rate, and determines how much classical feedback and coherent quantum coupling are needed to beat fundamental entanglement conversion thresholds. For arbitrary finite-dimensional bipartite states, the subsequence and all-length nonvanishing-fidelity thresholds are determined by a single square-root count window on the support of the target: retaining any fixed fraction strictly between zero and one after a common random permutation converts window mass w into squared whole-output fidelity at least c w^nu, with constants independent of the protocol and blocklength. When the source is distillable, the strong converse for every target is shown to be equivalent to upper-tail concentration of local tomographic scores above their optimal expected values. At a budget of 8/3 Bell pairs per copy, a four-basis qutrit state has optimal squared-fidelity exponents 2/3 for extraction and 1/6 for formation.",
+          "Method. To connect empirical output counts to whole-output fidelity without postselection, we combine a symmetric-subspace deletion lemma with informationally complete tomography and, for distillable sources, sublinear-entanglement LOCC decorrelation and small-distance state conversion. For unrestricted separable operations, we introduce a simultaneous spectral-cut analysis on mixed input decompositions that controls local ranks and residual mutual information on all likely histories, yielding exponential converses across a family of regularized mixed-roof entropy functionals. For Bell distillation under restricted feedback, we represent the mixed source as an isometric channel evaluated on a prescribed faithful input, combining marginal port simulation, low-degree binomial input cutoffs, and blowing-up image-projector approximations to obtain exponential decay above the one-way Bell yield whenever reverse classical communication is sublinear. To handle unlimited two-way classical feedback with bounded quantum ancestry k = o(n), we construct a multiplicative price supermartingale whose maximal inequality controls component-wise entanglement without round-count loss and interfaces directly with a collective one-way terminal stage.",
+          "Scope. The window criterion and quantitative thinning bound hold for all finite-dimensional bipartite states, whereas the neighborhood boundary characterization, revenue-test equivalence, and full-rank reduction rely on a distillable source. The sublinear-feedback converse holds against the one-way Bell yield benchmark, and the bounded-ancestry converse holds against arbitrary additive entanglement prices when maintained to the end, or against the two-way Bell yield when followed by a collective one-way terminal stage with o(n/k) additional reverse bits; every strict two-way Bell subrate is attainable in the latter class for any diverging sublinear ancestry cap. Under completely unrestricted two-way LOCC with linear reverse feedback and full-stock coherent merging, the general upper-tail concentration problem and general strong converse remain open, as does identifying the reliable rate with the assisted price ratio for pairs of zero-yield entangled states."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
         "parent": "25895594",
         "record": "25895595",
         "title": "Optimal Conversion Rates of Bipartite Quantum Channels",
@@ -670,6 +693,29 @@
     "en": "Many-body physics and hydrodynamics",
     "zh": "多体物理与流体力学",
     "papers": [
+      {
+        "parent": "25897987",
+        "record": "25897988",
+        "title": "Spin-Grating Reversal, Diffusion, and Rotating Echoes in the Cubic Hubbard Model",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2027-01-02",
+        "version": "1.0.0",
+        "firstDate": "2027-01-02",
+        "firstDoi": "10.5281/zenodo.25897988",
+        "doi": "10.5281/zenodo.25897988",
+        "conceptDoi": "10.5281/zenodo.25897987",
+        "abstract": [
+          "Results. We establish a unified microscopic derivation of spin-grating release, spin diffusion, and rotating Hahn spin echoes in the three-dimensional cubic Hubbard model prepared in stationary infinite-temperature product states with arbitrary spin fugacities. Before diffusion sets in, we prove two measurable sign reversals: a uniform analytic bound showing that a balanced axial spin grating reverses contrast at every interior filling, and an analytically certified reversal of the refocused transverse echo principal phase when only the peak gradient is increased at fixed polarization and coupling. In the competing-exchange regime where magnetization scales with the dimensionless coupling, the same balanced zero-wave equilibrium current spectrum governs the initial kinetic current damping rate, the balanced spin diffusivity (numerically 15.943 a_lat^2 J^3 / (hbar U^2) at half filling), and the complex attenuation and phase of long-wave echoes across both iterated limits and a proved joint long-wave, weak-coupling window.",
+          "Method. Taking the thermodynamic limit first, differentiating the initial preparation at zero amplitude, and then taking weak coupling, we control the full many-body quantum response across time-dependent gradient reversals and jumps using an ordered Duhamel hierarchy in the stationary Wick basis. Tracking correlations continuously across field switches yields the driven kinetic equation with a projected exchange rotation term, together with an improved relative error when exchange outpaces collisions and a low-frequency static resolvent estimate that reaches the diffusive scale. Complementary spectral and numerical analyses—verified across independent Fourier, angular, and unprojected quadratures—separate rigorous analytic bounds from converged half-filling transport constants.",
+          "Scope. The results apply to infinite-temperature stationary product states of the nearest-neighbor cubic Hubbard model, with boundary extensions to saturated states and explicit comparisons against strong-coupling 2D spin-transport experiments, finite-temperature 3D cubic mass-current Born calculations, and coherent two-particle revivals. Holding a fixed nonzero polarization as the coupling vanishes qualitatively changes the echo: finite attenuation shifts to O(U/J) wave vectors, adiabatic ramps follow an isolated gapped eigenmode, abrupt plateaus undergo a directional dephasing transition governed by the cubic Watson integral, and statistical mixtures of polarizations with identical one-body data incur strictly positive excess attenuation. Power-law joint diffusive paths and the dc limit at fixed coupling remain open."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
       {
         "parent": "25894551",
         "record": "25894552",
@@ -1185,6 +1231,74 @@
     "zh": "引力与量子场",
     "papers": [
       {
+        "parent": "25897674",
+        "record": "25897675",
+        "title": "Gravitational Geons in Asymptotically Flat Vacuum: Confinement Time and the Cost of Perturbations",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2027-01-02",
+        "version": "1.0.0",
+        "firstDate": "2027-01-02",
+        "firstDoi": "10.5281/zenodo.25897675",
+        "doi": "10.5281/zenodo.25897675",
+        "conceptDoi": "10.5281/zenodo.25897674",
+        "abstract": [
+          "Results. We construct smooth, complete, one-ended asymptotically flat vacuum initial data in four-dimensional general relativity that realize self-gravitating gravitational geons of fixed ADM mass M and fixed spatial size across arbitrarily many light-crossing times. Evaluating confinement by exterior normal clocks on a marked observing tube at reference areal radius 6M, enclosed Hawking mass, positive circulating wave energy, and the escape of a future null geodesic from every interior event to anchored future null infinity separates two distinct orders of choice. When a finite duration is prescribed before selecting the carrier wavelength, exact vacuum solutions pass for arbitrarily many measured diameter crossings and orbital revolutions, and a separate diagonal exhaustion resolves the long-time weak vacuum approximation problem for a detached static massless Einstein-Vlasov shell in every finite local L^p space. When instead a dyadic carrier scale h = 1/N is fixed first and a single random realization is frozen on an event of probability tending to one, the guaranteed exterior proper time grows at least as M(sqrt(2/3) - h^alpha) times the square root of the sevenfold iterated logarithm of 1/h, while the scale-weighted k-derivative distance to failing perturbations obeys a two-sided bracket between c_* h^1.53 (p/h)^(k - 0.47) and C_* sqrt(p) for 0 < p <= h, yet collapses to zero in first-derivative energy distance and in uniform metric error plus H^s x H^(s-1) for 1 <= s < 3/2.",
+          "The method overcomes the focal-point breakdown of regular optical phases and finite-time breakdown of strong multi-stream null-dust limits by embedding a smooth detached inner-branch static massless Einstein-Vlasov shell into closed conformal spatial slices via a Schwarzschild hyperboloidal bend and a stationary negative-scale cap separated from future null infinity by a slow-cone barrier. Exact vacuum constraints are solved on a preparation annulus using angular intensity modulation and lifted to constrained conformal data, with transported frequency cutoffs controlling first jets on the observing tube collars and purely spatial short-line averages controlling the slice wave stress. For a frozen realization, a supported constraint difference lemma cancels the leading Gaussian and centered fields in physical differences, lifting low-frequency physical perturbations into the parameter-dependent linear field without an infinite-dimensional covering net, while tracking time-dependent constants through six iterated-logarithm levels, a zero-data difference multiplier for the highest paraproduct, and a low-field commutator cancellation on the tube collars.",
+          "The scope of these bounds highlights the sharp physical distinction among three ways of perturbing a vacuum geon. The upper perturbation bound and zero low-regularity infimum come from inserting a rescaled, initially untrapped vacuum implosion seed off-center in the flat core and compensating its mass inside the shell: the ADM mass and the early static exterior cylinder at 6M remain completely unchanged, yet a trapped sphere rapidly bounds a spacelike ball that blocks every causal signal from an initial emitter. By contrast, an explicit O(h) non-spherical quadrupole excitation of the original circulating shell is resolvable at preparation by a paired quadratic readout and survives through the entire guaranteed horizon, whereas replacing the circulating wave directions by a narrow cross-polarized outgoing cone produces a calculable half-mass leakage time with continued interior visibility. The guaranteed horizon is an asymptotic lower bound rather than an exact first-exit formula, and determining whether the unperturbed positive-thickness circulating wave shell eventually disperses, collapses, or survives forever remains an open problem distinct from zero-thickness membrane and surface-fluid instabilities."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
+        "parent": "25897976",
+        "record": "25897977",
+        "title": "Instability of Fat Black Rings and Stable Uniqueness at Fixed Horizon Topology",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2027-01-02",
+        "version": "1.0.0",
+        "firstDate": "2027-01-02",
+        "firstDoi": "10.5281/zenodo.25897977",
+        "doi": "10.5281/zenodo.25897977",
+        "conceptDoi": "10.5281/zenodo.25897976",
+        "abstract": [
+          "Results. In five-dimensional vacuum general relativity, two balanced black rings with different horizon sizes can share the same mass and angular momenta. Addressing Kol's stable uniqueness question, we prove that every strictly fat balanced Pomeransky–Sen'kov black ring, throughout its nonextreme domain including nonzero transverse spin and the singly spinning Emparan–Reall limit, admits a real biaxisymmetric exponentially growing non-gauge vacuum mode that is smooth on the axes and the future event horizon, outgoing at spatial infinity, and charge preserving. Smooth linearized data generate an exponentially growing gauge-invariant signal on a compact exterior region, ruling out locally bounded general linear evolution modulo gauge. We further construct exact smooth vacuum solutions with identically matching asymptotic charges whose initial data on a future-crossing slice to an interior outflow cut converge in every fixed high-order polynomially weighted Sobolev norm to the stationary ring, yet whose induced exterior Cauchy data later maintain a uniform positive separation even under independent small reslicings of both the perturbed and reference surfaces. Combined with the stationary exterior classification for two axial symmetries and one connected horizon, this establishes stable uniqueness at fixed asymptotic charges and fixed horizon topology in all three senses, without inferring stability of the thin branch.",
+          "The proof resolves three core analytical obstacles: excluding nonintegrable stationary kernels via an unbalanced cone-angle deformation, preventing horizon concentration of the canonical potential through a strict trace bound for transverse trace-free data, and bypassing a critical scalar weight obstruction in four spatial dimensions that breaks earlier weighted constraint-projection estimates even on compact sources. Finally, we determine the exact remaining coexistence strip between thin rings and spherical Myers–Perry black holes when horizon topology is not fixed, explaining why nonaxisymmetric radiative flux balance leaves the topology-free question open."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
+        "parent": "25897985",
+        "record": "25897986",
+        "title": "When does a vacuum black string lose its last growing mode?",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2027-01-02",
+        "version": "1.0.0",
+        "firstDate": "2027-01-02",
+        "firstDoi": "10.5281/zenodo.25897986",
+        "doi": "10.5281/zenodo.25897986",
+        "conceptDoi": "10.5281/zenodo.25897985",
+        "abstract": [
+          "Results. We determine when a static vacuum Kaluza-Klein black string with fixed primitive circumference and fixed conserved charges loses its last linearly growing mode. For any regular string in spacetime dimension D >= 5, we prove a fixed-charge index theorem giving the exact growing-mode count N_even = I - e in the rotation-invariant, circle-reflection-even sector and the unrestricted bounds I - e <= N_grow <= I_all - e over all spatial perturbations, where I and I_all are strict negative indices of the filled static Euclidean Einstein form and e in {0, 1} is the mass-constraint subtraction determined by the fixed-temperature kernel or by the temperature-to-mass response sign. The counts govern both smooth fixed-charge Cauchy data with zero initial metric variation and separated positive-exponent vacuum modes regular across the future horizon, with all growth exponents real. Applying this index rule to the fundamental Gregory-Laflamme bifurcation proves rigorously that D = 14 is the first dimension admitting no growing mode immediately off bifurcation. At finite distortion, numerical evidence places the last loss at the mass maxima in D = 12 (near distortion lambda = 0.331943, after an earlier temperature minimum near lambda = 0.258454 leaves one mode intact) and D = 13 (near lambda = 0.135154), producing two equal-mass, equal-circumference examples of modal coexistence with linearly stable thick uniform strings. In five dimensions, under a strict oriented stream-chart hypothesis along the continuation from the fundamental seed, we prove the exact unrestricted formula I >= 1, I_all = I + 3 I_1, and N_grow = I - e + 3 I_1, showing that losing a single last mode must occur in the spherical sector, that exactly one growing mode occurs near onset even though the entire mean-zero harmonic conformal trial class has positive energy there, that growth returns on covered pinching tails, and that the spherical-even kinetic operator has trivial kernel at zero frequency despite the continuum edge.",
+          "The proof architecture links Euclidean static inertia directly to Lorentzian evolution and horizon regularity. Forward Neumann and reverse transverse-traceless lifts equate the unconstrained spatial Hessian on scalar-flat minimal-cut data to the filled Euclidean Einstein form, while differentiated stationarity and a Fredholm boundary pairing identify the mass subtraction e and a finite-kernel Schur-complement rule for degenerate or joint stationary turns. Equivariant bolt-collar repairs and orbit stream-function shifts realize finite negative fixed-mass planes by smooth rapid velocities in the self-adjoint evolution operator; compactly supported divergence-free stresses, vacuum Raychaudhuri analysis at the exceptional horizon frequency s = kappa, and a meromorphic future-crossing wave-gauge resolvent establish exact correspondence with future-regular separated modes. Near bifurcation, fixed-reference Lyapunov-Schmidt reduction orients the crossing static square by -d beta'(d), stream-coordinate reduction maps the branch to a scalar Euler equation whose quartic saddle-point functional is enclosed rigorously in exact rational arithmetic for D = 5 through 14, and uniform angular comparison certifies positivity of all noninvariant harmonics off translations in D = 14. In five dimensions, strict stream positivity eliminates the odd spherical index, weighted Bochner-Hardy and gauge-reduced actions exclude axial and higher polar modes, a stream-function shift with physical boost subtraction attains the polar dipole multiplet, and an orbit-annulus reduction yields background-moment growth tests applied to covered pinching tails. At finite distortion in D = 11 through 14, compactified conformal-coordinate collocation is combined with weighted static-form inertia counts, independent horizon-Jacobi and bulk-moment mass-corrected trials, and split complement projection diagnostics.",
+          "The scope separates proven theorems from finite-deformation numerical evidence and highlights structural limits at turning points. Only the local onset threshold at D = 14 and the five-dimensional structural, onset, zero-kernel, and pinching-tail results are proved without discretization; in D = 12 and D = 13, the collocated backgrounds lack uniform nonlinear inverse bounds and the infinite omitted radial, periodic, and asymptotic-tail scalar spectrum remains uncertified, while a careful error separation at D = 11 (lambda = 0.75) reveals that an apparent stable window arose from severe bolt-collar quadrature and angular trial-space bias rather than true stabilization. Consequently, D = 12 is the lowest numerical example found here, while the global minimum dimension and intermediate five-dimensional arms remain open. Furthermore, at a mass turn with nonzero temperature slope, the branch tangent carries an irremovable asymptotic circle-mean Coulomb tail (whose formal kinetic norm diverges in D = 5 and D = 6) and a horizon-shape obstruction to velocity representation, even though strict growth is excitable at zero initial metric variation. Where I_all = 1 and the mass response is negative, energy conservation bounds compact exterior Sobolev norms modulo gauge, whereas at a mass maximum (zero mass response) the physical response line decouples from the quotient norm, uniform nondegenerate control up to the future horizon remains open, and a cubic throat-area excess in time-symmetric constraint data obstructs universal settling to nearby equilibria under standard area-increase and censorship assumptions."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
         "parent": "25895592",
         "record": "25895593",
         "title": "Equal Angular Energies, Opposite Conversion of Gravitational and Electromagnetic Waves",
@@ -1673,22 +1787,44 @@
     "zh": "手征物质",
     "papers": [
       {
-        "parent": "25895590",
-        "record": "25895591",
-        "title": "Anomaly Cancellation, Local Realization, and Full Low-Energy Spectrum of Chiral Weyl Matter for Compact Connected Lie Groups",
+        "parent": "25897983",
+        "record": "25897984",
+        "title": "A Single Chiral Multiplet at the Ends of Strings in a Bosonic Lattice",
         "authors": [
           "Jiaxu Wen"
         ],
         "date": "2027-01-02",
         "version": "1.0.0",
         "firstDate": "2027-01-02",
+        "firstDoi": "10.5281/zenodo.25897984",
+        "doi": "10.5281/zenodo.25897984",
+        "conceptDoi": "10.5281/zenodo.25897983",
+        "abstract": [
+          "Results. We construct three-dimensional local lattice Hamiltonians acting on ordinary tensor products of finite-dimensional bosonic sites, with no prescribed background spin structure, whose only propagating massless matter is a single left-handed Weyl multiplet: either the 16 spinor of Spin(10) or the isospin-3/2 quartet of SU(2). Because bounded operators supported on disjoint bosonic tensor factors commute, odd chiral excitations cannot be created locally; instead they appear as the separated endpoints of open strings obeying fermionic exchange statistics. All microscopic parameters—cell size, interaction range, harmonic-shell penalties, plaquette stiffness, and edge-singlet penalty—are fixed independently of the volume. A single binary gauge field (P) suffices for the 16 on SO(10) sites and for the quartet on genuine SU(2) sites that permit local half-integral bosonic states. On quotient SO(3) tensor sites, where the central lift acts trivially at every vertex, the Wang-Wen-Witten Spin-SU(2) anomaly requires a second independent binary flux (K) accompanied by a massive half-integral-isospin bosonic charge. On a periodic cubic three-torus of side L, we determine the complete scaled low-energy spectrum and microscopic left-handed helicity, resolving how eight flat winding sectors coexist with a unique global ground state in the single-field models (located in the all-antiperiodic sector, separated from the remaining sectors by O(1/L) Casimir splittings), while the two-field SO(3) quartet has 64 flat sectors and an eight-state lowest cluster split by at most O(L^-5).",
+          "The construction separates isolating one left-handed Weyl cone from realizing its odd charges in a bosonic tensor product. An auxiliary parent Hamiltonian pairs the seven doublers around a fluctuating cell frame, transports the paired sea with every frame update using a localized real phase correction, and inserts a twelfth-power Laplacian filter on every nonkinetic fermion leg to achieve strictly finite range and an order-24 suppression at the Weyl node. For the SO(3) quartet, compatibility with an independent frame-reversal twist K is established by a stable nullhomotopy from real projective seven-space into U(12)/O(12) using Bott periodicity. Gauging the commuting involutions P and K through local vertex flag constraints and edge-singlet projectors produces an ordinary bosonic tensor product whose good-edge subspace is isometrically equivalent to the Gauss-projected parent-plus-qubit model. To control arbitrary frustrated flux configurations—where membrane link reversals perturb O(r^2) matter terms across only 4r violated plaquettes—we remove both the vacuum column and vacuum row by two local cover similarities truncated by diameter before folding into the box, bound positive-row flux leakage, and bracket the filled Dirac sea by smooth Chebyshev polynomials using only the O(t^3) flat local weight below energy t. This yields an O(r^-18/5) diagonal error summable in three dimensions without any flux-core gap assumption, proves a uniform flux-perimeter energy bound, supports local dynamical flux-loop motion that breaks static loop conservation while keeping the flat space gapped, and enables Schur-complement Riesz-contour counting and microscopic helicity verification without bounding similarity condition numbers.",
+          "The scope of the structural lower bounds is sharply delimited. Within an explicitly stated class of unbroken homogeneous finite gauge completions whose remainder on lifted backgrounds is unitary and invertible, anomaly, bordism, and Cartan-path continuation arguments prove that no central three-torus holonomy triple can be discarded by temporal projection, forcing at least 8 surviving winding triples for one binary flux and at least 64 triples plus all four central sign combinations (including a massive half-integral boson and an integral fermion) for the SO(3) quartet—matching the microscopic constructions. Independently of any gauge-group assumption, SL(4,Z) covariance of a free-Weyl parity-projected partition function on oriented flat four-tori proves from rectangular-torus asymptotics and Laplace-transform uniqueness that all eight spatial spin-winding sectors are compulsory, though it leaves their common multiplicity unfixed. Unlike earlier fermionic lattice models and existence theorems formulated on fermionic microscopic sites with an independent classical spin background, the present results address genuine bosonic tensor-product sites and fixed global internal symmetries; unconditional minima over arbitrary unrestricted gapless completions, the exact finite-size splitting within the O(L^-5) eight-state ground cluster of the two-field quartet, the full curved-spacetime invertible response of the microscopic cubic Hamiltonian, and dynamical quantization of continuous gauge fields remain open."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
+        "parent": "25895590",
+        "record": "25897680",
+        "title": "Anomaly Cancellation, Local Realization, and Full Low-Energy Spectrum of Chiral Weyl Matter for Compact Connected Lie Groups",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2027-01-02",
+        "version": "1.1.0",
+        "firstDate": "2027-01-02",
         "firstDoi": "10.5281/zenodo.25895591",
-        "doi": "10.5281/zenodo.25895591",
+        "doi": "10.5281/zenodo.25897680",
         "conceptDoi": "10.5281/zenodo.25895590",
         "abstract": [
-          "Results. For any compact connected Lie group G and finite-dimensional unitary representation V on a three-dimensional spin lattice with an independent spin structure, on-site G action, and conserved fermion parity at neutrality, a complete charged local Weyl matter theory is realizable by a static finite-range Hamiltonian with fixed finite site Hilbert space and no extra infrared sector if and only if the full ordinary-spin anomaly vanishes: both linear and polarized cubic traces vanish on the Lie algebra and the reduced Dirac eta phase equals one on every closed spin five-manifold carrying a principal G-bundle. This criterion is equivalent to the vanishing of the shifted realification class r(b^{-1}[E]) in KO^2(B) over a finite six-dimensional approximation to BG, and reduces via Yuan's spin-bordism theorem after local and unit-instanton parity tests to one lens-space background L(n,1) x T^2 per same-prime cyclic torsion pair in pi_1(G), as demonstrated by the SU(2)^3/Z_2^2 trifundamental negative control. Whenever the criterion holds, the constructed filtered Hamiltonian reproduces the full ordered low-energy many-body spectrum at zero field to O_Z(L^{-4}) relative to sine dispersion sums, reproduces the full spectrum in arbitrary smooth static backgrounds—including nonliftable principal bundles and non-spin real references, illustrated analytically by an 11-color U(2) flux benchmark with cluster ranks 1024, 12288, and 12288—to O(L^{-3+9/50}), and yields exact 4^r ground degeneracies for resonant flat holonomies on trivializable bundles. Specializing to compact simply connected semisimple groups recovers the explicit cubic-trace and even-instanton-index criterion with an original-rank real structure requiring no neutral padding in any rank, together with exact optical conductivity and long-root chiral winding transfers that separate the two 27-color theories SU(6): 15 + 2 bar-6 and SU(3): 6 + 7 bar-3 by an exact factor of two despite identical first three zero-field shell multiplicities (432, 1296, 93096).",
-          "The method unites three ingredients without lifting the symmetry group to its universal cover or assuming a Clifford trace. First, the Atiyah-Bott-Shapiro spin orientation, Anderson self-duality of periodic real K-theory, and a relative BSU(d)^{(6)} bordism argument identify r(b^{-1}[E]) with the full integer index and reduced eta phase without choosing a functorial splitting; exactness of the Bott sequence then supplies a symmetric unitary pairing matrix B(y) on the 5-connected principal space downstairs (using at most five neutral padding colors when dim V < 6 and none for dim V >= 6, or none in all ranks for simply connected semisimple groups). Second, high-momentum flattening with the fourth-order Laplacian filter F(k) = Delta(k)^2, horizontal Fock transport along single-vertex updates, and real curvature fluxes averaged over independent local reference frames cancel the vacuum Berry phase around every update cycle via six-dimensional fillings in the associated bundle, yielding a strictly finite-range static Hamiltonian on bi-invariant harmonic shells of L^2(G) with exact covariant link coupling via Delta_U^2. Third, working in a global smooth trivialization of the SU(N) electron bundle while leaving the principal and real reference bundles nontrivial, a single Banach contraction in a coarse-cell orbit norm establishes a unique gapped ground state for a temporarily lifted comparison Hamiltonian, after which Majorana averaging separates the sampled continuum Weyl modes and proves that the same complementary Hamiltonian remains gapped when the lift is removed.",
-          "All results apply to chiral matter with global on-site symmetry and prescribed classical background links or smooth static connections, rather than propagating quantized gauge fields with electric terms and a local Gauss constraint. The zero-field and static-background spectral estimates are stable under sufficiently small G-invariant, parity-even, cell-periodic filtered perturbations of fixed finite range, whereas unrestricted perturbations without tuning can split periodic zero modes or gap a neutral singlet. The many-body state count and canonical-anticommutation-relation spanning argument rely only on the low-momentum quotient resolvent and do not assume a regular inverse Green matrix across the Brillouin zone, and the Lie-group hypothesis guarantees finiteness of the fifth spin bordism group of BG (with the reduction of a general compact connected topological group to a compact connected Lie quotient carrying V recorded separately as a remark in the technical supplement)."
+          "Results. We prove an exact necessary and sufficient criterion for realizing a complete charged local theory of three-dimensional Weyl fermions carrying a compact connected Lie symmetry G on a lattice with an independent spin structure, an on-site G action, and conserved fermion parity at neutrality. Realizability by a static, finite-range Hamiltonian with fixed finite site Hilbert space and no extra low-energy sector is equivalent to full ordinary-spin anomaly cancellation—vanishing linear and polarized cubic traces on the entire Lie algebra together with trivial reduced Dirac eta phase on all closed spin five-manifolds with principal G-bundle—and to the vanishing of the shifted realification obstruction r(b^{-1}[E]) = 0 in KO^2(B) over a finite six-dimensional approximation to BG. After local traces and unit-instanton parity tests, Yuan's spin-bordism reduction reduces the remaining global phase condition to a single lens-space background L(n,1) x T^2 per same-prime cyclic torsion pair in pi_1 G, cleanly detecting the obstructed SU(2)^3/Z_2^2 trifundamental even though c_2 is divisible by 2 and c_3 = 0 integrally. Whenever the criterion holds, we construct a filtered finite-range Hamiltonian with exact covariant coupling to arbitrary lattice links and count the full low-energy many-body spectrum at zero field to O_Z(L^{-4}) and in arbitrary smooth static backgrounds—including nonliftable principal bundles and non-spin real references, demonstrated analytically on an 11-color U(2) unit-determinant-flux benchmark with cluster ranks 1024, 12288, and 12288—to O(L^{-3+9/50}). For compact simply connected semisimple groups, the criterion simplifies to vanishing cubic traces and even instanton indices with an original-rank real structure in every rank, exact 4^r flat-holonomy degeneracies including a non-toral Spin(7) triple, and full optical absorption and chiral winding-transfer observables that distinguish the 27-color theories SU(6): 15 + 2 anti-6 and SU(3): 6 + 7 anti-3 by an exact factor of two despite identical leading zero-field multiplicities (432, 1296, 93096). Furthermore, passing to a logarithmic-shell modification of the finite cell establishes zero-field stability under arbitrary small finite-range unfiltered invariant perturbations, including interactions mixing an optional auxiliary Fock encoding with its inactive physical complement, via a unique box- and temperature-independent continuous branch of invariant doubled constant and nearest-neighbor sine quadratic controls.",
+          "Our method combines four ingredients within one unified framework. First, integral Anderson self-duality of KO-theory and exactness of the Bott sequence at KU^0(B) convert full anomaly cancellation into a real pairing structure on a 5-connected principal space downstairs without lifting G or assuming a spin real bundle, needing at most five neutral padding colors when dim V < 6 and none for dim V >= 6 (or in any rank for simply connected semisimple groups). Second, high-momentum flattening and reference-averaged real curvature fluxes yield a strictly finite-range Hamiltonian with reference-independent vacuum transport and exact link covariance via the square of the nearest-neighbor covariant Laplacian. Third, a one-shot Banach contraction in a coarse-cell orbit norm handles nonuniform curved backgrounds, and removing a temporary soft lift on a fixed tensor complement excludes hidden low-energy many-body sectors across arbitrary smooth connections. Fourth, replacing the bounded penalty ramp by dyadic logarithmic spectral shells yields a summable thermal extension whose heavy auxiliary, hard-fermion, and padding modes integrate out via ordered Schatten-Holder and fermionic-forest bounds; scalar-cutoff multiscale Gaussian completion and the implicit function theorem then solve the full invariant doubled matrix retuning equations analytically, and an ordinary thermal trace ratio at inverse temperatures tL and ktL recovers exact cluster multiplicities, ordered scaled energies, canonical CAR correlators of normalized fields, and preserved G-characters and periodic empty-line labels. All results apply to quantum matter with global on-site symmetry and prescribed classical background probes, without claiming a continuum spectrum for dynamical quantized gauge fields with a local Gauss projection; the sharp O_Z(L^{-4}) zero-field bound and curved-background comparison use the filtered interaction, whereas the logarithmic-shell retuning theorem extends zero-field stability to arbitrary small finite-range unfiltered invariant perturbations where single-density controls do not suffice."
         ],
         "pdfs": [
           "Preprint.pdf",
