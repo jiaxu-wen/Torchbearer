@@ -231,16 +231,16 @@
       },
       {
         "parent": "25895594",
-        "record": "25895595",
+        "record": "25898571",
         "title": "Optimal Conversion Rates of Bipartite Quantum Channels",
         "authors": [
           "Jiaxu Wen"
         ],
         "date": "2027-01-02",
-        "version": "1.0.0",
+        "version": "1.1.0",
         "firstDate": "2027-01-02",
         "firstDoi": "10.5281/zenodo.25895595",
-        "doi": "10.5281/zenodo.25895595",
+        "doi": "10.5281/zenodo.25898571",
         "conceptDoi": "10.5281/zenodo.25895594",
         "abstract": [
           "Results. We establish an exact asymptotic theory for converting independent uses of one bipartite quantum channel into uses of another under local operations and classical communication without initial entanglement, organized around two independent timing deadlines: separately callable versus simultaneous source access, and sequential adaptive versus parallel target delivery. All four optimal conversion rates admit an exact regularized formula through finite matrix and linear-flow optimizations that construct both physical local simulators and converse tester witnesses at any positive tolerance, as well as a complete minimum-ratio characterization via normalized game-based resource measures that handles countable lists of sources simultaneously, including zero-yield devices. A faithful marginal entanglement price enforces a cycle inequality across mixed timing schedules and establishes universal unit self-rates under sequential-sequential, sequential-parallel, and parallel-parallel access for every nonfree channel, whereas a simultaneous source serving sequential requests always reduces asymptotically to advance pre-storage before the first request. Using this pre-storage reduction, we obtain exact conversion rates for finite state menus (including a self-conversion loss to approximately 0.866137 for a rank-two Bell mixture) and, by combining a batch-depth-sensitive Bell source with a separable coherent-rectangle channel that penalizes live-call skipping, we construct devices exhibiting four distinct positive rates with both orderings of the two middle rates. We also prove that target-deadline separation for a probabilistic domino bank persists under any sublinear initial entanglement stock and that deciding whether a fixed zero-yield separable source achieves rate zero or one is undecidable even when the call budget may grow arbitrarily with the target accuracy.",
