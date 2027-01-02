@@ -37,6 +37,29 @@
     "zh": "局域化与输运",
     "papers": [
       {
+        "parent": "25890110",
+        "record": "25890111",
+        "title": "Single-Sample Level Statistics and Local Spectral Weight in the Three-Dimensional Anderson Model",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2027-01-02",
+        "version": "1.0.0",
+        "firstDate": "2027-01-02",
+        "firstDoi": "10.5281/zenodo.25890111",
+        "doi": "10.5281/zenodo.25890111",
+        "conceptDoi": "10.5281/zenodo.25890110",
+        "abstract": [
+          "Results. For the three-dimensional Anderson model with i.i.d. uniform disorder on centered nested periodic cubes at fixed weak coupling, we lift fixed-energy GOE convergence in law to single-sample cross-scale statistics without energy averaging. Conditional on the attached Supplement's inputs, at every fixed energy in J (using its continuous density of states), logarithmic and lacunary scale averages of unfolded eigenvalues converge almost surely to unit-intensity Sine_1, including polynomial local counts. The conditional law at an exact center-site spectral reading still approaches GOE in probability. Unfolding with this local weight instead of the density of states dilates the limiting levels by a random factor, with reciprocal intensity. The same local weight sets the amplitude of a shrinking-filter wavepacket.",
+          "Method. We first prove an unconditional transfer theorem for torus-translation-invariant observables of i.i.d. fields across nested cubes, using the Galicza-Pete L^2 conditional-variance bound (via ANOVA decomposition) to obtain O((L/M)^{3/2}) cross-scale covariance decay, o(N) reveal invariance, stable convergence, and almost-sure empirical convergence via Borel-Cantelli and monotone interpolation. For the center-site diagonal resolvent at imaginary height h = L^{-a} (0 < a < 1), bounded-hopping exponential weight conjugation gives a deterministic stretched-exponential boundary error to the infinite-volume resolvent; rank-one Schur conditioning proves nondegeneracy of Q_0, and finite-cylinder approximation gives joint distributional convergence with the shrinking-filter wavepackets.",
+          "Scope. The Supplement gives our one-volume comparison from Local GOE Statistics on Periodic Cubes (Zenodo 25865918, v3.7.0), conditional on finite-matrix estimates in the September 23, 2026 OpenAI preprint and the December 16, 2026 Yang–Yin Gaussian draft. Goel also obtains fixed-energy GOE statistics and a joint limit with the environment. Here the observation is across increasing sizes of the same sample at a prescribed energy. The conditioning result applies to typical readings and permits simultaneous observation of a predetermined sublinear number of sites away from the origin."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
         "parent": "25826502",
         "record": "25826503",
         "title": "Critical Delocalization and the Two-Dimensional Limit of the Chalker–Coddington Network",
@@ -84,28 +107,27 @@
       },
       {
         "parent": "25566512",
-        "record": "25865918",
+        "record": "25890109",
         "title": "Diffusion, DC Conductivity, and Mobility Edges in the Three-Dimensional Anderson Model",
         "authors": [
           "Jiaxu Wen"
         ],
-        "date": "2027-01-01",
-        "version": "3.7.0",
+        "date": "2027-01-02",
+        "version": "3.8.0",
         "firstDate": "2026-12-23",
         "firstDoi": "10.5281/zenodo.25566513",
-        "doi": "10.5281/zenodo.25865918",
+        "doi": "10.5281/zenodo.25890109",
         "conceptDoi": "10.5281/zenodo.25566512",
         "abstract": [
           "Result. At fixed weak disorder in the three-dimensional Anderson model with independent uniform site energies, we connect the position of the mobility edges with a pointwise law for quantum diffusion. At every energy of the open interior window, the density of states, diffusion coefficient and sharp zero-temperature dc conductivity are continuous, positive and finite and obey the Einstein relation. The two-cut estimate gives an explicit logarithmic rate for the current kernel.",
           "Mobility edges. We extend the fixed-window transport analysis to a moving interval that reaches beyond the clean band. Both the boundary of strong dynamical localization and that of the closed absolutely continuous support are confined near |E| = 6 + 0.08424367… λ². For ℓ = 1 + log(1/λ), the inner error is ελ⁴ℓ¹⁹² and the exterior localization bound has correction λ⁴ log(1/λ)/(72π²) + O(λ⁴). This one-sided coefficient belongs to a sufficient condition for localization. At fixed energy just outside the clean band we obtain at least two transitions as disorder increases. An open family of sloping cuts exhibits at least three. We also control the spectral weight of arbitrarily short intervals within the shifted edge layer.",
           "Dynamics and a static measurement. At individual late times a fixed filter yields a sample-dependent heat-kernel mixture. A shrinking filter wider than inverse time gives a single Gaussian after sample normalization, with convergence in mean absolute error against bounded continuous tests. At inverse-time bandwidth the filter profile remains visible in the averaged law. Two equal-time observables recover the same conductivity σ: the truncated coordinate moment of the Fermi projection has logarithmic coefficient 4σ/π, and the connected structure factor has coefficient 2σ/π multiplying k² log(1/|k|).",
           "Fixed filters. For a smooth plateau covering a compact set of transport energies, the lower bound on the growth of the disorder-averaged Abel moment depends on the Hausdorff dimension of the set and the infimum of its finite-cube propagation exponents. For the uniform law, this bound applies when the infimum exceeds two. The proof samples the resolvent at a different height for each energy.",
-          "Scope. The interior proof uses specified finite-matrix estimates. The number of transitions in the residual strip and critical powers at the actual boundary remain open. The separate conditional GOE comparison on periodic cubes is retained from version 2 with its Gaussian-model hypotheses."
+          "Scope. The interior proof uses specified finite-matrix estimates. The number of transitions in the residual strip and critical powers at the actual boundary remain open."
         ],
         "pdfs": [
           "Preprint.pdf",
-          "Supplement.pdf",
-          "LevelComparison.pdf"
+          "Supplement.pdf"
         ]
       },
       {
@@ -133,16 +155,16 @@
       },
       {
         "parent": "25632275",
-        "record": "25867344",
+        "record": "25890107",
         "title": "Absence of Ballistic Current, Canonical Zero-Temperature Conductivity, and Local Current Probes in the Three-Dimensional Anderson Model",
         "authors": [
           "Jiaxu Wen"
         ],
-        "date": "2027-01-01",
-        "version": "1.5.0",
+        "date": "2027-01-02",
+        "version": "1.6.0",
         "firstDate": "2026-12-25",
         "firstDoi": "10.5281/zenodo.25632276",
-        "doi": "10.5281/zenodo.25867344",
+        "doi": "10.5281/zenodo.25890107",
         "conceptDoi": "10.5281/zenodo.25632275",
         "abstract": [
           "Result. For the three-dimensional Anderson model with independent uniform site energies at any positive disorder strength, the velocity has zero projection onto the kernel of the Liouvillian. This answers the kernel question raised by Klein and Müller in Remark 6 of The Conductivity Measure for the Anderson Model for the box distribution. The disorder-averaged mean-square displacement is subballistic.",
