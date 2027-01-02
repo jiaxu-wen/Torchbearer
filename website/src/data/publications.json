@@ -208,6 +208,52 @@
     "zh": "量子信息与动力学",
     "papers": [
       {
+        "parent": "25895594",
+        "record": "25895595",
+        "title": "Optimal Conversion Rates of Bipartite Quantum Channels",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2027-01-02",
+        "version": "1.0.0",
+        "firstDate": "2027-01-02",
+        "firstDoi": "10.5281/zenodo.25895595",
+        "doi": "10.5281/zenodo.25895595",
+        "conceptDoi": "10.5281/zenodo.25895594",
+        "abstract": [
+          "Results. We establish an exact asymptotic theory for converting independent uses of one bipartite quantum channel into uses of another under local operations and classical communication without initial entanglement, organized around two independent timing deadlines: separately callable versus simultaneous source access, and sequential adaptive versus parallel target delivery. All four optimal conversion rates admit an exact regularized formula through finite matrix and linear-flow optimizations that construct both physical local simulators and converse tester witnesses at any positive tolerance, as well as a complete minimum-ratio characterization via normalized game-based resource measures that handles countable lists of sources simultaneously, including zero-yield devices. A faithful marginal entanglement price enforces a cycle inequality across mixed timing schedules and establishes universal unit self-rates under sequential-sequential, sequential-parallel, and parallel-parallel access for every nonfree channel, whereas a simultaneous source serving sequential requests always reduces asymptotically to advance pre-storage before the first request. Using this pre-storage reduction, we obtain exact conversion rates for finite state menus (including a self-conversion loss to approximately 0.866137 for a rank-two Bell mixture) and, by combining a batch-depth-sensitive Bell source with a separable coherent-rectangle channel that penalizes live-call skipping, we construct devices exhibiting four distinct positive rates with both orderings of the two middle rates. We also prove that target-deadline separation for a probabilistic domino bank persists under any sublinear initial entanglement stock and that deciding whether a fixed zero-yield separable source achieves rate zero or one is undecidable even when the call budget may grow arbitrarily with the target accuracy.",
+          "Methods. To control unbounded rounds of classical communication between external channel calls, we open all source and referee ports onto passive reference indices, establish a uniform continuity modulus, and repair averaged bounded-horizon recursions by radial interior smoothing to obtain explicit per-event message cutoffs, minimax duality against quantum combs, and rational linear-flow discretizations. Cycle inequalities and unit self-rates without entanglement distillation follow from a last-layer-first hybrid argument across synchronized parallel rows that prevents simulation error from scaling with width, anchored by a uniform-site relative-entropy faithfulness bound. For simultaneous-to-sequential conversion, an internal prefix of independent local separating tests forces the source bank to fire before the suffix requests with exponentially small failure probability, while state-menu rates combine a lot-opening schedule with uniform continuity of additive asymptotic state prices. The four-rate separation and middle-rate reversal pair a two-row block-entropy bound on entanglement of formation (which yields the exact depth-t Bell production law and inter-batch memory cap) with an open-filter relative-entropy transport lemma controlling live-call skipping under entangled past memory, tested jointly with wire transmission in a single experiment. Survival under sublinear initial stock combines first-exit geometry and Schmidt-dephased domination for sequential delivery with width-staircase marginal-price accounting for parallel delivery, while zero-versus-unit yield undecidability introduces a slightly depolarized domino source with one-sided outcomes whose uniform four-corner rectangle martingale estimate survives arbitrarily many two-sided calls in a counter-machine reduction.",
+          "Scope. The characterization applies to all finite-dimensional bipartite completely positive trace-preserving maps under LOCC with arbitrary local quantum memory (as well as explicit inter-batch and per-release memory caps) and reduces to standard mixed-state LOCC conversion on input-free replacement channels. Across common-device conversions with attached qubit wires, positive-partial-transpose state menus, and a two-sided coherent signed swap readout whose sequential and parallel Bell costs coincide at every width yet whose pre-storage self-rate stays strictly below one, the results draw a sharp operational distinction between direct channel conversion rates and Bell-pair entanglement costs. Determining the exact sequential-to-sequential optimal curve in the four-rate construction and deciding whether sequential and parallel Bell costs can separate for unrestricted bipartite channels remain open questions."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
+        "parent": "25895784",
+        "record": "25895785",
+        "title": "Minimum Initial Entanglement for Simulating Bipartite Quantum Operations",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2027-01-02",
+        "version": "1.0.0",
+        "firstDate": "2027-01-02",
+        "firstDoi": "10.5281/zenodo.25895785",
+        "doi": "10.5281/zenodo.25895785",
+        "conceptDoi": "10.5281/zenodo.25895784",
+        "abstract": [
+          "Results. We determine the minimum initial Bell-pair inventory per call required to simulate an arbitrary finite-dimensional bipartite quantum operation by local operations and classical communication with vanishing whole-experiment error, both in parallel service (C_P) and in sequential service with causal quantum feedback (C_S). For either delivery order, we establish an exact spectral-price and flat-stock regularization that can be restricted to dyadic block lengths, together with certified finite-block enclosures and constructive finite-protocol extraction for algebraic channel data, yielding an explicit code generator at any supplied rate strictly above the optimum. Contrasting finite computability with global stopping, we prove that exact threshold comparison is Pi^0_1-complete at every positive rational rate even when locality distance and every standard state-entanglement diagnostic are held constant, that a one-ebit promise problem is undecidable on nonseizable bidirectional instruments, and that a convergent single-price limit admits no computable modulus. We also evaluate paid retry operations, derive an exact finite-block inventory and sharpened second-order asymptotics for flagged quantum exchange, and exhibit nonseizable joint operations that strictly exceed every recoverable state cost while saving nearly the entire smaller asymptotic cost in a single exact joint implementation.",
+          "The proofs combine a slot-local Bell wiring that preserves quantum updates with a backwards separate-concavification recursion for operational support, bilinear minimax over causal or parallel testers, Chebyshev packing of independent stock mixtures into one flat initial Bell state, and acyclic flow-semidefinite programming over exact-mean matrix grids backed by two uniform local-split cutoffs. To compare sequential and parallel delivery, we prove C_S = C_P for every one-input bipartite channel with an injective complementary channel (or a more general linear state-estimation instrument), and extend this equality to two-input channels whose second input admits locally correctable teleportation errors. Here Alice precomputes smooth-bump virtual inventories from a parallel code, aligns one port at a time by a local Uhlmann isometry whose first-order drift cancels against rare paid direct service to O(m^{-2}) error per step, and controls cumulative drift uniformly against arbitrary adaptive quantum testers via calibrated private prediction. When an operation instead issues classical resource requests during service, epoch-based joint replenishment attains the optimal collective dilution rate and strictly outperforms separate dilution while meeting every deadline.",
+          "For general two-input channels, full Choi rank does not make purification alignment local—as witnessed by a noisy domino readout whose local-purification stocks remain separable—so general equality C_S = C_P remains open. Interpolating via width-k batched arrivals with preloaded (p_k) and causal (s_k) deadlines telescopes C_S - C_P into finite dyadic batch-doubling savings plus the residual deadline gap s_infinity - C_P = (s_infinity - p_infinity) + (p_infinity - C_P). Using report-wise Stinespring alignment, coherent finite-tree repair before public announcements, individual-pointer or shared-parent routing of waiting amplitudes, and coherent level-superposition transfer from a single initial stock, we prove that whole error o(1/k) on near-optimal width-k parallel codes—or merely vanishing error under bounded rounds, linear communication, or compact correction-location parents—forces p_infinity = s_infinity = C_P. Conversely, any positive residual gap s_infinity > C_P must both satisfy an inverse-width parallel error floor of order 1/k at every intermediate rate and evade every asymptotic causal feedback test with a uniform positive exponential rejection rate."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
         "parent": "25895428",
         "record": "25895429",
         "title": "How Many Output Statistics Determine the Optimal Conversion Rate of Mixed States?",
@@ -1140,6 +1186,29 @@
     "zh": "引力与量子场",
     "papers": [
       {
+        "parent": "25895592",
+        "record": "25895593",
+        "title": "Equal Angular Energies, Opposite Conversion of Gravitational and Electromagnetic Waves",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2027-01-02",
+        "version": "1.0.0",
+        "firstDate": "2027-01-02",
+        "firstDoi": "10.5281/zenodo.25895593",
+        "doi": "10.5281/zenodo.25895593",
+        "conceptDoi": "10.5281/zenodo.25895592",
+        "abstract": [
+          "Results. We show that two families of exact Einstein-Maxwell solutions can share the same limiting spacetime geometry, the same resolved electromagnetic field, and the same incoming polarization covariance in each sector separately, yet convert high-frequency energy between gravitational and electromagnetic waves in opposite directions. The datum that resolves this ambiguity is the real cross-sector covariance between a gravitational wave and an electromagnetic wave propagating on the same null ray. Without imposing a coordinate gauge, a single-wavelength ansatz, or second-derivative bounds, we prove that for any sequence of smooth Einstein-Maxwell or Einstein-massless scalar solutions with locally uniform metric convergence to a smooth limit, distributional field convergence, and local L^p bounds on metric gradients and fields for p > 3, the full real joint covariance obeys a closed linear matrix transport equation along null geodesics. Its total energy trace streams collisionlessly and sources the limiting Einstein equation, while in Einstein-Maxwell the resolved transverse field generates reversible cross-sector rotation; four real scalar observables form a closed rotation system whose observable subspace determines precisely which initial cross-correlations affect future energy shares along any ray interval. By contrast, a massless scalar decouples completely and both sector energies stream independently. Conversely, we prove local same-region realizability: every measurable positive real joint covariance whose incident total flux has a jointly continuous smooth spatial density against an arbitrary finite positive direction measure is realized locally by exact solutions on a common two-sided neighborhood, including directional atoms and explicit eight-beam preparations separating conversion at fixed limiting geometry as well as angular-contrast preparations that separate the limiting geometry itself.",
+          "To overcome nonlinear high-frequency beating across coupled field equations without a prescribed wavelength, the forward proof places metric and matter primitives into a unified system with a common scalar principal operator and tests against gauge-projected skew matrix operators that retain the full real covariance. After rescaling and freezing to a flat background, the cubic interaction splits into comparable and separated frequency regimes; a mixed long-short test exploiting the shared scalar principal part and both symmetric and antisymmetric matrix parities eliminates cross-sector beating, diffeomorphism covariance removes gauge slots, and plane-wave vanishing combined with angular cap interpolation closes the collinear resonance. The local realization proof constructs unsplit total-flux backgrounds using symmetric normal Maxwell evolution off the constraint surface, decomposes covariances into real columns that keep metric and electromagnetic entries on a single shared phase while slightly separating distinct columns in direction, builds formal joint profiles, inverts the scaled conformal constraints while preserving both Gauss equations, and evolves the coupled system using co-moving refracted phases for both fields and gauge sources before proving exactness hierarchically through Maxwell and contracted Bianchi propagation. For smooth incident matrix densities, ray-averaged microscopic null Ricci curvature conditionally recovers the limiting material energy share once frequency scale ratios are separated after choosing the angular aperture and before shrinking the wavelength, whereas fixed frequency ratios admit resonant cross-beam bias even when spacetime weak convergence separates the beams.",
+          "We also establish a sharp boundary for collisionless matter of a single fixed positive rest mass under local L^p metric-gradient and L^s particle-energy bounds satisfying p > 3, s > 1, and 1/p + 1/s < 1. Homogenizing momentum and mass onto a closed hemisphere separates finite-momentum particles, energy escaping to the null boundary at infinite momentum, and gravitational waves into three decoupled transport laws; quadratic angular suppression at the null boundary eliminates wave-particle energy exchange, in sharp contrast to Einstein-Maxwell where the resolved transverse field supplies an independent screen direction. All three populations are realized locally by exact solutions at that single rest mass using a scaled high-momentum species and an elliptic nonresonant-smoothing momentum change that absorbs the force-gradient derivative loss. An exact plane-wave pulse construction confirms that weakening the p > 3 bound to bare L^2 gradient control permits energy concentration on vanishingly thin layers while producing a smooth diffuse limiting metric. The results apply locally for regular incident total fluxes and real quadratic observables, make no claim regarding imaging at fixed spatial or frequency resolution, and leave open rough incident measures, long coupled slabs through caustics, single-wavelength continuum hierarchies, and propagation under bare weak L^2 gradient bounds."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
         "parent": "25894569",
         "record": "25894570",
         "title": "A Polynomial Loop-Momentum Lift of Tree Color–Kinematics Duality at One Loop",
@@ -1605,6 +1674,29 @@
     "en": "Chiral matter",
     "zh": "手征物质",
     "papers": [
+      {
+        "parent": "25895590",
+        "record": "25895591",
+        "title": "Anomaly Cancellation, Local Realization, and Full Low-Energy Spectrum of Chiral Weyl Matter for Compact Connected Lie Groups",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2027-01-02",
+        "version": "1.0.0",
+        "firstDate": "2027-01-02",
+        "firstDoi": "10.5281/zenodo.25895591",
+        "doi": "10.5281/zenodo.25895591",
+        "conceptDoi": "10.5281/zenodo.25895590",
+        "abstract": [
+          "Results. For any compact connected Lie group G and finite-dimensional unitary representation V on a three-dimensional spin lattice with an independent spin structure, on-site G action, and conserved fermion parity at neutrality, a complete charged local Weyl matter theory is realizable by a static finite-range Hamiltonian with fixed finite site Hilbert space and no extra infrared sector if and only if the full ordinary-spin anomaly vanishes: both linear and polarized cubic traces vanish on the Lie algebra and the reduced Dirac eta phase equals one on every closed spin five-manifold carrying a principal G-bundle. This criterion is equivalent to the vanishing of the shifted realification class r(b^{-1}[E]) in KO^2(B) over a finite six-dimensional approximation to BG, and reduces via Yuan's spin-bordism theorem after local and unit-instanton parity tests to one lens-space background L(n,1) x T^2 per same-prime cyclic torsion pair in pi_1(G), as demonstrated by the SU(2)^3/Z_2^2 trifundamental negative control. Whenever the criterion holds, the constructed filtered Hamiltonian reproduces the full ordered low-energy many-body spectrum at zero field to O_Z(L^{-4}) relative to sine dispersion sums, reproduces the full spectrum in arbitrary smooth static backgrounds—including nonliftable principal bundles and non-spin real references, illustrated analytically by an 11-color U(2) flux benchmark with cluster ranks 1024, 12288, and 12288—to O(L^{-3+9/50}), and yields exact 4^r ground degeneracies for resonant flat holonomies on trivializable bundles. Specializing to compact simply connected semisimple groups recovers the explicit cubic-trace and even-instanton-index criterion with an original-rank real structure requiring no neutral padding in any rank, together with exact optical conductivity and long-root chiral winding transfers that separate the two 27-color theories SU(6): 15 + 2 bar-6 and SU(3): 6 + 7 bar-3 by an exact factor of two despite identical first three zero-field shell multiplicities (432, 1296, 93096).",
+          "The method unites three ingredients without lifting the symmetry group to its universal cover or assuming a Clifford trace. First, the Atiyah-Bott-Shapiro spin orientation, Anderson self-duality of periodic real K-theory, and a relative BSU(d)^{(6)} bordism argument identify r(b^{-1}[E]) with the full integer index and reduced eta phase without choosing a functorial splitting; exactness of the Bott sequence then supplies a symmetric unitary pairing matrix B(y) on the 5-connected principal space downstairs (using at most five neutral padding colors when dim V < 6 and none for dim V >= 6, or none in all ranks for simply connected semisimple groups). Second, high-momentum flattening with the fourth-order Laplacian filter F(k) = Delta(k)^2, horizontal Fock transport along single-vertex updates, and real curvature fluxes averaged over independent local reference frames cancel the vacuum Berry phase around every update cycle via six-dimensional fillings in the associated bundle, yielding a strictly finite-range static Hamiltonian on bi-invariant harmonic shells of L^2(G) with exact covariant link coupling via Delta_U^2. Third, working in a global smooth trivialization of the SU(N) electron bundle while leaving the principal and real reference bundles nontrivial, a single Banach contraction in a coarse-cell orbit norm establishes a unique gapped ground state for a temporarily lifted comparison Hamiltonian, after which Majorana averaging separates the sampled continuum Weyl modes and proves that the same complementary Hamiltonian remains gapped when the lift is removed.",
+          "All results apply to chiral matter with global on-site symmetry and prescribed classical background links or smooth static connections, rather than propagating quantized gauge fields with electric terms and a local Gauss constraint. The zero-field and static-background spectral estimates are stable under sufficiently small G-invariant, parity-even, cell-periodic filtered perturbations of fixed finite range, whereas unrestricted perturbations without tuning can split periodic zero modes or gap a neutral singlet. The many-body state count and canonical-anticommutation-relation spanning argument rely only on the low-momentum quotient resolvent and do not assume a regular inverse Green matrix across the Brillouin zone, and the Lie-group hypothesis guarantees finiteness of the fifth spin bordism group of BG (with the reduction of a general compact connected topological group to a compact connected Lie quotient carrying V recorded separately as a remark in the technical supplement)."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
       {
         "parent": "25895423",
         "record": "25895424",

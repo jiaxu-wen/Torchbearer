@@ -362,5 +362,25 @@
     {
       "url": "https://www.alphaxiv.org/abs/2701.output-statistics-mixed-state-conversion"
     }
+  ],
+  "25895590": [
+    {
+      "url": "https://www.alphaxiv.org/abs/2701.chiral-weyl-anomaly-lattice-realization"
+    }
+  ],
+  "25895594": [
+    {
+      "url": "https://www.alphaxiv.org/abs/2701.bipartite-quantum-channel-conversion-rates"
+    }
+  ],
+  "25895592": [
+    {
+      "url": "https://www.alphaxiv.org/abs/2701.gravitational-electromagnetic-wave-conversion"
+    }
+  ],
+  "25895784": [
+    {
+      "url": "https://www.alphaxiv.org/abs/2701.initial-entanglement-bipartite-quantum-simulation"
+    }
   ]
 }
