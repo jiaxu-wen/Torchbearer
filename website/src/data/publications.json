@@ -178,21 +178,20 @@
       },
       {
         "parent": "25632294",
-        "record": "25820378",
+        "record": "25899686",
         "title": "Directional Exponential Decay, Continuity of the Typical Localization Length, and Spectral-Type Counting in the Three-Dimensional Anderson Model",
         "authors": [
           "Jiaxu Wen"
         ],
-        "date": "2026-12-31",
-        "version": "1.4.0",
+        "date": "2027-01-02",
+        "version": "1.5.0",
         "firstDate": "2026-12-25",
         "firstDoi": "10.5281/zenodo.25632295",
-        "doi": "10.5281/zenodo.25820378",
+        "doi": "10.5281/zenodo.25899686",
         "conceptDoi": "10.5281/zenodo.25632294",
         "abstract": [
-          "Result. For the cubic Anderson model at arbitrary positive box disorder, exponential attenuation and strong dynamical localization define the same region at every prescribed spectral energy. The spatial shape is a deterministic norm there. Outside this region every subsequential joint weak limit of the potential and Green matrix has an attenuation seminorm whose kernel contains a plane. At energies with an almost surely finite ordinary diagonal boundary value the seminorm vanishes in every direction outside the localized region.",
-          "Typical rate. The axial inverse localization length obtained from small fractional moments is jointly continuous in energy and positive disorder. We invert the operator on the Dirichlet box D_{L²} and sample opposite faces of the inner cube [0,L]³. The median of the three face costs converges to this rate in every finite Lᵖ, uniformly on compact parameter sets. Two-sided variational estimates give a complementary approximation.",
-          "Spectral types. Shrink the energy interval first, then count sites whose local spectral weight relative to the origin exceeds one. Almost surely, up to a set of zero spectral projection, bounded counts identify the pure point component, divergent counts of zero density identify the singular continuous component, and positive limiting density identifies the absolutely continuous component. The classification includes any singular continuous component without presupposing its existence."
+          "Results. For the three-dimensional simple cubic Anderson model with independent uniform site potentials on [-λ, λ] at arbitrary positive disorder λ > 0, this preprint establishes an all-energy directional attenuation seminorm for every joint weak limit of the potential and Green matrix, proves joint continuity of the typical axial inverse localization length a(λ, E) across the full spectrum with vanishing on leaving the strong dynamical localization region (SI), and classifies the pure point, singular continuous, and absolutely continuous spectral projections via a single site-exceedance count with the energy-width limit taken first.",
+          "At the band center E = 0 with uniform disorder in a compact positive interval, a single sufficiently large finite-volume resolvent pass on a Dirichlet cube of radius m over the inverse-volume height window [m^{-3}, 2m^{-3}] certifies strong Hilbert-Schmidt dynamical localization in a neighborhood of zero and forces the same typical axial rate to satisfy a(λ, 0) >= c log^2 m / m (ξ = 1/a <= C m / log^2 m). The proof separates two box geometries and probability inputs—source-free strip propagation on translated radius-m test boxes and real-wall resampling on a box of side scale n = 6 ceil(K m / 6)—and bridges them to the real axis via an exact scalar Lagrange interpolation remainder at the inverse-volume scale, yielding lower bounds c' ξ log^2 ξ on both the first passing scale and the start of permanent passage without assuming monotonicity in box size. For a one-parameter family of fourth-Legendre disorder shapes at E = 0, the supplement further calibrates polynomial and exponential real-wall tests against ξ, identifies a velocity-subtraction obstruction for matched crossing curves, and constructs conditional necessary and sufficient tests for a critical exponent without claiming existence, universality, or uniqueness of a mobility edge."
         ],
         "pdfs": [
           "Preprint.pdf",
