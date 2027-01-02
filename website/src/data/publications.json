@@ -110,21 +110,21 @@
       },
       {
         "parent": "25671979",
-        "record": "25829897",
-        "title": "Unfiltered Transport in the Anderson Model: A Positive Single-Sample Limsup",
+        "record": "25867132",
+        "title": "Unfiltered Transport in the Anderson Model: Diffusive Bounds and Single-Sample Recurrence",
         "authors": [
           "Jiaxu Wen"
         ],
-        "date": "2026-12-31",
-        "version": "1.4.0",
+        "date": "2027-01-01",
+        "version": "1.5.0",
         "firstDate": "2026-12-27",
         "firstDoi": "10.5281/zenodo.25671980",
-        "doi": "10.5281/zenodo.25829897",
+        "doi": "10.5281/zenodo.25867132",
         "conceptDoi": "10.5281/zenodo.25671979",
         "abstract": [
-          "Result. Launch a particle at one site of the nearest-neighbor Anderson model in dimension three or higher, with independent uniform site potentials and sufficiently weak fixed positive disorder. For each prescribed sequence of observation times tending to infinity, the probability mass at distances between c√t and C√t from the origin almost surely has positive limsup. The shell radii use the maximum norm and deterministic constants independent of the sequence. The mean-square distance from the origin divided by time also has positive limsup, without energy filtering or averaging over time or disorder.",
-          "Method. A detector that varies slowly between neighboring sites defines a reducing subspace of states whose detected norm tends to zero. Rank-one scattering under a change of one potential transfers vanishing from one site source to every site in an absolutely continuous band. Ergodicity then turns Goel's disorder-averaged bound for a filtered packet into the single-sample limsup, using the purely absolutely continuous interval of OpenAI's spectral theorem.",
-          "Scope. The exceptional set may depend on the prescribed sequence. The existence and finiteness of the full limit in the single-sample formulation of Simon's Problem 3 remain open. In three dimensions, under the fixed-band current and deterministic-time heat estimates of Wen (version 3.2.0, DOI 10.5281/zenodo.25660318) at the same weak coupling, the second moment of a smooth packet in the band divided by time converges in mean absolute error. Under these estimates the expected shortfall of the unfiltered scaled moment below a sample-dependent contribution from two reflected bands tends to zero."
+          "Result. Launch a particle at a single lattice site with no energy filter. In every dimension at least three and at every fixed positive box disorder the disorder mean of its uncentered second moment is at most linear at each real time. At sufficiently weak fixed disorder the mean is bounded above and below by positive multiples of time at all late times. Along any prescribed divergent sequence, almost surely a set of observation indices of positive upper density exhibits both a positive mass fraction at diffusive distances and a bounded ratio of the second moment to time.",
+          "Method. A rank-one scattering argument transfers a filtered shell estimate to the site source. For the upper bound we adapt a planar screening construction to arbitrary corner codimension, charging the error to transmission from the same source. Removing every auxiliary port at fixed physical absorption and controlling both spectral edges give a uniform two-current bound. A displacement identity converts this bound into estimates at individual times and a maximal estimate with logarithmic losses.",
+          "Scope. For independent uniform site potentials the mean bound answers Simon's Problem 12B in dimensions three and above. At weak disorder any single-sample limiting slope must be finite and positive. Its existence at all late times, the convergence issue in the single-sample formulation of Simon's Problem 3, remains open. The full-probability event and the recurrent mass threshold may depend on the observation schedule."
         ],
         "pdfs": [
           "Preprint.pdf",
@@ -133,20 +133,21 @@
       },
       {
         "parent": "25632275",
-        "record": "25820385",
+        "record": "25867344",
         "title": "Absence of Ballistic Current, Canonical Zero-Temperature Conductivity, and Local Current Probes in the Three-Dimensional Anderson Model",
         "authors": [
           "Jiaxu Wen"
         ],
-        "date": "2026-12-31",
-        "version": "1.4.0",
+        "date": "2027-01-01",
+        "version": "1.5.0",
         "firstDate": "2026-12-25",
         "firstDoi": "10.5281/zenodo.25632276",
-        "doi": "10.5281/zenodo.25820385",
+        "doi": "10.5281/zenodo.25867344",
         "conceptDoi": "10.5281/zenodo.25632275",
         "abstract": [
           "Result. For the three-dimensional Anderson model with independent uniform site energies at any positive disorder strength, the velocity has zero projection onto the kernel of the Liouvillian. This answers the kernel question raised by Klein and Müller in Remark 6 of The Conductivity Measure for the Anderson Model for the box distribution. The disorder-averaged mean-square displacement is subballistic.",
           "Thermal limit. A small-square estimate on the joint current measure holds at every prescribed Fermi energy. It rules out the diagonal current weight and also controls concentration on cooling. The electrical conductivity measures converge in total variation to a canonical zero-temperature measure with no atom at zero, uniformly in the Fermi level and on compact intervals of positive disorder. Its total optical mass is positive strictly inside the spectrum.",
+          "Constant field. At sufficiently weak fixed disorder throughout the conducting interval of the companion transport paper, the two constant-field prescriptions of Nakano, Eqs. (1.3) and (1.5), recover the same positive dc conductivity after the velocity-to-charge-current sign conversion. The static Fermi-projection norm squared diverges logarithmically there. Moving the position commutator at positive temperature avoids differentiating the sharp projection. A field-independent bound controls the exponentially weighted time integral.",
           "Local probes. A finitely supported bond current with nonzero circulation detects the closed absolutely continuous support. On the positive-density branch the limiting momentum-space current measure has a density of rank two at almost every wave vector. These transverse channels and the homogeneous dc response probe different limits."
         ],
         "pdfs": [
@@ -557,6 +558,29 @@
     "en": "Many-body physics and hydrodynamics",
     "zh": "多体物理与流体力学",
     "papers": [
+      {
+        "parent": "25888755",
+        "record": "25888756",
+        "title": "Entropy Stability and Selection of Boltzmann Trajectories for Deterministic Hard Spheres",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2027-01-02",
+        "version": "1.0.0",
+        "firstDate": "2027-01-02",
+        "firstDoi": "10.5281/zenodo.25888756",
+        "doi": "10.5281/zenodo.25888756",
+        "conceptDoi": "10.5281/zenodo.25888755",
+        "abstract": [
+          "Result. For N elastic hard spheres in three-dimensional whole space on any compact regular Boltzmann interval under the prescribed-count scaling Nε² → 1 (without requiring a convergence rate), nonoverlap conditioning gives speed-N exponential decay to any fixed bounded-Lipschitz empirical deviation. The Boltzmann trajectory therefore persists under every symmetric legal preparation with o(N) relative entropy. For random macrostates drawn from a prior on a compact regular family via a separately normalized canonical mixture, o(N) entropy can shift mixture weights to realize any law on the prior's support, yet one initial draw selects a single Boltzmann orbit for the entire experiment, and, when the initial empirical law converges, each fixed-order simultaneous marginal converges in total variation uniformly in time to the corresponding product mixture. A variational formula determines the least specific entropy needed to force a measurable event at positive frequency at fixed limiting initial law, proving at least linear (and possibly infinite) total entropy cost to force a fixed positive fraction of runs a fixed distance from the orbit set.",
+          "Method. Speed-N deviation bounds are obtained from uniform centered factorial measure estimates up to a positive fraction h ≤ ρN of the particle count, with the fraction ρ chosen after the target accuracy A. For hard-sphere reflection, the proof combines opposite-side signed deletion of extra particles for gain and loss at impact, a positive stopping lemma on forward token charts, resummation at the earliest dangerous cut paired with repeated local trials, and ordered first-contact bounds for mature collisions using radial velocity integration. Uniformity over compact regular families and moving branches is achieved via a single transported spatial envelope per branch, bypassing disintegration with an initial-only net estimator and upgrading to uniform simultaneous total variation through disjoint k-block sampling and free-flight pullback.",
+          "Scope. The empirical path is measured in bounded-Lipschitz distance throughout a common regular interval. Total variation concerns fixed numbers of particles at a common time. The entropy formula uses joint probabilities of the target event and a coarse observation of the initial state, rather than a full dynamical rate function."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
       {
         "parent": "25863518",
         "record": "25863520",
@@ -1041,6 +1065,29 @@
           "Results. In local relativistic quantum field theory (d≥2 spatial dimensions), this work builds one joint meromorphic continuation of the connected invariant 2→2 amplitude (reflection-even in two spatial dimensions) of identical lightest scalars carrying all three physical scattering distributions as boundary values. Setting m=1, it covers |t|<R and |s|>C(b)(1+|t|)⁵⁄² uniformly on strict subparabolas |Re √t|<b<√R/2 off normal cuts (R=1 generally; R=4 for bounded subthreshold coupled spins). For R=4, it also covers the real subthreshold region and reaches |Y|≤26.1 on the symmetric imaginary line s=iY (|Y|≤53 in an interacting 2+1D two-field model). Two local 2+1D theories show weakening the spectral assumptions can produce accumulating exchange poles or an inverse-logarithmic branch point.",
           "Method. A tempered local interpolator, spacelike clustering, and isolated-particle scattering limits construct this branch. Under the ordinary subthreshold spectrum, full-sheet analyticity is equivalent to bounded-band signed spectral cancellations. A unitary scattering operator with spacelike cluster factorization and exact low-energy elasticity violates the cancellation criterion.",
           "Scope. Positive results assume positive metric, unique vacuum, mass gap, true mass minimum counting charged states, and locally finitely many isolated shells below 2m, without asymptotic completeness. Whether local causality and multiparticle crossing exclude such moving poles at comparable large complex scales remains open."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
+        "parent": "25867123",
+        "record": "25867124",
+        "title": "Crossing at Arbitrary Finite Multiplicity in a Cyclic Local Scalar Field System",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2027-01-01",
+        "version": "1.0.0",
+        "firstDate": "2027-01-01",
+        "firstDoi": "10.5281/zenodo.25867124",
+        "doi": "10.5281/zenodo.25867124",
+        "conceptDoi": "10.5281/zenodo.25867123",
+        "abstract": [
+          "Result. At seven external legs we connect two-to-five production to three-to-four scattering on the 17-dimensional conserving complex mass shell. At eight legs both lists can have three daughters, and the continuation connects two-to-six to four-to-four. For every fixed finite multiplicity and every pair of crossed assignments with at least two particles on each side, the exact connected scattering distributions on nonempty open physical patches are boundary values of a single chain of holomorphic elements.",
+          "Method. Two translated discs reach distinct real neighborhoods of the same generalized retarded distribution. The earlier six-particle construction supplied the returns for long lists and the fixed two-incident exchange. The new join excludes convex combinations of candidate singular directions by moving two boost-cut levels. Ordered products of smeared scalar fields and a simultaneous scattering limit recover the physical spin and species indices, with PCT pairing on reversed legs.",
+          "Scope. The setting is a four-dimensional positive-metric local scalar Wightman system with forward spectrum, a cyclic unique vacuum and a positive mass gap. Each chosen mass shell is isolated on both sides in the full translation spectrum and has finite total fiber multiplicity. This replaces sharp time-ordered products and assumed pole reduction by a probe construction but requires stronger spectral isolation. The continuation is between open patches, with no global single-valuedness assumption."
         ],
         "pdfs": [
           "Preprint.pdf",
