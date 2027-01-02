@@ -186,6 +186,29 @@
     "zh": "量子信息与动力学",
     "papers": [
       {
+        "parent": "25889975",
+        "record": "25890528",
+        "title": "Local Implementation of Quantum Operations: Stopping, Approximation, and Entanglement Cost",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2027-01-02",
+        "version": "1.1.0",
+        "firstDate": "2027-01-02",
+        "firstDoi": "10.5281/zenodo.25889976",
+        "doi": "10.5281/zenodo.25890528",
+        "conceptDoi": "10.5281/zenodo.25889975",
+        "abstract": [
+          "Results. We characterize four operational classes of multipartite local operations and classical communication (LOCC)—finite rounds (F), almost-sure finite stopping (S), single linked convergence (L), and norm closure (C)—directly from the Choi matrix of any finite-dimensional channel or complete instrument, with full protocol reconstruction. On unflagged two-qubit channels, where F, S, L, and C are strictly distinct, we construct an explicit channel in L outside S attaining a sharp operator lower bound with exact minimum nontermination probability 16/81 on the maximally mixed input. We show that L is not closed under local Bell readout or a local reset, compute an exact logarithmic two-qubit boundary ruling out semialgebraic descriptions, and prove that for bipartite operations C equals the zero-asymptotic-entanglement-cost boundary. Combined with Peng and Wu's classification of C, deciding exact zero asymptotic entanglement cost on bipartite channels with rational Choi data is co-r.e.-complete (and strictly positive cost is r.e.-complete) for each simulation and accounting model, with hardness already on real rational separable channels of fixed dimensions.",
+          "Method. Conditional terminal Choi matrices along refined protocol histories form bounded martingales whose splits alter at most one party's input effect. Coupled terminal laws, polar-isometry filter recovery, and SVD-aligned output readouts connect this geometry to physical protocols, while common-clock compactness, input-effect tail compression, and separately concave polynomial majorants yield exact-support closure witnesses and upgrade tests. On a two-qubit section, a separately concave support integral determines the logarithmic boundary. Combining local Bell readout and teleportation decoding across parallel or adaptive calls bridges general bipartite operations to measurement entanglement-cost lower bounds. At each block length and error tolerance, the original operation and its Bell readout have equal optimal bills under the same recovery conditions.",
+          "Scope. The Choi-matrix criteria, exact-support closure witnesses, and Bell-readout class comparisons apply to all finite-dimensional multipartite channels and complete instruments retaining every specified report (including failure) with external references. The entanglement-cost equivalence and cubic lower bound apply to bipartite operations under vanishing parallel diamond or sequential comb error, covering initial stock, nominal flat return, actual distillable credit (with optional exact-marginal catalysis), and formation or entanglement-cost differences on a nonadaptive maximally mixed accounting test; trace-nonincreasing success branches alone, ordinary average fidelity, and arbitrary free approximate catalysts are excluded."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
         "parent": "25863626",
         "record": "25863627",
         "title": "The Cost of Stabilizer Encoding on Pauli Channels",
