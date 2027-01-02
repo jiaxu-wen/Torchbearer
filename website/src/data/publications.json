@@ -206,6 +206,29 @@
     "zh": "量子信息与动力学",
     "papers": [
       {
+        "parent": "25899844",
+        "record": "25899845",
+        "title": "Charge-Group and Mixed-Source Separations Between Fixed and Rerouted Fermionic Networks",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2027-01-02",
+        "version": "1.0.0",
+        "firstDate": "2027-01-02",
+        "firstDoi": "10.5281/zenodo.25899845",
+        "doi": "10.5281/zenodo.25899845",
+        "conceptDoi": "10.5281/zenodo.25899844",
+        "abstract": [
+          "Results. We resolve the fixed-wiring and noise-robustness questions raised by Moradi Kalarde, Muñecas Tomás, and Renou for fermionic network self-testing and establish two structural separations between fixed-destination and rerouted fermionic networks. On independent pure sources of definite parity, two fixed graphs—the complete graph K_4 (simultaneously minimal in four parties and six bipartite sources, matching the outerplanar forbidden-minor characterization) and the complete bipartite graph K_{2,3}—robustly self-test the single-fermion Bell state and parity-preserving pair flips with explicit quantitative constants, alongside a quantitative robust proof of the five-wiring self-test with context-independent endpoint maps and zero relative phases.",
+          "Comparing fixed and rerouted protocols under a unified graded transfer convention uncovers both a symmetry separation and a mixed-state extraction separation. For freely chosen finite-dimensional port representations of a finite abelian charge group G and parity homomorphism p: G -> Z_2, Hermitian fixed-graph turns pair conjugate odd charge blocks unless G admits an odd involution (p(g) = 1, 2g = 0), yielding linear exclusions under convex mixing on both K_4 and K_{2,3}; in contrast, directed history transitions in the five-wiring protocol require only any odd element, so G = Z_4 realizes the routed table but neither fixed table. Furthermore, under Z_2 parity conservation on finite-dimensional ports, independent parity-invariant mixed sources with no common hidden branch still admit O(sqrt(epsilon)) physical Bell extraction in the five-wiring protocol via portwise parity-preserving isometries without purifier access, whereas both fixed-graph complete tables are reproduced exactly by independent mixed sources rho_* = (I + X tensor X)/4 whose locally extracted two-mode states remain separable in matrix coordinates and at half trace distance at least 1/2 from every Bell pair.",
+          "Finally, extending the K_{2,3} ordinary-network bound to commuting-operator von Neumann sources via the midpoint form yields a single-graph counterexample to completeness of the standard inflation-NPA hierarchy for the mixed quantum network model, exhibiting a uniform optimization gap between sqrt(16 - 8 sqrt(2)) and 2 sqrt(2) for all copy counts m >= 1 and moment degrees d >= 3."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
         "parent": "25897990",
         "record": "25897991",
         "title": "Nonvanishing Fidelity and the Role of Feedback in Mixed-State Entanglement Conversion",
@@ -366,24 +389,24 @@
       },
       {
         "parent": "25863516",
-        "record": "25863521",
+        "record": "25899837",
         "title": "Exact GHZ Distillation Rates for Pure Tripartite States via Adaptive Local Measurements",
         "authors": [
           "Jiaxu Wen"
         ],
-        "date": "2027-01-01",
-        "version": "1.0.0",
+        "date": "2027-01-02",
+        "version": "1.1.0",
         "firstDate": "2027-01-01",
         "firstDoi": "10.5281/zenodo.25863521",
-        "doi": "10.5281/zenodo.25863521",
+        "doi": "10.5281/zenodo.25899837",
         "conceptDoi": "10.5281/zenodo.25863516",
         "abstract": [
-          "Results. This work determines the exact asymptotic rate for distilling Greenberger-Horne-Zeilinger states from any finite-dimensional pure tripartite state under local operations and classical communication. Five equivalent variational formulas over adaptive local measurement trees characterize this rate via receiver Holevo drops, with a quantitative error floor above threshold. Comparing distillation with regularized locally measured correlation isolates a single potentially deficient laboratory, yields equality under cyclic symmetry, improves rates for asymmetric W states, proves exact cut saturation on a continuous asymmetric W-state interval, and bounds distillation rates by outgoing classical message alphabets.",
-          "Method. Achievability employs a staggered finite-block code that decodes stronger receivers before measuring edge-pairing parities and decoding weaker receivers, allowing coherent sorting and state reuse with all phases preserved. Fixed-block computability combines dyadic tables with trace-coordinate polynomial upper certificates and tangent reductions. The alphabet converse combines projected three-experiment relative-entropy tracking, a multiplicative fourth-moment bound, and hardwired reply replay.",
-          "Scope. The analysis covers general finite-dimensional pure tripartite states without entanglement assistance, catalysts, or round limits, while leaving open whether distillation always equals locally measured correlation and whether effective convergence rates exist in the block length."
+          "Results. This preprint establishes an exact operational characterization of the asymptotic LOCC Greenberger-Horne-Zeilinger (GHZ) distillation rate D(psi) for arbitrary finite-dimensional pure tripartite states via finite adaptive local measurement trees and a constructive finite-block coding protocol, and uses the single-excitation W-state family to test when a pure state actually saturates its weakest single-party cut. Comparing the bounds u(psi) and u_SEP(psi) derived from LOCC and separable measured relative entropies, we prove a product-frame reference-elimination formula for u_SEP, show that marginal-entanglement and Schmidt-number profile bounds cannot certify a strict gap below u_SEP, and establish exact equality D = D_{sep ch} = u = u_SEP for states with coherent orthogonal labels at two laboratories (and arbitrary conditional pure states at the third) tensored with independent pure bipartite links.",
+          "For single-excitation W states with weights p = (p_A, p_B, p_C), we evaluate u_SEP(psi_p) = min{H(p)/2, h_2(p_A), h_2(p_B), h_2(p_C)} and prove an exponential strong converse for separable channels above u_SEP. Along the A-B symmetric family psi_p = psi_{(p,p,1-2p)}, a message-replacement PPT interpolation converse proves D(psi_p) < p + h_2(1-2p)/2 for all 0 < p < 1/2, certifying D(W) <= 0.792038165382 < (log_2 3)/2 (with u < u_SEP throughout max_i |p_i - 1/3| <= 10^-4) and D(psi_{1/4}) <= 0.749827456808 < 3/4. Combining this strict converse with the two-sender cut-saturation interval [p_0, 1/2] (0.415779 < p_0 < 0.415780), a coding-independent continuity estimate, and a filtering-prefix proof that the normalized cut deficit (h_2(1-2p) - D_p)/(1-2p) is nonincreasing on [1/3, 1/2) proves the existence of a sharp threshold p_* < p_sat <= p_0 (where 2p_* = h_2(1-2p_*)) such that, on [1/3,1/2], D_p = h_2(1-2p) if and only if p in [p_sat, 1/2]. The paper also retains effective dyadic-table series, terminating two-sided fixed-block enclosures for computable inputs, and the outgoing-alphabet converse at p = 1/4."
         ],
         "pdfs": [
-          "Preprint.pdf"
+          "Preprint.pdf",
+          "Supplement.pdf"
         ]
       },
       {
@@ -434,22 +457,20 @@
       },
       {
         "parent": "25816663",
-        "record": "25820353",
+        "record": "25899843",
         "title": "How Far Must Quantum Circuits Reach to Prepare Two-Dimensional Gibbs States?",
         "authors": [
           "Jiaxu Wen"
         ],
-        "date": "2026-12-31",
-        "version": "1.1.0",
+        "date": "2027-01-02",
+        "version": "1.2.0",
         "firstDate": "2026-12-31",
         "firstDoi": "10.5281/zenodo.25816664",
-        "doi": "10.5281/zenodo.25820353",
+        "doi": "10.5281/zenodo.25899843",
         "conceptDoi": "10.5281/zenodo.25816663",
         "abstract": [
-          "Result. How far must quantum operations reach to prepare an entire two-dimensional Gibbs state if long-range classical correlations are available? At any fixed positive temperature the required range can be made sublinear in the side length L, although the range itself can be forced to diverge. For uniformly bounded site dimension, interaction diameter, term norm and incidence, a range of order L^(1 − θ) suffices with full-state trace-norm error O(L^(−ν)) for some θ, ν > 0. This answers Hastings' thermal-triviality question in the scale-separation sense of his circuit definition, including noncommuting Hamiltonians.",
-          "Separation. Every commuting system in this class admits range O(√log L) at any prescribed inverse-polynomial accuracy. For an explicit noncommuting qubit family the unhalved trace error tends to its maximum of 2 below c log L / log log L. A weak entanglement signal survives between two growing terminal regions even after the spin wire joining them is discarded. Repeating the device amplifies that signal without postselection, distinguishing the target from every preparation with disjoint terminal light cones.",
-          "Method. A growing checkerboard of local cuts isolates the junctions. Each failed cut is immediately absorbed into a localized Hamiltonian term. A multipartite separability bound gives a common classical mixture for one color of cells, and simultaneous local recovery reconstructs the other color. A finite-size packing criterion relates the general preparation scale to the decay of the optimal error per unit side on open squares.",
-          "Scope. The range bounds both the interaction diameter of the classical Gibbs input and the circuit depth times the largest gate diameter. Finite auxiliary dimensions and classical penalties may grow with system size. The lower example uses inhomogeneous couplings and requires a sufficiently large fixed dimensionless coupling budget. For independent devices with terminals of diameter at most (log L / log log L)^(2/3) joined by qubit chains or suitably narrow strips, the worst-case range is Θ(log L / log log L). The optimal rate for unrestricted two-dimensional systems remains open."
+          "Results. We determine which static data govern the preparation range of an individual two-dimensional quantum Gibbs state in Hastings' classical-correlations-assisted model, and connect this instance-level characterization to uniform worst-case bounds. First, we prove that optimizing multipartite separability distance over all disjoint laboratory lists at every gap and size cap cannot determine the preparation radius: in the Manhattan metric, straight and folded mobile-wall arrays have identical optimized separability profiles at every finite size yet require ranges Theta(log L / log log L) and Theta((log L)^{3/4}), imposing a worst-case multiplicative error Omega((log L)^{1/8} / sqrt(log log L)) on any profile-only estimator. The lost information is an end-to-end coherence carried by the traced-out middle, constrained for convex mixtures of extensions with a product terminal marginal by ||sigma_{10,01}||_1 <= sqrt(p_{00} p_{11}). Restoring the middle on a single local-memory extension defines a static criterion Q_rho(r) satisfying D_rho(600 chi r) <= Q_rho(r) <= D_rho(r) (chi = 2 in Manhattan, chi = 1 in max distance), which fixes the preparation radius up to a constant factor 600 chi at the same error threshold without requiring monotonicity of Q_rho.",
+          "In the max metric, this equivalence transfers to an exact convex preparation bound O(1 + N / log(2 + N)) (zero infimum error) for open-square Hamiltonians whose connected interaction components have at most N sites, matching Theta(N_L / log(2 + N_L)) for growing caps N_L = O(log L). As a stress test on random realizations, we analyze a diluted compass-exchange bilayer below bond percolation (q_b = 1 - (1 - p)^4 < 1/2) in a fixed cold regime: replacing every connected component larger than m_L (with m_L -> infinity and m_L = o(log L) for clipped disorder or o(sqrt(log L)) for continuous disorder) alters a vanishing site fraction almost surely yet changes Q_{rho_L}(r) from a value tending to 2 to exactly 0 at the same radius r = floor(c u_L) and forces ||rho_L - tilde{rho}_L||_1 -> 2. Clipped disorder achieves matching optimal order Theta(log L / log log L), whereas for continuous disorder the upper scale remains O(log L / log log L). Alongside these new results, we retain the universal O(L^{1-theta}) upper bound for general two-dimensional Gibbs states, the commuting O(sqrt(log L)) versus noncommuting Omega(log L / log log L) worst-case separation, the Theta(log L / log log L) narrow-link matching scale, and the finite-size packing criterion."
         ],
         "pdfs": [
           "Preprint.pdf",
