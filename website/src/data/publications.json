@@ -209,21 +209,20 @@
     "papers": [
       {
         "parent": "25889975",
-        "record": "25890528",
+        "record": "25894558",
         "title": "Local Implementation of Quantum Operations: Stopping, Approximation, and Entanglement Cost",
         "authors": [
           "Jiaxu Wen"
         ],
         "date": "2027-01-02",
-        "version": "1.1.0",
+        "version": "1.2.0",
         "firstDate": "2027-01-02",
         "firstDoi": "10.5281/zenodo.25889976",
-        "doi": "10.5281/zenodo.25890528",
+        "doi": "10.5281/zenodo.25894558",
         "conceptDoi": "10.5281/zenodo.25889975",
         "abstract": [
-          "Results. We characterize four operational classes of multipartite local operations and classical communication (LOCC)—finite rounds (F), almost-sure finite stopping (S), single linked convergence (L), and norm closure (C)—directly from the Choi matrix of any finite-dimensional channel or complete instrument, with full protocol reconstruction. On unflagged two-qubit channels, where F, S, L, and C are strictly distinct, we construct an explicit channel in L outside S attaining a sharp operator lower bound with exact minimum nontermination probability 16/81 on the maximally mixed input. We show that L is not closed under local Bell readout or a local reset, compute an exact logarithmic two-qubit boundary ruling out semialgebraic descriptions, and prove that for bipartite operations C equals the zero-asymptotic-entanglement-cost boundary. Combined with Peng and Wu's classification of C, deciding exact zero asymptotic entanglement cost on bipartite channels with rational Choi data is co-r.e.-complete (and strictly positive cost is r.e.-complete) for each simulation and accounting model, with hardness already on real rational separable channels of fixed dimensions.",
-          "Method. Conditional terminal Choi matrices along refined protocol histories form bounded martingales whose splits alter at most one party's input effect. Coupled terminal laws, polar-isometry filter recovery, and SVD-aligned output readouts connect this geometry to physical protocols, while common-clock compactness, input-effect tail compression, and separately concave polynomial majorants yield exact-support closure witnesses and upgrade tests. On a two-qubit section, a separately concave support integral determines the logarithmic boundary. Combining local Bell readout and teleportation decoding across parallel or adaptive calls bridges general bipartite operations to measurement entanglement-cost lower bounds. At each block length and error tolerance, the original operation and its Bell readout have equal optimal bills under the same recovery conditions.",
-          "Scope. The Choi-matrix criteria, exact-support closure witnesses, and Bell-readout class comparisons apply to all finite-dimensional multipartite channels and complete instruments retaining every specified report (including failure) with external references. The entanglement-cost equivalence and cubic lower bound apply to bipartite operations under vanishing parallel diamond or sequential comb error, covering initial stock, nominal flat return, actual distillable credit (with optional exact-marginal catalysis), and formation or entanglement-cost differences on a nonadaptive maximally mixed accounting test; trace-nonincreasing success branches alone, ordinary average fidelity, and arbitrary free approximate catalysts are excluded."
+          "Results. This preprint characterizes which finite-dimensional multipartite quantum channels and complete instruments can be implemented by local operations and classical communication (LOCC). Five classes separate on channels: finite rounds (F), almost-sure finite stopping (S), convergence of the actual outputs of one linked protocol (L), alternative terminal readouts (R), and norm closure (C). On unflagged two-qubit channels, we obtain a minimum nontermination probability of 16/81 on the maximally mixed input for an explicit channel in L outside S, and a logarithmic boundary with a terminating test on algebraic data. A local reset can destroy linkage. For bipartite operations, membership in C is equivalent to zero asymptotic initial and net entanglement cost under parallel or adaptive simulation with vanishing whole-experiment error.",
+          "Methods and scope. We use one-party splits of the normalized Choi matrix, local filter recovery, exact-support witnesses for closure, and Bell encoding with teleportation decoding. At total Choi rank at most three, approximation implies exact implementation in at most two broadcasts. Complete finite local reference grids also make all five classes decidable on algebraic data, with S = L = R = C. In contrast, calibrated Clifford correlations encode a hard measurement in a single nearly fair bit or in one or two diagonal output qubits. For any rational bias bound 0 < eta < 1 and rational budget kappa > 0, the bipartite input dimensions are fixed after choosing these bounds and before receiving the real rational separable instance. Membership is Sigma^0_1-complete for F, lightface Sigma^1_1-complete for S, L and R even within C outside F, and Pi^0_1-complete for C. Deciding whether the infimal pure-state entropy for exact single-use simulation or the asymptotic cost is zero is Pi^0_1-complete even with all costs below kappa."
         ],
         "pdfs": [
           "Preprint.pdf",
@@ -603,6 +602,75 @@
     "en": "Many-body physics and hydrodynamics",
     "zh": "多体物理与流体力学",
     "papers": [
+      {
+        "parent": "25894551",
+        "record": "25894552",
+        "title": "A Direct Lyapunov Certificate for Nonradial Stability of Three-Dimensional Cubic NLS Collapse",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2027-01-02",
+        "version": "1.0.0",
+        "firstDate": "2027-01-02",
+        "firstDoi": "10.5281/zenodo.25894552",
+        "doi": "10.5281/zenodo.25894552",
+        "conceptDoi": "10.5281/zenodo.25894551",
+        "abstract": [
+          "Results. We give a direct Lyapunov proof of the nonradial open-basin stability result for the first Dahne–Figueras Case II profile of the three-dimensional focusing cubic nonlinear Schrödinger equation. Note 2 of Zenodo 25729638 established this stability via a spectral count and gave, in particular, the explicit time rate (1 − t/T)^(1/5). Our proof obtains algebraic convergence from a single dissipation and negative-index certificate on the full homogeneous energy space, without a spectral search.",
+          "Method. The infinite-mass tail produces infinitely many negative directions for the unmodified radial Hessian. An inverse-square weight corrects the tail, and finite-rank terms built from chirped cubic splines correct the lowest three angular sectors. A radial feedback shifts the phase eigenvalue from zero to within 5 × 10^(-7) of −1/2. Interval enclosures, analytic exterior estimates, cell inequalities and exact integer congruences certify strict dissipation in every angular sector. The four negative directions match the three translations and one scale–phase mode. Backward integration on these modes yields exponential decay modulo all five symmetries, where the feedback vanishes. Endpoint Strichartz estimates, a stable graph and a five-parameter degree argument give nonlinear stability.",
+          "Scope. The profile Q lies in dot H^1(R^3) but not in H^1(R^3). The basin contains every H^1 datum u_0 with ||nabla(u_0 − Q)||_2 sufficiently small. For a fixed center x_*, scale lambda(t) = sqrt(2b(T − t)), T = a^2/(2b), and phase theta_0 + b^(-1) log(a/lambda(t)), the rescaled solution converges to Q in global dot H^1 at rate O((lambda(t)/a)^nu) for some nu > 0. Notes 6 and 7 of Zenodo 25734307 treat lower regularity and an explicit radial quadratic estimate one derivative higher, respectively. The mode-stability result in Zenodo 25698402 uses the separate Donninger–Schörkhuber enclosure."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
+        "parent": "25894566",
+        "record": "25894567",
+        "title": "Cooling, Selection, and Self-Similar Attraction in an Isolated Granular Gas",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2027-01-02",
+        "version": "1.0.0",
+        "firstDate": "2027-01-02",
+        "firstDoi": "10.5281/zenodo.25894567",
+        "doi": "10.5281/zenodo.25894567",
+        "conceptDoi": "10.5281/zenodo.25894566",
+        "abstract": [
+          "Results. This work establishes which solutions of the homogeneous inelastic hard-sphere Boltzmann equation represent an isolated freely cooling granular gas and maps out when all centered finite-energy initial densities converge to a unique self-similar homogeneous cooling state. Imposing the physical energy budget—requiring cumulative collisional dissipation to be paid from the initial kinetic energy—selects a unique evolution for every centered finite-energy density and excludes a continuum of cascade-fed weak stationary profiles and nonconverging continuations driven by incoming flux from infinite speed. On the isolated flow, global attraction in L^1 and all polynomial weights is proved near elasticity for every dimension N >= 2 and every fixed allowed angular scattering law, with a uniform exponential relaxation rate for the root-mean-square shape after entry and exact removal of the slow dilation mode by a time shift. In three dimensions with nearly uniform scattering, radial uniqueness and exponential attraction are proved on an open neighborhood of the entire restitution interval [0, 171/256], and all angular harmonic degrees are proved linearly stable in a neighborhood of uniform 3D scattering at complete inelasticity (e = 0), giving local nonlinear attraction and a one-time weak-observation basin criterion.",
+          "Method. The analysis combines a unified past-rigidity and compactness framework on the isolated flow with three regime-specific techniques. Near elasticity, a uniform L^(1+eta) double-gain integrability bound replaces the failing three-dimensional L^3 endpoint, pinning elastic limits to the energy-balanced Maxwellian and yielding linear rigidity via compressed-ball dissipation. Across [0, 171/256] in three-dimensional uniform scattering, a weighted fourth-power hinge norm charges the rescaling expansion directly against collisional mean-speed production, verified continuously over 26 parameter chambers by tensor Bernstein polynomial bounds and two computer-assisted interval enclosures sharing the exact polynomial data rather than pointwise interpolation. At e = 0, a cumulative dipole norm handles degree j = 1, while a mixture of uniform solid balls and universal Legendre bounds establish a degree-independent contraction envelope for all j >= 2. For general laws, an Ovsyannikov-type exponential scale estimate yields backward uniqueness and dense range along smooth positive base trajectories with exponential moments, proving that a strictly growing mode at a radial selected profile forces repeated L^1 departures on a residual set of physical data.",
+          "Scope. All results apply to the forward hard-sphere collision rule with nondecreasing, interior-convex, angular scattering laws bounded above and away from zero in N >= 2 dimensions (with e = 0 admitted in N = 3). The near-elastic threshold e_1(N, b) < 1 and the neighborhood widths around [0, 171/256] and uniform three-dimensional e = 0 are unquantified, and no overlap between the radial interval and the near-elastic regime is established. Away from elasticity, global attraction for arbitrary nonradial data remains open: linear decay of all angular modes does not preclude a finite-amplitude nonradial recurrent state sustaining uniformly positive angular excess dissipation, and the first boundary of simultaneous universal attraction and past stability must carry a neutral harmonic mode or a separated recurrent solution."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
+        "parent": "25894572",
+        "record": "25894573",
+        "title": "Transverse response and monomer attraction on the cubic lattice",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2027-01-02",
+        "version": "1.0.0",
+        "firstDate": "2027-01-02",
+        "firstDoi": "10.5281/zenodo.25894573",
+        "doi": "10.5281/zenodo.25894573",
+        "conceptDoi": "10.5281/zenodo.25894572",
+        "abstract": [
+          "Results. We prove nondegenerate transverse fluctuations, a quadratic small-slope entropy cost, signed axial bond bounds, and monomer attraction for the uniform close-packed dimer model on even three-dimensional simple-cubic tori. In the full all-sector ensemble, the edge-centered bond structure factor is bounded above and below by positive multiples of the orthogonal transverse projector uniformly down to the lowest wavevectors, including the constant harmonic flux mode, across both transverse polarizations. Smooth divergence-free probes obey uniform sub-Gaussian tail bounds in both the full ensemble and the zero-flux sector, and the zero-flux sector carries probability at least c L^{-3/2}. At fixed macroscopic slope, the infinite-volume entropy has a two-sided quadratic gap around zero slope. In every subsequential bulk limit, pointwise axial bond correlations decay no faster than r^{-3} with longitudinal-positive (even distance) and transverse-negative (odd distance) signs, and the bond correlation tensor is not absolutely summable. Opposite-parity monomer correlations converge uniformly to a positive finite-box plateau, exhibit a two-sided |k|^{-2} bulk Fourier pole after plateau subtraction, and produce a potential difference U_infty - U_* between c/t and C log(2+t)/t along odd axes and of order 1/R in a Gaussian average over broad off-axis shells.",
+          "Method. The proofs combine the layer transfer-matrix algebra with Taggi's corrected infrared bound (arXiv:1909.06558v4), the Lees-Taggi site upper bound, and the fixed-slope patching theory of Chandgotia, Sheffield, and Wolfram. Paired-layer Schatten-Hölder estimates with horizontal character projection yield sub-Gaussian bounds directly in zero-flux sectors without dividing by small sector probabilities. At k = 0 and small nonzero momenta, charge-shift and neutralized-insertion commutator inequalities with the square root of the seam density matrix force order-L winding variance and nonzero-frequency charge fluctuations; midpoint static-mode removal and horizontal response monotonicity then lift diagonal bounds to both transverse polarizations. For the macroscopic entropy gap, a coherent exponential insertion with a symmetric sublattice generator avoids total-spin decomposition and pairs with fixed-slope patching. Spectral sign structures, dyadic summation by parts off the axes, and Gaussian broad-shell filtering yield the bulk bond and monomer bounds.",
+          "Scope. The matrix lower bound is for the full ensemble. The bulk estimates apply to every joint subsequential limit, taking the volume limit first. The broad-shell lower bound gives a positive fraction of odd sites with attraction at least c/R, with the sites allowed to vary with radius and subsequence. The sharp Gaussian Maxwell limit, a matching zero-flux lower bound, a common stiffness, uniqueness of the bulk limit, and isotropic pointwise dipolar and Coulomb coefficients remain open. We give a fourth-cumulant double-dimer identity and sufficient Fourier regularity criteria for the sharp predictions."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
       {
         "parent": "25888755",
         "record": "25888756",
@@ -1049,6 +1117,29 @@
     "zh": "引力与量子场",
     "papers": [
       {
+        "parent": "25894569",
+        "record": "25894570",
+        "title": "A Polynomial Loop-Momentum Lift of Tree Color–Kinematics Duality at One Loop",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2027-01-02",
+        "version": "1.0.0",
+        "firstDate": "2027-01-02",
+        "firstDoi": "10.5281/zenodo.25894570",
+        "doi": "10.5281/zenodo.25894570",
+        "conceptDoi": "10.5281/zenodo.25894569",
+        "abstract": [
+          "Results. We prove a constructive one-loop lift of tree-level color-kinematics (CK) duality at arbitrary multiplicity n >= 4 for a class of massless adjoint gauge theories that includes pure Yang-Mills theory. We assume generic dimension-independent kinematics, simple quadratic loop poles, polynomial bare numerators, regulator-compatible tree CK and physical cut factorization. Under dimensional regularization with an explicit massless external-leg limit, we obtain a single routed cubic-graph representation that is polynomial in loop momentum and rational in external kinematics, satisfies all off-shell vertex antisymmetries and edge Jacobi identities, reproduces every nonsingular ordered multi-cut, and integrates to the bare amplitude. At six gluons, the explicit three-letter corner lift uses 1/s_123 as its only operator denominator, taking the construction outside Sung's fully polynomial class.",
+          "Method. To repair cut discrepancies without reopening previously fitted cuts or introducing spurious loop poles, we pair opposite sign chambers of real weights on each k-leg on-shell corner. The resulting cross minor of the tree double-partial matrix contains no loop-dependent propagators and reduces to an invertible exterior Berends-Giele double current. Downward induction on proper subset denominators then combines the chamber inverses into a polynomial inner inverse. The weighted matrix has constant rank (k - 1)! everywhere on the cut. Descending from n-gons to nonsingular bubbles multiplies each lifted correction by all internal gap inverse propagators, simultaneously preserving all higher and all other same-size cuts without requiring a special forward-limit tree gauge.",
+          "Scope. The unrestricted all-loop Bern-Carrasco-Johansson existence question remains open, including a complete regulated two-loop four-point construction in pure Yang-Mills theory. At two loops and four massless points, we establish relative extensions and sharp diagnostics: polynomial single-boundary ribbon weights repair arbitrary regular sixfold bowtie discrepancies while preserving theta cuts, with the shared edge kept canceled. Matching both sevenfold refinements suffices for regularity if the trial has at most simple x and y loop poles on the sixfold cut after cancellations. A globally Jacobi-satisfying counterexample leaves both residues unchanged but adds a pole at x = -2s. On the equal-gap locus of the fourfold cut, regular single-boundary weights enforce an exchange symmetry. An explicit physical Yang-Mills sewing violates it at generic state dimension D_s with stripped difference -4(D_s - 6)(D_s - 10). A three-face projected global Jacobi family breaks this symmetry; preservation of prior mixed-loop cuts remains open."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
         "parent": "25866288",
         "record": "25889602",
         "title": "Pinching Limits and Dynamical Instability of Five-Dimensional Localized Black Holes and Nonuniform Black Strings",
@@ -1209,21 +1300,21 @@
       },
       {
         "parent": "25825833",
-        "record": "25825834",
-        "title": "Energy and Rigidity of the Marked AdS Soliton beyond Maximal Slices",
+        "record": "25894563",
+        "title": "Energy and Rigidity of the AdS Soliton: Marked Torus and Transverse Plane",
         "authors": [
           "Jiaxu Wen"
         ],
-        "date": "2026-12-31",
-        "version": "1.0.0",
+        "date": "2027-01-02",
+        "version": "1.1.0",
         "firstDate": "2026-12-31",
         "firstDoi": "10.5281/zenodo.25825834",
-        "doi": "10.5281/zenodo.25825834",
+        "doi": "10.5281/zenodo.25894563",
         "conceptDoi": "10.5281/zenodo.25825833",
         "abstract": [
-          "Results. In five spacetime dimensions, gravitational momentum cannot lower the energy of the marked vacuum initial data considered here below that of the corresponding anti-de Sitter soliton. Equality identifies the original metric and extrinsic curvature with both fundamental forms of a complete embedded spacelike graph in that soliton. The minimizing slice need not be maximal. A nonempty compact inner boundary with strictly negative future expansion toward the end forces strict inequality.",
-          "Method. A coupled Jang and conformal deformation with a cubic spatial lapse controls the change of mass and permits a marked systolic comparison. At equality a variation of the original data produces a causal Killing field. Transverse transport excludes null leaves, a double cover eliminates interior time periods, and the marked boundary lengths determine the soliton quotient.",
-          "Scope. This is a vacuum initial-data formulation of the Horowitz–Myers question at cosmological constant −6. The data have one toroidal end in a fixed asymptotic rest frame, with a rectangular conformal metric, a smooth tangential mass coefficient and the decay of Theorem 1. Two angular maps extend through the interior, marking the remaining circle even when it is not the shortest. The interior requires neither torus symmetry nor a sign of the mean curvature."
+          "Results. We prove sharp nonmaximal lower bounds and conditional rigidity theorems for the time-translation energy of smooth, complete four-dimensional initial data with cosmological constant Lambda = -6 relative to the five-dimensional anti-de Sitter (AdS) soliton, both on a marked periodic torus end and on an unmarked noncompact transverse plane. For a marked rectangular torus end (where two angular coordinates extend to the interior), vacuum data without boundary have nonnegative relative energy, data with a nonempty strictly future outer trapped inner boundary have strictly positive energy, and equality holds only for a complete embedded spacelike graph in the specified soliton. Removing periodicity and extending angular maps on a planar end S^1_beta x R^2, any complete dominant-energy filling with H > |P| and boundary metric at least s^2(d tau^2 + |dx|^2) obeys a sharp finite-radius comparison realized by every coordinate slice of the soliton. For complete fillings of vacuum time ends with the uniform one-extra-power first-derivative interpretation of Horowitz–Myers falloff, the radial mass density converges weakly to a constant m_0 >= -u_0^4, yielding nonnegative fixed-box radial-first flux and contractibility of the boundary circle at soliton density; for uniform cut expansions with bounded uniformly continuous aspects, heat averages of the excess have nonnegative limit superior at transverse infinity.",
+          "Method. The marked periodic bound uses a coupled Jang and conformal deformation with a cubic spatial lapse and a centered spatial primitive flux, paired with a causal Killing multiplier, contracting transverse transport across null leaves, and a crosswise double cover at equality. For the unmarked transverse plane, we establish a compact local spacetime reduction with an almost-insulating outer conformal flux and polynomial-cost Neumann repair, enclose a wide intrinsic neighborhood of an excluded box by a free-boundary prescribed-curvature separator, select a winding class by relative Lefschetz duality (Lagrangian subspace), and apply the unweakened weighted Brendle-Hung systolic comparison. Distributional radial transport and quantitative lifted-kernel graph cuts convert weak convergence of the mass density into uniform boundary expansions. On the plane, localized total charge and conditional rigidity follow from seam truncation with uniform conformal repair, closing the linear static Hamiltonian flux, Biquard-Herzlich Riemannian Einstein continuation, and—in the translation-recurrent product class—repeated translated variations, a parabolic logarithmic twist cutoff, and a finite-distance Kretschmann curvature test on the vacuum Kasner-AdS family.",
+          "Scope. Unrestricted Horowitz-Myers Conjecture 2—both the total Hamiltonian energy statement without lateral localization and global spacetime rigidity—remains open. An explicit complete time re-slicing of the exact AdS soliton satisfies the uniform coordinate-derivative bounds yet yields two different closed linear static Hamiltonian flux limits (zero along |x| = R and strictly negative along |x| = R^3), showing that radial falloff alone does not fix an exhaustion-independent total charge. Under the radial expansion and integrable excess hypotheses, transverse localization O_infinity(⟨x⟩^{-p} r_*^{-4}) with p > 1 closes all cofinal static Hamiltonian fluxes to a nonnegative total charge and yields vacuum graph rigidity under g - g_s = O_infinity(r^{-4-epsilon}); for vacuum product data with uniform core geometry, constant fourth coefficient and soliton density, translation recurrence likewise yields rigidity, while without recurrence an exact separation disjunction isolates the residual obstruction (illustrated by a non-decaying, non-recurrent tanh(x_1) slicing of the exact soliton)."
         ],
         "pdfs": [
           "Preprint.pdf",
