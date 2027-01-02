@@ -208,6 +208,29 @@
     "zh": "量子信息与动力学",
     "papers": [
       {
+        "parent": "25895428",
+        "record": "25895429",
+        "title": "How Many Output Statistics Determine the Optimal Conversion Rate of Mixed States?",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2027-01-02",
+        "version": "1.0.0",
+        "firstDate": "2027-01-02",
+        "firstDoi": "10.5281/zenodo.25895429",
+        "doi": "10.5281/zenodo.25895429",
+        "conceptDoi": "10.5281/zenodo.25895428",
+        "abstract": [
+          "Results. We determine how much of a multi-copy output state must be controlled to certify the optimal direct asymptotic conversion rate between arbitrary finite-dimensional bipartite mixed states under two-way local operations and classical communication (LOCC), addressing the mixed-state interconversion problem of Bennett, DiVincenzo, Smolin, and Wootters. For arbitrary sources—including bound-entangled or nondistillable inputs with zero two-way Bell yield—we establish an exact regularized rate formula governed solely by sparse output statistics: a public success flag, the first two moments of counts from a fixed minimal local informationally complete measurement, and one radial fourth-moment scalar. For full-rank targets, independent identically distributed (iid) Gaussian fluctuations of collective observables already force joint trace-norm convergence to the target tensor power after a shared random permutation and retention of any fixed fraction strictly below one. For rank-deficient targets, Gaussian fluctuations alone fail because a single orthogonal defect survives random deletion at constant trace distance; adding one tensor-support leakage score closes the gap, and a Chebyshev polynomial test of marginal order square root of the block length certifies leakage within constant factors while matching the sharp lower bound for uniform certification of a given block. At finite length, deterministic or heralded blocks with exact product two-site marginals achieve their full asymptotic yield without any fourth-moment bound and characterize the exact optimal rate at every interior point of the one-pair achievable set, while dyadic scale criteria and finite matrix identities handle boundary targets and fixed finite-memory LOCC emitters. Whenever the source has positive two-way Bell yield, the required output information collapses completely to the average one-pair marginal—even for rank-deficient targets—yielding an exact duality over rational one-pair witnesses whose optimal linear rewards are finite, additive on tensor powers, and superadditive across correlated marginals.",
+          "Our unified analytical engine is a Schur-Weyl Fourier convergence criterion near the center of the special unitary group, which turns central characteristic-function convergence plus a global Gaussian decay envelope away from the center into joint trace-norm convergence via local Haar-ball smoothing. For general sources, a Casimir spectral restriction yields uniform occupation lower bounds in every eigenbasis, and sampling without replacement under random deletion automatically generates both the away-from-center envelope and the exact retained fluctuation factor without inverting tensor-power tomography in trace norm; converse uniform integrability through order four is obtained by measuring only discarded surplus sites and applying Hoeffding's sampling-without-replacement bound. For distillable sources, where average marginals can hide unbounded fluctuations that defeat random deletion, we construct an active fluctuation reset using ordered weak Gaussian pointers whose variances cancel back-action noise from earlier couplings, followed by conditional preparation of fresh pairs and a reference-weighted Schur-Weyl estimate that decouples the output uniformly from any inaccessible reference; discretizing the pointers, executing small two-body rotations via Berry's angle-correction method with truncated Schmidt-register teleportation, and applying white-noise mixing plus Schmitt-Sutter nearby-product conversion paid from a disjoint portion of the source reaches arbitrary rank-deficient targets at sublinear branchwise Bell cost.",
+          "The framework covers irreversible and bound-entangled direct conversions that strictly exceed Bell-mediated rates—including flagged bound-entangled states with arbitrarily large direct yield at zero Bell yield and the two-qutrit Tiles unextendible product basis target unattainable on any exact branch from a full-rank source—and transfers verbatim to parallel and adaptive simulation between bipartite replacement ports and LOCC-simulable channels. Finally, we draw a sharp line between an exact regularization and a finite algorithm: each fixed-block optimization reduces via local-effect trees and explicit communication-depth bounds to a terminating computation with certified numerical brackets (even without a rank oracle using a modified continuous functional-calculus Chebyshev score, and with finite code selection under a promised strict subrate), whereas computing the limiting conversion rate to any fixed computable dimension-dependent positive finite additive tolerance has Turing degree 0' already on rational instances with maximally mixed marginals, a full-rank entangled target and a Bell or noisy distillable two-qubit source."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
+      {
         "parent": "25889975",
         "record": "25894558",
         "title": "Local Implementation of Quantum Operations: Stopping, Approximation, and Entanglement Cost",
@@ -1582,6 +1605,29 @@
     "en": "Chiral matter",
     "zh": "手征物质",
     "papers": [
+      {
+        "parent": "25895423",
+        "record": "25895424",
+        "title": "Selective Pairing for Chiral Lattice Fermions: Anomaly-Free U(1) Lists and a Single SU(5) Generation",
+        "authors": [
+          "Jiaxu Wen"
+        ],
+        "date": "2027-01-02",
+        "version": "1.0.0",
+        "firstDate": "2027-01-02",
+        "firstDoi": "10.5281/zenodo.25895424",
+        "doi": "10.5281/zenodo.25895424",
+        "conceptDoi": "10.5281/zenodo.25895423",
+        "abstract": [
+          "Results. We show that selective spin-singlet pairing on a finite stack of left-handed Spin(10) lattice spinors provides a single microscopic mechanism realizing both every finite anomaly-free integer U(1) charge list with vanishing first and third moments and the fifteen-component left-handed SU(5) generation within static, finite-range three-dimensional Hamiltonians on fixed finite Fock cells. For arbitrary anomaly-free U(1) lists, we establish a complete low-energy excitation count with sharp sine-dispersion error bounds, unfiltered stability under minimal density controls, and explicit quantitative observables illustrated by a single-spinor realization of the five-field list (1, 5, -7, -8, 9) with its current line and 1707 signed twist crossings. For one SU(5) generation, deleting the neutral singlet yields exact SU(5) times fermion-parity symmetry, resolves the suppressed bare singlet from two composite odd singlets in the same energy window, achieves two-density stability with moving neutral nodes, determines bulk optical absorption and the moving-node Hall staircase, and establishes full-state adiabatic control across four isolated ground crossings in two magnetic-flux cycles distinguishing winding one from a contractible control.",
+          "The method separates the algebraic decomposition of chiral representations from the analytical control of the many-body spectrum while preserving all ten parent Clifford directions in the high-momentum frame transport. An exact integral Laurent spanning identity embeds any integer list obeying vanishing first and third moments into a positive sum of left-handed Spin(10) spinors without reversing spatial chirality, leaving an orthogonal complement spanned by symmetry-allowed opposite-charge pairs and neutral self-pairs. To control the gap on the deleted subspace, we prove an exact two-partner displacement criterion whose self-pair threshold |b| = m yields an interacting counterexample with proliferating low-energy states, demonstrating why a positive deleted gap must be fixed first before truncation accuracy and perturbation radius in a two-stage integration that separates high-momentum mass tails from marked exterior inputs. To follow real-time evolution across ground-state crossings without assuming a rest gap, commuting Majorana averages isolate canonical crossing orbitals in operator norm while a short-period thermal-trace comparison counts all states in arbitrary smooth curved SU(5) connections, forcing a uniform inverse-length rest gap.",
+          "All results govern static, finite-range local quantum matter on the ordinary matter Hilbert space with fermion parity coupled to prescribed classical background gauge links at fixed microscopic parameters; dynamical gauge fields and a Gauss-law projection are outside the present scope. Full-cell time-reversal symmetry is constructed specifically for the SU(5)-symmetric filtered Hamiltonian with time-reversed interaction pairs, and finite-volume twisted completions apply strictly under residual symmetries compatible with common shifted cutoffs on overlapping quadratic blocks."
+        ],
+        "pdfs": [
+          "Preprint.pdf",
+          "Supplement.pdf"
+        ]
+      },
       {
         "parent": "25566514",
         "record": "25820370",
