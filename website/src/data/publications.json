@@ -1004,21 +1004,21 @@
     "papers": [
       {
         "parent": "25866288",
-        "record": "25866289",
-        "title": "Pinching Limits and Double-Cone Geometry of Five-Dimensional Localized Black Holes and Nonuniform Black Strings",
+        "record": "25889602",
+        "title": "Pinching Limits and Dynamical Instability of Five-Dimensional Localized Black Holes and Nonuniform Black Strings",
         "authors": [
           "Jiaxu Wen"
         ],
-        "date": "2027-01-01",
-        "version": "1.0.0",
+        "date": "2027-01-02",
+        "version": "2.0.0",
         "firstDate": "2027-01-01",
         "firstDoi": "10.5281/zenodo.25866289",
-        "doi": "10.5281/zenodo.25866289",
+        "doi": "10.5281/zenodo.25889602",
         "conceptDoi": "10.5281/zenodo.25866288",
         "abstract": [
-          "Result. In five-dimensional static Kaluza-Klein vacuum gravity, both the small localized black-hole branch (S^3 horizon) and the nonuniform black-string branch (S^2 x S^1 horizon) issuing from the fundamental Gregory-Laflamme point admit continuous paths of regular solutions reaching arbitrarily small pinch size. Across all intermediate scales between the pinch and the compactification period, both paths converge smoothly on annuli to the same Ricci-flat double cone of volume density 2/3, and on the final smooth scale every admissible pinching sequence of a fixed topology converges to its unique complete cap; the hole and string caps are locally isometric after exchanging the two round S^2 factors and rescaling by pi, while global coincidence of the limiting exterior with fixed Euclidean time circle remains open. Global convergence of both full tails to one common exterior is equivalent to uniform vanishing of a finite normalized horizon bulge-jet difference at independent sizes, and under global vanishing of the regular exterior kernel the two original seeds are linked by an odd chain of exteriors, so merger fails only through an exterior kernel or at least three distinct exteriors separated by extra regular components carrying fixed-size zero modes on both topologies.",
-          "Method. Combining warped Einstein gradient and curvature estimates, sign propagation for the orbit Jacobian, compact negative-mode tests yielding uniform meridian length bounds, noncollapsed tangent classification, exhaustion of the small-hole end via five-dimensional Tangherlini-Schwarzschild uniqueness, and mod-2 Euler parity on compact subanalytic truncations establishes continuous paths and multiscale cone geometry without an artificial outer wall. The mass and temperature predictions assume a common exterior with vanishing regular kernel and a nonzero response. The supplement reports the sensitivity of the exterior discretization to the mesh and outer boundary.",
-          "Scope. All theorems apply to five-dimensional uncharged, nonrotating static vacuum equilibria with zero cosmological constant, transverse SO(3) and spatial reflection symmetries, one connected nondegenerate horizon, smooth axes, and primitive Kaluza-Klein period, continuing strictly on the equivariant manifolds of the two seeds without extra rods or bubbles."
+          "Results. Whether five-dimensional localized black holes (S³ horizon) and nonuniform black strings (S² × S¹ horizon) issuing from the fundamental Gregory–Laflamme point meet at one critical pinching spacetime remains open. Without prescribing an outer wall or assuming global nondegeneracy, we prove that both branches admit continuous paths of regular static vacuum solutions reaching pinch size e = ℓ/L → 0, converging smoothly on all intermediate scales to the unique Ricci-flat double cone of density 2/3 and on the final smooth scale to unique complete caps related locally by sphere exchange and π-rescaling, while the Kaluza–Klein exterior keeps Euclidean time fixed. Convergence of both full tails to one exterior is equivalent to uniform vanishing of a finite horizon bulge-jet difference at independent sizes. In the SO(3)-invariant, reflection-even sector, the number of independent growing directions at fixed charges increases from zero at the fundamental Gregory–Laflamme point to one on the emerging nonuniform arm. Along either pinching path it grows as √15/(2π) times log(L/ℓ), up to a bounded remainder. The fastest growth rate remains of order 1/L.",
+          "Method. Uniform curvature, flux, and volume bounds, sign propagation, and subanalytic mod-2 Euler parity establish continuous pinching paths without an outer wall; critical-weight cone transport, an optical-scalar elliptic equation, and four-region weighted DeTurck contraction establish cap uniqueness and local gluing graphs. Exact divergence-free compact momenta give time-domain growth bounds. Lorentzian cone quasimodes resolve the limiting rate distribution. Interval bounds on the bifurcation coefficients determine the onset count.",
+          "Scope. Here L is the spatial period and ℓ the exposed axis length or minimum waist radius. The linearized growth results use each path separately. Excluding four specified invisible-kernel degeneracies on the two cluster sets, failure of a common whole-tail limit forces at least two admissible holes and two admissible strings at the same size throughout recurring logarithmic windows. The complete exterior merger and intermediate branch counts remain open."
         ],
         "pdfs": [
           "Preprint.pdf",
